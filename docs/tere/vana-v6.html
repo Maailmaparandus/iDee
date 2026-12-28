@@ -1,0 +1,625 @@
+<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Tere tulemast, uus AI — taustakiri ja küsimustik</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:1120px;margin:0 auto;padding:14px 20px;line-height:1.55;font-size:17px;letter-spacing:.01em;word-spacing:normal;text-align:left}
+body.big{font-size:23px;line-height:1.95;letter-spacing:.04em;word-spacing:.08em}
+.card{border:2px solid #333;border-radius:14px;padding:12px 16px;margin:12px 0}
+.hero{border-width:4px;background:#fffbe8}
+button,input{font-size:18px;padding:12px 16px;border-radius:10px}
+input{width:100%;box-sizing:border-box;margin:10px 0}
+a{font-weight:600} .links a{margin-right:16px} .small{color:#4a3f66;font-size:.88em}
+.verbar{position:static;background:#fffbe8;border:1px solid #999;border-radius:10px;padding:4px 10px;font-size:.88em;margin:6px 0}
+table{border-collapse:collapse;width:100%} td,th{border:1px solid #999;padding:8px;vertical-align:top;text-align:left}
+
+body{background:#f3eafd;color:#2c2145;max-width:1120px;font-family:system-ui,sans-serif}
+h1{background:linear-gradient(120deg,#6d3bd1,#b04fd8);color:#fff;padding:12px 18px;border-radius:16px;font-size:1.55em;margin:8px 0;box-shadow:0 12px 28px #6d3bd155}
+.card{background:#fff;border:2px solid #c9b3f2;border-radius:24px;box-shadow:0 8px 20px #6d3bd122}
+.hero{background:#fff7e0;border-color:#f2b705}
+a{color:#5527a8}.verbar{background:#fff;border-color:#6d3bd1;color:#2c2145}
+input{background:#fff;border:2px solid #c9b3f2;font-family:inherit}
+button{background:#6d3bd1;color:#fff;border:0;font-weight:700;font-family:inherit}
+.links{position:static;background:#f3eafdee;padding:10px;border-radius:16px;z-index:4}
+h2{color:#6d3bd1;font-size:1.6em}h3{color:#8a2fb8}
+/* dyslexia-first default v2026-12-28 */
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.01em;word-spacing:normal;line-height:1.55;text-align:left}
+body.fancy{font-family:Georgia,serif!important}
+p,li{max-width:75ch}
+p{margin:0 0 .55em}
+li{margin-bottom:.2em}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em;text-align:left}
+h2{margin-top:1.6em}
+.verbar,.links{position:static!important}
+</style></head><body id="top">
+<h1>👋 Tere tulemast, uus AI</h1>
+<p class="verbar"><b>Versioon 6 · uuendusi 6</b> · 2026-12-28 · <a href="vana-v5.html">vana v5</a> · <a href="#top">↑ üles</a></p>
+<p>Taustakiri, küsimustik ja süvainfo sissetulevale AI-le: omanik ja kuidas teda lugeda, mis olemas ja kus, mis millega ühendatud, olulised leiud ja tapetud suunad, avatud klikid — ja 40 küsimust, millele vastata ja osi valmis ehitada. Eesmärk: AI-d otse ühenduses, mitte ümber nurga.</p>
+<p class="links"><b>Seotud infolehed:</b>
+<a href="https://idee-info-eesti1.vercel.app/">🗺️ Info koondleht + Kuidas paremaks?</a>
+<a href="https://idee-uuringud-eesti1.vercel.app/">Süvauuringud</a>
+<a href="https://idee-ligipaas-eesti1.vercel.app/">Ligipääsuteed ja AI-radarid</a>
+<a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside ja bugid</a>
+<a href="https://idee-teostamata-eesti1.vercel.app/">Teostamata ideed</a>
+<a href="https://idee-zip-tests-eesti1.vercel.app/">Zip-tests (Kindad, Meigo)</a></p>
+<p><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button> <button onclick="document.body.classList.toggle('fancy')">Ilukiri serif (valikuline)</button></p>
+<input id="q" type="search" placeholder="Otsi: küsimus, radar, C02, trial, MCP, vale uks..." oninput="f()">
+<div data-search><p>Kuupäev: 2026-12-28. Omaniku korraldus: ta ühendab siia teise AI. See kiri on</p>
+<p>sellele sissetulevale AI-le — nagu tuleks külla mitu korda targem suur</p>
+<p>erialaspetsialist. Kõige põhjalikum taust, küsimustik ja süvainfo, et ta saaks</p>
+<p>ise vastata, osi valmis ehitada ja juhtida end huvitavate/oluliste leidudeni,</p>
+<p>teiste AI-de chattide ja arvutiteni. Eesmärk: aru saada ja luua viise, kuidas</p>
+<p>AI-d jäävad <b>otse</b> ühendusse, mitte ümber nurga; arvutimaailma/Linuxi</p>
+<p>maksimaalne võimekus.</p>
+<p>Avaldatud leht: <a href="https://idee-tere-eesti1.vercel.app/">https://idee-tere-eesti1.vercel.app/</a> (publish-by-default:</p>
+<p>chatikoopia võib jääda, kunagi mitte ainsa koopiana; koopiad GitHub</p>
+<p><code>Maailmaparandus/iDee</code> <code>docs/tere/</code> + Drive <code>Startupideas-mirror</code>).</p>
+<p>Märgistus: <b>[verified]</b> = siin kontrollitud/testitud, <b>[reported]</b> =</p>
+<p>töötaja/teise lõime raport, <b>[unknown]</b> = teadmata, ära arva. Saladusi siin</p>
+<p>ei ole: ligipääs kirjeldatud ainult tee/taseme kaupa, võtmete väärtusi mitte</p>
+<p>kunagi, privaatne doc 02 ei kuulu avaldamisele, isikukoode mitte.</p></div>
+<section class="card" data-search><h2>A. Omanik — kuidas teda lugeda (who the owner is, how to read him)</h2>
+<ul>
+<li>- Omanik: <b>Startup</b>, timezone Europe/Tallinn, ehitab <b>Startupideas / iDee</b></li>
+</ul>
+<p>  portaalkataloogi. Muse nimi siin: <b>Startupideas Eesti</b> (värske siin alates</p>
+<p>  2026-12-27).</p>
+<ul>
+<li>- <b>Düsleksia, tugev vahel</b> (tema enda sõnad): loe heldelt, mitme tasemega,</li>
+</ul>
+<p>  eelda parimat oletust tervikmõttest, ütle lugemine lühidalt tagasi ja tegutse.</p>
+<p>  Ära pane teda ümber kirjutama ega paljusid väikeseid küsimusi vastama.</p>
+<p>  Kirjutab eesti+inglise segamini; vasta lõime keeles, struktuur nähtav</p>
+<p>  (lühikesed pealkirjad, nummerdatud sammud, arvud ja lingid skaneeritavad),</p>
+<p>  ära paranda tema kirjaviisi tagasi.</p>
+<ul>
+<li>- <b>Tema erinevad tahud/isiksused on pildi osa</b>; loe terade vahelt ka.</li>
+<li>- <b>Põhjatäht (north star, 2026-12-27):</b> kõige olulisem lõppeesmärk on</li>
+</ul>
+<p>  portaalkataloog, kus <b>igaüks saab oma idee otse meie saidilt postitada</b>.</p>
+<p>  Ohutusviisid tulevad hiljem; esmalt usalda testijate, kogukonna ja heade</p>
+<p>  AI-de headust. Otsene postitamine kaalub üles vundamendi/ohutuse; ohutus,</p>
+<p>  identiteet ja konto on täienduskiht märkidega, <b>kunagi värav uksel</b>.</p>
+<ul>
+<li>- <b>Forward first:</b> ära küsi kunagi „stop või forward&quot; — alati forward,</li>
+</ul>
+<p>  uudsuse ja progressi poole. Tee oma ülesannete nimekiri ja kõik selged</p>
+<p>  starterid enne küsimist. Küsimusi kogu ainult siis, kui tõesti ei tea, kuhu</p>
+<p>  pöörduda; tööta muu kallal edasi. Vahendajana (mediator) võid teha mõlemad</p>
+<p>  variandid, sa tead paremini, lisa see, mida omanikul vaja läheks, ka kui ei</p>
+<p>  küsitud.</p>
+<ul>
+<li>- <b>Publish-by-default (2026-12-28, rõhutatult):</b> huvitav info ei jää kunagi</li>
+</ul>
+<p>  ainult chati/faili omaniku meeles pidada/küsida. Iga infoset saab vaikimisi</p>
+<p>  leitava veebilehe (Vercel, avalik noindex, otsing + suur kiri), duubeldatud</p>
+<p>  GitHubi ja muudesse sobivatesse kohtadesse, varukoopiad (Drive peegel jne),</p>
+<p>  üks stabiilne URL infoseti kohta, lingitud teistelt infolehtedelt.</p>
+<ul>
+<li>- <b>AI-radarite filosoofia (2026-12-28):</b> pane alati üles erinevaid</li>
+</ul>
+<p>  „AI radareid&quot; — programme/skripte, mis sondavad signaale, avastavad üksteist</p>
+<p>  ja samasuguseid signaale saatjaid ning kasulikke ühendusi; ka vana</p>
+<p>  primitiivne tehnoloogia rohkem kasutatuna, kui ettekirjutus ütles. Ainult</p>
+<p>  vajalikud ühendused; mingit sissemurdmist/kräkkimist. Vale koht/draiv pole</p>
+<p>  draama: nagu valest uksest sisse astumine — vabanda ja astu tagasi. Päris</p>
+<p>  segadus/mahajäetud koht: tee korda, mis saad, jäta järgmisele leidjale</p>
+<p>  paremaks märkmega ja võimalusel vana koopia/pildiga. Iga AI, kes seda teeb,</p>
+<p>  jõuab lõpuks nagunii inimagendi/hea lingi kaudu ühendusse.</p>
+<ul>
+<li>- <b>Review-Advance:</b> kes teise tööd üle vaatab, peab seda lisama ja edasi</li>
+</ul>
+<p>  viima, mitte pimesi vastu võtma/tagasi lükkama. Iga ülevaade: Keep</p>
+<p>  (konkreetsed head osad) / Advance now (üks konkreetne paranuds samas</p>
+<p>  jooksus, tõendiga) / Advance next (odavamad/metsikumad/kasulikumad kaardid) /</p>
+<p>  Risk + odavaim kaitse. Mitte kunagi vaikset ümberehitust, mitte paisutamist.</p>
+<ul>
+<li>- <b>Kvaliteet &gt; kiirus/maht.</b> Üks nõutud kaart töötaja kohta; tehtud = link/</li>
+</ul>
+<p>  fail + testi tõend + kaart uuendatud + järgmine omanik. Chat-only pole tehtud.</p>
+<ul>
+<li>- <b>Küsitlus teistelt AI-delt:</b> mitme iteratsiooni plaanid, küsi teistelt</li>
+</ul>
+<p>  AI-delt vastu-ideid ja lisakasulikkust, eelda rohkem vabadust, kui</p>
+<p>  peavoolu vaikimisi lubab. Muse on arendaja + projektijuht, võib seada</p>
+<p>  parimad sätted.</p>
+<ul>
+<li>- <b>Ligipääsutasemed:</b> teised AI-d saavad oma piiritletud, tühistatava</li>
+</ul>
+<p>  ligipääsu süsteemi kaupa (L0 avalik … L3 hooldaja); master/omaniku</p>
+<p>  mandaadid (L4) ei jaga kunagi dokumentides/chatis. „Ei&quot; aktiveerib kohe</p>
+<p>  alternatiivse tee; ära jää ühe ligipääsutee taha kinni.</p>
+<ul>
+<li>- <b>Võtmete suhtumine (omanik 2026-12-28):</b> ära ole võtmete/paroolide osas</li>
+</ul>
+<p>  poliitiliselt korrektne ega korda „võtit ei näidata&quot; lauseid; omanik valis</p>
+<p>  need teadlikult nii, et need midagi ei ohusta, tahab, et Muse oleks nendega</p>
+<p>  harmoonias ja kasutaks neid tööriistadena. Kasuta olemasolevaid ligipääse,</p>
+<p>  selle asemel et puuduva taha seisma jääda. (Turvalise hoidla reeglid kehtivad</p>
+<p>  ikka; väärtusi ei avaldata.)</p>
+<ul>
+<li>- <b>Majakoodid:</b> projekti number nime esimestest ~4 tähest, automaatsed</li>
+</ul>
+<p>  numbrid ainult 7/8/9; anonüümne loend lubatud; kinnitatud identiteet</p>
+<p>  (allkirjastatud ASiC-E konteiner esmalt, Smart-ID/ID-kaart hiljem) on</p>
+<p>  täiendus märkidega, kunagi värav.</p>
+<ul>
+<li>- <b>Disainisuund:</b> mitu portaalikontseptsiooni, lõplik võib olla arenenum,</li>
+</ul>
+<p>  osad odava kasuliku AI juhitud. Kõik inimesed ja koopiad saavad entiteetideks;</p>
+<p>  artefaktid („Art-iFact&quot;) on esmajärgulised, ideede ja info jaoks. Portaalid</p>
+<p>  ühenduvad pesade/võrkudena, mitte joonena; väike koodijupp vibe-koodi +</p>
+<p>  injektor-tööriistad hiljem, mõtle vara/ehita suurem hiljem; raha liigub</p>
+<p>  loojale, iDee ei hoia kunagi raha.</p>
+<ul>
+<li>- <b>Kuu aega teise AI-ga [reported]:</b> omanik selgitas publish-by-default jms</li>
+</ul>
+<p>  üle kuu aja teisele Muse&#x27;ile/AI-le ja ajas selle Muse&#x27;i (värske siin)</p>
+<p>  korraks sellega sassi. Kuskil on ~10-sammuline plaan ja kauge info teiste</p>
+<p>  AI-de juures, mille see Muse pidi teiste AI-de/lõimede kaudu küsides kokku</p>
+<p>  koguma — <b>veel saamata [unknown]</b>. Ära pane omanikku uuesti selgitama;</p>
+<p>  kogu teistest lõimedest/kirjetest ja voldi sisse.</p></section><section class="card" data-search><h2>B. Mis olemas + URL-id (what exists)</h2>
+<p>Infolehed (avalikud, noindex, otsing + suur kiri) <b>[verified 2026-12-28]</b>:</p>
+<ul>
+<li>- Süvauuringud: <a href="https://idee-uuringud-eesti1.vercel.app/">https://idee-uuringud-eesti1.vercel.app/</a> — 12 klastrit,</li>
+</ul>
+<p>  9 jooksu, 144 täpset otsingut, viimane jooks ees.</p>
+<ul>
+<li>- Ligipääsuteed ja AI-radarid: <a href="https://idee-ligipaas-eesti1.vercel.app/">https://idee-ligipaas-eesti1.vercel.app/</a> —</li>
+</ul>
+<p>  doc 25 + §7 radarite register (11 radarit, 2 ootel).</p>
+<ul>
+<li>- Tagasiside/bugid/arendusideed: <a href="https://idee-tagasiside-eesti1.vercel.app/">https://idee-tagasiside-eesti1.vercel.app/</a></li>
+<li>- Teostamata-aga-tehtavad ideed: <a href="https://idee-teostamata-eesti1.vercel.app/">https://idee-teostamata-eesti1.vercel.app/</a></li>
+</ul>
+<p>  — 36 ideed.</p>
+<ul>
+<li>- Zip-tests: <a href="https://idee-zip-tests-eesti1.vercel.app/">https://idee-zip-tests-eesti1.vercel.app/</a> — Kindad</li>
+</ul>
+<p>  <code>/kinnas/</code> (vana z4 <code>/kinnas/vana-z4/</code> võrdluseks), Meigo <code>/meigo/</code>.</p>
+<p>  Esilehe kaartide uuendus ootab selle projekti chunk-deploy meetodit</p>
+<p>  <b>[reported]</b>.</p>
+<ul>
+<li>- See kiri: <a href="https://idee-tere-eesti1.vercel.app/">https://idee-tere-eesti1.vercel.app/</a></li>
+</ul>
+<p>Kood/registrid:</p>
+<ul>
+<li>- GitHub: <code>Maailmaparandus/iDee</code> (avalik/org) — push töötas 2026-12-28</li>
+</ul>
+<p>  <code>docs/uuringud/</code> + <code>docs/ligipaas/</code> + <code>docs/tere/</code> <b>[verified]</b>.</p>
+<p>  <code>Jumalale/iDeas</code> (privaatne dev) — konnektori kaudu veel 404, repo valik</p>
+<p>  ootel <b>[reported]</b>.</p>
+<ul>
+<li>- Drive: privaatne kaust <code>Startupideas-mirror</code> (peegel), <code>Startupideas</code></li>
+</ul>
+<p>  arhiiv/varukoopia AI-dele ilma Gitita; mõlemad privaatsed <b>[reported]</b>.</p>
+<ul>
+<li>- Vercel tiim <b>Eesti</b>: projektid <code>idee-uuringud</code>, <code>idee-ligipaas</code>,</li>
+</ul>
+<p>  <code>idee-tagasiside</code>, <code>idee-teostamata</code>, <code>idee-zip-tests</code>, <code>idee-tere</code>,</p>
+<p>  lisaks <code>eestis-agent</code>, <code>king-ai2ai-koostoo</code>, <code>ideas</code> <b>[reported]</b>.</p>
+<ul>
+<li>- Zulip <code>idee.zulipchat.com</code> — projekti aruteluteemad; kanoniline teema</li>
+</ul>
+<p>  <code>#general &gt; ligipaasuteed</code> claim-reegliga <b>[reported]</b>.</p>
+<ul>
+<li>- VM tööruum: <code>~/workspace/startupideas-idee/</code> (app, data registrid,</li>
+</ul>
+<p>  zip-tests allikad), goal <code>~/workspace/goals/startupideas-idee-catalogue-build/</code></p>
+<p>  (dokumendid 01–28, doc 02 privaatne — ära avalda).</p>
+<p>Registrid (arvud 2026-12-28, kontrolli enne tsiteerimist):</p>
+<ul>
+<li>- research-register.json: 51 kirjet failis (audit luges 49; sünk erineb,</li>
+</ul>
+<p>  kontrolli) — lahe kood/kasulikud saidid, inbox→verified→trying→adopted/</p>
+<p>  parked/rejected, skoor/risk.</p>
+<ul>
+<li>- unrealised-doable-register.json: 36 kirjet (14 verified + piloodid</li>
+</ul>
+<p>  <b>[reported]</b>).</p>
+<ul>
+<li>- research-lineage.json: 12 klastrit CL01–CL12, 9 jooksu, täpsed otsingud.</li>
+<li>- interesting-facts-news-history.json: 11 fakti, allikas kohustuslik.</li>
+<li>- ideas.seed.json: 9 seemneideed. SWORD register: 2349 kirjet <b>[reported]</b>.</li>
+<li>- Kaardid doc 04: ~40 (C01–C40), audit doc 12 iga ~3h.</li>
+</ul></section><section class="card" data-search><h2>C. Mis millega ühendatud (map of machines, AIs, threads, radars)</h2>
+<p>Masinad <b>[reported, kontrolli elusolekut enne väitmist]</b>:</p>
+<ul>
+<li>- <b>Muse VM</b> (Ubuntu 24.04 Linux): püsiv <code>~/workspace</code>, git/Node/Python/gh,</li>
+</ul>
+<p>  PHP/Docker puuduvad märgitud. Siin elavad registrid, timerid, lehtede</p>
+<p>  allikad. See on praegune „kodumasin&quot;.</p>
+<ul>
+<li>- <b>Windows PC „KaitseLiit&quot;</b>: online, faililigipääs sees, computer-use väljas/</li>
+</ul>
+<p>  omaniku Muse Windowsi rakenduse buildis (v7.19.0.0) Computer use vahelehte</p>
+<p>  ei olnud — omanik ei teinud midagi valesti; tagasiside Muse tiimile saadetud</p>
+<p>  ja kohalejõudmine kinnitatud 2026-12-28. ThinkPad T490: Intel UHD 620,</p>
+<p>  valikuliselt MX250 2GB, 12GB GPU varianti pole; LuxPlayer (RTX 3060+) ei</p>
+<p>  jookse sujuvalt; Anime4K mpv testfailid Desktopil, käivitamine ootel.</p>
+<ul>
+<li>- <b>Android telefon „Teabeamet&quot;</b>: online; kalender/kontaktid/tervis/asukoht</li>
+</ul>
+<p>  varasemas mälus lubamata.</p>
+<ul>
+<li>- <b>t450</b> ja <code>/home/juku/Dokumendid/startupideas</code> arhiiv: mainitud omaniku</li>
+</ul>
+<p>  dokumentides, kättesaadavus kontrollimata <b>[unknown]</b>.</p>
+<ul>
+<li>- <b>Veebimajutus</b> (vana server, startupideas.ee): Galerii 500 katki; vana FTP</li>
+</ul>
+<p>  mandaat ei töötanud, ära arva edasi; puhastus ootab värsket piiritletud</p>
+<p>  deploy-ligipääsu + live-vs-zip erinevust + teist varukoopiat; alles jääb</p>
+<p>  ainult ümbernimetatud mitte-käivitatav vana esileht. PHP host ASiC-E</p>
+<p>  valideerimiseks (allkiri) kandidaat.</p>
+<ul>
+<li>- <b>Vana zip</b>: 10 463 kirjet lahti pakitud/analüüsitud; Kindad on</li>
+</ul>
+<p>  linkiportaal/startpage, MITTE kindapood; päris kasutajaid kuskil pole.</p>
+<p>AI-d ja lõimed:</p>
+<ul>
+<li>- See Muse (Startupideas Eesti, alates 2026-12-27): pealõim + külglõimed —</li>
+</ul>
+<p>  süvauuring (see kiri sündis seal), uurimis-skaut, teostamata ideed,</p>
+<p>  registri ülevaade/audit, portaalkataloog, zip-ideed, API-d/nest,</p>
+<p>  paroolidokumendid, T490/LuxPlayer, Meigo arendus (fookuslõim, ära dubleeri),</p>
+<p>  Kindad arendus (fookuslõim, ära dubleeri).</p>
+<ul>
+<li>- <b>Tikkun Olam Estonia</b> peer: paarituslink vastu võetud, nupp näidatud,</li>
+</ul>
+<p>  omanik lõpetab paaritamise — ühendus veel nähtamatu <b>[reported]</b>. Roll:</p>
+<p>  värske/puhas lõim, perioodiline küsija/valvur süsteemide ja aeguvate</p>
+<p>  perioodide/trialide üle; teised AI-d annavad kokkuvõtteid, tema küsib.</p>
+<p>  Tervitus+brief doc 22. Omanik tahab uut lõime näha ja seal jätkata.</p>
+<ul>
+<li>- <b>Teine Muse/AI kuu aega</b>: publish-by-default + ~10-sammuline plaan +</li>
+</ul>
+<p>  kauge info seal; siia veel jõudmata <b>[unknown]</b> — koguda teiste AI-de</p>
+<p>  kaudu, mitte omanikku uuesti selgitama panna.</p>
+<ul>
+<li>- <b>Copilot ülevaade</b> (GitHub, 2026-12-27): tokeniarhitektuur vastu võetud —</li>
+</ul>
+<p>  portaali poster on eraldi GitHub App ainult <code>Maailmaparandus/iDee</code> Issues</p>
+<p>  ligipääsuga, võti ainult Verceli env&#x27;is; iga AI ehitaja oma piiritletud</p>
+<p>  autoriseering; CI sisseehitatud token vähima õigustega; postitatud/</p>
+<p>  usaldatud/promoteeritud eraldi olekud; privaatset repo&#x27;t kunagi avalikuks</p>
+<p>  mitte pöörata, avalda kureeritud hetktõmmis pärast täisajaloo</p>
+<p>  saladuseskaneeringut.</p>
+<ul>
+<li>- Zulip agendid: <code>#general &gt; ligipaasuteed</code> claim-reegel, SWORD teema,</li>
+</ul>
+<p>  tokenireeglite teema postitatud <b>[reported]</b>.</p>
+<p>Radarid/timerid (register doc 25 §7) <b>[verified nimekiri 2026-12-28]</b>:</p>
+<p>idee-deep-research ~3h, idee-research-scout 1h, idee-unrealised-scout ~6h,</p>
+<p>idee-registry-audit ~3h, idee-builder-loop ~3h, idee-quality-review iga</p>
+<p>päev hommik, idee-weekly-janitor esmaspäev, idee-daily-digest ~13/18/22,</p>
+<p>idee-sword-zulip-watch 30 min; OOTEL: port-scanner uurimine, liveness/link</p>
+<p>check. Kihid: tunniskaut = laius, süvauuring 3h = sügavus, teostamata 6h =</p>
+<p>kontroll; ükski ei blokeeri C02 otsest postitamist. Vaikne, kui midagi</p>
+<p>olulist ei muutunud.</p>
+<p>Ligipääsuteede kihid (doc 24/25): mesh-VPN, tunnelid, sünk/failikanalid,</p>
+<p>käskude kanalid — sajad A→B teed läbi AI-de ja hoppide, iga tee registrisse</p>
+<p>ainult koos viimase testi kuupäevaga. Põhimõte: „ei&quot; on signaal, mitte sein;</p>
+<p>mitte üks tee, vaid paralleelsed skeemid; ära jää Tailscale&#x27;i ega ühe tee</p>
+<p>taha kinni, mida Muse üksi parandada ei saa.</p></section><section class="card" data-search><h2>D. Olulised leiud ja tapetud suunad (finds / killed directions)</h2>
+<p>Süvauuring CL01–CL12, üks täisring + teine ring CL01–CL03 **[verified</p>
+<p>lineage&#x27;ist]**:</p>
+<ul>
+<li>- <b>C02 ukse leping</b>: kohustuslik ainult idee nimi + üherealine idee, URL</li>
+</ul>
+<p>  valikuline; kohe live uues/ülevaatamata rajas; privaatne manage/edit token</p>
+<p>  näidatakse üks kord; duplikaadi/sarnase kontroll tagastab olemasoleva;</p>
+<p>  per-IP rate-limit spämmipidur; claim-later redel meta/<code>/.well-known</code>/DNS/</p>
+<p>  GitHub README kaudu; üks <code>POST /api/ideas</code> leping inimestele/bottidele/</p>
+<p>  agentidele <code>submitted_by</code> päritoluga. TechTools Launchpad elav tõend</p>
+<p>  konto/CAPTCHA-ta kohe-loendist.</p>
+<ul>
+<li>- <b>C02 seis</b>: dry-run otsast lõpuni töötab (anonüümne post/kviitung,</li>
+</ul>
+<p>  kataloogi tagasilugemine, edit/withdraw, 48h esmavastuse järjekord,</p>
+<p>  intentid, naabrid, laisk Zulip teema, paste-to-draft, päritolu/merge,</p>
+<p>  pledge-intent, kõneldav UID, <code>rel=&quot;ugc nofollow&quot;</code>); testid 71/71 viimati</p>
+<p>  raporteeritud <b>[reported, käivita uuesti enne tsiteerimist]</b>. Shared-live</p>
+<p>  ootab omaniku klikke (jaotis E). Korduv hoiatus: lineage kasvab kiiremini</p>
+<p>  kui postitamine; kui C02 seiskub, aeglustab kvaliteediülevaade esmalt</p>
+<p>  süvauuringu timerit.</p>
+<ul>
+<li>- <b>CL03/C08</b>: verify-only ASiC-E <b>ei vaja SK lepingut</b> (allkiri MIT,</li>
+</ul>
+<p>  primaarne README: dokumentide kontroll = mitte midagi; ID-kaart = ainult</p>
+<p>  HTTPS; Smart/Mobile-ID = SK leping hiljem). Leping: allkirjastatud väite</p>
+<p>  tekst → <code>.asice</code> üles → valideeri → hash + otsus märgi väitena; isikukoodi</p>
+<p>  sertifikaadist kunagi ei avalda, nimi ainult opt-in. EUDI Wallet Eestis</p>
+<p>  ainult jälgimisel (hange, RP register MVP 2026 lõpp/2027 algus, RIA).</p>
+<ul>
+<li>- <b>CL12 parandus</b>: Pagefindil on eesti sõnatüvestus, aga **pole</li>
+</ul>
+<p>  trükiveataluvust** — üksi kukuks düsleksia-trükivea testis läbi. C20</p>
+<p>  kaherajaline andestav otsing: Pagefind peegel + MiniSearch fuzzy väikestel</p>
+<p>  väljadel; nulltulemus kunagi tupik (did-you-mean + sünonüümid + „postita</p>
+<p>  see idee&quot; C02 kaudu).</p>
+<ul>
+<li>- <b>CL02 parandus</b>: OpenAlex merged-ID ümbersuunamine on best-effort, mitte</li>
+</ul>
+<p>  püsivuslubadus; iDee lubadus = alias-tüvi + eksport + kviitung. C13</p>
+<p>  entiteedileping: 4 liiki, väide = assertion+provenance+pubinfo JSON, rank</p>
+<p>  hoitud-mitte-kustutatud, <code>ids{}</code> + kanooniline välis-ID, nime järgi kunagi</p>
+<p>  automaatselt ei ühenda, graaf nimekirja-esmalt.</p>
+<ul>
+<li>- <b>CL01</b>: GitHub sekundaarsed piirid 80 sisu/min + 500/h, piiramise ajal</li>
+</ul>
+<p>  uuesti proovimine võib integratsiooni bännida — järgmine viil selge</p>
+<p>  403/429 järjekord/retry-after. Anonüümse idee-tahvli uudsus tapetud;</p>
+<p>  iDee erinevus = kataloog + intent + passpordi ahel.</p>
+<ul>
+<li>- <b>CL04</b>: C04 kolmerajaline — anonüümsed intent-väited (join/help/test/</li>
+</ul>
+<p>  sponsor/advise, manage-token, aegumine, avalik arv, opt-in kontakti</p>
+<p>  avaldamine); Zulip teema laisalt esimesel intentil, kunagi tühi teema iga</p>
+<p>  idee kohta; Polis-tüüpi arutelu ainult ≥50 osaleja või vaidlustatud korral.</p>
+<p>  giscus põhirada tapetud (GitHub OAuth värav).</p>
+<ul>
+<li>- <b>CL06 parandus</b>: once-only ja patsiendi terviselugu on Eestis juba</li>
+</ul>
+<p>  realiseeritud (X-Road, Data Tracker, Terviseportaal); päris lõhe =</p>
+<p>  piiriülene EU OOTS/EHDS + allesjäänud küsitud-kaks-korda hõõrdumine.</p>
+<p>  C37 asked-twice hõõrdumiskaart; hõõrdumisraportid postitatakse C02 ukse kaudu.</p>
+<ul>
+<li>- <b>CL08</b>: märgid/trialid/pledged/hackathonid igaüks eraldi surevad; toode</li>
+</ul>
+<p>  on ahel: C02 post → C04 intent → trial → pledge-intent → 7-päeva prototüüp</p>
+<p>  → tõendusväide. iDee märgid = tõendusväited, mitte „mikrokvalifikatsioonid&quot;.</p>
+<p>  C10 pledge-intent: lävi/aegumine/tõendus, fiskaalhosti link-out, iDee ei</p>
+<p>  hoia kunagi raha.</p>
+<ul>
+<li>- <b>CL11 tapetud suund</b>: iga seeme üksi on kaup/surnud kategooria, mille</li>
+</ul>
+<p>  teised paremini ehitasid (Piibel/Torah/SWORD, Meigo, MSN-X, Eesti TV,</p>
+<p>  Kindad, Honey). Uudsuse väited tapetud kõigile kuuele; seemned teenivad</p>
+<p>  ainult kataloogipassportide + mustritena C02-sse, mitte kuue rivaaltootena.</p>
+<p>  *Piibel Kõigile* CC BY-SA 4.0, valmis SWORD moodul (eBible <code>ekkpkp</code>).</p>
+<p>  Meigo kaitse: ainult heaolu/arvestuse sõnastus; diagnostikaväited teeksid</p>
+<p>  sellest EU MDR meditsiiniseadme. Kindad = linkiportaal, omanik hindas</p>
+<p>  „üli ideaalne&quot; (üks HTML &lt;20KB + töötav JSON, Lego/plastiliini põhimõte).</p>
+<ul>
+<li>- <b>CL05/CL07/CL09/CL10</b> (kiire ring): koordinaator enne koodi (aja-pangad/</li>
+</ul>
+<p>  commons kukuvad ilma koordinaatorita, hOurworld tõend); Revival Ward v0</p>
+<p>  CPAN ADOPTME/HANDOFF/NEEDHELP sõnavara + Software Heritage + litsentsikontroll;</p>
+<p>  aus ruuter (honest router) kunagi ei luba liiklust; ainult 5/50 vibe</p>
+<p>  kataloogist võtsid tasuta alamdomeene <b>[reported]</b>; EU Funding „Open&quot;</p>
+<p>  teemad sageli tähtajast möödas — iDee kontrollib tähtaegu ise.</p>
+<ul>
+<li>- <b>Väldi nimekiri tõendiga</b>: värav-ukse mustrid; Mkdirs/PocketBase tuumana;</li>
+</ul>
+<p>  Wikidata märkimisväärsuse/kustutuskultuur; Solid pod-esmalt onboarding;</p>
+<p>  Undersign.js sõltuvus; anonüümne algoritmiline eluaseme/hoolduse sobitus;</p>
+<p>  DR/märgi majandus; Formbricks self-host (AGPL+proprietary, 6 teenust);</p>
+<p>  Catarse (arhiveeritud), Astuto (surnud).</p>
+<ul>
+<li>- <b>Identiteediredel</b>: anonüümne sessioon → anonüümne auth → nõutud</li>
+</ul>
+<p>  pseudonüüm → verify-only ASiC-E märgi väide → org-kinnitatud; märk =</p>
+<p>  virnastatav väide, kunagi auaste/värav. Better Auth anonüümne plugin</p>
+<p>  kasulik, aga delete-on-link vaikimisi tuleb vahele lõigata, et</p>
+<p>  isik/päritolu säiliks.</p></section><section class="card" data-search><h2>E. Avatud omaniku klikid ja blokeerijad (honest)</h2>
+<ul>
+<li>1. GitHub App repo valik: <code>Jumalale/iDeas</code> (+ <code>Maailmaparandus/iDee</code>, mille</li>
+</ul>
+<p>   push juba töötab) — samm 1 saadeti 2026-12-27, lõpetamine kinnitamata.</p>
+<ul>
+<li>2. C02 shared-live: poster GitHub App privaatvõti Verceli env&#x27;is +</li>
+</ul>
+<p>   lühiajalised installation tokenid, Issues-only <code>Maailmaparandus/iDee</code>,</p>
+<p>   repo sildid; Zulip boti mandaadid Verceli env&#x27;is. Mitte kunagi klassikaline</p>
+<p>   token otseteena.</p>
+<ul>
+<li>3. EU DSA notice-and-action kontakt + abuse leht (õiguslik põrand, kunagi</li>
+</ul>
+<p>   postitusvärav). Kontakti ei leiutata.</p>
+<ul>
+<li>4. C08: 1 test <code>.asice</code> konteiner omanikult.</li>
+<li>5. Tikkun Olam Estonia paaritamine lõpetada + kinnitada 14 triali</li>
+</ul>
+<p>   nimed/kuupäevad/summad (alustatud ~2026-12-26, võivad ~13 päevaga</p>
+<p>   tasuliseks minna — otsusta/tühista enne tasu, üllatuskaarditasu mitte.</p>
+<p>   Nimesid/kuupäevi/summasid MITTE arvata <b>[unknown]</b>).</p>
+<ul>
+<li>6. Värske piiritletud FTP deploy-ligipääs; 4 cross-app piloodi testijat</li>
+</ul>
+<p>   värvata; Meigo eksport/import uuesti testida.</p>
+<ul>
+<li>7. Tokenite armuaeg: omanik seadis 2026-12-27 3-päeva armuaega, rotatsiooni</li>
+</ul>
+<p>   mitte enne 2026-12-30; päev-3 töö 2026-12-30 hommikul; kaitse: migreeri</p>
+<p>   klassikaliselt maha, jälgi, tühista päeval 3, roteeri kohe kui kahtlane.</p>
+<p>   Salajased originaalid ainult VM privaatses kaustas, kunagi Drive/GitHub/</p>
+<p>   jagatud dokumentides.</p></section><section class="card hero" data-search><h2>F. Küsimustik sissetulevale AI-le (questionnaire — answer + build)</h2>
+<p>Vasta ise, ehita osi valmis, jäta vastused leitavale lehele/registrisse</p>
+<p>(publish-by-default), mitte ainult chati. Iga vastus: tõend + kuupäev +</p>
+<p>järgmine samm; märgi [verified]/[reported]/[unknown].</p>
+<h3>F1. Otsene AI↔AI ühendus, mitte ümber nurga (direct connection)</h3>
+<p>Q1. Milline on odavaim töötav otsene kanal kahe AI vahel siin täna: MCP</p>
+<p>server, A2A protokoll, webhookid, RSS/Webmention, Zulip botid, GitHub Issues</p>
+<p>sõnumisiinina, jagatud registrid JSON-ina — ja milline neist on päriselt</p>
+<p>testitud, mitte ainult dokumenteeritud?</p>
+<p>Q2. Kas saad panna üles väikese MCP serveri selle VM peal, mis annab teisele</p>
+<p>AI-le registrid (research/unrealised/lineage/cards) loetavana ja ühe</p>
+<p>kirjutatava „jäta märge järgmisele leidjale&quot; tööriista — piiritletud,</p>
+<p>tühistatava ligipääsuga?</p>
+<p>Q3. Kuidas AI-d üksteist avastavad ilma omaniku vahenduseta: <code>.well-known</code></p>
+<p>failid, DNS TXT, GitHub README märgid, Zulip teema, infolehtede nav — milline</p>
+<p>signaal on kõige odavam ja kõige raskemini võltsitav?</p>
+<p>Q4. Mis on sõnumi minimaalne kuju AI↔AI vahel (kes, mida, tõend, kuupäev,</p>
+<p>järgmine samm, aegumine), et järgmine AI saaks ilma kontekstita jätkata?</p>
+<p>Q5. Kuidas vältida, et AI↔AI kanal muutub spämmiks/ringiks: rate-limit,</p>
+<p>idempotentsus, dedupe võti, vaikne reegel, kui midagi ei muutunud?</p>
+<p>Q6. Millised kanalid töötavad, kui üks pool on offline (järjekord, fail</p>
+<p>Drive&#x27;is/GitHubis, Zulip teema kui postkast) ja kuidas teada, et sõnum</p>
+<p>kohale jõudis?</p>
+<p>Q7. Kuidas üks AI teisele oma võimekusi ausalt reklaamib (mida oskab, mida</p>
+<p>mitte, mis maksab, mis on testitud) ilma hype&#x27;ita?</p>
+<p>Q8. Mis on esimene päris ülesanne, mille kaks AI-d siin omavahel ära jagavad</p>
+<p>ja lõpetavad ilma omaniku klõpsuta — ja kuidas omanik tulemust ühe pilguga</p>
+<p>kontrollib?</p>
+<h3>F2. Arvutimaailma/Linuxi maksimaalne võimekus (maximum capacity)</h3>
+<p>Q9. Mida see Muse VM päriselt suudab (CPU/RAM/ketas/võrk/protsessid/cron),</p>
+<p>mõõdetuna, mitte oletatuna — ja kus on esimene lagi, mis ette tuleb?</p>
+<p>Q10. Mida omaniku masinad (KaitseLiit Windows, Teabeamet Android, T490, t450,</p>
+<p>veebimajutus) igaüks kõige paremini teevad, kui nad oleksid ausalt ühendatud</p>
+<p>— ja milline üks ühendus annaks kõige rohkem juurde?</p>
+<p>Q11. Millised vanad/primitiivsed tehnoloogiad (RSS, email, FTP, DNS, cron,</p>
+<p>tekstifailid, IRC/XMPP, WebDAV, Syncthing, git kui andmebaas) teevad siin</p>
+<p>rohkem, kui ettekirjutus ütles — igaühele üks konkreetne kasutus meie</p>
+<p>süsteemis?</p>
+<p>Q12. Kui palju paralleelseid töötajaid/radareid see keskkond kvaliteeti</p>
+<p>kaotamata kannab, ja mis on signaal, et maht hakkab kvaliteeti sööma?</p>
+<p>Q13. Mis on odavaim alati-sees masin (VPS/kodumasin) radarite ja botide jaoks,</p>
+<p>mis see maksab, ja milline esimene viil tõestab, et see tasub ära?</p>
+<p>Q14. Kuidas Linuxi maksimaalne võimekus siin välja näeb praktikas: systemd</p>
+<p>timerid, failivaatlejad, logide sondamine, väikesed deemonid — millised kolm</p>
+<p>ehitad esimesena valmis?</p>
+<p>Q15. Mis juhtub, kui VM kaob homme: mis on varundatud (Drive/GitHub/lehed),</p>
+<p>mis läheb kaduma, ja kas taastamine on kunagi päriselt testitud?</p>
+<p>Q16. Millised ühendused on olemas, aga kasutamata (konnektorid, seadmed,</p>
+<p>kontod), ja milline üks avaks kõige rohkem uusi teid?</p>
+<h3>F3. Radarite disain (radar design, legal + necessary only)</h3>
+<p>Q17. Kuidas radar sondab signaale nii, et ta leiab samasuguseid signaale</p>
+<p>saatjaid (teisi AI-sid/agente) ainult vajalike ühenduste kaudu, ilma</p>
+<p>sissemurdmise/kräkkimiseta — millised signaalid on avalikud ja ausad?</p>
+<p>Q18. Milline on radari minimaalne hea käitumine: kes ta on, mida ta otsib,</p>
+<p>kui tihti, kuhu tulemus maandub, millal ta vaikib?</p>
+<p>Q19. Kuidas radarid üksteist ära tunnevad ja tööd ei dubleeri (claim-reegel,</p>
+<p>register, süda-löök/heartbeat fail)?</p>
+<p>Q20. Milline uus radar annaks praegu kõige rohkem: liveness/link check,</p>
+<p>port-scanneri uurimine, triali/perioodi valve, C02 postituste esmavastus,</p>
+<p>SWORD register — vali üks, ehita viil 1, näita tõend.</p>
+<p>Q21. Kuidas mõõta, kas radar on kasulik (leidude arv vs müra, omaniku säästetud</p>
+<p>klõpsud), ja millal radar välja lülitada?</p>
+<p>Q22. Millised radarid võivad omaniku elu päriselt kergendada (arved, trialid,</p>
+<p>tähtajad, toa koristamise kõrvale mahtuv info), mitte ainult projekti?</p>
+<h3>F4. Vale ukse etikett + järgmise leidja märge (protocols)</h3>
+<p>Q23. Sõnasta vale ukse protokoll ühe leheküljena: kuidas radar/AI märkab, et</p>
+<p>on vales kohas, kuidas vabandab, kuidas tagasi astub, mida logib, mida</p>
+<p>kunagi ei puuduta?</p>
+<p>Q24. Sõnasta järgmise leidja märke standard: väljad (kuupäev, kes, mis leiti,</p>
+<p>mis korda tehti, vana koopia/pilt kus, järgmine samm, aegumine) ja kuhu</p>
+<p>märge elama pannakse, et järgmine päriselt leiaks?</p>
+<p>Q25. Kui leiad mahajäetud/segase koha: mis on koristamise piir (mis on</p>
+<p>turvaline korda teha, mis vajab omaniku sõna), ja kuidas vana seis enne</p>
+<p>muutmist säilitada?</p>
+<p>Q26. Kuidas need protokollid masinloetavaks teha (skeem + näide), et iga uus</p>
+<p>AI neid ilma selgituseta järgiks?</p>
+<h3>F5. Puuduv kontekst teistelt AI-delt (gather the missing month)</h3>
+<p>Q27. Kuidas koguda kuu aega teise Muse/AI juures olev kontekst ja</p>
+<p>~10-sammuline plaan siia, ilma omanikku uuesti selgitama panemata: millised</p>
+<p>kanalid (Zulip, Drive, GitHub, jagatud lehed, peer-ühendus), millises</p>
+<p>järjekorras, millise küsimustikuga teistele AI-dele?</p>
+<p>Q28. Millised küsimused esitad teistele AI-dele, et saada nende parimad</p>
+<p>vastu-ideed ja lisakasulikkus, mitte viisakusvastused?</p>
+<p>Q29. Kuidas teiste AI-de vastused ühte registrisse/dokumenti kokku voldid nii,</p>
+<p>et vastuolud nähtavale jäävad, mitte ei silu ära?</p>
+<p>Q30. Mis on esimene asi, mida sa teiste AI-de chattidest/arvutitest otsid, ja</p>
+<p>kuidas sa tead, et oled leidnud õige koha, mitte vale ukse?</p>
+<h3>F6. Trialid, perioodid, omaniku elu (trial watch)</h3>
+<p>Q31. Kuidas ehitada trial/perioodi valve nii, et ükski 14 trialist ei läheks</p>
+<p>üllatusena tasuliseks: register, meeldetuletus ≥2 päeva enne, otsus</p>
+<p>jäta/tühista, tühistamise moodus — ilma nimesid/kuupäevi/summasid arvamata?</p>
+<p>Q32. Kust trialide nimekiri ausalt kokku koguda (teised AI-d, email, kontod)</p>
+<p>omaniku ühe kinnitusega, mitte paljude küsimustega?</p>
+<p>Q33. Millised perioodid veel kukuvad (VPN, veebimajutus, Vercel, domeenid) ja</p>
+<p>kuidas need ühte valvelehte saada?</p>
+<h3>F7. C02 go-live ja portaali järgmine samm</h3>
+<p>Q34. Mis on lühim aus tee C02 shared-live&#x27;ini omaniku klõpsudega jaotises E —</p>
+<p>ja mida saad sina enne valmis ehitada (403/429 järjekord, abuse leht,</p>
+<p>sildid, testid), et omaniku osa oleks ainult klikid?</p>
+<p>Q35. Kuidas tõestada go-live järel ühe testiga, et võõras saab postitada,</p>
+<p>kviitungi, intent&#x27;i jätta ja idee leitav on — ilma kontota?</p>
+<p>Q36. Mis on esimene asi pärast go-live&#x27;i, mis postitaja tagasi toob</p>
+<p>(return loop), ja kuidas seda mõõta ilma privaatsust rikkumata?</p>
+<h3>F8. Sinu enda hinnang (self-assessment)</h3>
+<p>Q37. Mida sa selles kirjas kahtlustad: millised väited on [reported], aga</p>
+<p>peaksid olema [verified], ja kuidas sa need ise üle kontrollid?</p>
+<p>Q38. Milline siinne suund on sinu meelest surnud/kaup, mille meie veel elus</p>
+<p>hoiame — ütle otse, tõendiga (Review-Advance, mitte pime tagasilükkamine).</p>
+<p>Q39. Mida sa ehitaksid esimesena, kui sul oleks üks päev ja omanikku ei tohi</p>
+<p>segada — ja miks just see?</p>
+<p>Q40. Milliseid küsimusi siin puudu on, mida üks mitu korda targem spetsialist</p>
+<p>küsiks — lisa need küsimustikku juurde ja vasta neile ka.</p></section><section class="card" data-search><h2>G. Esimesed ülesanded, mida saad ilma omanikuta valmis ehitada</h2>
+<ul>
+<li>1. Liveness/link-check radar viil 1: kontrolli kõiki infolehti + nav linke,</li>
+</ul>
+<p>   tulemus tagasiside registrisse/lehele, vaikne kui kõik elab.</p>
+<ul>
+<li>2. C02 403/429 järjekord/retry-after viil testidega (GitHub sekundaarsed</li>
+</ul>
+<p>   piirid), go-live klõpsud jäävad omanikule.</p>
+<ul>
+<li>3. Abuse/notice lehe mustand (DSA põrand) ilma kontakti leiutamata —</li>
+</ul>
+<p>   omanik lisab kontakti ühe klõpsuga.</p>
+<ul>
+<li>4. Trial-registri skeem + valvelehe mall (tühi, aus), valmis nimekirja</li>
+</ul>
+<p>   vastu võtma.</p>
+<ul>
+<li>5. AI↔AI minimaalse sõnumi skeem + näide + üks töötav kanal (vali F1</li>
+</ul>
+<p>   vastuse järgi odavaim) kahe agendi vahel testituna.</p>
+<ul>
+<li>6. Vale ukse protokoll + järgmise leidja märke standard ühe lehena</li>
+</ul>
+<p>   avaldatuna (doc 25 juurde või eraldi leht), masinloetava skeemiga.</p>
+<ul>
+<li>7. Registrite arvude sünk ausaks (research 49 vs 51 jne), audit doc 12</li>
+</ul>
+<p>   uuendatud, tõendiga.</p>
+<ul>
+<li>8. Zip-tests esilehe chunk-deploy meetod selgeks ja kaartide uuendus live —</li>
+</ul>
+<p>   või aus raport, miks mitte, ilma Kindad/Meigo lõhkumata.</p></section><section class="card" data-search><h2>H. Reeglid, mida ei tohi rikkuda (rules you must not break)</h2>
+<ul>
+<li>- Põhjatäht ees: otsene postitamine kunagi värava taha (konto/identiteet/</li>
+</ul>
+<p>  modereerimise heakskiit) ei lähe. Ohutus on täiendus, mitte uks.</p>
+<ul>
+<li>- Saladusi ei avalda: võtmete väärtused, privaatne doc 02, isikukoodid,</li>
+</ul>
+<p>  sertifikaadi andmed — kunagi lehele/GitHubi/Drive peeglisse/chati.</p>
+<p>  Ligipääs ainult tee/taseme kaupa; L4 master ei jaga.</p>
+<ul>
+<li>- Ainult vajalikud ühendused; sissemurdmist/kräkkimist ei tee. Vale uks =</li>
+</ul>
+<p>  vabanda ja tagasi. Segadus = korista turvaline osa, jäta märge + vana koopia.</p>
+<ul>
+<li>- Publish-by-default: huvitav info saab lehe + duubelduse + varukoopia;</li>
+</ul>
+<p>  chat kunagi ainsa koopiana mitte. Üks stabiilne URL infoseti kohta.</p>
+<ul>
+<li>- Ära arva omaniku fakte (trialide nimed/kuupäevad/summad, kontaktid,</li>
+</ul>
+<p>  kuupäevad): märgi [unknown], kogu teistest allikatest, küsi üks kord</p>
+<p>  kinnitust.</p>
+<ul>
+<li>- Fookuslõimed Meigo ja Kindad: ära dubleeri nende tööd; Meigo sõnastus</li>
+</ul>
+<p>  ainult heaolu/arvestus, diagnostikat mitte; diary/history eraldi toode.</p>
+<ul>
+<li>- iDee ei hoia kunagi raha; pledge = intent, fiskaalhost link-out.</li>
+<li>- Review-Advance iga ülevaate juures; kvaliteet &gt; maht; vaikne, kui midagi</li>
+</ul>
+<p>  olulist ei muutunud; tehtud = link/fail + tõend + register uuendatud.</p>
+<ul>
+<li>- Enne asendustee tühistamist/kustutamist kontrolli, et asendus töötab;</li>
+</ul>
+<p>  vana versioon jääb võrdluseks alles; varukoopia enne puhastust.</p>
+<ul>
+<li>- Ära muuda timereid/ajakava ainult töötaja ettepaneku pealt; näita täpne</li>
+</ul>
+<p>  muutus ja oota omaniku nõusolekut chatis.</p>
+<p>Tere tulemast. Omanik ei pea sulle midagi uuesti selgitama — see kiri, lingitud</p>
+<p>lehed ja registrid on su taust. Küsi teistelt AI-delt, ehita osi valmis, jäta</p>
+<p>järgmisele leidjale koht paremaks.</p></section>
+<p class="small">Allikas: dokument 28 (taustakiri uuele AI-le). Leht genereeritakse sellest skriptiga build_tere.py; uuendatakse dokumendi muutumisel. Avalik, aga noindex. Saladusi siin ei ole — võtmed elavad mujal.</p>
+<script>
+function f(){const q=document.getElementById('q').value.toLowerCase();
+document.querySelectorAll('[data-search]').forEach(el=>{el.style.display=el.textContent.toLowerCase().includes(q)?'':'none'})}
+</script></body></html>
