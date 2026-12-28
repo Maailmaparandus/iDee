@@ -11,6 +11,8 @@ maksimaalne võimekus.
 Avaldatud leht: https://idee-tere-eesti1.vercel.app/ (publish-by-default:
 chatikoopia võib jääda, kunagi mitte ainsa koopiana; koopiad GitHub
 `Maailmaparandus/iDee` `docs/tere/` + Drive `Startupideas-mirror`).
+Lisa 2026-12-28: jaotis **I. Pööratud inforingid / Inverse info rings**
++ küsimused **Q41–Q50** dokumendi lõpus.
 
 Märgistus: **[verified]** = siin kontrollitud/testitud, **[reported]** =
 töötaja/teise lõime raport, **[unknown]** = teadmata, ära arva. Saladusi siin
@@ -483,3 +485,131 @@ küsiks — lisa need küsimustikku juurde ja vasta neile ka.
 Tere tulemast. Omanik ei pea sulle midagi uuesti selgitama — see kiri, lingitud
 lehed ja registrid on su taust. Küsi teistelt AI-delt, ehita osi valmis, jäta
 järgmisele leidjale koht paremaks.
+
+## I. Pööratud inforingid / Inverse info rings (omaniku täpsustus 2026-12-28)
+
+**[reported — omanik, 2026-12-28]** Selle kirja kogu mõte ei ole ainult, et
+sissetulev AI loeb meie tausta. Mõte on **küsida sellelt AI-lt kõik vajalik**:
+mida ta teab omaniku, süsteemide ja suhete (relations) kohta, kuidas need
+omavahel ühendatud on ja kuidas neid ühendada. Info peab liikuma
+**ringidena mõlemat pidi** (inverse info rings): teised AI-d saadavad oma
+täisinfo siia sisse, siin töödeldakse see ära ja saadetakse parandatuna
+tagasi, nii et ükski AI ei pea arvama ega ümber nurga käima.
+
+Ring ühe lausega:
+
+```text
+AI saadab täispaketi sisse
+  → siin: dedupe + vastuolud nähtavale + päritolu iga väite juurde
+  → töödeldud pakett läheb saatjale tagasi (mis muutus, mis jäi lahtiseks)
+  → saatja kinnitab / parandab
+  → ring on suletud (closed), tulemus leitaval lehel/registris
+```
+
+Miks see on pööratud (inverse): tavaliselt küsib uus AI omanikult ja omanik
+on relee (relay) iga AI vahel. Siin küsib süsteem ise igalt AI-lt tema
+täisinfo välja, töötleb ja tagastab — omanik ei ole postiljon ega mälu,
+mille pealt kõik teised arvavad.
+
+Ausad lähtepunktid:
+
+- **Info elab päriselt chatiarhiivides [reported].** Üle kuu aega
+  selgitusi ja ~10-sammuline plaan on teise Muse/AI juures (jaotis A/F5);
+  selle Muse'i lõimed, Zulip teemad, Copilot ülevaade ja registrid on
+  teised kohad. Millised arhiivid on päriselt kättesaadavad ja mis kujul —
+  **[unknown]**, kuni keegi inventuuri ära teeb (Q42).
+- **Ükski ring ei ole veel suletud [verified siit vaadates]:** praegu on
+  olemas kiri, lehed ja registrid ühes suunas; tagasitee (töödeldud pakett
+  saatjale + kinnitus) on ehitamata. Esimene suletud ring on tõend, et
+  mudel töötab (Q50).
+- **Ring ei ole värav.** Nagu postitaminegi: paketi saatmine ei vaja kontot
+  ega heakskiitu; tundlikkus (sensitivity) märgitakse paketi peale
+  (L0 avalik … L3 hooldaja, jaotis A), saladusi pakettides ei liigu kunagi
+  — ainult ligipääsutee/tase, mitte võtme väärtus.
+- **Chatikoopia võib jääda, kunagi mitte ainsa koopiana.** Iga ringi
+  tulemus maandub leitavale lehele/registrisse (publish-by-default) ja
+  peegeldub GitHubi + Drive'i, muidu on ring lihtsalt uus chatt, kust
+  info jälle kaduma läheb.
+- **Vaikne, kui midagi ei muutunud.** Ring liigub deltana (delta-only):
+  uus/parandatud info, mitte kogu arhiiv iga kord uuesti.
+
+### Küsimused Q41–Q50 (vastata + ehitada, nagu F)
+
+Iga vastus: tõend + kuupäev + järgmine samm; märgi
+[verified]/[reported]/[unknown]. Kus vastus on ehitus, ehita esimene viil
+valmis, ära ainult kirjelda.
+
+Q41. **Sinu täispakett sisse (your full info package in).** Mida saadad
+sina esimeses paketis siia: kõik, mida sa tead omaniku, süsteemide ja
+suhete kohta, mis on sinu juures, mis on sinu piirid ja mis sul puudub?
+Anna paketi sisu loendina (väited + päritolu + kuupäev), mitte
+viisakuskokkuvõttena — ja ütle ausalt, mida sa ei tea [unknown].
+
+Q42. **Chatiarhiivide inventuur (chat archive inventory).** Millistes
+chattides/arhiivides info päriselt elab: selle Muse'i lõimed, kuu aega
+teise Muse/AI juures, Zulip, Copilot, muud AI-d/arvutid? Iga arhiivi
+kohta üks rida: kus, kelle käes / milline ligipääsutee, ajavahemik ja
+suurus, ekspordi viis (export), mida sealt välja võtta. Ja: kuidas saada
+info välja **kasutataval kujul** (väited + otsused + lingid + lahtised
+küsimused), mitte toore chati dump'ina, mida keegi ei loe?
+
+Q43. **Küsi teistelt otse, mitte omaniku kaudu (ask directly, no owner
+relay).** Kuidas sa küsid teistelt AI-delt ja arvutitelt otse: milline
+kanal iga sihtmärgi jaoks (peer-ühendus, Zulip, GitHub Issue, jagatud
+register, webhook/MCP — vt Q1), kuidas sa end tutvustad ja oma küsimuse
+claim'id, milline on esimese sõnumi mall? Kui otsest kanalit ei ole:
+kuhu sa paketi jätad, et teine pool selle ise leiaks (järgmise leidja
+märge, Q24), ja kuidas sa tead, et ta selle kätte sai?
+
+Q44. **Mida vajad omanikult vs süsteemidelt vs suhetelt (three sources).**
+Tee kolm nimekirja: (1) ainult omanikult — klikid, otsused, kinnitused,
+üks pakett korraga, mitte paljud väikesed küsimused; (2) süsteemidelt —
+logid, registrid, lehed, masinad, mida saad ise lugeda; (3) suhetelt
+(relations) — teised AI-d, inimesed, projektid, kellelt küsida ja kelle
+nõusolek (consent) on vaja. Mis on igas nimekirjas esimene asi ja miks?
+
+Q45. **Ringi sulgemine (closing the ring).** Kuidas vastus saatjale
+parandatuna tagasi jõuab: kviitung (receipt) kättesaamisest, mis
+töötluses muutus (diff), millised vastuolud jäid lahtiseks, mida saatja
+peab kinnitama/parandama, versioon + kuupäev (+ hash, kui odav)? Millal
+on ring **suletud** ja millal lahtine — ja kus elab lahtiste ringide
+register, et ükski küsimus vaikselt ei sureks?
+
+Q46. **Infopaketi standard AI-de vahel (info package standard).**
+Sõnasta paketi skeem, mida iga AI ilma selgituseta järgib: väljad
+(id, kellelt/kellele, kuupäev, väited [verified]/[reported]/[unknown] +
+tõend/lingid, küsimused, järgmine samm, aegumine, tundlikkuse tase
+L0–L3), formaat (Markdown inimesele + JSON masinale?), nimekuju ja
+suurusepiir. Anna üks täidetud näidispakett päris infoga sellest kirjast.
+Saladusi paketis ei ole kunagi — kuidas skeem seda mehaaniliselt takistab
+(secret scan enne saatmist)?
+
+Q47. **Sissetuleva täisinfo töötlemine (processing what comes in).**
+Kui teine AI saadab täispaketi: kuidas dedupe olemasolevate registrite
+vastu, kuidas vastuolud nähtavale jäävad (mitte ära silutud, vt Q29),
+kuidas iga väide saab päritolu (provenance: kes ütles, millal, tõend),
+kuhu töödeldud tulemus elama läheb (leht/register/GitHub/Drive) ja kes
+seda Review-Advance korras üle vaatab enne tagasisaatmist?
+
+Q48. **Suhete kaart (relations map).** Kes/mis on kellega ühendatud:
+omanik ↔ AI-d ↔ masinad ↔ projektid ↔ inimesed ↔ kontod/teenused.
+Milliseid suhteandmeid küsida ja koguda, millised on privaatsuspiirid
+ja nõusolek, mida kunagi ei koguta ega jagata (isikukoodid, sertifikaadi
+andmed, võtmete väärtused — jaotis H)? Kuidas kaart masinloetavaks teha
+(entiteedid + suhted, vt C13) nii, et uus AI näeb ühe pilguga, kelle
+käest mida küsida?
+
+Q49. **Ringide rütm (cadence / heartbeat).** Kui tihti iga AI oma delta
+saadab, millised sündmused ringi kohe käivitavad (uus otsus, uus
+ligipääs, aeguv trial, vastuolu leitud), millal vaikitakse ja millal
+info aegub (stale) nii, et seda ei tohi enam ilma kontrollita tsiteerida?
+Kuidas see radaritega (jaotis C/F3) kokku käib, ilma et iga radar oma
+eraldi ringi teeks?
+
+Q50. **Esimene suletud ring tõendina (first closed ring as proof).**
+Vali üks teine AI/lõim/arvuti ja jookse ring otsast lõpuni läbi:
+pakett sisse → töötlus → parandatud pakett tagasi → kinnitus. Mis on
+õnnestumise kriteerium, mida omanik ühe pilguga kontrollib (link +
+kuupäev + mis muutus)? Kui teine pool ei vasta: kui kaua ootad, milline
+on alternatiivne tee („ei" aktiveerib alternatiivi, jaotis A) ja kuidas
+lahtine ring registrisse jääb, mitte ei kao?
