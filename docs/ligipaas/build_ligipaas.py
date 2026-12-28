@@ -77,12 +77,15 @@ body.big{{font-size:23px;line-height:1.95;letter-spacing:.05em}}
 button,input{{font-size:18px;padding:12px 16px;border-radius:10px}}
 input{{width:100%;box-sizing:border-box;margin:10px 0}}
 a{{font-weight:600}} .links a{{margin-right:16px}} .small{{opacity:.75;font-size:.85em}}
+.verbar{{position:sticky;top:0;background:#fffbe8;border:2px solid #333;border-radius:12px;padding:8px 14px;z-index:5}}
 table{{border-collapse:collapse;width:100%}} td,th{{border:1px solid #999;padding:8px;vertical-align:top;text-align:left}}
-</style></head><body>
+</style></head><body id="top">
 <h1>🧭 Ligipääsuteed ja AI-radarid</h1>
+<p class="verbar"><b>Versioon 3 · uuendusi 3</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 tere-link + v3 versioonimärk/render-check) · <a href="vana-v2.html">vana versioon v2</a> · <a href="#top">↑ üles</a></p>
 <p>Filosoofia ↔ tehnoloogia paarid: kuidas info liigub punktist A punkti B läbi AI-de ja hoppide, mis on olemas, mis jäljed eelmistest arvutitest, kus on lüngad — ja millised AI-radarid meil juba signaale sondavad. Chatikoopia võib jääda, aga kunagi mitte ainsa koopiana: see leht + GitHub + Drive on koopiad.</p>
 <p class="links"><b>Seotud infolehed:</b>
 <a href="https://idee-uuringud-eesti1.vercel.app/">Süvauuringud</a>
+<a href="https://idee-tere-eesti1.vercel.app/">Tere, uus AI (taustakiri)</a>
 <a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside ja bugid</a>
 <a href="https://idee-teostamata-eesti1.vercel.app/">Teostamata ideed</a>
 <a href="https://idee-zip-tests-eesti1.vercel.app/">Zip-tests (Kindad, Meigo)</a></p>
