@@ -11,7 +11,7 @@ ROOT = pathlib.Path.home() / "workspace"
 DOC = ROOT / "goals/startupideas-idee-catalogue-build/files/14-deep-research-lineage-similar-ideas-code.md"
 LIN = ROOT / "startupideas-idee/data/research-lineage.json"
 OUT = ROOT / "startupideas-idee/zip-tests/uuringud/index.html"
-VERSION = 14
+VERSION = 15
 E = html.escape
 d = json.loads(LIN.read_text(encoding="utf-8"))
 doc = DOC.read_text(encoding="utf-8")
@@ -31,7 +31,8 @@ HISTORY = [
  (11,"ainult design","CSS-korrastus; info sõna-sõnalt sama mis v9/v10","õppetund: kolm versiooni järjest sama sisuga, ikka kitsas ja hõre","vana-v11.html"),
  (12,"info + design","täislaius, kaks veergu, tihe laborimärkmik; kogu dokument 14 + kogu JSON täisandmetena; versiooniajalugu tabelina lehel","õppetund: 137KB ei mahtunud ühe argumendi piirangusse (~128KB)","vana-v12.html"),
  (13,"ainult design","märgistus kergem, info sama mis v12, et fail mahuks tööriistade piirangusse","õppetund: täisandmed = suur fail; ja eraldaja · asendati | märgiga, teiste lehtede versioonilugeja ei tundnud märki ära","vana-v13.html"),
- (14,"ainult design","PRAEGUNE: versioonimärgi eraldaja · tagasi, info sama","õppetund: masinloetav märk on leping teiste lehtedega, seda ei dieti",None),
+ (14,"ainult design","versioonimärgi eraldaja · tagasi, info sama","õppetund: masinloetav märk on leping teiste lehtedega, seda ei dieti","vana-v14.html"),
+ (15,"design (critic-loop)","PRAEGUNE: versiooniajalugu lehe põhja (ankur päises jääb), navigeerimislingid ja tööriistad vahedega, viimane jooks avatud ja vanemad kokku pandud, ruudustikutaust teksti tagant maha, tabelid keritavas ümbrises, päis alla 15% ekraanist","õppetund: ajalugu ülal lükkas sisu alla ja iga jooks avatuna tegi lehe seinaks — uusim avatud, ülejäänu ühe klõpsu kaugusel, midagi ei kustutata",None),
 ]
 
 def md_inline(s):
@@ -51,11 +52,11 @@ def md_block(text):
             if all(set(c) <= set("-: ") for c in cells):
                 continue
             if not in_table:
-                out.append("<table>"); in_table = True
+                out.append('<div class="tw"><table>'); in_table = True
             out.append("<tr>" + "".join(f"<td>{md_inline(c)}</td>" for c in cells) + "</tr>")
             continue
         if in_table:
-            out.append("</table>"); in_table = False
+            out.append("</table></div>"); in_table = False
         if line.startswith("### "):
             if in_list: out.append("</ul>"); in_list = False
             out.append(f"<h4>{md_inline(line[4:])}</h4>")
@@ -71,7 +72,7 @@ def md_block(text):
             if in_list: out.append("</ul>"); in_list = False
             out.append(f"<p>{md_inline(line)}</p>")
     if in_list: out.append("</ul>")
-    if in_table: out.append("</table>")
+    if in_table: out.append("</table></div>")
     return "\n".join(out)
 
 KEYS = {"name":"nimi","url":"url","same_as_ours":"sama","different":"erinev",
@@ -127,7 +128,7 @@ def run_entry(r, hero=False):
             seen.add(k)
             body = generic(r[k])
             if k in ("sources_opened","similar_by_others","code_investigated","next_queries"):
-                h.append(f"<details open><summary>{labels[k]}</summary>{body}</details>")
+                h.append(f"<details{' open' if hero else '' }><summary>{labels[k]}</summary>{body}</details>")
             else:
                 h.append(f"<h4>{labels[k]}</h4>{body}")
     for k, v in r.items():  # any future field: never dropped
@@ -158,7 +159,7 @@ page = """<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name=
 <meta name="robots" content="noindex,nofollow"><title>Süvauuringud — iDee deep research lineage</title>
 <style>
 *{box-sizing:border-box}
-body{font-family:system-ui,sans-serif;font-size:15px;line-height:1.45;letter-spacing:.01em;text-align:left;margin:0;padding:8px 14px 20px;color:#e6f2e4;background:#0a120c;background-image:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);background-size:28px 28px}
+body{font-family:system-ui,sans-serif;font-size:15px;line-height:1.45;letter-spacing:.01em;text-align:left;margin:0;padding:8px 14px 20px;color:#e6f2e4;background:#0a120c}
 body.big{font-size:21px;line-height:1.8;letter-spacing:.04em}
 h1{font-size:1.35em;margin:2px 0;color:#ffe28a}h2{font-size:1.15em;color:#8be08b;border-bottom:2px solid #2e6b34;padding-bottom:3px;margin:14px 0 8px}
 h3{font-size:1.02em;margin:4px 0;color:#c8f7c5}h4{margin:8px 0 2px;color:#ffe28a;font-size:.95em}
@@ -172,9 +173,9 @@ input{width:min(640px,100%);background:#0d1a10;color:#fff;border:1px solid #2e6b
 .c{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
 @media(max-width:900px){.c{grid-template-columns:1fr}}
 .e{border:1px solid #2e6b34;border-left:5px solid #8be08b;background:#101c12;border-radius:6px;padding:8px 12px;min-width:0;overflow-wrap:anywhere}
-.e.h{border-color:#ffe28a;border-left-color:#ffe28a;background:#1c1a0c}
+.e.hero{border-color:#ffe28a;border-left-color:#ffe28a;background:#1c1a0c}
 
-table{border-collapse:collapse;width:100%;background:#101c12}td{border:1px solid #2e6b34;padding:5px 8px;vertical-align:top;overflow-wrap:anywhere}
+nav a{margin-right:14px;white-space:nowrap}.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#101c12}td{border:1px solid #2e6b34;padding:5px 8px;vertical-align:top;overflow-wrap:anywhere}
 tr:nth-child(even) td{background:#142416}tr.u td{background:#2a2410;color:#fff3c4}
 details{margin:4px 0}summary{cursor:pointer;font-weight:700;color:#8be08b}
 .d{columns:2;column-gap:28px}.d h3{break-after:avoid}@media(max-width:900px){.d{columns:1}}
@@ -182,31 +183,32 @@ details{margin:4px 0}summary{cursor:pointer;font-weight:700;color:#8be08b}
 </style></head><body id="top">
 <h1>🔬 iDee süvauuringud — laborimärkmik (täisandmed)</h1>
 <p class=v><b>Versioon __V__ · uuendusi __V__</b> · uuendatud __TODAY__ · loendamine: iga deploy = +1 · kõik versioonid v1–v__V__ allpool tabelis lingitud, ka halvad õppetunnina · <a href="#ajalugu">versiooniajalugu</a> · <a href="#top">↑ üles</a></p>
-<p>Kõik süvauuringud ühel lehel: mida täpselt otsiti, sarnased ideed teistel, uuritud kood (litsents + otsus). Iga ~3h üks klaster sügavuti, vanim ees. Põhjatäht: igaüks postitab oma idee otse meie lehelt — uuring toidab kaarte, ei lukusta kunagi ust. <b>__NC__ klastrit · __NR__ jooksu · __NQ__ täpset otsingut kirjas · __NSIM__ sarnast teistel · __NCODE__ koodibaasi · __NSRC__ avatud allikat.</b> Viimane jooks: __LATEST__. Väljad: sama=same_as_ours, erinev=different, elus/surnud=alive_or_dead_evidence, võta=steal, väldi=avoid, litsents=licence, aktiivsus=activity_evidence, taaskasutus=reusable_parts, riskid=risks, otsus=verdict, pealkiri=title, liik=kind. Uus versioon ei kustuta kunagi vana infot — ainult lisab ja laiendab; vanad versioonid jäävad alles ka siis, kui info ei muutunud, tõendina kuidas halb disain/mess tekkis.</p>
-<p><b>Seotud infolehed:</b>
+<p>Kõik süvauuringud ühel lehel: mida täpselt otsiti, sarnased ideed teistel, uuritud kood (litsents + otsus). <b>__NC__ klastrit · __NR__ jooksu · __NQ__ täpset otsingut kirjas · __NSIM__ sarnast teistel · __NCODE__ koodibaasi · __NSRC__ avatud allikat.</b> Viimane jooks: __LATEST__.</p>
+<details><summary>Kuidas lehte lugeda (täistekst)</summary><p>Kõik süvauuringud ühel lehel: mida täpselt otsiti, sarnased ideed teistel, uuritud kood (litsents + otsus). Iga ~3h üks klaster sügavuti, vanim ees. Põhjatäht: igaüks postitab oma idee otse meie lehelt — uuring toidab kaarte, ei lukusta kunagi ust. <b>__NC__ klastrit · __NR__ jooksu · __NQ__ täpset otsingut kirjas · __NSIM__ sarnast teistel · __NCODE__ koodibaasi · __NSRC__ avatud allikat.</b> Viimane jooks: __LATEST__. Väljad: sama=same_as_ours, erinev=different, elus/surnud=alive_or_dead_evidence, võta=steal, väldi=avoid, litsents=licence, aktiivsus=activity_evidence, taaskasutus=reusable_parts, riskid=risks, otsus=verdict, pealkiri=title, liik=kind. Uus versioon ei kustuta kunagi vana infot — ainult lisab ja laiendab; vanad versioonid jäävad alles ka siis, kui info ei muutunud, tõendina kuidas halb disain/mess tekkis.</p></details>
+<nav><b>Seotud infolehed:</b>
 <a href="https://idee-info-eesti1.vercel.app/">🗺️ Info koondleht + Kuidas paremaks?</a>
 <a href="https://idee-ligipaas-eesti1.vercel.app/">Ligipääsuteed ja AI-radarid</a>
 <a href="https://idee-tere-eesti1.vercel.app/">Tere, uus AI (taustakiri)</a>
 <a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside ja bugid</a>
 <a href="https://idee-teostamata-eesti1.vercel.app/">Teostamata ideed</a>
-<a href="https://idee-zip-tests-eesti1.vercel.app/">Zip-tests (Kindad, Meigo)</a></p>
-<p><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button>
+<a href="https://idee-zip-tests-eesti1.vercel.app/">Zip-tests (Kindad, Meigo)</a></nav>
+<p class=tools><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button>
 <button onclick="document.querySelectorAll('details').forEach(x=>x.open=true)">Ava kõik</button>
 <button onclick="document.querySelectorAll('details').forEach(x=>x.open=false)">Sulge kõik</button>
 <input id="q" type="search" placeholder="Otsi: CL03, Pagefind, litsents..." oninput="f()"></p>
-<h2 id="ajalugu">📜 Versiooniajalugu v1–v__V__ (kõik lingitud, halvad õppetunnina — midagi ei peideta)</h2>
-<table><tr><td><b>Versioon</b></td><td><b>Tüüp</b></td><td><b>Mis muutus</b></td><td><b>Õppetund / aus märge</b></td></tr>
-__HIST__</table>
 <h2>⭐ Viimane jooks</h2>
 <div class=c>__HERO__
 <div class="e" data-s><h3>Registri metaandmed (JSON päis)</h3>__META__</div></div>
 <h2>__NC__ klastrit ja nende seis (täisandmed)</h2>
-<table><tr><td><b>ID</b></td><td><b>Klaster</b></td><td><b>Seis</b></td><td><b>Viimati sügavuti</b></td><td><b>Katab</b></td><td><b>Sarnased teistel — uurida</b></td><td><b>Kood — uurida</b></td></tr>
-__CLUSTERS__</table>
+<div class=tw><table><tr><td><b>ID</b></td><td><b>Klaster</b></td><td><b>Seis</b></td><td><b>Viimati sügavuti</b></td><td><b>Katab</b></td><td><b>Sarnased teistel — uurida</b></td><td><b>Kood — uurida</b></td></tr>
+__CLUSTERS__</table></div>
 <h2>Kõik jooksud (uusim ees, täisandmed)</h2>
 <div class=c>__RUNS__</div>
 <h2>Täielik süntees — dokument 14 TERVIKUNA</h2>
 <div class=d data-s>__DOC__</div>
+<h2 id="ajalugu">📜 Versiooniajalugu v1–v__V__ (kõik lingitud, halvad õppetunnina — midagi ei peideta)</h2>
+<div class=tw><table><tr><td><b>Versioon</b></td><td><b>Tüüp</b></td><td><b>Mis muutus</b></td><td><b>Õppetund / aus märge</b></td></tr>
+__HIST__</table></div>
 <p>Allikad: dokument 14 tervikuna + research-lineage.json kõik väljad; genereerib build_uuringud.py. Avalik, noindex. Duubel: GitHub docs/uuringud/ + Drive Startupideas-mirror.</p>
 <script>
 function f(){const q=document.getElementById('q').value.toLowerCase();document.querySelectorAll('[data-s]').forEach(e=>{const h=e.textContent.toLowerCase().includes(q);e.style.display=h?'':'none';if(q&&h)e.querySelectorAll('details').forEach(x=>x.open=true)})}
