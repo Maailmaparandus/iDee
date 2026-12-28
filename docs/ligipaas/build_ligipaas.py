@@ -52,8 +52,13 @@ def md_block(text):
             if not in_list: out.append("<ul>"); in_list = True
             out.append(f"<li>{md_inline(re.sub(r'^\\s*([-*]|\\d+\\.) ', '', line))}</li>")
         elif line.strip():
-            if in_list: out.append("</ul>"); in_list = False
-            out.append(f"<p>{md_inline(line)}</p>")
+            if in_list and out and out[-1].endswith("</li>"):
+                out[-1] = out[-1][:-5] + " " + md_inline(line.strip()) + "</li>"
+            elif out and out[-1].startswith("<p>") and out[-1].endswith("</p>"):
+                out[-1] = out[-1][:-4] + " " + md_inline(line.strip()) + "</p>"
+            else:
+                if in_list: out.append("</ul>"); in_list = False
+                out.append(f"<p>{md_inline(line)}</p>")
     if in_list: out.append("</ul>")
     if in_table: out.append("</table>")
     return "\n".join(out)
@@ -80,30 +85,30 @@ a{{font-weight:600}} .links a{{margin-right:16px}} .small{{color:#4c5540;font-si
 .verbar{{position:static;background:#fffbe8;border:2px solid #333;border-radius:12px;padding:8px 14px;z-index:5}}
 table{{border-collapse:collapse;width:100%}} td,th{{border:1px solid #999;padding:8px;vertical-align:top;text-align:left}}
 
-body{{background:#f6f1e3;color:#26301f;max-width:1120px;background-image:radial-gradient(#d8cfae 1.5px,transparent 1.5px);background-size:26px 26px}}
+body{{background:#f6f1e3;color:#26301f;max-width:1120px;}}
 h1{{background:#2f6b3a;color:#fff8e6;padding:12px 18px;border-radius:8px 32px 8px 32px;font-size:1.55em;margin:8px 0;box-shadow:6px 6px 0 #e07a2f}}
 .card{{background:#fffdf4;border:2px dashed #2f6b3a;border-radius:14px;box-shadow:0 4px 0 #d8cfae}}
 .hero{{background:#fff3d6;border:3px solid #e07a2f}}
 a{{color:#1d5c8a}}.verbar{{background:#26301f;color:#ffe9b8;border-color:#e07a2f}}.verbar a{{color:#ffb26b}}
 input{{background:#fff;border:2px solid #2f6b3a}}
-button{{background:#e07a2f;color:#fff;border:0;font-weight:700}}
+button{{background:#a64e0f;color:#fff;border:0;font-weight:700}}
 td,th{{border-color:#b9ac7f}}tr:nth-child(even) td{{background:#f1ead2}}
 .links{{position:static;background:#f6f1e3ee;padding:10px;border:2px dashed #e07a2f;border-radius:12px;z-index:4}}
-h2{{color:#2f6b3a}}h3{{color:#b85c14}}
+h2{{color:#2f6b3a}}h3{{color:#9c4a0e}}
 /* dyslexia-first default v2026-12-28 */
-body{{font-family:Verdana,system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.01em;word-spacing:normal;line-height:1.7;text-align:left}}
+body{{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.01em;word-spacing:normal;line-height:1.55;text-align:left}}
 body.fancy{{font-family:Georgia,serif!important}}
 p,li{{max-width:75ch}}
-p{{margin:0 0 1.1em}}
+p{{margin:0 0 .7em}}
 li{{margin-bottom:.45em}}
 h1,h2,h3{{line-height:1.3;letter-spacing:.01em;text-align:left}}
-h2{{margin-top:1.6em}}
+h2{{margin-top:1em}} ul{{margin:.4em 0}} li{{margin-bottom:.3em}}
 .verbar,.links{{position:static!important}}
-.verbar{{font-size:.85em;padding:4px 10px;margin:6px 0}}
-.links{{padding:4px 10px;margin:6px 0;font-size:.92em}}
+.verbar{{display:inline-block;font-size:.8em;padding:2px 8px;margin:2px 0;border:0;background:none}}
+.links{{padding:4px 8px;margin:4px 0;font-size:.88em}} h1{{font-size:1.3em!important;padding:6px 10px!important;margin:0!important}} button,input{{font-size:16px;padding:7px 12px}} input{{margin:4px 0}} :focus-visible{{outline:3px solid currentColor;outline-offset:2px}}
 </style></head><body id="top">
 <h1>🧭 Ligipääsuteed ja AI-radarid</h1>
-<p class="verbar"><b>Versioon 9 · uuendusi 9</b> · 2026-12-28 · <a href="vana-v8.html">vana v8</a> · <a href="#top">↑ üles</a></p>
+<p class="verbar"><b>Versioon 10 · uuendusi 10</b> · 2026-12-28 · <a href="vana-v9.html">vana v9</a> · <a href="#top">↑ üles</a></p>
 <p>Filosoofia ↔ tehnoloogia paarid: kuidas info liigub punktist A punkti B läbi AI-de ja hoppide, mis on olemas, mis jäljed eelmistest arvutitest, kus on lüngad — ja millised AI-radarid meil juba signaale sondavad. Chatikoopia võib jääda, aga kunagi mitte ainsa koopiana: see leht + GitHub + Drive on koopiad.</p>
 <p class="links"><b>Seotud infolehed:</b>
 <a href="https://idee-info-eesti1.vercel.app/">🗺️ Info koondleht + Kuidas paremaks?</a>
