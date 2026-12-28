@@ -8,8 +8,8 @@ ROOT = pathlib.Path.home() / "workspace"
 BOARD = ROOT / "startupideas-idee/data/paremaks-board.json"
 OUT = ROOT / "startupideas-idee/zip-tests/info/index.html"
 E = html.escape
-VERSION, UPDATES = 4, 4
-HISTORY = "v1 esma-deploy (koondleht + paremaks-tahvel + liveness radar) + v2 düsleksia-esimene vaikimisi vaade + v3 mõõdukas vahe (letter-spacing .01em, line-height 1.6, tagasiside v5 eeskuju) + v4 värsked live versiooninumbrid"
+VERSION, UPDATES = 5, 5
+HISTORY = "v1 esma-deploy (koondleht + paremaks-tahvel + liveness radar) + v2 düsleksia-esimene vaikimisi vaade + v3 mõõdukas vahe (letter-spacing .01em, line-height 1.6, tagasiside v5 eeskuju) + v4 värsked live versiooninumbrid + v5 kompaktne päis (sisu kohe, versiooniriba üks väike rida)"
 
 PAGES = [
     ("🔬 Süvauuringud", "https://idee-uuringud-eesti1.vercel.app/", "Mida otsiti, sarnased ideed, uuritud kood. 12 klastrit, iga ~3h üks sügavuti.", "vana-v4.html"),
@@ -56,10 +56,10 @@ page = f"""<!DOCTYPE html><html lang="et"><head><meta charset="utf-8">
 body{{font-family:system-ui,sans-serif;letter-spacing:.01em;text-align:left;background:#070b1a;color:#e6e9f5;max-width:1020px;margin:auto;padding:20px;line-height:1.6;
 background-image:radial-gradient(2px 2px at 12% 22%,#fff9,transparent),radial-gradient(1.5px 1.5px at 78% 12%,#fff8,transparent),radial-gradient(2px 2px at 55% 68%,#ffe9a88,transparent),radial-gradient(1.5px 1.5px at 30% 85%,#fff7,transparent),radial-gradient(1.5px 1.5px at 90% 55%,#bfe3ff88,transparent)}}
 body.big{{font-size:1.35em;letter-spacing:.06em;line-height:1.9}}
-h1{{background:linear-gradient(120deg,#1b2a6b,#6b1b8f 55%,#0e7c86);color:#fff;padding:30px;border-radius:22px;font-size:2.2em;box-shadow:0 12px 34px #000a}}
+h1{{background:linear-gradient(120deg,#1b2a6b,#6b1b8f 55%,#0e7c86);color:#fff;padding:12px 18px;border-radius:14px;font-size:1.5em;margin:0 0 8px;box-shadow:0 6px 18px #000a}}
 h2{{color:#ffd76b;border-bottom:3px solid #6b1b8f;padding-bottom:6px}}
 a{{color:#8fd3ff}} .meta{{opacity:.8;font-size:.88em}} code{{background:#141c38;padding:2px 7px;border-radius:7px}}
-.verbar{{position:sticky;top:0;background:#ffd76b;color:#191104;border:2px solid #191104;border-radius:13px;padding:9px 15px;z-index:5;font-weight:600}}
+.verbar{{background:#ffd76b;color:#191104;border-radius:9px;padding:4px 12px;font-size:.82em;margin:0 0 8px}}
 .verbar a{{color:#4a2c00}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}}
 p{{max-width:65ch}} .card{{background:#101736ee;border:2px solid #2c3a7a;border-radius:18px;padding:18px;box-shadow:0 8px 22px #0007}}
@@ -69,8 +69,8 @@ input{{width:100%;padding:13px;font-size:1.05em;border-radius:12px;border:2px so
 button{{background:#6b1b8f;color:#fff;border:0;padding:11px 18px;border-radius:12px;font-weight:700;cursor:pointer}}
 </style></head><body id="top">
 <h1>🗺️ iDee info koondleht</h1>
-<p class="verbar">Versioon {VERSION} · uuendusi {UPDATES} · uuendatud {today} · loendamine: iga deploy = +1 ({HISTORY}) · <a href="vana-v3.html">vana versioon v3</a> · <a href="#top">↑ üles</a></p>
-<p>Kõik infolehed ühe pilguga — et ükski URL ei kaoks ja keegi ei peaks meeles pidama. Versioonid ja elusolek kontrolliti lehe ehitamise hetkel live'ist. Põhjatäht: igaüks postitab oma idee otse meie lehelt, usaldus ees.</p>
+<p class="verbar">Versioon {VERSION} · uuendusi {UPDATES} · uuendatud {today} · loendamine: iga deploy = +1 ({HISTORY}) · <a href="vana-v4.html">vana versioon v4</a> · <a href="#top">↑ üles</a></p>
+<p style="margin:0 0 8px">Kõik infolehed ühe pilguga, versioonid live'ist. Põhjatäht: igaüks postitab otse, usaldus ees.</p>
 <p><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button></p>
 <input id="q" type="search" placeholder="Otsi: radar, bug, versioon, paremaks, PAR-..." oninput="f()">
 <h2>⭐ Kõik infolehed ({len(PAGES)})</h2>
