@@ -70,18 +70,18 @@ for i in range(1, len(parts), 2):
 page = f"""<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Ligipääsuteed ja AI-radarid — iDee</title>
 <style>
-body{{font-family:system-ui,sans-serif;max-width:1120px;margin:0 auto;padding:14px 20px;line-height:1.55;font-size:16.5px;letter-spacing:.01em;word-spacing:normal;text-align:left}}
+body{{font-family:system-ui,sans-serif;max-width:1120px;margin:0 auto;padding:14px 20px;line-height:1.55;font-size:17px;letter-spacing:.01em;word-spacing:normal;text-align:left}}
 body.big{{font-size:23px;line-height:1.95;letter-spacing:.04em;word-spacing:.08em}}
 .card{{border:2px solid #333;border-radius:16px;padding:12px 16px;margin:10px 0}}
 .hero{{border-width:4px;background:#fffbe8}}
 button,input{{font-size:18px;padding:12px 16px;border-radius:10px}}
 input{{width:100%;box-sizing:border-box;margin:10px 0}}
-a{{font-weight:600}} .links a{{margin-right:16px}} .small{{opacity:.75;font-size:.85em}}
+a{{font-weight:600}} .links a{{margin-right:16px}} .small{{color:#4c5540;font-size:.88em}}
 .verbar{{position:static;background:#fffbe8;border:2px solid #333;border-radius:12px;padding:8px 14px;z-index:5}}
 table{{border-collapse:collapse;width:100%}} td,th{{border:1px solid #999;padding:8px;vertical-align:top;text-align:left}}
 
 body{{background:#f6f1e3;color:#26301f;max-width:1120px;background-image:radial-gradient(#d8cfae 1.5px,transparent 1.5px);background-size:26px 26px}}
-h1{{background:#2f6b3a;color:#fff8e6;padding:26px;border-radius:8px 32px 8px 32px;font-size:2.1em;box-shadow:6px 6px 0 #e07a2f}}
+h1{{background:#2f6b3a;color:#fff8e6;padding:12px 18px;border-radius:8px 32px 8px 32px;font-size:1.55em;margin:8px 0;box-shadow:6px 6px 0 #e07a2f}}
 .card{{background:#fffdf4;border:2px dashed #2f6b3a;border-radius:14px;box-shadow:0 4px 0 #d8cfae}}
 .hero{{background:#fff3d6;border:3px solid #e07a2f}}
 a{{color:#1d5c8a}}.verbar{{background:#26301f;color:#ffe9b8;border-color:#e07a2f}}.verbar a{{color:#ffb26b}}
@@ -93,15 +93,17 @@ h2{{color:#2f6b3a}}h3{{color:#b85c14}}
 /* dyslexia-first default v2026-12-28 */
 body{{font-family:Verdana,system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.01em;word-spacing:normal;line-height:1.7;text-align:left}}
 body.fancy{{font-family:Georgia,serif!important}}
-p,li{{max-width:82ch}}
+p,li{{max-width:75ch}}
 p{{margin:0 0 1.1em}}
 li{{margin-bottom:.45em}}
 h1,h2,h3{{line-height:1.3;letter-spacing:.01em;text-align:left}}
 h2{{margin-top:1.6em}}
 .verbar,.links{{position:static!important}}
+.verbar{{font-size:.85em;padding:4px 10px;margin:6px 0}}
+.links{{padding:4px 10px;margin:6px 0;font-size:.92em}}
 </style></head><body id="top">
 <h1>🧭 Ligipääsuteed ja AI-radarid</h1>
-<p class="verbar"><b>Versioon 7 · uuendusi 7</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 tere-link + v3 versioonimärk/render-check + v4 maksimum-disain (marsruudikaart) + v5 info-koondlehe link + v6 düsleksia-esikohal: sans, mõõdukas vahe (0.01em/1.6), rida max 65 märki, kleepuvaid ribasid ei ole + v7 tihedus tasakaalu: 16.5px/1.55/82ch, ekraanitäis mahutab rohkem teksti) · <a href="vana-v6.html">vana versioon v6</a> · <a href="#top">↑ üles</a></p>
+<p class="verbar"><b>Versioon 9 · uuendusi 9</b> · 2026-12-28 · <a href="vana-v8.html">vana v8</a> · <a href="#top">↑ üles</a></p>
 <p>Filosoofia ↔ tehnoloogia paarid: kuidas info liigub punktist A punkti B läbi AI-de ja hoppide, mis on olemas, mis jäljed eelmistest arvutitest, kus on lüngad — ja millised AI-radarid meil juba signaale sondavad. Chatikoopia võib jääda, aga kunagi mitte ainsa koopiana: see leht + GitHub + Drive on koopiad.</p>
 <p class="links"><b>Seotud infolehed:</b>
 <a href="https://idee-info-eesti1.vercel.app/">🗺️ Info koondleht + Kuidas paremaks?</a>
