@@ -60,8 +60,8 @@ def comb():
             continue
         for i, line in enumerate(p.read_text(encoding="utf-8", errors="ignore").splitlines(), 1):
             line = line.strip(" |-")
-            if line.startswith("#") or line.count("|") >= 2:
-                continue  # headings/table rows are noise, not candidates
+            if line.startswith("#") or line.count("|") >= 2 or line.endswith(";") or line[:1].islower():
+                continue  # headings/table rows/sentence fragments are noise
             if 25 < len(line) < 220 and MARKERS.search(line) and not SECRET.search(line):
                 hits.append((rel.split("/")[-1], i, line))
     return hits

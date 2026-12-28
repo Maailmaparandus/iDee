@@ -8,8 +8,8 @@ ROOT = pathlib.Path.home() / "workspace"
 BOARD = ROOT / "startupideas-idee/data/paremaks-board.json"
 OUT = ROOT / "startupideas-idee/zip-tests/info/index.html"
 E = html.escape
-VERSION, UPDATES = 3, 3
-HISTORY = "v1 esma-deploy (koondleht + paremaks-tahvel + liveness radar) + v2 düsleksia-esimene vaikimisi vaade + v3 mõõdukas vahe (letter-spacing .01em, line-height 1.6, tagasiside v5 eeskuju)"
+VERSION, UPDATES = 4, 4
+HISTORY = "v1 esma-deploy (koondleht + paremaks-tahvel + liveness radar) + v2 düsleksia-esimene vaikimisi vaade + v3 mõõdukas vahe (letter-spacing .01em, line-height 1.6, tagasiside v5 eeskuju) + v4 värsked live versiooninumbrid"
 
 PAGES = [
     ("🔬 Süvauuringud", "https://idee-uuringud-eesti1.vercel.app/", "Mida otsiti, sarnased ideed, uuritud kood. 12 klastrit, iga ~3h üks sügavuti.", "vana-v4.html"),
@@ -69,7 +69,7 @@ input{{width:100%;padding:13px;font-size:1.05em;border-radius:12px;border:2px so
 button{{background:#6b1b8f;color:#fff;border:0;padding:11px 18px;border-radius:12px;font-weight:700;cursor:pointer}}
 </style></head><body id="top">
 <h1>🗺️ iDee info koondleht</h1>
-<p class="verbar">Versioon {VERSION} · uuendusi {UPDATES} · uuendatud {today} · loendamine: iga deploy = +1 ({HISTORY}) · <a href="vana-v2.html">vana versioon v2</a> · <a href="#top">↑ üles</a></p>
+<p class="verbar">Versioon {VERSION} · uuendusi {UPDATES} · uuendatud {today} · loendamine: iga deploy = +1 ({HISTORY}) · <a href="vana-v3.html">vana versioon v3</a> · <a href="#top">↑ üles</a></p>
 <p>Kõik infolehed ühe pilguga — et ükski URL ei kaoks ja keegi ei peaks meeles pidama. Versioonid ja elusolek kontrolliti lehe ehitamise hetkel live'ist. Põhjatäht: igaüks postitab oma idee otse meie lehelt, usaldus ees.</p>
 <p><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button></p>
 <input id="q" type="search" placeholder="Otsi: radar, bug, versioon, paremaks, PAR-..." oninput="f()">

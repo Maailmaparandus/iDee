@@ -181,45 +181,47 @@
   "parked",
   "rejected"
  ],
- "last_worker_run": "2026-12-28T07:10:13",
+ "last_worker_run": "2026-12-28T07:15:28",
  "last_liveness": {
   "info": {
    "url": "https://idee-info-eesti1.vercel.app/",
-   "status": null,
-   "error": "HTTP Error 404: Not Found"
+   "status": 200,
+   "bytes": 12479,
+   "version": 4,
+   "updates": 4
   },
   "uuringud": {
    "url": "https://idee-uuringud-eesti1.vercel.app/",
    "status": 200,
-   "bytes": 81505,
-   "version": 5,
-   "updates": 5
+   "bytes": 82300,
+   "version": 7,
+   "updates": 7
   },
   "ligipaas": {
    "url": "https://idee-ligipaas-eesti1.vercel.app/",
    "status": 200,
-   "bytes": 15157,
-   "version": 4,
-   "updates": 4
+   "bytes": 15952,
+   "version": 6,
+   "updates": 6
   },
   "tere": {
    "url": "https://idee-tere-eesti1.vercel.app/",
    "status": 200,
-   "bytes": 38569,
-   "version": 3,
-   "updates": 3
+   "bytes": 39452,
+   "version": 6,
+   "updates": 6
   },
   "tagasiside": {
    "url": "https://idee-tagasiside-eesti1.vercel.app/",
    "status": 200,
-   "bytes": 13357,
+   "bytes": 13493,
    "version": null,
    "updates": null
   },
   "teostamata": {
    "url": "https://idee-teostamata-eesti1.vercel.app/",
    "status": 200,
-   "bytes": 20073,
+   "bytes": 20416,
    "version": null,
    "updates": null
   },
