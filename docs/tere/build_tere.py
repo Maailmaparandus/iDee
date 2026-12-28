@@ -71,29 +71,27 @@ page = f"""<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name
 <meta name="robots" content="noindex,nofollow"><title>Tere tulemast, uus AI — taustakiri ja küsimustik</title>
 <style>
 *{{box-sizing:border-box}}
-body{{margin:0;background:#f4f1e6;color:#17251c;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55;letter-spacing:.01em;text-align:left;
-background-image:linear-gradient(90deg,#14342a 0 14px,transparent 14px)}}
-body.big{{font-size:22px;line-height:1.85;letter-spacing:.04em}}
-body>*{{max-width:980px;margin-left:56px;margin-right:24px}}
-h1{{font-family:ui-monospace,Consolas,monospace;font-size:1.5em;text-transform:uppercase;letter-spacing:.02em;border-bottom:4px solid #14342a;padding:14px 0 8px;margin-top:10px;margin-bottom:6px}}
-.verbar{{font-family:ui-monospace,Consolas,monospace;font-size:.85em;background:#14342a;color:#e8f2e4;padding:5px 10px;margin-top:0;margin-bottom:8px}}
+body{{margin:0;background:#f4f1e6;color:#17251c;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.42;letter-spacing:.01em;text-align:left;border-left:14px solid #14342a;padding:0 28px 24px 22px}}
+body.big{{font-size:21px;line-height:1.8;letter-spacing:.04em}}
+h1{{font-family:ui-monospace,Consolas,monospace;font-size:1.35em;text-transform:uppercase;border-bottom:4px solid #14342a;padding:10px 0 6px;margin:0 0 6px}}
+.verbar{{display:inline-block;font-family:ui-monospace,Consolas,monospace;font-size:.85em;background:#14342a;color:#e8f2e4;padding:4px 10px;margin:0 0 6px}}
 .verbar a{{color:#ffd76a}}
-.links{{font-size:.92em;border:1px dashed #14342a;padding:6px 10px;background:#fffdf4}}
+.links{{font-size:.92em;border:1px dashed #14342a;padding:5px 10px;background:#fffdf4;margin:6px 0}}
 .links a{{margin-right:14px;color:#0b5cad;font-weight:600}}
-.card{{background:transparent;border:0;border-left:6px solid #c98a1b;border-radius:0;box-shadow:none;padding:4px 0 4px 18px;margin:18px 24px 18px 56px}}
-.hero{{border-left-color:#14342a;background:#e9e2c8;padding:10px 14px}}
-h2{{font-family:ui-monospace,Consolas,monospace;font-size:1.25em;color:#14342a;text-transform:uppercase;border-bottom:1px solid #14342a;padding-bottom:4px;margin-top:1.2em}}
-h3{{color:#7a4d00;font-size:1.05em}}
-p,li{{max-width:75ch}}p{{margin:0 0 .55em}}li{{margin-bottom:.2em}}
+.card{{border-left:6px solid #c98a1b;padding:2px 0 2px 16px;margin:14px 0;column-count:2;column-gap:44px}}
+.hero{{border-left-color:#14342a;background:#e9e2c8;padding:8px 14px;column-count:1}}
+h2{{font-family:ui-monospace,Consolas,monospace;font-size:1.2em;color:#14342a;text-transform:uppercase;border-bottom:1px solid #14342a;padding-bottom:3px;margin:1em 0 .4em;break-after:avoid}}
+h3{{color:#7a4d00;font-size:1.02em;break-after:avoid}}
+p,li{{max-width:88ch}}p{{margin:0 0 .35em}}li{{margin-bottom:.1em;break-inside:avoid}}
 a{{color:#0b5cad;text-underline-offset:3px}}
-button{{background:#14342a;color:#fff;border:0;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}}
-input{{font:inherit;padding:8px;border:2px solid #14342a;background:#fffdf4;width:min(520px,90%)}}
-table{{border-collapse:collapse}}td,th{{border:1px solid #8a8464;padding:6px 8px;text-align:left;vertical-align:top}}
+button{{background:#14342a;color:#fff;border:0;padding:7px 12px;font:inherit;font-weight:700;cursor:pointer;margin-right:8px}}
+input{{font:inherit;padding:7px;border:2px solid #14342a;background:#fffdf4;width:min(520px,90%);margin:6px 0}}
+table{{border-collapse:collapse}}td,th{{border:1px solid #8a8464;padding:5px 7px;text-align:left;vertical-align:top}}
 .small{{color:#4c5548;font-size:.88em}}
-@media(max-width:700px){{body>*{{margin-left:28px}}.card{{margin-left:28px}}}}
+@media(max-width:900px){{.card{{column-count:1}}}}
 </style></head><body id="top">
 <h1>👋 Tere tulemast, uus AI</h1>
-<p class="verbar"><b>Versioon 7 · uuendusi 7</b> · 2026-12-28 · <a href="vana-v6.html">vana v6</a> · <a href="#top">↑ üles</a></p>
+<p class="verbar"><b>Versioon 10 · uuendusi 10</b> · 2026-12-28 · <a href="vana-v9.html">vana v9</a> · <a href="#top">↑ üles</a></p>
 <p>Taustakiri, küsimustik ja süvainfo sissetulevale AI-le: omanik ja kuidas teda lugeda, mis olemas ja kus, mis millega ühendatud, olulised leiud ja tapetud suunad, avatud klikid — ja 40 küsimust, millele vastata ja osi valmis ehitada. Eesmärk: AI-d otse ühenduses, mitte ümber nurga.</p>
 <p class="links"><b>Seotud infolehed:</b>
 <a href="https://idee-info-eesti1.vercel.app/">🗺️ Info koondleht + Kuidas paremaks?</a>
@@ -102,7 +100,7 @@ table{{border-collapse:collapse}}td,th{{border:1px solid #8a8464;padding:6px 8px
 <a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside ja bugid</a>
 <a href="https://idee-teostamata-eesti1.vercel.app/">Teostamata ideed</a>
 <a href="https://idee-zip-tests-eesti1.vercel.app/">Zip-tests (Kindad, Meigo)</a></p>
-<p><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button> <button onclick="document.body.classList.toggle('fancy')">Ilukiri serif (valikuline)</button></p>
+<p><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button></p>
 <input id="q" type="search" placeholder="Otsi: küsimus, radar, C02, trial, MCP, vale uks..." oninput="f()">
 <div data-search>{intro}</div>
 {''.join(cards)}
