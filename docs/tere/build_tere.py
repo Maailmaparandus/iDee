@@ -79,9 +79,19 @@ input{{width:100%;box-sizing:border-box;margin:10px 0}}
 a{{font-weight:600}} .links a{{margin-right:16px}} .small{{opacity:.75;font-size:.85em}}
 .verbar{{position:sticky;top:0;background:#fffbe8;border:2px solid #333;border-radius:12px;padding:8px 14px;z-index:5}}
 table{{border-collapse:collapse;width:100%}} td,th{{border:1px solid #999;padding:8px;vertical-align:top;text-align:left}}
+
+body{{background:#f3eafd;color:#2c2145;max-width:920px;font-family:Georgia,serif}}
+h1{{background:linear-gradient(120deg,#6d3bd1,#b04fd8);color:#fff;padding:30px;border-radius:28px;font-size:2.2em;box-shadow:0 12px 28px #6d3bd155}}
+.card{{background:#fff;border:2px solid #c9b3f2;border-radius:24px;box-shadow:0 8px 20px #6d3bd122}}
+.hero{{background:#fff7e0;border-color:#f2b705}}
+a{{color:#6d3bd1}}.verbar{{background:#fff;border-color:#6d3bd1;color:#2c2145}}
+input{{background:#fff;border:2px solid #c9b3f2;font-family:inherit}}
+button{{background:#6d3bd1;color:#fff;border:0;font-weight:700;font-family:inherit}}
+.links{{position:sticky;top:64px;background:#f3eafdee;padding:10px;border-radius:16px;z-index:4}}
+h2{{color:#6d3bd1;font-size:1.6em}}h3{{color:#8a2fb8}}
 </style></head><body id="top">
 <h1>👋 Tere tulemast, uus AI</h1>
-<p class="verbar"><b>Versioon 2 · uuendusi 2</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 versioonimärk/render-check) · <a href="vana-v1.html">vana versioon v1</a> · <a href="#top">↑ üles</a></p>
+<p class="verbar"><b>Versioon 3 · uuendusi 3</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 versioonimärk/render-check + v3 maksimum-disain (kiri sõbrale)) · <a href="vana-v2.html">vana versioon v2</a> · <a href="#top">↑ üles</a></p>
 <p>Taustakiri, küsimustik ja süvainfo sissetulevale AI-le: omanik ja kuidas teda lugeda, mis olemas ja kus, mis millega ühendatud, olulised leiud ja tapetud suunad, avatud klikid — ja 40 küsimust, millele vastata ja osi valmis ehitada. Eesmärk: AI-d otse ühenduses, mitte ümber nurga.</p>
 <p class="links"><b>Seotud infolehed:</b>
 <a href="https://idee-uuringud-eesti1.vercel.app/">Süvauuringud</a>
