@@ -110,19 +110,19 @@ detail_html = md_block("## Merged 2026-12-27" + detail[1]) if len(detail) > 1 el
 page = f"""<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Süvauuringud — iDee deep research lineage</title>
 <style>
-body{{font-family:system-ui,sans-serif;max-width:900px;margin:0 auto;padding:24px;line-height:1.7;font-size:19px;letter-spacing:.02em}}
-body.big{{font-size:23px;line-height:1.95;letter-spacing:.05em}}
-.card{{border:2px solid #333;border-radius:16px;padding:18px 20px;margin:16px 0}}
+body{{font-family:system-ui,sans-serif;max-width:1120px;margin:0 auto;padding:14px 20px;line-height:1.55;font-size:16.5px;letter-spacing:.01em;word-spacing:normal;text-align:left}}
+body.big{{font-size:23px;line-height:1.95;letter-spacing:.04em;word-spacing:.08em}}
+.card{{border:2px solid #333;border-radius:16px;padding:12px 16px;margin:10px 0}}
 .hero{{border-width:4px;background:#fffbe8}}
 .tag{{display:inline-block;padding:2px 12px;border-radius:999px;font-weight:700;font-size:.8em;border:2px solid #333;margin:2px}}
 button,input{{font-size:18px;padding:12px 16px;border-radius:10px}}
 input{{width:100%;box-sizing:border-box;margin:10px 0}}
 a{{font-weight:600}} .links a{{margin-right:16px}} .small{{opacity:.75;font-size:.85em}}
-.verbar{{position:sticky;top:0;background:#fffbe8;border:2px solid #333;border-radius:12px;padding:8px 14px;z-index:5}}
+.verbar{{position:static;background:#fffbe8;border:2px solid #333;border-radius:12px;padding:8px 14px;z-index:5}}
 table{{border-collapse:collapse;width:100%}} td{{border:1px solid #999;padding:8px;vertical-align:top}}
 details{{margin:10px 0}} summary{{cursor:pointer;font-weight:700}}
 
-body{{background:#0e1626;color:#e8eef7;max-width:980px}}
+body{{background:#0e1626;color:#e8eef7;max-width:1120px}}
 h1{{background:linear-gradient(120deg,#123a6d,#0e7c86);color:#fff;padding:28px;border-radius:20px;font-size:2.2em;box-shadow:0 10px 30px #0008}}
 .card{{background:#16233c;border-color:#2e4a73;border-radius:18px;box-shadow:0 6px 18px #0006}}
 .hero{{background:#2a2410;border-color:#f2b705;color:#fff3c4}}
@@ -131,11 +131,20 @@ input{{background:#0b1220;color:#fff;border:2px solid #2e4a73}}
 button{{background:#0e7c86;color:#fff;border:0;font-weight:700}}
 td{{border-color:#2e4a73}}tr:nth-child(even) td{{background:#1b2c49}}
 .tag{{background:#123a6d;color:#bfe3ff;border-color:#7fd4ff}}
-.links{{position:sticky;top:64px;background:#0e1626ee;padding:10px;border-radius:12px;z-index:4}}
+.links{{position:static;background:#0e1626ee;padding:10px;border-radius:12px;z-index:4}}
 h2{{color:#f2b705;border-bottom:3px solid #0e7c86;padding-bottom:6px}}
+/* dyslexia-first default v2026-12-28 */
+body{{font-family:Verdana,system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.01em;word-spacing:normal;line-height:1.7;text-align:left}}
+body.fancy{{font-family:Georgia,serif!important}}
+p,li{{max-width:82ch}}
+p{{margin:0 0 1.1em}}
+li{{margin-bottom:.45em}}
+h1,h2,h3{{line-height:1.3;letter-spacing:.01em;text-align:left}}
+h2{{margin-top:1.6em}}
+.verbar,.links{{position:static!important}}
 </style></head><body id="top">
 <h1>🔬 iDee süvauuringud</h1>
-<p class="verbar"><b>Versioon 6 · uuendusi 6</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 ligipaas-link + v3 tere-link + v4 versioonimärk/render-check + v5 maksimum-disain (tume uurimislabor) + v6 info-koondlehe link) · <a href="vana-v5.html">vana versioon v5</a> · <a href="#top">↑ üles</a></p>
+<p class="verbar"><b>Versioon 8 · uuendusi 8</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 ligipaas-link + v3 tere-link + v4 versioonimärk/render-check + v5 maksimum-disain (tume uurimislabor) + v6 info-koondlehe link + v7 düsleksia-esikohal: sans, mõõdukas vahe (0.01em/1.6), rida max 65 märki, kleepuvaid ribasid ei ole + v8 tihedus tasakaalu: 16.5px/1.55/82ch, ekraanitäis mahutab rohkem teksti) · <a href="vana-v7.html">vana versioon v7</a> · <a href="#top">↑ üles</a></p>
 <p>Kõik süvauuringud ühel lehel: mida täpselt otsiti, milliseid sarnaseid ideid teised juba mõtlesid ja millist koodi uuriti (litsents + otsus). Iga ~3 tunni tagant üks klaster sügavuti, vanim ees. Põhjatäht: igaüks postitab oma idee otse meie lehelt — uuring toidab kaarte, ei lukusta kunagi ust.</p>
 <p><b>{len(clusters)} klastrit · {len(runs)} jooksu · {total_q} täpset otsingut kirjas.</b> Viimane jooks: {E(latest.get('cluster_id',''))} {E((latest.get('started_at') or '')[:16].replace('T',' '))}.</p>
 <p class="links"><b>Seotud infolehed:</b>
@@ -145,7 +154,7 @@ h2{{color:#f2b705;border-bottom:3px solid #0e7c86;padding-bottom:6px}}
 <a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside ja bugid</a>
 <a href="https://idee-teostamata-eesti1.vercel.app/">Teostamata ideed</a>
 <a href="https://idee-zip-tests-eesti1.vercel.app/">Zip-tests (Kindad, Meigo)</a></p>
-<p><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button></p>
+<p><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button> <button onclick="document.body.classList.toggle('fancy')">Ilukiri serif (valikuline)</button></p>
 <input id="q" type="search" placeholder="Otsi: CL03, allkiri, Pagefind, litsents, ASiC-E..." oninput="f()">
 <h2>⭐ Viimane jooks</h2>
 {run_card(latest, hero=True)}
