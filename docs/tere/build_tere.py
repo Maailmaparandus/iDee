@@ -70,9 +70,9 @@ for i in range(1, len(parts), 2):
 page = f"""<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Tere tulemast, uus AI — taustakiri ja küsimustik</title>
 <style>
-body{{font-family:system-ui,sans-serif;max-width:900px;margin:0 auto;padding:24px;line-height:1.6;font-size:19px;letter-spacing:.01em;word-spacing:normal;text-align:left}}
+body{{font-family:system-ui,sans-serif;max-width:1120px;margin:0 auto;padding:14px 20px;line-height:1.55;font-size:16.5px;letter-spacing:.01em;word-spacing:normal;text-align:left}}
 body.big{{font-size:23px;line-height:1.95;letter-spacing:.04em;word-spacing:.08em}}
-.card{{border:2px solid #333;border-radius:16px;padding:18px 20px;margin:16px 0}}
+.card{{border:2px solid #333;border-radius:14px;padding:12px 16px;margin:12px 0}}
 .hero{{border-width:4px;background:#fffbe8}}
 button,input{{font-size:18px;padding:12px 16px;border-radius:10px}}
 input{{width:100%;box-sizing:border-box;margin:10px 0}}
@@ -80,8 +80,8 @@ a{{font-weight:600}} .links a{{margin-right:16px}} .small{{opacity:.75;font-size
 .verbar{{position:static;background:#fffbe8;border:2px solid #333;border-radius:12px;padding:8px 14px;z-index:5}}
 table{{border-collapse:collapse;width:100%}} td,th{{border:1px solid #999;padding:8px;vertical-align:top;text-align:left}}
 
-body{{background:#f3eafd;color:#2c2145;max-width:920px;font-family:Verdana,system-ui,sans-serif}}
-h1{{background:linear-gradient(120deg,#6d3bd1,#b04fd8);color:#fff;padding:30px;border-radius:28px;font-size:2.2em;box-shadow:0 12px 28px #6d3bd155}}
+body{{background:#f3eafd;color:#2c2145;max-width:1120px;font-family:system-ui,sans-serif}}
+h1{{background:linear-gradient(120deg,#6d3bd1,#b04fd8);color:#fff;padding:18px 22px;border-radius:20px;font-size:1.9em;box-shadow:0 12px 28px #6d3bd155}}
 .card{{background:#fff;border:2px solid #c9b3f2;border-radius:24px;box-shadow:0 8px 20px #6d3bd122}}
 .hero{{background:#fff7e0;border-color:#f2b705}}
 a{{color:#6d3bd1}}.verbar{{background:#fff;border-color:#6d3bd1;color:#2c2145}}
@@ -90,9 +90,9 @@ button{{background:#6d3bd1;color:#fff;border:0;font-weight:700;font-family:inher
 .links{{position:static;background:#f3eafdee;padding:10px;border-radius:16px;z-index:4}}
 h2{{color:#6d3bd1;font-size:1.6em}}h3{{color:#8a2fb8}}
 /* dyslexia-first default v2026-12-28 */
-body{{font-family:Verdana,system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.01em;word-spacing:normal;line-height:1.7;text-align:left}}
+body{{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.01em;word-spacing:normal;line-height:1.55;text-align:left}}
 body.fancy{{font-family:Georgia,serif!important}}
-p,li{{max-width:65ch}}
+p,li{{max-width:82ch}}
 p{{margin:0 0 1.1em}}
 li{{margin-bottom:.45em}}
 h1,h2,h3{{line-height:1.3;letter-spacing:.01em;text-align:left}}
@@ -100,7 +100,7 @@ h2{{margin-top:1.6em}}
 .verbar,.links{{position:static!important}}
 </style></head><body id="top">
 <h1>👋 Tere tulemast, uus AI</h1>
-<p class="verbar"><b>Versioon 5 · uuendusi 5</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 versioonimärk/render-check + v3 maksimum-disain (kiri sõbrale) + v4 info-koondlehe link + v5 düsleksia-esikohal: sans, mõõdukas vahe (0.01em/1.6), rida max 65 märki, kleepuvaid ribasid ei ole) · <a href="vana-v4.html">vana versioon v4</a> · <a href="#top">↑ üles</a></p>
+<p class="verbar"><b>Versioon 6 · uuendusi 6</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 versioonimärk/render-check + v3 maksimum-disain (kiri sõbrale) + v4 info-koondlehe link + v5 düsleksia-esikohal: sans, mõõdukas vahe (0.01em/1.6), rida max 65 märki, kleepuvaid ribasid ei ole + v6 tihedam: rohkem teksti ekraanitäie kohta, 16.5px/1.55, laiem veerg) · <a href="vana-v5.html">vana versioon v5</a> · <a href="#top">↑ üles</a></p>
 <p>Taustakiri, küsimustik ja süvainfo sissetulevale AI-le: omanik ja kuidas teda lugeda, mis olemas ja kus, mis millega ühendatud, olulised leiud ja tapetud suunad, avatud klikid — ja 40 küsimust, millele vastata ja osi valmis ehitada. Eesmärk: AI-d otse ühenduses, mitte ümber nurga.</p>
 <p class="links"><b>Seotud infolehed:</b>
 <a href="https://idee-info-eesti1.vercel.app/">🗺️ Info koondleht + Kuidas paremaks?</a>
