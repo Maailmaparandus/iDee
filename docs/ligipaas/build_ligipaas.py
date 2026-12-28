@@ -13,7 +13,7 @@ import html, pathlib, re, sys
 ROOT = pathlib.Path.home() / "workspace"
 DOC = ROOT / "goals/startupideas-idee-catalogue-build/files/25-ligipaasuteede-filosoofia-ja-tehnoloogia.md"
 OUT = ROOT / "startupideas-idee/zip-tests/ligipaas/index.html"
-VERSION = 11
+VERSION = 12
 doc = DOC.read_text(encoding="utf-8")
 E = html.escape
 
@@ -101,8 +101,10 @@ HISTORY = [
   "õppetund: vaheversioon ilma info muutuseta; kitsas ja hõre jäi alles"),
  (10, "ainult disain, info muutuseta", "tihedam päis, taustapunktid maha, kontrast parandatud",
   "õppetund: omaniku ekraanipildil ikka kitsas sisu, parem pool tühi, suured hõredad kaardid, versiooniajalugu lehel nähtamatu — sellest sai v11"),
- (11, "disain + info", "PRAEGUNE: täislaius, kaks veergu, tihe 15px/1.45, doc 25 täistekst, versiooniajalugu v1..v11 nähtav, v1 taastatud",
+ (11, "disain + info", "täislaius, kaks veergu, tihe 15px/1.45, doc 25 täistekst, versiooniajalugu v1..v11 nähtav, v1 taastatud",
   "parandus v10 õppetunnile; vanad versioonid kõik alles ja lingitud"),
+ (12, "disain (critic-loop)", "PRAEGUNE: sissejuhatuse sein (~750 märki) kärbitud 2 reaks peasisu ees, v11 paranduse selgitus tõstetud esimesse sektsiooni, mobiilinavigatsioon tihedam, üle 1800px kolm veergu",
+  "õppetund: PASS-lehtki võib alata tekstiseinaga — sisu peab kohe algama, selgitus kuulub sektsiooni/ajalukku, mitte ukse ette"),
 ]
 def hist_row(n, kind, what, lesson):
     cell = f"<b>v{n} praegune</b>" if n == VERSION else f'<a href="vana-v{n}.html">v{n}</a>'
@@ -125,7 +127,8 @@ nav a{{color:#1d5c8a;font-weight:600;margin-right:14px;white-space:nowrap}}
 button{{font-size:14px;padding:5px 12px;border:0;border-radius:6px;background:#a64e0f;color:#fff;font-weight:700;cursor:pointer}}
 input{{font-size:15px;padding:6px 10px;border:2px solid #2f6b3a;border-radius:6px;flex:1;min-width:220px;background:#fff}}
 main{{columns:2;column-gap:26px;column-rule:1px solid #b9c69a}}
-@media(max-width:860px){{main{{columns:1}}}}
+@media(max-width:860px){{main{{columns:1}}nav a{{margin-right:8px}}nav{{line-height:1.75;font-size:.84em}}.ver{{display:block;margin:2px 0}}}}
+@media(min-width:1800px){{main{{columns:3}}}}
 .sec{{break-inside:avoid;border-left:4px solid #2f6b3a;background:#fbfcf4;padding:2px 12px 8px;margin:0 0 14px}}
 .sec.wide{{column-span:all;border-left-color:#e07a2f;background:#fff8ea}}
 h2{{font-size:1.12em;color:#1e4d27;margin:.55em 0 .3em;line-height:1.3}}
@@ -150,9 +153,9 @@ th{{background:#2f6b3a;color:#fff8e6}} tr:nth-child(even) td{{background:#f0f3e0
 <div class="tools"><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button>
 <input id="q" type="search" placeholder="Otsi: radar, Zulip, mesh, SWORD, hop, lünk, versioon..." oninput="f()" aria-label="Otsi lehelt"></div>
 </header>
-<p data-search>Filosoofia ↔ tehnoloogia paarid: kuidas info liigub punktist A punkti B läbi AI-de ja hoppide, mis on olemas, mis jäljed eelmistest arvutitest, kus on lüngad — ja millised AI-radarid meil juba signaale sondavad. Chatikoopia võib jääda, aga kunagi mitte ainsa koopiana: see leht + GitHub + Drive on koopiad. V11 parandus omaniku ekraanipildi peale: sisu enam kitsas ei ole ega parem pool ekraanist tühi — täislaius ja kaks veergu; suured hõredad kaardid on asendatud tihedate sektsioonide ja tabelitega; versiooniajalugu v1–v{VERSION} on lehel nähtav ja iga vana versioon lingitud, ka need vaheversioonid, kus info ei muutunud ja ainult disain liikus — need on tõend ja õppetund, kuidas halb disain ja segadus tekkis, neid ei peideta ega kustutata. Uus versioon ei jäta vana infot maha: doc 25 täistekst on allpool tervikuna.</p>
+<p data-search>Filosoofia ↔ tehnoloogia paarid: kuidas info liigub punktist A punkti B läbi AI-de ja hoppide, kus on lüngad ja millised AI-radarid signaale sondavad. Chatikoopia võib jääda, aga kunagi mitte ainsa koopiana: see leht + GitHub + Drive on koopiad.</p>
 <main>
-<section class="sec" data-search><h2>25 — Ligipääsuteede filosoofia ja tehnoloogia (paarlehed)</h2>{intro}</section>
+<section class="sec" data-search><h2>25 — Ligipääsuteede filosoofia ja tehnoloogia (paarlehed)</h2><p data-search>Mis on olemas, mis jäljed eelmistest arvutitest, kus on lüngad — ja millised AI-radarid meil juba signaale sondavad. V11 parandus omaniku ekraanipildi peale: sisu enam kitsas ei ole ega parem pool ekraanist tühi — täislaius ja kaks veergu (v12: üle 1800px kolm veergu); suured hõredad kaardid on asendatud tihedate sektsioonide ja tabelitega; versiooniajalugu v1–v{VERSION} on lehel nähtav ja iga vana versioon lingitud, ka need vaheversioonid, kus info ei muutunud ja ainult disain liikus — need on tõend ja õppetund, kuidas halb disain ja segadus tekkis, neid ei peideta ega kustutata. Uus versioon ei jäta vana infot maha: doc 25 täistekst on allpool tervikuna.</p>{intro}</section>
 {''.join(sections)}
 </main>
 <section class="hist" id="versioonid" data-search>
