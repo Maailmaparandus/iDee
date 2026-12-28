@@ -1,0 +1,248 @@
+{
+ "created": "2026-12-28",
+ "entries": [
+  {
+   "effort": "S",
+   "id": "PAR-001",
+   "idea": "Versioonimärk + uuenduste arv ka neile lehtedele (praegu ainult uuringud/ligipaas/tere/info)",
+   "source": "live check 2026-12-28",
+   "status": "inbox",
+   "target": "teostamata+tagasiside+zip-tests",
+   "why": "Render-check reegel ütleb igal lehel; koondleht näitas live-kontrollis, et neil kolmel märki pole"
+  },
+  {
+   "effort": "M",
+   "id": "PAR-002",
+   "idea": "Üks otsing üle kõigi lehtede koondlehelt (klient-poolne indeks, ilma serverita)",
+   "source": "doc 28 küsimustik + omaniku URL-kaotus 2026-12-28",
+   "status": "inbox",
+   "target": "kõik infolehed",
+   "why": "Omanik kaotab URL-e; üks otsingukast kogu info peale on odavam kui iga lehe oma"
+  },
+  {
+   "effort": "S",
+   "id": "PAR-003",
+   "idea": "llms.txt + JSON-indeks iga lehe juurde, et teised AI-d leiaksid sisu masinloetavalt",
+   "source": "doc 25 §7 radarid, doc 28 F1",
+   "status": "inbox",
+   "target": "infolehed",
+   "why": "AI-radarid ja uus AI peavad lehti leidma ilma HTML-i kraapimata"
+  },
+  {
+   "effort": "M",
+   "id": "PAR-004",
+   "idea": "Väliste linkide elusoleku kontroll (94 linki) — surnud lingid märgistada, mitte kustutada",
+   "source": "doc 14 + C21 aus ruuter",
+   "status": "inbox",
+   "target": "uuringud",
+   "why": "Sarnased-ideed lingid vananevad; aus ruuter (C21) nõuab last_checked välja"
+  },
+  {
+   "effort": "M",
+   "id": "PAR-005",
+   "idea": "Asenda chunk-deploy meetod ühe faili deploy-skriptiga, et esileht saaks cross-lingid live",
+   "source": "uuringud/ligipaas/tere handoffid 2026-12-28",
+   "status": "inbox",
+   "target": "zip-tests",
+   "why": "Esilehe redeploy on iga kord ootel chunk-meetodi pärast — korduv blokeerija kolmes jooksus"
+  },
+  {
+   "effort": "S",
+   "id": "PAR-006",
+   "idea": "Registrite loendurite sünk: research-register failis vs audit (51 vs 49 märgitud lahknevus doc 28-s)",
+   "source": "doc 28 B jaotis",
+   "status": "inbox",
+   "target": "registrid",
+   "why": "Kaks erinevat arvu kahes kohas õõnestab usaldust; üks allikas, teised genereeritud"
+  },
+  {
+   "effort": "M",
+   "id": "PAR-007",
+   "idea": "Vana vs uus versioon kõrvuti vaade (diff-link versiooniribalt)",
+   "source": "render-check/versioneerimise reegel",
+   "status": "inbox",
+   "target": "infolehed",
+   "why": "Vana versioon jääb alles reegel on täidetud, aga võrdlemine on käsitöö"
+  },
+  {
+   "effort": "M",
+   "id": "PAR-008",
+   "idea": "ET/EN lüliti taustakirjale, et mitte-eestikeelne AI/spetsialist saaks lugeda",
+   "source": "doc 28 sihtrühm",
+   "status": "inbox",
+   "target": "tere",
+   "why": "Kiri on uuele AI-le; keelebarjäär on odav eemaldada genereerimisel"
+  },
+  {
+   "effort": "S",
+   "id": "PAR-009",
+   "idea": "Lehe kaalu eelarve + automaatne hoiatus (uuringud juba 81 KB, kasvab iga jooksuga)",
+   "source": "live suurused 2026-12-28",
+   "status": "inbox",
+   "target": "kõik lehed",
+   "why": "Üks fail peab jääma kiireks ka nõrgal ühendusel/telefonis"
+  },
+  {
+   "effort": "M",
+   "id": "PAR-010",
+   "idea": "OG jagamiskaart iga lehele (pealkiri+versioon pildina)",
+   "source": "research-register RES-044",
+   "status": "inbox",
+   "target": "infolehed",
+   "why": "Linki jagades näeb kohe, mis leht ja kui värske — RES-044 Satori juba verifitseeritud"
+  },
+  {
+   "effort": "S",
+   "id": "PAR-011",
+   "idea": "Uue versiooni teade Zulip #general > infolehed automaatselt peale deploy'd",
+   "source": "doc 25 radarid + Zulip koordineerimine",
+   "status": "inbox",
+   "target": "süsteem",
+   "why": "Teised AI-d näevad muudatust ilma küsimata — radarite mõte"
+  },
+  {
+   "effort": "S",
+   "id": "PAR-012",
+   "idea": "Järgmise leidja märkme standardmall (mis leiti, mis korda tehti, vana koopia kus, järgmine samm, aegumine)",
+   "source": "doc 28 Q küsimustik, AI-radar filosoofia",
+   "status": "inbox",
+   "target": "süsteem",
+   "why": "Omaniku filosoofia vajab üht vormi, muidu iga AI leiutab oma"
+  },
+  {
+   "effort": "M",
+   "id": "PAR-013",
+   "idea": "Port-scanner radari esimene viil: dokumenteerida, mida vana skanner tegi ja kas oli kasulik (Zulipist otsida)",
+   "source": "doc 25 §7 PENDING",
+   "status": "inbox",
+   "target": "ligipaas",
+   "why": "Radarite registris 2 ootel; see on omaniku enda küsimus 2026-12-28"
+  },
+  {
+   "effort": "S",
+   "id": "PAR-014",
+   "idea": "Koondlehele 'omaniku klõpsud' kaart ühe pilguga (C02 go-live, .asice, trialid) koos täpse järgmise sammuga",
+   "source": "doc 28 E",
+   "status": "inbox",
+   "target": "info",
+   "why": "Klõpsud on laiali doc 28 E-jaotises; omanik ei pea otsima"
+  },
+  {
+   "id": "PAR-017",
+   "target": "comb",
+   "idea": "Vaata üle: t450: SWORD peegel README järgi; Muse'ile praegu nähtamatu — lünk.",
+   "why": "vanast materjalist kammitud ootel/lünk rida",
+   "effort": "?",
+   "source": "25-ligipaasuteede-filosoofia-ja-tehnoloogia.md:74",
+   "status": "inbox",
+   "added": "2026-12-28",
+   "added_by": "paremaks_worker"
+  },
+  {
+   "id": "PAR-018",
+   "target": "comb",
+   "idea": "Vaata üle: /home/juku masin: vana arhiiv, milline masin/kas kättesaadav — lünk.",
+   "why": "vanast materjalist kammitud ootel/lünk rida",
+   "effort": "?",
+   "source": "25-ligipaasuteede-filosoofia-ja-tehnoloogia.md:75",
+   "status": "inbox",
+   "added": "2026-12-28",
+   "added_by": "paremaks_worker"
+  },
+  {
+   "id": "PAR-019",
+   "target": "comb",
+   "idea": "Vaata üle: Lünk: millistel teistel AI-del milline ligipääs täpselt on — koondada",
+   "why": "vanast materjalist kammitud ootel/lünk rida",
+   "effort": "?",
+   "source": "25-ligipaasuteede-filosoofia-ja-tehnoloogia.md:85",
+   "status": "inbox",
+   "added": "2026-12-28",
+   "added_by": "paremaks_worker"
+  },
+  {
+   "id": "PAR-020",
+   "target": "comb",
+   "idea": "Vaata üle: Jumalale/iDeas privaatrepo connectori kaudu ikka nähtamatu (repo valik ootel).",
+   "why": "vanast materjalist kammitud ootel/lünk rida",
+   "effort": "?",
+   "source": "25-ligipaasuteede-filosoofia-ja-tehnoloogia.md:96",
+   "status": "inbox",
+   "added": "2026-12-28",
+   "added_by": "paremaks_worker"
+  }
+ ],
+ "owner_rule": "Do not hold back inventing new cool things; extra workers comb old/other material, keep asking 'how better?', always can create additional version/new page and iterate better. Quality > volume, render-check, publish-by-default, version+update count, old stays.",
+ "register": "Kuidas paremaks? — improvement board for iDee info pages/systems (extra worker comb-through)",
+ "status_lifecycle": [
+  "inbox",
+  "trying",
+  "done",
+  "parked",
+  "rejected"
+ ],
+ "last_worker_run": "2026-12-28T07:10:13",
+ "last_liveness": {
+  "info": {
+   "url": "https://idee-info-eesti1.vercel.app/",
+   "status": null,
+   "error": "HTTP Error 404: Not Found"
+  },
+  "uuringud": {
+   "url": "https://idee-uuringud-eesti1.vercel.app/",
+   "status": 200,
+   "bytes": 81505,
+   "version": 5,
+   "updates": 5
+  },
+  "ligipaas": {
+   "url": "https://idee-ligipaas-eesti1.vercel.app/",
+   "status": 200,
+   "bytes": 15157,
+   "version": 4,
+   "updates": 4
+  },
+  "tere": {
+   "url": "https://idee-tere-eesti1.vercel.app/",
+   "status": 200,
+   "bytes": 38569,
+   "version": 3,
+   "updates": 3
+  },
+  "tagasiside": {
+   "url": "https://idee-tagasiside-eesti1.vercel.app/",
+   "status": 200,
+   "bytes": 13357,
+   "version": null,
+   "updates": null
+  },
+  "teostamata": {
+   "url": "https://idee-teostamata-eesti1.vercel.app/",
+   "status": 200,
+   "bytes": 20073,
+   "version": null,
+   "updates": null
+  },
+  "zip-tests": {
+   "url": "https://idee-zip-tests-eesti1.vercel.app/",
+   "status": 200,
+   "bytes": 2904,
+   "version": null,
+   "updates": null
+  },
+  "kinnas": {
+   "url": "https://idee-zip-tests-eesti1.vercel.app/kinnas/",
+   "status": 200,
+   "bytes": 14518,
+   "version": null,
+   "updates": null
+  },
+  "meigo": {
+   "url": "https://idee-zip-tests-eesti1.vercel.app/meigo/",
+   "status": 200,
+   "bytes": 5700,
+   "version": null,
+   "updates": null
+  }
+ }
+}
