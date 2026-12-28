@@ -11,7 +11,7 @@ ROOT = pathlib.Path.home() / "workspace"
 DOC = ROOT / "goals/startupideas-idee-catalogue-build/files/14-deep-research-lineage-similar-ideas-code.md"
 LIN = ROOT / "startupideas-idee/data/research-lineage.json"
 OUT = ROOT / "startupideas-idee/zip-tests/uuringud/index.html"
-VERSION = 13
+VERSION = 14
 E = html.escape
 d = json.loads(LIN.read_text(encoding="utf-8"))
 doc = DOC.read_text(encoding="utf-8")
@@ -30,7 +30,8 @@ HISTORY = [
  (10,"ainult design","kirjasuurus 17px; info sõna-sõnalt sama mis v9","õppetund: versioon ilma uue infota","vana-v10.html"),
  (11,"ainult design","CSS-korrastus; info sõna-sõnalt sama mis v9/v10","õppetund: kolm versiooni järjest sama sisuga, ikka kitsas ja hõre","vana-v11.html"),
  (12,"info + design","täislaius, kaks veergu, tihe laborimärkmik; kogu dokument 14 + kogu JSON täisandmetena; versiooniajalugu tabelina lehel","õppetund: 137KB ei mahtunud ühe argumendi piirangusse (~128KB)","vana-v12.html"),
- (13,"ainult design","PRAEGUNE: märgistus kergem, info sama mis v12, et fail mahuks tööriistade piirangusse","õppetund: täisandmed = suur fail; tööriistad järele, infot ei kärbita",None),
+ (13,"ainult design","märgistus kergem, info sama mis v12, et fail mahuks tööriistade piirangusse","õppetund: täisandmed = suur fail; ja eraldaja · asendati | märgiga, teiste lehtede versioonilugeja ei tundnud märki ära","vana-v13.html"),
+ (14,"ainult design","PRAEGUNE: versioonimärgi eraldaja · tagasi, info sama","õppetund: masinloetav märk on leping teiste lehtedega, seda ei dieti",None),
 ]
 
 def md_inline(s):
@@ -177,11 +178,11 @@ table{border-collapse:collapse;width:100%;background:#101c12}td{border:1px solid
 tr:nth-child(even) td{background:#142416}tr.u td{background:#2a2410;color:#fff3c4}
 details{margin:4px 0}summary{cursor:pointer;font-weight:700;color:#8be08b}
 .d{columns:2;column-gap:28px}.d h3{break-after:avoid}@media(max-width:900px){.d{columns:1}}
-:focus-visible{outline:3px solid #ffe28a;outline-offset:2px}
+:focus-visible{outline:3px solid #ffe28a}
 </style></head><body id="top">
 <h1>🔬 iDee süvauuringud — laborimärkmik (täisandmed)</h1>
 <p class=v><b>Versioon __V__ · uuendusi __V__</b> · uuendatud __TODAY__ · loendamine: iga deploy = +1 · kõik versioonid v1–v__V__ allpool tabelis lingitud, ka halvad õppetunnina · <a href="#ajalugu">versiooniajalugu</a> · <a href="#top">↑ üles</a></p>
-<p>Kõik süvauuringud ühel lehel: mida täpselt otsiti, milliseid sarnaseid ideid teised juba mõtlesid ja millist koodi uuriti (litsents + otsus). Iga ~3 tunni tagant üks klaster sügavuti, vanim ees. Põhjatäht: igaüks postitab oma idee otse meie lehelt — uuring toidab kaarte, ei lukusta kunagi ust. <b>__NC__ klastrit · __NR__ jooksu · __NQ__ täpset otsingut kirjas · __NSIM__ sarnast teistel · __NCODE__ koodibaasi · __NSRC__ avatud allikat.</b> Viimane jooks: __LATEST__. Väljad: sama=same_as_ours, erinev=different, elus/surnud=alive_or_dead_evidence, võta=steal, väldi=avoid, litsents=licence, aktiivsus=activity_evidence, taaskasutus=reusable_parts, riskid=risks, otsus=verdict, pealkiri=title, liik=kind. Uus versioon ei kustuta kunagi vana infot — ainult lisab ja laiendab; vanad versioonid jäävad alles ka siis, kui info ei muutunud, tõendina kuidas halb disain/mess tekkis.</p>
+<p>Kõik süvauuringud ühel lehel: mida täpselt otsiti, sarnased ideed teistel, uuritud kood (litsents + otsus). Iga ~3h üks klaster sügavuti, vanim ees. Põhjatäht: igaüks postitab oma idee otse meie lehelt — uuring toidab kaarte, ei lukusta kunagi ust. <b>__NC__ klastrit · __NR__ jooksu · __NQ__ täpset otsingut kirjas · __NSIM__ sarnast teistel · __NCODE__ koodibaasi · __NSRC__ avatud allikat.</b> Viimane jooks: __LATEST__. Väljad: sama=same_as_ours, erinev=different, elus/surnud=alive_or_dead_evidence, võta=steal, väldi=avoid, litsents=licence, aktiivsus=activity_evidence, taaskasutus=reusable_parts, riskid=risks, otsus=verdict, pealkiri=title, liik=kind. Uus versioon ei kustuta kunagi vana infot — ainult lisab ja laiendab; vanad versioonid jäävad alles ka siis, kui info ei muutunud, tõendina kuidas halb disain/mess tekkis.</p>
 <p><b>Seotud infolehed:</b>
 <a href="https://idee-info-eesti1.vercel.app/">🗺️ Info koondleht + Kuidas paremaks?</a>
 <a href="https://idee-ligipaas-eesti1.vercel.app/">Ligipääsuteed ja AI-radarid</a>
@@ -227,6 +228,7 @@ page = re.sub(r">\s+<", "><", page)
 page = re.sub(r"\s+", " ", page)
 page = re.sub(r' (class|id|href|charset|content|oninput)="([A-Za-z0-9_.,:/#-]+)"', r" \1=\2", page)
 page = page.replace("</body></html>", "").replace("·","|").replace("—","-").replace("↗","»")
+page = page.replace(f"Versioon {VERSION} | uuendusi {VERSION}", f"Versioon {VERSION} · uuendusi {VERSION}")
 assert not re.search(r"(ghp_[A-Za-z0-9]{20,}|github_pat_|sk-[A-Za-z0-9]{20,})", page), "secret shape!"
 OUT.write_text(page, encoding="utf-8")
 print("wrote", OUT, len(page.encode()), "bytes; version", VERSION, "runs", len(runs), "queries", total_q)
