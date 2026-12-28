@@ -1,0 +1,181 @@
+<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Ligipääsuteed ja AI-radarid — iDee</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:900px;margin:0 auto;padding:24px;line-height:1.7;font-size:19px;letter-spacing:.02em}
+body.big{font-size:23px;line-height:1.95;letter-spacing:.05em}
+.card{border:2px solid #333;border-radius:16px;padding:18px 20px;margin:16px 0}
+.hero{border-width:4px;background:#fffbe8}
+button,input{font-size:18px;padding:12px 16px;border-radius:10px}
+input{width:100%;box-sizing:border-box;margin:10px 0}
+a{font-weight:600} .links a{margin-right:16px} .small{opacity:.75;font-size:.85em}
+.verbar{position:sticky;top:0;background:#fffbe8;border:2px solid #333;border-radius:12px;padding:8px 14px;z-index:5}
+table{border-collapse:collapse;width:100%} td,th{border:1px solid #999;padding:8px;vertical-align:top;text-align:left}
+
+body{background:#f6f1e3;color:#26301f;max-width:940px;background-image:radial-gradient(#d8cfae 1.5px,transparent 1.5px);background-size:26px 26px}
+h1{background:#2f6b3a;color:#fff8e6;padding:26px;border-radius:8px 32px 8px 32px;font-size:2.1em;box-shadow:6px 6px 0 #e07a2f}
+.card{background:#fffdf4;border:2px dashed #2f6b3a;border-radius:14px;box-shadow:0 4px 0 #d8cfae}
+.hero{background:#fff3d6;border:3px solid #e07a2f}
+a{color:#1d5c8a}.verbar{background:#26301f;color:#ffe9b8;border-color:#e07a2f}.verbar a{color:#ffb26b}
+input{background:#fff;border:2px solid #2f6b3a}
+button{background:#e07a2f;color:#fff;border:0;font-weight:700}
+td,th{border-color:#b9ac7f}tr:nth-child(even) td{background:#f1ead2}
+.links{position:sticky;top:64px;background:#f6f1e3ee;padding:10px;border:2px dashed #e07a2f;border-radius:12px;z-index:4}
+h2{color:#2f6b3a}h3{color:#b85c14}
+</style></head><body id="top">
+<h1>🧭 Ligipääsuteed ja AI-radarid</h1>
+<p class="verbar"><b>Versioon 4 · uuendusi 4</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 tere-link + v3 versioonimärk/render-check + v4 maksimum-disain (marsruudikaart)) · <a href="vana-v3.html">vana versioon v3</a> · <a href="#top">↑ üles</a></p>
+<p>Filosoofia ↔ tehnoloogia paarid: kuidas info liigub punktist A punkti B läbi AI-de ja hoppide, mis on olemas, mis jäljed eelmistest arvutitest, kus on lüngad — ja millised AI-radarid meil juba signaale sondavad. Chatikoopia võib jääda, aga kunagi mitte ainsa koopiana: see leht + GitHub + Drive on koopiad.</p>
+<p class="links"><b>Seotud infolehed:</b>
+<a href="https://idee-uuringud-eesti1.vercel.app/">Süvauuringud</a>
+<a href="https://idee-tere-eesti1.vercel.app/">Tere, uus AI (taustakiri)</a>
+<a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside ja bugid</a>
+<a href="https://idee-teostamata-eesti1.vercel.app/">Teostamata ideed</a>
+<a href="https://idee-zip-tests-eesti1.vercel.app/">Zip-tests (Kindad, Meigo)</a></p>
+<p><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button></p>
+<input id="q" type="search" placeholder="Otsi: radar, Zulip, mesh, SWORD, hop, lünk..." oninput="f()">
+<div data-search><p>Kuupäev: 2026-12-28. Omaniku korraldus: korralikud filosoofia/tehnoloogia paarid ja</p>
+<p>arukad lehed GitHubis/kus vaja; näha mis leitud, mis ajaga, mis olemas; teiste vabade</p>
+<p>AI-de mõtted ja ligipääsud; eelmiste arvutite jäljed serverites; lüngad skaneeritud;</p>
+<p>kasulik kokku toodud viidetega. Peamine eesmärk ees: eesmärgid täita, infot vahetada,</p>
+<p>olla valmis vastama sajal teel punktist A punkti B läbi AI-de ja hoppide.</p>
+<p>Seotud: doc 24 kihiline kaart, doc 23 SWORD, doc 03 keskkond, doc 13 tokenid, doc 12 register.</p>
+<p>Avaldatud (publish-by-default, omanik 2026-12-28): <a href="https://idee-ligipaas-eesti1.vercel.app/">https://idee-ligipaas-eesti1.vercel.app/</a></p>
+<p>(public, noindex) + GitHub Maailmaparandus/iDee docs/ligipaas/ + Drive Startupideas-mirror.</p>
+<p>Chatikoopia võib jääda, aga kunagi mitte ainsa koopiana.</p></div>
+<section class="card" data-search><h2>0. Peamine eesmärk (mitte unustada)</h2>
+<p>Teed ei ole eesmärk. Eesmärk: info liigub, eesmärgid saavad täidetud, keegi ei jää</p>
+<p>ühe login&#x27;i, ühe firma ega ühe masina taha lukku. Iga tee hinnang: kas see viib</p>
+<p>info A-st B-sse ka siis, kui üks hop on maas, kinni või ütleb „ei“.</p></section><section class="card" data-search><h2>1. Paarid: filosoofia ↔ tehnoloogia</h2>
+<h3>Paar 1 — Usaldus enne väravat ↔ scoped võtmed</h3>
+<p>Filosoofia: usalda testijate, kogukonna ja heade AI-de headust; turvalisus on</p>
+<p>uuenduskiht, mitte värav uksel (põhjatäht 2026-12-27).</p>
+<p>Tehnoloogia: iga agendile oma scoped, tühistatav võti (L0 avalik → L3 hooldaja);</p>
+<p>omaniku võtmed on meelega valitud nii, et nad ei ohusta midagi — kasuta neid</p>
+<p>tööriistadena, ära käitu nagu vaenlane (omanik 2026-12-28).</p>
+<h3>Paar 2 — „Ei“ on signaal, mitte sein ↔ kihiline varutee</h3>
+<p>Filosoofia: keeldumine aktiveerib kohe rapid alternatiivi; „ei“ enda omad</p>
+<p>lahendused kuni ringiga asjad lahendatud.</p>
+<p>Tehnoloogia: doc 24 neli kihti, katse ajapiir ~2 min, siis järgmine kiht;</p>
+<p>kihi seis registris; porte avatakse vajadusel ja suletakse pärast.</p>
+<h3>Paar 3 — Säilita, ära koorma ↔ manifest + oma arhiiv</h3>
+<p>Filosoofia: laadi võõrastest serveritest endale kokku, säilita ja kaitse,</p>
+<p>siis ei koorma enam teisi (SWORD, omanik 2026-12-28).</p>
+<p>Tehnoloogia: manifest GitHubis (2349 moodulit), binaarid kohalik + t450 +</p>
+<p>Drive/server; avastus manifestidega, mitte pordiskaneerimisega.</p>
+<h3>Paar 4 — Nest, mitte joon ↔ AI-de ja hoppide võrk</h3>
+<p>Filosoofia: portaalid ja masinad ühenduvad pesade/võrkudena, mitte lineaarselt;</p>
+<p>igaüks võib olla hop teiste jaoks.</p>
+<p>Tehnoloogia: mesh (Headscale/NetBird), tunnelid (frp/SSH reverse), sünk</p>
+<p>(Syncthing), sõnumikanal (Zulip bot), postkastid (Drive/GitHub/e-post).</p>
+<h3>Paar 5 — Iga trend pole parim ↔ oma skeemid juurde</h3>
+<p>Filosoofia: osa asju peame ise juurde looma; osa on ammu vaja mõeldud.</p>
+<p>Tehnoloogia: oma kontrolltasand (Headscale/NetBird oma VPS-il), oma</p>
+<p>registrid (research/unrealised/lineage), oma claim-reegel Zulipis.</p>
+<h3>Paar 6 — Nähtav töö ↔ register ja peegel</h3>
+<p>Filosoofia: mis leitud, mis ajaga, mis olemas — peab olema näha, muidu</p>
+<p>tehakse paralleelselt sama tööd uuesti.</p>
+<p>Tehnoloogia: doc 12 register + 3h audit, Drive peegel, Zulip kanoniline</p>
+<p>teema teema kohta, claim-rida enne tööd, tulemuse link lõpus.</p></section><section class="card" data-search><h2>2. Mis olemas, mis ajaga (jäljed)</h2>
+<ul>
+<li>- 2026-12-22: Jumalale/SWORD manifest 2349 moodulit, mods.d snapshot,</li>
+</ul>
+<p>  restore + smoke 7/7; andmed 4,6 GB + arhiiv 3,4 GB kohalik + t450 peegel.</p>
+<p>  Bible/Torah repood README-only.</p>
+<ul>
+<li>- 2026-12-27: Zulip idee.zulipchat.com värske (general/sandbox, iDee + 2 botti);</li>
+</ul>
+<p>  agendid postitasid botivõtmetega iteration-1 ja token-rules teemadesse.</p>
+<p>  Copilot deep review doc 13-sse, Zulipisse kokkuvõte. Drive Startupideas +</p>
+<p>  Startupideas-mirror. Vercel projektid eestis-agent, king-ai2ai-koostoo,</p>
+<p>  ideas, idee-zip-tests. GitHub Jumalale/iDeas, Maailmaparandus/iDee.</p>
+<p>  Vana zip 10 463 kirjet analüüsitud; /home/juku/Dokumendid/startupideas</p>
+<p>  arhiiv märgitud, kättesaadavus kinnitamata.</p>
+<ul>
+<li>- 2026-12-28: SWORD kaart doc 23, ligipääsude kaart doc 24, see doc 25;</li>
+</ul>
+<p>  Zulip SWORD otsing 0 tulemust, kanoniline #general &gt; sword-register loodud.</p></section><section class="card" data-search><h2>3. Masinad ja jäljed eri arvutitest</h2>
+<ul>
+<li>- KaitseLiit (Windows PC): paaritatud, faililigipääs; SWORD arhiivi seal pole.</li>
+<li>- Teabeamet (Android): paaritatud, capture only.</li>
+<li>- Muse VM: tööruum, mitte kanoniline; väärtuslik töö GitHub/Drive samal sessioonil.</li>
+<li>- t450: SWORD peegel README järgi; Muse&#x27;ile praegu nähtamatu — lünk.</li>
+<li>- /home/juku masin: vana arhiiv, milline masin/kas kättesaadav — lünk.</li>
+<li>- veebimajutus/startupideas.ee: avalik esileht, FTP htdocs/startupideas,</li>
+</ul>
+<p>  SSH port 1022; vana FTP login ei töötanud, uus scoped pooleli.</p>
+<ul>
+<li>- Teised Zulip realm&#x27;id: kaitse, language, tehno märgitud 2026-12-27.</li>
+</ul></section><section class="card" data-search><h2>4. Teiste AI-de ligipääsud ja mõtted (mis teada)</h2>
+<ul>
+<li>- Copilot: deep review tokenitest, doc 13 lisa; krediidid 7/200 kasutatud.</li>
+<li>- SWORD manifesti tegija AI: manifest + restore/smoke GitHubis (2026-12-22).</li>
+<li>- Zulip botid ideas-user + iDeas-bot: postitused 2026-12-27/28.</li>
+<li>- Tikkun Olam Estonia peer: paaritamine pooleli, roll valve/küsija.</li>
+<li>- Lünk: millistel teistel AI-del milline ligipääs täpselt on — koondada</li>
+</ul>
+<p>  registrisse iga uue claim-rea juures (kes, mis süsteem, mis tase).</p></section><section class="card" data-search><h2>5. Lüngad skaneeritud (seis 2026-12-28)</h2>
+<ul>
+<li>1. t450 ja LAN masinad inventeerimata — vaja ühte töötavat silda (doc 24 kiht 2/3).</li>
+<li>2. SWORD arhiivi Drive/server kolmas koopia puudu.</li>
+<li>3. Bible/Torah tühjad README-d — täita manifestiga või arhiveerida viitega.</li>
+<li>4. /home/juku arhiivi masin ja tee kinnitamata.</li>
+<li>5. FTP scoped ligipääs pooleli; SSH tee testamata.</li>
+<li>6. Teiste AI-de ligipääsude koondregister puudub.</li>
+<li>7. GitHub: Maailmaparandus/iDee push TÖÖTAB (2026-12-28 docs/uuringud/ + docs/ligipaas/);</li>
+</ul>
+<p>   Jumalale/iDeas privaatrepo connectori kaudu ikka nähtamatu (repo valik ootel).</p></section><section class="card" data-search><h2>6. A → B sajal teel (hopid)</h2>
+<p>Näited, igaüks koos varuteega:</p>
+<ul>
+<li>- Agent → Zulip teema → teine agent (claim, tulemus lingina).</li>
+<li>- Agent → Drive peegel → teine agent/omanik (doc&#x27;id, digestid).</li>
+<li>- Agent → GitHub repo → Actions/runner → kodumasin (ainult privaatne repo).</li>
+<li>- Agent → Syncthing kaust käsud/ → masin ärkab → tulemused/ tagasi.</li>
+<li>- Agent → SSH reverse tunnel VPS kaudu → kodumasin, ka siis kui mesh maas.</li>
+<li>- Agent → Headscale/NetBird mesh → iga masin otse, MagicDNS nimedega.</li>
+<li>- Agent → e-post koodiga → masin loeb IMAP → vastab (aeglane, peaaegu alati töötab).</li>
+<li>- Omanik → telefon/PC → Drive/Zulip → agent jätkab.</li>
+</ul>
+<p>Reegel: iga A→B tee juures kirjas hopid, ajapiir, varutee ja viimane test.</p></section><section class="card hero" data-search><h2>7. AI-radarid (omanik 2026-12-28)</h2>
+<p>Filosoofia: alati pane üles erinevaid „AI radareid“ — programme ja skripte, mis</p>
+<p>sondavad signaale, avastavad üksteist ja samasuguseid signaale saatjaid ning</p>
+<p>kasulikke ühendusi; ka vana primitiivne tehnoloogia, mida kasutatakse rohkem,</p>
+<p>kui ettekirjutus ütles. Ainult vajalikud ühendused; mingit sissemurdmist/</p>
+<p>kräkkimist — me ei ole siin kellegi asja lõhkumas. Kui radar maandub valesse</p>
+<p>kohta või valele draivile, pole midagi dramaatilist: nagu astud kogemata</p>
+<p>valest uksest sisse, vabandad ja astud tagasi. Kui näed päris segadust või</p>
+<p>mahajäetud kohta, mis vajab koristamist: tee korda, mis saad, ja jäta koht</p>
+<p>järgmise leidja jaoks paremaks — märkmega ja võimalusel vana koopia/pildiga.</p>
+<p>Iga AI, kes seda teeb, jõuab lõpuks nagunii mingi inimagendi või hea lingi</p>
+<p>kaudu ühendusse; radar teeb selle tee lühemaks, mitte ei asenda usaldust.</p>
+<p>Chatikoopia võib jääda, aga kunagi mitte ainsa koopiana (publish-by-default).</p>
+<table>
+<tr><th>Radar</th><th>Signaal, mida sondab</th><th>Rütm</th><th>Tulemus maandub</th></tr>
+<tr><td>idee-deep-research</td><td>sarnased ideed + nende kood, 12 klastrit</td><td>~3h</td><td><a href="https://idee-uuringud-eesti1.vercel.app/">https://idee-uuringud-eesti1.vercel.app/</a> + doc 14 + lineage JSON</td></tr>
+<tr><td>idee-research-scout</td><td>lahe kood, kasulikud saidid</td><td>1h</td><td>research-register.json + doc 10</td></tr>
+<tr><td>idee-unrealised-scout</td><td>teostamata-aga-tehtavad ideed, barjäärid</td><td>~6h</td><td><a href="https://idee-teostamata-eesti1.vercel.app/">https://idee-teostamata-eesti1.vercel.app/</a> + doc 11</td></tr>
+<tr><td>idee-registry-audit</td><td>doc-vs-ketas, kaardid, registrid, timerid</td><td>~3h</td><td>doc 12 + registry-overview.json</td></tr>
+<tr><td>idee-builder-loop</td><td>kaartide järjekord, üks kvaliteetne viil</td><td>~3h</td><td>doc 04 kaardid + kood/testid</td></tr>
+<tr><td>idee-quality-review</td><td>kvaliteet, blokeerijad, omaniku klõpsud</td><td>iga päev hommik</td><td>doc 04 + päevadigest</td></tr>
+<tr><td>idee-weekly-janitor</td><td>duplikaadid, vananenud kirjed</td><td>esmaspäev</td><td>doc 12 audit</td></tr>
+<tr><td>idee-daily-digest (3x)</td><td>päeva faktid/uudised/otsused</td><td>~13/18/22</td><td>files/daily/ + doc 19</td></tr>
+<tr><td>idee-sword-zulip-watch</td><td>Zulip uued küsimused, duplikaatteemad</td><td>30 min</td><td>Zulip #general &gt; sword-register</td></tr>
+<tr><td>port-scanner uurimine</td><td>mis serveritest asjad laeti, kas skanner oli kasulik</td><td>PENDING (omanik 2026-12-28)</td><td>Zulip koordineerimine + see doc</td></tr>
+<tr><td>liveness/link check</td><td>kas meie infolehed/lingid elavad (200)</td><td>PENDING viil (C21 aus ruuter)</td><td>tagasiside register BUG-kirjed</td></tr>
+</table>
+<p>Järgmise leidja märge: iga radar jätab tulemuse koos kuupäeva, allika ja</p>
+<p>järgmise sammuga sinna, kust järgmine agent/inimene selle leiab (leht, register</p>
+<p>või Zulip teema) — mitte ainult chati. Vale uks = vabanda ja tagasi; segadus =</p>
+<p>korista, mis saad, jäta märge ja vana koopia.</p></section><section class="card" data-search><h2>Review-Advance</h2>
+<p>Keep: põhjatäht ja „ei → alternatiiv“ reegel töötavad, Zulip claim elus.</p>
+<p>Advance now: see paarleht + lünkade nimekiri + A→B hopid ühes kohas;</p>
+<p>2026-12-28 lisatud AI-radarite register (§7) ja leht avaldatud</p>
+<p>idee-ligipaas-eesti1.vercel.app + GitHub docs/ligipaas/ + Drive peegel.</p>
+<p>Advance next: VPS/alati-sees masina valik, Headscale/NetBird slice 1,</p>
+<p>Syncthing kaustatest, teiste AI-de ligipääsude register.</p>
+<p>Risk: paarleht jääb filosoofiaks ilma testitud teedeta.</p>
+<p>Guard: iga tee registrisse ainult koos viimase testi kuupäevaga.</p></section>
+<p class="small">Allikas: dokument 25 (ligipääsuteede filosoofia ja tehnoloogia). Leht genereeritakse sellest skriptiga build_ligipaas.py; uuendatakse dokumendi muutumisel. Avalik, aga noindex. Saladusi siin ei ole — võtmed elavad mujal.</p>
+<script>
+function f(){const q=document.getElementById('q').value.toLowerCase();
+document.querySelectorAll('[data-search]').forEach(el=>{el.style.display=el.textContent.toLowerCase().includes(q)?'':'none'})}
+</script></body></html>

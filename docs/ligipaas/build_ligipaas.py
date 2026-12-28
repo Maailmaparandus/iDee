@@ -92,9 +92,10 @@ td,th{{border-color:#b9ac7f}}tr:nth-child(even) td{{background:#f1ead2}}
 h2{{color:#2f6b3a}}h3{{color:#b85c14}}
 </style></head><body id="top">
 <h1>🧭 Ligipääsuteed ja AI-radarid</h1>
-<p class="verbar"><b>Versioon 4 · uuendusi 4</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 tere-link + v3 versioonimärk/render-check + v4 maksimum-disain (marsruudikaart)) · <a href="vana-v3.html">vana versioon v3</a> · <a href="#top">↑ üles</a></p>
+<p class="verbar"><b>Versioon 5 · uuendusi 5</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 tere-link + v3 versioonimärk/render-check + v4 maksimum-disain (marsruudikaart) + v5 info-koondlehe link) · <a href="vana-v4.html">vana versioon v4</a> · <a href="#top">↑ üles</a></p>
 <p>Filosoofia ↔ tehnoloogia paarid: kuidas info liigub punktist A punkti B läbi AI-de ja hoppide, mis on olemas, mis jäljed eelmistest arvutitest, kus on lüngad — ja millised AI-radarid meil juba signaale sondavad. Chatikoopia võib jääda, aga kunagi mitte ainsa koopiana: see leht + GitHub + Drive on koopiad.</p>
 <p class="links"><b>Seotud infolehed:</b>
+<a href="https://idee-info-eesti1.vercel.app/">🗺️ Info koondleht + Kuidas paremaks?</a>
 <a href="https://idee-uuringud-eesti1.vercel.app/">Süvauuringud</a>
 <a href="https://idee-tere-eesti1.vercel.app/">Tere, uus AI (taustakiri)</a>
 <a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside ja bugid</a>
