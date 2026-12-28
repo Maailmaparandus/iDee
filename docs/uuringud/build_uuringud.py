@@ -110,20 +110,20 @@ detail_html = md_block("## Merged 2026-12-27" + detail[1]) if len(detail) > 1 el
 page = f"""<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Süvauuringud — iDee deep research lineage</title>
 <style>
-body{{font-family:system-ui,sans-serif;max-width:1120px;margin:0 auto;padding:14px 20px;line-height:1.55;font-size:16.5px;letter-spacing:.01em;word-spacing:normal;text-align:left}}
+body{{font-family:system-ui,sans-serif;max-width:1120px;margin:0 auto;padding:14px 20px;line-height:1.55;font-size:17px;letter-spacing:.01em;word-spacing:normal;text-align:left}}
 body.big{{font-size:23px;line-height:1.95;letter-spacing:.04em;word-spacing:.08em}}
 .card{{border:2px solid #333;border-radius:16px;padding:12px 16px;margin:10px 0}}
 .hero{{border-width:4px;background:#fffbe8}}
 .tag{{display:inline-block;padding:2px 12px;border-radius:999px;font-weight:700;font-size:.8em;border:2px solid #333;margin:2px}}
 button,input{{font-size:18px;padding:12px 16px;border-radius:10px}}
 input{{width:100%;box-sizing:border-box;margin:10px 0}}
-a{{font-weight:600}} .links a{{margin-right:16px}} .small{{opacity:.75;font-size:.85em}}
+a{{font-weight:600}} .links a{{margin-right:16px}} .small{{color:#c7d5ea;font-size:.88em}}
 .verbar{{position:static;background:#fffbe8;border:2px solid #333;border-radius:12px;padding:8px 14px;z-index:5}}
 table{{border-collapse:collapse;width:100%}} td{{border:1px solid #999;padding:8px;vertical-align:top}}
 details{{margin:10px 0}} summary{{cursor:pointer;font-weight:700}}
 
 body{{background:#0e1626;color:#e8eef7;max-width:1120px}}
-h1{{background:linear-gradient(120deg,#123a6d,#0e7c86);color:#fff;padding:28px;border-radius:20px;font-size:2.2em;box-shadow:0 10px 30px #0008}}
+h1{{background:linear-gradient(120deg,#123a6d,#0e7c86);color:#fff;padding:12px 18px;border-radius:20px;font-size:1.55em;margin:8px 0;box-shadow:0 10px 30px #0008}}
 .card{{background:#16233c;border-color:#2e4a73;border-radius:18px;box-shadow:0 6px 18px #0006}}
 .hero{{background:#2a2410;border-color:#f2b705;color:#fff3c4}}
 a{{color:#7fd4ff}}.verbar{{background:#f2b705;color:#111;border-color:#111}}.verbar a{{color:#123a6d}}
@@ -136,15 +136,17 @@ h2{{color:#f2b705;border-bottom:3px solid #0e7c86;padding-bottom:6px}}
 /* dyslexia-first default v2026-12-28 */
 body{{font-family:Verdana,system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.01em;word-spacing:normal;line-height:1.7;text-align:left}}
 body.fancy{{font-family:Georgia,serif!important}}
-p,li{{max-width:82ch}}
+p,li{{max-width:75ch}}
 p{{margin:0 0 1.1em}}
 li{{margin-bottom:.45em}}
 h1,h2,h3{{line-height:1.3;letter-spacing:.01em;text-align:left}}
 h2{{margin-top:1.6em}}
 .verbar,.links{{position:static!important}}
+.verbar{{font-size:.85em;padding:4px 10px;margin:6px 0}}
+.links{{padding:4px 10px;margin:6px 0;font-size:.92em}}
 </style></head><body id="top">
 <h1>🔬 iDee süvauuringud</h1>
-<p class="verbar"><b>Versioon 8 · uuendusi 8</b> · uuendatud 2026-12-28 · loendamine: iga deploy = +1 (v1 esma-deploy + v2 ligipaas-link + v3 tere-link + v4 versioonimärk/render-check + v5 maksimum-disain (tume uurimislabor) + v6 info-koondlehe link + v7 düsleksia-esikohal: sans, mõõdukas vahe (0.01em/1.6), rida max 65 märki, kleepuvaid ribasid ei ole + v8 tihedus tasakaalu: 16.5px/1.55/82ch, ekraanitäis mahutab rohkem teksti) · <a href="vana-v7.html">vana versioon v7</a> · <a href="#top">↑ üles</a></p>
+<p class="verbar"><b>Versioon 10 · uuendusi 10</b> · 2026-12-28 · <a href="vana-v9.html">vana v9</a> · <a href="#top">↑ üles</a></p>
 <p>Kõik süvauuringud ühel lehel: mida täpselt otsiti, milliseid sarnaseid ideid teised juba mõtlesid ja millist koodi uuriti (litsents + otsus). Iga ~3 tunni tagant üks klaster sügavuti, vanim ees. Põhjatäht: igaüks postitab oma idee otse meie lehelt — uuring toidab kaarte, ei lukusta kunagi ust.</p>
 <p><b>{len(clusters)} klastrit · {len(runs)} jooksu · {total_q} täpset otsingut kirjas.</b> Viimane jooks: {E(latest.get('cluster_id',''))} {E((latest.get('started_at') or '')[:16].replace('T',' '))}.</p>
 <p class="links"><b>Seotud infolehed:</b>
