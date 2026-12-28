@@ -1,0 +1,1832 @@
+{
+ "register": "iDee deep-research lineage — what was searched, similar ideas by others, code investigated",
+ "created": "2026-12-27T08:42:00+02:00",
+ "version": 2,
+ "owner_instruction": "2026-12-27: Make deep rapid research and then recurring every after few hours, but deeply every time, keeping line what is searched about all these ideas and what similar ideas have been think out by others, investigate their codes etc",
+ "interpretation_logged": "Rapid deep pass now (4 parallel workers) + recurring deep dive every ~3h. 'Keeping line' = lineage log: every run appends exact queries, sources opened, similar-by-others found, code investigated, verdict, next queries. Rotation covers ALL ideas (seeds 9 + research 39 + unrealised 28 + cards) cluster by cluster; depth per run beats shallow breadth. Hourly scout (breadth) and 6h unrealised scout stay; this is the deep layer. Never blocks C02 direct posting.",
+ "north_star": "Everyone posts their idea directly from our site; trust first, safety/amplification earned later.",
+ "human_view": "workspace/goals/startupideas-idee-catalogue-build/files/14-deep-research-lineage-similar-ideas-code.md",
+ "cron": "idee-deep-research (goal-owned, every ~3h)",
+ "run_schema": {
+  "run_id": "DR-YYYYMMDD-HHMM-cluster",
+  "started_at": "ISO Europe/Tallinn",
+  "cluster_id": "CLxx",
+  "idea_ids": [],
+  "queries_exact": [],
+  "sources_opened": [
+   {
+    "title": "",
+    "url": "",
+    "kind": "primary|repo|docs|secondary",
+    "verdict": ""
+   }
+  ],
+  "similar_by_others": [
+   {
+    "name": "",
+    "url": "",
+    "same_as_ours": "",
+    "different": "",
+    "alive_or_dead_evidence": "",
+    "steal": "",
+    "avoid": ""
+   }
+  ],
+  "code_investigated": [
+   {
+    "repo": "",
+    "url": "",
+    "licence": "",
+    "stack": "",
+    "activity_evidence": "",
+    "reusable_parts": [],
+    "risks": [],
+    "verdict": "steal|fork-test|watch|avoid"
+   }
+  ],
+  "counter_idea": "",
+  "advance_now": "",
+  "advance_next_cards": [],
+  "next_queries": [],
+  "dedupe_notes": ""
+ },
+ "depth_bar_per_run": [
+  "minimum 8 varied searches incl. 1 counter/failure angle and 1 code/repo angle",
+  "open primary sources, not only snippets; every claim URL-backed or marked unverified",
+  "at least 3 similar-by-others compared same/different/alive-dead",
+  "at least 2 codebases investigated: licence, stack, activity, reusable parts, risks",
+  "Review-Advance: keep / advance now / advance next / risk",
+  "append lineage run + update cluster last_deep; never repeat a query verbatim without new angle (check queries_exact history)",
+  "max 1 new/advanced builder card per run; name which card it advances, C02 first"
+ ],
+ "clusters": [
+  {
+   "id": "CL01",
+   "name": "Direct posting + catalogue core (north star)",
+   "covers": [
+    "IDEE-C02",
+    "IDEE-C03",
+    "seed:iDee register itself",
+    "research:Mkdirs",
+    "research:Payload CMS",
+    "research:Supabase",
+    "research:PocketBase"
+   ],
+   "similar_by_others_to_investigate": [
+    "Product Hunt",
+    "Indie Hackers Products",
+    "Show HN",
+    "directory starters",
+    "awesome-selfhosted"
+   ],
+   "code_to_investigate": [
+    "Mkdirs",
+    "Payload",
+    "Supabase",
+    "PocketBase",
+    "next-directory-starter"
+   ],
+   "status": "deep-done-2026-12-28",
+   "last_deep": "2026-12-28T02:02:08+02:00"
+  },
+  {
+   "id": "CL02",
+   "name": "Entities, Art-iFacts, provenance, graph",
+   "covers": [
+    "IDEE-C13",
+    "IDEE-C09",
+    "IDEE-C16",
+    "research:OpenAlex entity model",
+    "research:ecosyste.ms",
+    "research:Cytoscape.js / Sigma.js"
+   ],
+   "similar_by_others_to_investigate": [
+    "OpenAlex",
+    "ecosyste.ms",
+    "Wikidata",
+    "AT Protocol",
+    "ActivityPub"
+   ],
+   "code_to_investigate": [
+    "ecosyste.ms repos",
+    "OpenAlex API/client",
+    "Cytoscape.js",
+    "Sigma.js"
+   ],
+   "status": "deep-done-2026-12-28",
+   "last_deep": "2026-12-28T05:02:08+02:00"
+  },
+  {
+   "id": "CL03",
+   "name": "Identity ladder, signing, trust badges (upgrade never gate)",
+   "covers": [
+    "IDEE-C08",
+    "research:Better Auth",
+    "research:allkiri",
+    "research:Undersign.js",
+    "research:e-Business Register"
+   ],
+   "similar_by_others_to_investigate": [
+    "Better Auth anonymous",
+    "Solid",
+    "Nostr identity",
+    "Estonian eID/ASiC-E"
+   ],
+   "code_to_investigate": [
+    "Better Auth",
+    "allkiri",
+    "Undersign.js"
+   ],
+   "status": "deep-done-2026-12-28",
+   "last_deep": "2026-12-28T08:02:08+02:00"
+  },
+  {
+   "id": "CL04",
+   "name": "Discussion, intent, matching, deliberation",
+   "covers": [
+    "IDEE-C04",
+    "research:Remark42",
+    "research:giscus",
+    "research:Decidim",
+    "UND:Deliberation that finds agreement"
+   ],
+   "similar_by_others_to_investigate": [
+    "Decidim",
+    "Polis",
+    "Loomio",
+    "Zulip topics"
+   ],
+   "code_to_investigate": [
+    "Decidim",
+    "Polis",
+    "Remark42",
+    "giscus"
+   ],
+   "status": "deep-done-2026-12-27",
+   "last_deep": "2026-12-27T11:02:08+02:00"
+  },
+  {
+   "id": "CL05",
+   "name": "Unrealised-but-doable I: commons, capacity, care, food, homes",
+   "covers": [
+    "UND-008",
+    "UND-009",
+    "UND-010",
+    "UND-020",
+    "UND-026",
+    "UND-027"
+   ],
+   "similar_by_others_to_investigate": [
+    "time banks",
+    "tool libraries",
+    "food rescue",
+    "housing matching"
+   ],
+   "code_to_investigate": [
+    "open-source timebank/tool-library/food-rescue repos"
+   ],
+   "status": "deep-done-rapid-2026-12-27",
+   "last_deep": "2026-12-27"
+  },
+  {
+   "id": "CL06",
+   "name": "Unrealised-but-doable II: public money, law, once-only, health record",
+   "covers": [
+    "UND-004",
+    "UND-005",
+    "UND-011",
+    "UND-012"
+   ],
+   "similar_by_others_to_investigate": [
+    "once-only gov",
+    "open budgets",
+    "rules-as-code",
+    "patient-owned records"
+   ],
+   "code_to_investigate": [
+    "OpenFisca",
+    "open-budget tools",
+    "FHIR apps"
+   ],
+   "status": "deep-done-2026-12-27",
+   "last_deep": "2026-12-27T14:02:08+02:00"
+  },
+  {
+   "id": "CL07",
+   "name": "Unrealised-but-doable III: negative results, revival ward, archive, language",
+   "covers": [
+    "UND-014",
+    "UND-015",
+    "UND-016",
+    "UND-017"
+   ],
+   "similar_by_others_to_investigate": [
+    "failed-ideas registers",
+    "software preservation",
+    "personal archives",
+    "machine translation commons"
+   ],
+   "code_to_investigate": [
+    "Software Heritage",
+    "archive tools",
+    "translation memory"
+   ],
+   "status": "deep-done-rapid-2026-12-27",
+   "last_deep": "2026-12-27"
+  },
+  {
+   "id": "CL08",
+   "name": "Unrealised-but-doable IV: skills, work, pledges, prototype-in-7-days",
+   "covers": [
+    "UND-021",
+    "UND-022",
+    "UND-023",
+    "UND-028",
+    "IDEE-C10"
+   ],
+   "similar_by_others_to_investigate": [
+    "skill proofs",
+    "microtask hiring",
+    "micro-pledges",
+    "productised prototyping"
+   ],
+   "code_to_investigate": [
+    "open badges",
+    "pledge/crowdfund open source"
+   ],
+   "status": "deep-done-2026-12-27",
+   "last_deep": "2026-12-27T17:02:08+02:00"
+  },
+  {
+   "id": "CL09",
+   "name": "Estonia/EU layer: startups, grants, registries, open data",
+   "covers": [
+    "research:Startup Estonia",
+    "research:EU Funding",
+    "research:EIS",
+    "research:Garage48/Ajujaht/Prototron",
+    "research:Estonia Open Data",
+    "research:data.europa.eu"
+   ],
+   "similar_by_others_to_investigate": [
+    "Startup Estonia",
+    "Dealroom",
+    "EU funding portal"
+   ],
+   "code_to_investigate": [
+    "open-data APIs",
+    "registry APIs"
+   ],
+   "status": "deep-done-rapid-2026-12-27",
+   "last_deep": "2026-12-27"
+  },
+  {
+   "id": "CL10",
+   "name": "Vibe-coded showcase + submit-everywhere distribution",
+   "covers": [
+    "IDEE-C21",
+    "research:Vibe Coding Showcase",
+    "research:AgentLaunch",
+    "research:Awesome Launch Platforms",
+    "seed:king-ai2ai-koostoo",
+    "seed:eestis-agent"
+   ],
+   "similar_by_others_to_investigate": [
+    "vibe directories",
+    "launch platforms",
+    "agent showcases"
+   ],
+   "code_to_investigate": [
+    "directory submission automation",
+    "dead-link checkers"
+   ],
+   "status": "deep-done-rapid-2026-12-27",
+   "last_deep": "2026-12-27"
+  },
+  {
+   "id": "CL11",
+   "name": "Seed ideas deep: Bible/SWORD, Meigo Medical, MSN-X, Eesti TV Rahva Kogu, Kindad, Honey",
+   "covers": [
+    "seed:Bible / Torah / SWORD modules",
+    "seed:Meigo Medical Medisiiniportaal",
+    "seed:MSN-X",
+    "seed:Eesti TV Portal — Rahva Kogu",
+    "seed:Kindad (Kinnas)",
+    "seed:Honey"
+   ],
+   "similar_by_others_to_investigate": [
+    "SWORD modules",
+    "medical portals",
+    "retro messenger revivals",
+    "citizen TV",
+    "glove/textile and honey traceability"
+   ],
+   "code_to_investigate": [
+    "SWORD",
+    "open medical portal code",
+    "chat protocol code"
+   ],
+   "status": "deep-done-2026-12-27",
+   "last_deep": "2026-12-27T20:02:08+02:00"
+  },
+  {
+   "id": "CL12",
+   "name": "Search, cheap-AI guide, agent intake, API/widget, infra max",
+   "covers": [
+    "IDEE-C05",
+    "IDEE-C11",
+    "IDEE-C14",
+    "IDEE-C15",
+    "research:Meilisearch/Typesense/Pagefind",
+    "research:Orama",
+    "research:pgvector",
+    "research:Formbricks"
+   ],
+   "similar_by_others_to_investigate": [
+    "Pagefind",
+    "Meilisearch",
+    "agent intake forms",
+    "embed widgets"
+   ],
+   "code_to_investigate": [
+    "Pagefind",
+    "Orama",
+    "Meilisearch",
+    "Formbricks"
+   ],
+   "status": "deep-done-2026-12-27",
+   "last_deep": "2026-12-27T23:02:08+02:00"
+  }
+ ],
+ "runs": [
+  {
+   "run_id": "DR-20261227-0842-rapid",
+   "started_at": "2026-12-27T08:42:00+02:00",
+   "cluster_id": "CL01+CL02+CL03+CL05+CL07+CL09+CL10",
+   "idea_ids": [
+    "all seeds/research/unrealised via clusters"
+   ],
+   "queries_exact": [
+    "[A] Product Hunt how to submit launch product maker hunter rules featuring",
+    "[A] Indie Hackers Products directory milestones public revenue how listing works",
+    "[A] Hacker News Show HN guidelines rules submission what can post",
+    "[A] open source directory website starter Next.js submissions moderation GitHub Mkdirs licence",
+    "[A] anonymous submit idea no account startup idea catalogue directory website",
+    "[A] why do startup product directories die spam SEO link farms gatekeeping failure",
+    "[A] awesome-selfhosted GitHub curated list contribution guidelines licence",
+    "[A] Payload CMS access control anonymous create collection documentation GitHub licence",
+    "[A] Supabase row level security anonymous insert public read policy documentation",
+    "[A] PocketBase API rules anonymous create collection documentation licence GitHub archived",
+    "[A] Wellfound startup profile directory submit company OpenVC investor directory how it works",
+    "[A] Decidim open source participatory platform proposals features GitHub licence",
+    "[A] Pagefind static search licence GitHub Meilisearch typo tolerance documentation",
+    "[B] OpenAlex entity model merged IDs redirect works authors sources API documentation",
+    "[B] ecosyste.ms open source GitHub repositories licence packages repos API",
+    "[B] Wikidata data model entity statements qualifiers references provenance",
+    "[B] AT Protocol DID identity records lexicon portable repository Bluesky documentation",
+    "[B] ActivityPub fediverse actor object model moderation spam problems",
+    "[B] Solid project personal data pods WebID adoption status 2025",
+    "[B] Nostr protocol keypair identity relay spam moderation trust",
+    "[B] Open Badges 3.0 verifiable credentials standard issuer badge IMS Global",
+    "[B] Estonian ASiC-E DigiDoc container verify signature Smart-ID eID",
+    "[B] Better Auth anonymous plugin documentation link account GitHub licence",
+    "[B] allkiri GitHub Estonian Smart-ID Mobile-ID ASiC-E PHP licence",
+    "[B] Undersign.js js-undersign ASiC-E XAdES GitHub licence beta",
+    "[B] Cytoscape.js Sigma.js graph visualization licence MIT GitHub comparison",
+    "[B] identity verification gatekeeping exclusion anonymous participation surveillance research",
+    "[B] Bluesky AT Protocol labelers moderation composable trust labels",
+    "[B] Wikidata notability policy deletion vandalism gatekeeping new editors",
+    "[B] \"better-auth/better-auth\" GitHub MIT license stars TypeScript",
+    "[B] site:atproto.com AT Protocol identity DID lexicon records",
+    "[C] time bank open source software hOurworld TimeBanks USA how it works",
+    "[C] tool library library of things open source lending software",
+    "[C] food surplus rescue app OLIO FoodCloud open source food sharing",
+    "[C] empty homes spare room homeshare housing matching scheme",
+    "[C] care circles cooperative childcare elder care sharing platform",
+    "[C] negative results journal register failed experiments publication bias",
+    "[C] Software Heritage archive source code licence open source preservation",
+    "[C] ArchiveBox open source personal archive self-hosted licence GitHub",
+    "[C] why sharing economy commons projects fail trust liability cold start",
+    "[C] abandoned open source project revival adopt maintainer wanted",
+    "[C] CommonsBooking WordPress plugin open source licence GitHub cargo bike sharing",
+    "[C] Circulate Chicago Tool Library open source GitHub licence lending",
+    "[C] Karrot foodsharing open source software GitHub licence",
+    "[C] OpenStreetMap free things map water toilets benches open data",
+    "[D] Startup Estonia database eligibility criteria startup profile claim` (en)",
+    "[D] EU Funding Tenders Portal API search calls open data documentation` (en)",
+    "[D] Estonian e-Business Register open data API licence download RIK` (en)",
+    "[D] Ajujaht Prototron Garage48 iduettevõte toetus kandideerimine` (et)",
+    "[D] vibe coded app directories submit free subdomain queue cost AgentLaunch` (en)",
+    "[D] data.europa.eu API documentation search SPARQL rate limit licence` (en)",
+    "[D] awesome launch platforms github directory submission list` (en)",
+    "[D] directory submission spam pay to list SEO farm backlink directories worth it` (en)",
+    "[D] lychee link checker github open source licence dead link` (en)",
+    "[D] Eesti avaandmed portaal andmed.eesti.ee API kasutusjuhend` (et)",
+    "[D] Dealroom Estonia startup database pricing Crunchbase alternative` (en)",
+    "[D] open source directory website github awesome vibecoded apps list` (en)"
+   ],
+   "sources_opened": [],
+   "similar_by_others": [],
+   "code_investigated": [],
+   "counter_idea": "Deep research can become delay theatre; guard = each run must advance a card or kill/park a direction with evidence.",
+   "advance_now": "Merged Review-Advance into doc 14: C02 door contract (name+one-line only, instant new/unreviewed lane, manage token once, duplicate check, rate-limit brake, claim-later, POST /api/ideas one contract for humans/bots/agents); statement-table + 5-rung identity ladder + badge-as-statement; unified commons/revival card schema; honest-router schema + 12 seed rows.",
+   "advance_next_cards": [
+    "IDEE-C02 implement door contract",
+    "IDEE-C13 statement schema",
+    "IDEE-C21 honest router seed rows",
+    "CL04/CL06/CL08/CL11/CL12 next deep rotation"
+   ],
+   "next_queries": [
+    "Estonia-specific commons actors: Toidupank, ajapank, tool libraries (worker C gap)",
+    "allkiri repo URL re-verify + stable 1.x re-check (worker B flag)",
+    "Karrot + Circulate licence primary read before any fork-test",
+    "TechTools Launchpad primary re-open at C02 implementation"
+   ],
+   "status": "merged",
+   "merged_at": "2026-12-27T08:45:00+02:00",
+   "queries_count": 57,
+   "fragments": [
+    "hidden_files/deep-research/2026-12-27-rapid/worker-A-core-portal.md",
+    "hidden_files/deep-research/2026-12-27-rapid/worker-B-entities-identity.md",
+    "hidden_files/deep-research/2026-12-27-rapid/worker-C-unrealised-commons-revival.md",
+    "hidden_files/deep-research/2026-12-27-rapid/worker-D-estonia-eu-vibe.md"
+   ],
+   "similar_by_others_count": 33,
+   "code_investigated_count": 21
+  },
+  {
+   "run_id": "DR-20261227-1102-CL04",
+   "started_at": "2026-12-27T11:02:08+02:00",
+   "cluster_id": "CL04",
+   "idea_ids": [
+    "IDEE-C04",
+    "RES-011",
+    "RES-012",
+    "RES-017",
+    "UND-013"
+   ],
+   "queries_exact": [
+    "Polis deliberation open source GitHub licence opinion groups consensus statements",
+    "Decidim participatory platform proposals endorsements GitHub AGPL maintenance activity",
+    "Remark42 self-hosted comments anonymous GitHub licence single binary",
+    "giscus GitHub Discussions comments widget licence limitations anonymous",
+    "Loomio group decision making open source GitHub licence proposals polls activity",
+    "Zulip topics per idea community discussion API create topic bot integration",
+    "why online community forums die empty discussion cold start moderation failure research",
+    "rahvaalgatus.ee Eesti rahvaalgatus arutelu allkirjad kuidas toimib",
+    "CitizenOS open source GitHub licence rahvaalgatus platform code",
+    "intent matching join project I want to help build collaborator matching platform startup ideas",
+    "Consider.it All Our Ideas deliberation tools shut down abandoned status"
+   ],
+   "sources_opened": [
+    {
+     "title": "mashbean/pocket-polis repo README",
+     "url": "https://github.com/mashbean/pocket-polis",
+     "kind": "repo",
+     "verdict": "MIT clean-room Polis on one Cloudflare Worker+DO SQLite, anonymous agree/disagree/pass, MCP, weak sybil honestly stated; fork-test candidate"
+    },
+    {
+     "title": "umputun/remark42 repo README",
+     "url": "https://github.com/umputun/remark42",
+     "kind": "repo",
+     "verdict": "MIT Go single binary, optional anonymous, 5668 stars/4077 commits at crawl; needs own host, later VPS lane"
+    },
+    {
+     "title": "giscus/giscus repo README",
+     "url": "https://github.com/giscus/giscus",
+     "kind": "repo",
+     "verdict": "MIT, 12302 stars, but commenters must authorize via GitHub OAuth = account gate; dev lane only"
+    },
+    {
+     "title": "decidim/decidim (search result primary)",
+     "url": "https://github.com/decidim/decidim",
+     "kind": "repo",
+     "verdict": "AGPL-3.0 Rails, 1869 stars, active; steal proposal/accountability concepts, not core"
+    },
+    {
+     "title": "loomio/loomio (search result primary)",
+     "url": "https://github.com/loomio/loomio",
+     "kind": "repo",
+     "verdict": "AGPL-3.0, active (v3.22.1 2026-12-25 secondary); steal proposal+reason+outcome record"
+    },
+    {
+     "title": "Rahvaalgatus guide / CitizenOS",
+     "url": "https://rahvaalgatus.ee/help/kov-guide.pdf",
+     "kind": "primary",
+     "verdict": "ET: discuss/co-create then signatures then institution must respond; account+full name since 2023-10-30 (secondary archive), pseudonym removed = gate lesson"
+    }
+   ],
+   "similar_by_others": [
+    {
+     "name": "Polis / pol.is",
+     "url": "https://en.wikipedia.org/wiki/Pol.is",
+     "same_as_ours": "anonymous statements, find agreement not winners (UND-013)",
+     "different": "no replies by design; needs ~50-100+ people; AGPL heavy self-host",
+     "alive_or_dead_evidence": "alive: 2025 Bowling Green 25yr plan, thousands residents (Wikipedia/search); v2.55.2 2026-12-26 (secondary selfhost.directory)",
+     "steal": "statement+agree/disagree/pass, bridging/consensus surfacing, no-reply lane for contested questions",
+     "avoid": "running it per-idea from day one; empty rounds look dead"
+    },
+    {
+     "name": "Pocket Polis",
+     "url": "https://github.com/mashbean/pocket-polis",
+     "same_as_ours": "anonymous Polis round, AI-agent built, MCP endpoint",
+     "different": "single-maintainer, 10 stars, created 2026-08-31, Cloudflare-specific, weak sybil (localStorage UUID)",
+     "alive_or_dead_evidence": "repo crawled 2026-12-27, 58 commits, live demo linked in README",
+     "steal": "MIT clean-room math (PCA/k-means/repness), free-tier budget caps, honest-limitations section, MCP create/participate",
+     "avoid": "trusting it for adversarial/public-money votes without identity upgrade"
+    },
+    {
+     "name": "Loomio",
+     "url": "https://github.com/loomio/loomio",
+     "same_as_ours": "async discuss -> proposal -> outcome record",
+     "different": "known-group decision tool, accounts/groups, AGPL Rails",
+     "alive_or_dead_evidence": "active: release v3.22.1 2026-12-25 (secondary), co-op since 2011",
+     "steal": "agree/abstain/disagree/block WITH reason, deadline, searchable outcome = decision provenance for C16/C13",
+     "avoid": "adopting as portal core / another account silo"
+    },
+    {
+     "name": "Decidim",
+     "url": "https://github.com/decidim/decidim",
+     "same_as_ours": "proposals, endorsements, accountability phases",
+     "different": "city-scale, verification-heavy, AGPL Rails monolith",
+     "alive_or_dead_evidence": "active, 8442 commits/1869 stars at crawl; LFX health 82 (secondary)",
+     "steal": "proposal lifecycle + accountability (what happened after) for sponsor rounds",
+     "avoid": "core adoption; verification as door"
+    },
+    {
+     "name": "Rahvaalgatus.ee / CitizenOS (Estonia)",
+     "url": "https://www.citizenos.com/platform",
+     "same_as_ours": "ET co-create -> discuss -> threshold -> institution response",
+     "different": "legal petition, full-name account, signatures are the point",
+     "alive_or_dead_evidence": "alive, most-used ET digital participation channel claim (factsheet secondary); initiatives live Dec 2026",
+     "steal": "two-phase shape: co-creation window BEFORE commitment locks text; guaranteed-response promise",
+     "avoid": "removing pseudonymity (done 2023) as entry requirement"
+    },
+    {
+     "name": "Intent-matching newcomers (Nixbly/MatchMe/Founder Marketplace)",
+     "url": "https://matchme.me/",
+     "same_as_ours": "post idea, raise hand, form team",
+     "different": "profile-first, curated/hand-picked intros, one-team lock-in variants",
+     "alive_or_dead_evidence": "sites live at crawl; scale/traffic unverified",
+     "steal": "'raise hand privately, owner sees interest' + skills/stage/commitment fields",
+     "avoid": "profile-before-intent gate, exclusivity lock-in, hand-curation as only lane"
+    },
+    {
+     "name": "ConsiderIt / argument-platform graveyard",
+     "url": "https://deliberus.com/docs/research/steelmanned-critiques.md",
+     "same_as_ours": "structured pro/con deliberation",
+     "different": "research-scale, never mainstream",
+     "alive_or_dead_evidence": "secondary survey: 20+ argument platforms failed/stagnated (Kialo niche, Debategraph, Deliberatorium, ConsiderIt research-only); OpenideaL closed (primary notice)",
+     "steal": "pro/con point adoption as optional statement type",
+     "avoid": "building a standalone deliberation destination people must visit"
+    }
+   ],
+   "code_investigated": [
+    {
+     "repo": "mashbean/pocket-polis",
+     "url": "https://github.com/mashbean/pocket-polis",
+     "licence": "MIT",
+     "stack": "TypeScript, Cloudflare Worker + Durable Object SQLite, vanilla ES modules, Workers AI",
+     "activity_evidence": "created 2026-08-31, 58 commits, 10 stars/3 forks at 2026-12-27 crawl",
+     "reusable_parts": [
+      "clean-room Polis math src/math (PCA/k-means/repness/consensus)",
+      "anonymous vote + statement submit + moderation",
+      "MCP endpoint create/participate/export",
+      "free-tier neuron budget ledger + deterministic fallback",
+      "pol.is-compatible CSV export"
+     ],
+     "risks": [
+      "single maintainer, young",
+      "weak sybil resistance (own README)",
+      "Cloudflare lock-in for DO/SQLite/AI"
+     ],
+     "verdict": "fork-test"
+    },
+    {
+     "repo": "umputun/remark42",
+     "url": "https://github.com/umputun/remark42",
+     "licence": "MIT",
+     "stack": "Go single binary, embedded BoltDB/SQLite, Docker",
+     "activity_evidence": "5668 stars, 4077 commits, v1.19.0 2026-12-09 (secondary)",
+     "reusable_parts": [
+      "optional anonymous comments",
+      "moderation/voting/pinning",
+      "JSON export+auto backup",
+      "multi-site one instance"
+     ],
+     "risks": [
+      "needs own host/VPS + SMTP for email login",
+      "anonymous spam needs limits/queue"
+     ],
+     "verdict": "watch"
+    },
+    {
+     "repo": "giscus/giscus",
+     "url": "https://github.com/giscus/giscus",
+     "licence": "MIT",
+     "stack": "Next.js/React widget on GitHub Discussions GraphQL",
+     "activity_evidence": "12302 stars, 1138 commits at crawl; README warns Discussions API still changing",
+     "reusable_parts": [
+      "zero-DB dev-lane comments",
+      "reactions",
+      "mapping by pathname/term"
+     ],
+     "risks": [
+      "GitHub account+OAuth gate violates anonymous-first",
+      "public repo required",
+      "export/migration work"
+     ],
+     "verdict": "watch"
+    }
+   ],
+   "counter_idea": "Discussion is not one feature: conflating intent, comments and deliberation creates empty rooms (ghost-town evidence: 90-9-1, twenty empty categories, no-reply = leaving). Counter: no discussion surface at posting time at all; intent statements first, rooms lazy-created on first real intent, deliberation only above threshold.",
+   "advance_now": "C04 contract written into doc 04: 3 lanes (1 intent statements join/help/test/sponsor/advise, anonymous+manage-token, expiry, owner-only contact reveal; 2 Zulip topic lazy-created on FIRST intent, name=UID+short<=60 chars, email fallback, never empty topic per idea; 3 threshold deliberation: Polis-style round via pocket-polis fork-test/hosted pol.is at >=50 participants or contested, Loomio-style proposal+reason+outcome record). giscus=dev lane only, Remark42=VPS-later, Decidim/Loomio concepts not core.",
+   "advance_next_cards": [
+    "IDEE-C04"
+   ],
+   "next_queries": [
+    "pocket-polis fork deploy test anonymous statement round Estonia",
+    "Zulip bot create topic on first intent webhook rate limits",
+    "intent statement schema expiry contact reveal privacy design"
+   ],
+   "dedupe_notes": "Updated RES-011/012/017 + UND-013 in place (verified notes), no new rows; pocket-polis noted in lineage/doc14 only until fork-test proves it."
+  },
+  {
+   "run_id": "DR-20261227-1402-CL06",
+   "started_at": "2026-12-27T14:02:08+02:00",
+   "cluster_id": "CL06",
+   "idea_ids": [
+    "UND-004",
+    "UND-005",
+    "UND-011",
+    "UND-012"
+   ],
+   "queries_exact": [
+    "Estonia X-Road once-only principle citizen data access log who viewed my data",
+    "EU Once-Only Technical System OOTS status 2026 cross-border evidence exchange",
+    "OpenFisca rules as code GitHub licence country packages benefits calculator",
+    "Catala programming language law GitHub licence Inria rules as code",
+    "OpenSpending Fiscal Data Package GitHub licence Open Knowledge Foundation maintenance status",
+    "Eesti riigihanked avaandmed API lepingud riigieelarve avaandmed andmed.eesti.ee",
+    "European Health Data Space EHDS patient access health record timeline 2027 2029 MyHealthEU",
+    "why open budget transparency portals fail unused data quality research evidence",
+    "Google Health Microsoft HealthVault shut down personal health record failure why patients did not use",
+    "Open Contracting Data Standard OCDS GitHub tools licence procurement disclosure",
+    "terviseportaal.ee patsient näeb kes vaatas minu terviseandmeid logi",
+    "HL7 FHIR International Patient Summary open source patient app GitHub licence"
+   ],
+   "sources_opened": [
+    {
+     "title": "OpenFisca documentation (primary)",
+     "url": "https://openfisca.org/doc/",
+     "kind": "docs",
+     "verdict": "Rules-as-code engine, Python DSL, country packages, web/Python API; honest limits: static, no human judgement, no magical parsing, numbers-first"
+    },
+    {
+     "title": "Catala 0.8.0 README (primary)",
+     "url": "https://ocaml.org/p/catala/0.8.0/README.html",
+     "kind": "docs",
+     "verdict": "Apache-2.0, OCaml, literate law+code, lawyer-readable PDF; own disclaimer: Inria research, compiler yet unstable"
+    },
+    {
+     "title": "EC OOTS Checkpoint 27 Nov 2026 (primary)",
+     "url": "https://link.europa.eu/H6nD6T",
+     "kind": "primary",
+     "verdict": "26 EU states, 248 end-to-end tests, aiming operationally ready end-2026, 2027 = more authorities/transactions; Estonia demoed"
+    },
+    {
+     "title": "openspending/openspending repo (primary)",
+     "url": "https://github.com/openspending/openspending",
+     "kind": "repo",
+     "verdict": "AGPL-3.0, 172 stars/175 commits at crawl, docker-compose hub for ~9 microservice repos + ES/Postgres/Redis; heavy for one municipality"
+    },
+    {
+     "title": "OCDS governance (primary)",
+     "url": "https://standard.open-contracting.org/1.0/en/support/governance/",
+     "kind": "docs",
+     "verdict": "Schema Apache-2.0, docs CC BY 4.0, steward OCP; standard not software"
+    },
+    {
+     "title": "EHDS Regulation (EU) 2025/327 EUR-Lex (search extract; page fetch thin)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=OJ:L_202500327",
+     "kind": "primary",
+     "verdict": "Applies 26 Mar 2027; patient summaries+ePrescriptions cross-border mandatory 26 Mar 2029; labs/imaging/discharge 2031 (search extract, mark timeline secondary-confirmed)"
+    }
+   ],
+   "similar_by_others": [
+    {
+     "name": "Estonia X-Road + Data Tracker (Andmejälgija) + Terviseportaal",
+     "url": "https://tervisekassa.ee/en/kontaktpunkt/patient-rights-and-channels-appeal/patient-rights",
+     "same_as_ours": "UND-005 once-only + citizen sees who accessed; UND-004 patient sees records, closes data, appoints representatives",
+     "different": "Already realised inside Estonia; state-run, ID-gated (rightly for health); gap is cross-border + remaining asked-twice friction, not invention",
+     "alive_or_dead_evidence": "Alive: Terviseportaal ~9M visits/800k+ logins in year to Oct (Tervisekassa search extract); Data Tracker since 2017 (secondary)",
+     "steal": "Access-log-visible-to-person as trust pattern for iDee provenance (who viewed/claimed/edited an idea, statement-style); asked-twice friction reports as catalogue entities",
+     "avoid": "Claiming once-only/health-record as unrealised in Estonia; building parallel health record"
+    },
+    {
+     "name": "EU OOTS (Once-Only Technical System)",
+     "url": "https://link.europa.eu/H6nD6T",
+     "same_as_ours": "UND-005 across borders: evidence exchanged authority-to-authority at user request instead of re-submitting",
+     "different": "Gov-to-gov only, businesses/citizens cannot call it directly; procedure-by-procedure rollout",
+     "alive_or_dead_evidence": "Alive Nov 2026: 26 states checkpoint, 248 e2e tests, levels 6-7 target end-2026 (EC primary)",
+     "steal": "Evidence-type catalogue shape (what proof exists, who issues, which procedure accepts) as iDee entity type; user-initiated + preview before exchange",
+     "avoid": "Waiting for OOTS to fix domestic friction; promising API access we do not have"
+    },
+    {
+     "name": "EHDS / MyHealth@EU",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=OJ:L_202500327",
+     "same_as_ours": "UND-004 record follows person across EU, free immediate access, restrict/see-access rights",
+     "different": "Law-led phased 2027/2029/2031; certified EHRs + national contact points, not a startup app",
+     "alive_or_dead_evidence": "Regulation in force 26 Mar 2025, applies 2027, summaries/eRx 2029 (search extract of EUR-Lex)",
+     "steal": "Patient-summary field list (diagnoses, allergies, medication, vaccination, care plan) as Meigo export checklist; consent/access-log receipt per share",
+     "avoid": "Storing health data in iDee public register ever; competing with Terviseportaal"
+    },
+    {
+     "name": "OpenSpending + Fiscal Data Package",
+     "url": "https://github.com/openspending/openspending",
+     "same_as_ours": "UND-011 public money searchable/visualised, standard fiscal package",
+     "different": "Global centralised platform, ~9 microservices, AGPL; rebuilt once, maintainer-dependent (secondary)",
+     "alive_or_dead_evidence": "Repo not archived, 172 stars at crawl; org repos show stale updates (2022-2023 in search extract) = maintenance warning",
+     "steal": "Fiscal Data Package shape: CSV + JSON descriptor, progressive enhancement, source-spec importers",
+     "avoid": "Adopting microservice platform for one dataset; scrape-everything centralisation"
+    },
+    {
+     "name": "OCDS (Open Contracting Data Standard)",
+     "url": "https://standard.open-contracting.org/1.0/en/support/governance/",
+     "same_as_ours": "UND-011 contracts traceable planning->tender->award->contract->implementation, one ocid",
+     "different": "Standard/schema only, not portal/software; needs publisher adoption + quality checks",
+     "alive_or_dead_evidence": "Alive: extensions org 74 repos, updates Dec 2026 (search extract); schema Apache-2.0 (primary)",
+     "steal": "ocid-style persistent ID + release/record (every change a release, record=compiled current) = same shape as iDee UID + statement log; withheld-information extension honesty",
+     "avoid": "Inventing our own contract schema; publishing without freshness/quality stamp"
+    },
+    {
+     "name": "Google Health / Microsoft HealthVault (dead)",
+     "url": "https://spectrum.ieee.org/google-health-to-shut-down-1st-of-january-2012",
+     "same_as_ours": "UND-004 patient-owned record home",
+     "different": "Standalone consumer PHR, manual entry, few provider feeds, no daily job (refill/booking/bill)",
+     "alive_or_dead_evidence": "Dead: Google Health shut 1 Jan 2012, HealthVault 2019 (secondary); ~7% ever used a PHR (IDC via InformationWeek)",
+     "steal": "Lesson: record must arrive automatically + do a daily job; export window on shutdown",
+     "avoid": "Meigo/iDee as standalone record silo people must feed by hand"
+    },
+    {
+     "name": "Open-budget/open-data portal graveyard (counter-angle)",
+     "url": "https://ciceroinstitute.org/wp-content/uploads/2025/11/Standard-for-Fiscal-Transparency-in-Government-10-31-2025.pdf",
+     "same_as_ours": "UND-011 transparency portal",
+     "different": "Portals scored on existence, data PDF-locked/fragmented, no maintenance budget/decision owner",
+     "alive_or_dead_evidence": "Secondary research: Austin audit 42% assets <100 views; ~400k datasets/28 portals mostly underused (search extract)",
+     "steal": "One dataset + one named question + named decision owner + freshness stamp before any portal",
+     "avoid": "Volume-as-value, launch-without-maintenance"
+    }
+   ],
+   "code_investigated": [
+    {
+     "repo": "OpenFisca (core + country-template)",
+     "url": "https://openfisca.org/doc/",
+     "licence": "AGPL-3.0-or-later (secondary: PyPI/LICENSE at 45.0.3; primary doc says read licence)",
+     "stack": "Python DSL subset, NumPy vectorised, JSON web API, dated parameters YAML with legal source",
+     "activity_evidence": "Secondary: core 45.0.3 Sep 2026, France pkg 176.1.0; 14 country/region packages listed",
+     "reusable_parts": [
+      "parameter = value+date+legal source",
+      "variable formula + tests per rule",
+      "trace showing calculation steps",
+      "country-template boilerplate"
+     ],
+     "risks": [
+      "AGPL network copyleft if hosted modified",
+      "no Estonia package = we model law ourselves, interpretation risk",
+      "numbers-first, strings/enums weak"
+     ],
+     "verdict": "watch"
+    },
+    {
+     "repo": "CatalaLang/catala",
+     "url": "https://ocaml.org/p/catala/0.8.0/README.html",
+     "licence": "Apache-2.0 (primary README)",
+     "stack": "OCaml compiler, literate law text annotated article-by-article, backends Python/OCaml/JS, Clerk build/test",
+     "activity_evidence": "v0.8.0 package page; Cnaf partnership Jun 2026 (secondary); own disclaimer compiler yet unstable (primary)",
+     "reusable_parts": [
+      "general-rule + exceptions as first-class default logic",
+      "lawyer-readable PDF from same source",
+      "one-to-one paragraph<->code correspondence"
+     ],
+     "risks": [
+      "research compiler, unstable",
+      "OCaml niche, no Estonian syntax (en/fr/pl)",
+      "overkill for one benefit rule"
+     ],
+     "verdict": "watch"
+    },
+    {
+     "repo": "openspending/openspending",
+     "url": "https://github.com/openspending/openspending",
+     "licence": "AGPL-3.0 (primary repo)",
+     "stack": "Docker-compose hub: ~9 microservices, Postgres+ElasticSearch+Redis, OAuth conductor",
+     "activity_evidence": "172 stars, 175 commits, created 2011, not archived at 2026-12-27 crawl; sibling repos stale 2022-23 (search)",
+     "reusable_parts": [
+      "Fiscal Data Package descriptor",
+      "source-spec importers",
+      "packager/viewer split"
+     ],
+     "risks": [
+      "heavy ops for small team",
+      "AGPL",
+      "maintainer/funding dependence"
+     ],
+     "verdict": "avoid"
+    }
+   ],
+   "counter_idea": "CL06 is mostly NOT unrealised in Estonia: once-only, access logs and patient portal already run; EU law (OOTS/EHDS) is realising the cross-border layer on 2026-2031 rails. iDee value is not building state infrastructure but the friction/evidence layer on top: asked-twice reports, evidence-type catalogue, one-dataset-one-question money proofs, one-rule calculators with citations. Building portals/records ourselves repeats OpenSpending/Google Health failure modes.",
+   "advance_now": "Verified + corrected UND-004/005/011/012 in place (status seed->verified, sources, Estonia-realised correction, refined pilots); new card IDEE-C37 asked-twice friction map (posts through C02 door, feeds catalogue) in doc 04; doc 14 CL06 synthesis. No code adopted.",
+   "advance_next_cards": [
+    "IDEE-C37"
+   ],
+   "next_queries": [
+    "Estonia asked twice service journey friction eesti.ee teenused korduv andmete küsimine",
+    "riigihangete register avaandmed OCDS Eesti hankelepingud masinloetav",
+    "OpenFisca Estonia benefit rule model toimetulekutoetus calculator",
+    "Meigo export FHIR IPS patient summary fields checklist EHDS"
+   ],
+   "dedupe_notes": "UND-004/005/011/012 updated in place, no new rows; OpenFisca/Catala/OpenSpending/OCDS noted in lineage/doc14 only until a pilot claims them."
+  },
+  {
+   "run_id": "DR-20261227-1702-CL08",
+   "started_at": "2026-12-27T17:02:08+02:00",
+   "cluster_id": "CL08",
+   "idea_ids": [
+    "UND-021",
+    "UND-022",
+    "UND-023",
+    "UND-028",
+    "IDEE-C10",
+    "IDEE-C28"
+   ],
+   "queries_exact": [
+    "skills-based hiring proof of work portfolio badges employer adoption evidence 2026",
+    "paid work trial microtask hiring instead of CV interview platform fairness evidence",
+    "Goteo open source crowdfunding GitHub repository licence threshold funding",
+    "Open Collective fiscal host open source GitHub licence fees how pledges work",
+    "Garage48 hackathon 48 hours prototype Estonia format teams results follow up",
+    "why hackathon projects die after weekend prototype follow through research failure",
+    "EU micro-credentials Europass digital credentials ESCO skills official European Commission",
+    "unpaid spec work design contest exploitation criticism trial task candidates walk away",
+    "EU crowdfunding regulation ECSP licence threshold refund all or nothing rules official",
+    "open source bounty platform GitHub issues Algora Polar shutdown pivot status",
+    "Catarse crowdfunding open source GitHub MIT licence Rails repository activity",
+    "Eesti mikrokvalifikatsioon mikrokraad Europass digitaalne tõend oskused"
+   ],
+   "sources_opened": [
+    {
+     "title": "Goteo developer docs (primary)",
+     "url": "https://goteofoundation.github.io/goteo/",
+     "kind": "docs",
+     "verdict": "AGPL-3.0, v3.5, Symfony/PHP (search), install not WordPress-like, docs WIP; steal two-round+collaboration model not code"
+    },
+    {
+     "title": "catarse/catarse repo (primary)",
+     "url": "https://github.com/catarse/catarse",
+     "kind": "repo",
+     "verdict": "MIT, 1640 stars/16820 commits, ARCHIVED+deprecated, Ruby2.4/Rails4.2/Postgres9.4; avoid"
+    },
+    {
+     "title": "Garage48 15 years (primary)",
+     "url": "https://www.garage48.org/blog/15-years-of-garage48-back-to-our-roots",
+     "kind": "primary",
+     "verdict": "300+ hackathons/4000+ ideas/3000+ prototypes; 2025 29 pitched 18 teams all prototyped"
+    },
+    {
+     "title": "Europass EDC issuing (primary)",
+     "url": "https://europass.europa.eu/en/how-issue-european-digital-credentials-learning",
+     "kind": "primary",
+     "verdict": "Free infra, sealed VC, ELM; issuing needs eIDAS e-seal + NexU Windows; open-source code on code.europa"
+    }
+   ],
+   "similar_by_others": [
+    {
+     "name": "Garage48 (Estonia)",
+     "url": "https://www.garage48.org/blog/15-years-of-garage48-back-to-our-roots",
+     "same_as_ours": "UND-028 idea->team->prototype fast, anyone pitches",
+     "different": "48h in-person event, jury/winners, mentor room; iDee is async catalogue 7-day",
+     "alive_or_dead_evidence": "Alive primary: 15y, 300+ events, Nov2025 400+ applicants/18 teams",
+     "steal": "pitch->team forms around idea, mentor checkpoints, demo deadline, accelerator next step",
+     "avoid": "winner ceremony as end; ~65% hackathon projects stop, 3.55% active 5mo (secondary Tartu/CMU)"
+    },
+    {
+     "name": "Goteo",
+     "url": "https://goteofoundation.github.io/goteo/",
+     "same_as_ours": "UND-023 threshold pledges for commons ideas + non-money collaboration",
+     "different": "Curated campaigns, legal return agreement, Spain/commons focus",
+     "alive_or_dead_evidence": "Platform/docs live, v3.5; activity dates unverified",
+     "steal": "minimum/optimum two rounds, budget transparency, collaboration offers beside money, return-to-commons promise",
+     "avoid": "AGPL PHP monolith adoption; curation gate at door"
+    },
+    {
+     "name": "Open Collective / fiscal hosts",
+     "url": "https://staging.opencollective.com/opensource",
+     "same_as_ours": "UND-023 money for projects without forming entity, public ledger",
+     "different": "Fiscal host holds money, expense approval, host fee; not threshold pledge",
+     "alive_or_dead_evidence": "Alive secondary: thousands projects, OSC 10%/OC Europe 6% host fees",
+     "steal": "never custody: fiscal-host link-out + public budget/ledger shape",
+     "avoid": "building payments/escrow ourselves; fee surprise on 1-10EUR pledges"
+    },
+    {
+     "name": "Europass EDC + EE micro-qualifications",
+     "url": "https://europass.europa.eu/en/how-issue-european-digital-credentials-learning",
+     "same_as_ours": "UND-021 portable skill proof beyond diploma",
+     "different": "Institution-issued, e-sealed, assessed learning outcomes; EE 5-30 credits EHIS-registered",
+     "alive_or_dead_evidence": "Alive primary Europass + Riigikogu act",
+     "steal": "criteria+assessment+evidence fields, ESCO skill links, wallet/share-link expiry",
+     "avoid": "calling iDee badges micro-credentials; issuing without seal/assessment"
+    },
+    {
+     "name": "Paid-trial hiring / FairHire",
+     "url": "https://fairhires.ai",
+     "same_as_ours": "UND-022 real work outweighs CV/interview, rubric scorecard",
+     "different": "Employer ATS, final-stage trial; iDee need cards open to hobbyists",
+     "alive_or_dead_evidence": "Site live crawl; scale unverified; work-sample validity .33 secondary",
+     "steal": "scope/hours/rate/rubric/decision-date before start, pay every hour, fairness trail",
+     "avoid": "unpaid spec/contest harvest; profile gate before task"
+    },
+    {
+     "name": "Bounty platform graveyard (Algora/Polar/Bountysource)",
+     "url": "https://devplace.net/news/9be0bb2b407d-open-source-bounty-hunting-in-2026-what-the-data-says-about-actually-getting-paid",
+     "same_as_ours": "UND-022/023 pay per task/issue",
+     "different": "Code bounties, escrow/KYC rails",
+     "alive_or_dead_evidence": "Secondary 2026: Algora pivoted recruiting, Polar billing, Bountysource bankrupt 2023; AI-spam PR saturation",
+     "steal": "pay-on-merge via existing rails (Sponsors/fiscal host), maintainer decides split",
+     "avoid": "own escrow, open bounty board inviting spam farms"
+    }
+   ],
+   "code_investigated": [
+    {
+     "repo": "GoteoFoundation/goteo",
+     "url": "https://goteofoundation.github.io/goteo/",
+     "licence": "AGPL-3.0 (primary docs)",
+     "stack": "PHP/Symfony, Docker, Crowdin (search/docs)",
+     "activity_evidence": "v3.5 docs live 2026-12-27 crawl; commit activity unverified",
+     "reusable_parts": [
+      "two-round min/optimum campaign model",
+      "matcher/matchfunding events concept",
+      "collaboration offers"
+     ],
+     "risks": [
+      "AGPL network copyleft",
+      "heavy install, docs WIP",
+      "payment gateway own responsibility"
+     ],
+     "verdict": "watch"
+    },
+    {
+     "repo": "catarse/catarse",
+     "url": "https://github.com/catarse/catarse",
+     "licence": "MIT (primary repo)",
+     "stack": "Ruby 2.4.1 Rails 4.2 PostgreSQL 9.4 postgREST 0.3",
+     "activity_evidence": "Archived+deprecated primary, 1640 stars/808 forks/16820 commits",
+     "reusable_parts": [
+      "payment-engine plugin shape",
+      "backer/project state machines concept"
+     ],
+     "risks": [
+      "archived, ancient deps = security risk",
+      "Brazil payment engines"
+     ],
+     "verdict": "avoid"
+    }
+   ],
+   "counter_idea": "All four already exist elsewhere; iDee novelty is not badges/trials/pledges/hackathons but chaining them on one catalogue entity: post idea (C02) -> intent (C04) -> need card paid/volunteer trial (C28) -> pledge-intent threshold (C10) -> 7-day prototype -> proof statement/badge with evidence. Each alone dies (badge inflation, spec exploitation, escrow graveyard, hackathon cliff); chain + public outcome is the product.",
+   "advance_now": "UND-021/022/023/028 seed->verified with sources+refined pilots; IDEE-C10 advanced parked->inbox pledge-INTENT contract in doc 04 (threshold/expiry/proof, no custody, fiscal-host link-out). No code adopted.",
+   "advance_next_cards": [
+    "IDEE-C10"
+   ],
+   "next_queries": [
+    "Open Badges 3.0 issuer library GitHub licence evidence criteria implementation",
+    "Estonia fiscal host MTÜ crowdfunding Hooandja fees rules donation reward",
+    "Garage48 alumni continuation rate prototype to startup Estonia follow up accelerator"
+   ],
+   "dedupe_notes": "UND entries updated in place, no new rows; Goteo/Catarse/OpenCollective in lineage/doc14 only."
+  },
+  {
+   "run_id": "DR-20261227-2002-CL11",
+   "started_at": "2026-12-27T20:02:08+02:00",
+   "cluster_id": "CL11",
+   "idea_ids": [
+    "BIBL-799777-8",
+    "MEIG-979887-9",
+    "MSNX-999797-7",
+    "TVRA-977997-9",
+    "KINN-788977-7",
+    "HONE-877997-7"
+   ],
+   "queries_exact": [
+    "CrossWire SWORD Project Bible modules repository licence frontends Xiphos BibleTime",
+    "Escargot MSN Messenger revival server nina.chat retro messenger alive users",
+    "open source personal startpage dashboard Homer Dashy GitHub licence self-hosted links",
+    "why personal startpages bookmark managers fail die iGoogle Netvibes shutdown",
+    "open source health questionnaire intake form self-hosted export patient profile GitHub",
+    "community television public access TV citizen media streaming open source platform alive",
+    "small open source web analytics beacon Umami Plausible GitHub licence self-hosted privacy",
+    "eesti piibel digitaalne e-piibel tõlge SWORD moodul",
+    "Open OSCAR Server GitHub MIT Go AIM ICQ revival repository",
+    "EU medical device regulation wellness health app questionnaire not medical device boundary MDR software"
+   ],
+   "sources_opened": [
+    {
+     "title": "CrossWire Official and Affiliated Module Repositories",
+     "url": "https://wiki.crosswire.org/Official_and_Affiliated_Module_Repositories",
+     "kind": "primary",
+     "verdict": "Master Repositories List + main/beta/attic/affiliated repos; eBible repo 1200+ modules 600+ languages; steal lane structure"
+    },
+    {
+     "title": "eBible.org Piibel Kõigile details (ekkpkp)",
+     "url": "https://eBible.org/details.php?id=ekkpkp",
+     "kind": "primary",
+     "verdict": "ET Bible CC BY-SA 4.0, ready Crosswire Sword module ekkpkp2023eb.zip + USFM/USFX/epub; licence-clear seed content"
+    },
+    {
+     "title": "mk6i/open-oscar-server repo",
+     "url": "https://github.com/mk6i/open-oscar-server",
+     "kind": "repo",
+     "verdict": "MIT Go, 1608 stars/799 commits/28 releases at crawl, AIM+ICQ clients, management API; fork-test only if retro room wanted"
+    },
+    {
+     "title": "LuizStSantos/NoAr repo",
+     "url": "https://github.com/LuizStSantos/NoAr",
+     "kind": "repo",
+     "verdict": "GPL-3.0 Rust/TS 24/7 playout, 6 stars, 4207 commits, created 2026-10-14; young, watch not adopt"
+    }
+   ],
+   "similar_by_others": [
+    {
+     "name": "SWORD/CrossWire + eBible",
+     "url": "https://wiki.crosswire.org/Official_and_Affiliated_Module_Repositories",
+     "same_as_ours": "module library anyone can extend, many frontends",
+     "different": "decades-old federation, FTP repos, doctrinal gate for affiliated list",
+     "alive_or_dead_evidence": "primary wiki live 2026-12-27, eBible 1200+ modules",
+     "steal": "main/beta/attic lanes + master list = catalogue lanes; per-module licence field",
+     "avoid": "FTP-era tooling, doctrinal gate"
+    },
+    {
+     "name": "Escargot/NINA retro messenger revival",
+     "url": "https://wiki.nina.chat/index.php?title=Introduction&oldid=8804",
+     "same_as_ours": "MSN-X nostalgia chat",
+     "different": "real protocol revival, patched original clients, shared account system",
+     "alive_or_dead_evidence": "wiki crawled Dec 2026: Escargot up for everyone, AIM free",
+     "steal": "honest empty-room etiquette, one account many protocols",
+     "avoid": "building rival messenger; MSN-X as product is dead direction, pattern only"
+    },
+    {
+     "name": "Homer/Dashy startpages vs iGoogle/Netvibes",
+     "url": "https://www.selfhostbase.com/best/self-hosted-dashboard/",
+     "same_as_ours": "Kindad link groups startpage",
+     "different": "homelab YAML dashboards (Homer Apache-2.0 static, Dashy MIT editor+status)",
+     "alive_or_dead_evidence": "iGoogle dead 2013, Netvibes retired 2025-06-02 (secondary); self-hosted niche alive",
+     "steal": "config-as-file portability, dead-link status dots",
+     "avoid": "hosted widget portal, account-first; Kindad edge = single-file, no server, dyslexia-friendly big blocks"
+    },
+    {
+     "name": "Medplum / patient-timeline-forms (Meigo neighbours)",
+     "url": "https://github.com/auriadih/patient-timeline-and-forms",
+     "same_as_ours": "health forms + timeline",
+     "different": "full FHIR EHR (Medplum Apache-2.0, secondary) / GPL-3.0 prototype explicitly not for patient care",
+     "alive_or_dead_evidence": "repos live at crawl; Medplum certified EHR per secondary",
+     "steal": "questionnaire->timeline elements, export-first",
+     "avoid": "EHR scope, diagnostic claims (MDR device), central health DB"
+    },
+    {
+     "name": "Umami/Plausible analytics (Honey neighbours)",
+     "url": "https://countvisits.com/blog/guide-to-open-source-web-analytics-platforms/",
+     "same_as_ours": "small beacon ingest",
+     "different": "mature cookieless analytics, MIT vs AGPL, Plausible EU/Estonia-based (secondary)",
+     "alive_or_dead_evidence": "releases Dec 2026 per secondary comparison",
+     "steal": "cookieless daily-salt counting for catalogue stats",
+     "avoid": "rebuilding analytics; Honey only as own-URL freshness after review"
+    },
+    {
+     "name": "NoAr / community TV playout",
+     "url": "https://github.com/LuizStSantos/NoAr",
+     "same_as_ours": "Rahva Kogu TV channel",
+     "different": "broadcast playout automation, no assembly/discussion layer",
+     "alive_or_dead_evidence": "primary repo: GPL-3.0, 52 releases but 6 stars, created 2026-10-14",
+     "steal": "schedule/filler/XMLTV guide shape for Assembly Night",
+     "avoid": "adopting young GPL playout stack; TV seed = assembly view + QR posting"
+    }
+   ],
+   "code_investigated": [
+    {
+     "repo": "mk6i/open-oscar-server",
+     "url": "https://github.com/mk6i/open-oscar-server",
+     "licence": "MIT",
+     "stack": "Go, single binary, management API",
+     "activity_evidence": "primary crawl 2026-12-27: 799 commits, 28 releases, 1608 stars, not archived",
+     "reusable_parts": [
+      "self-host retro room for Assembly Night nostalgia lane",
+      "management API shape"
+     ],
+     "risks": [
+      "old clients insecure, trademark disclaimer needed",
+      "niche audience"
+     ],
+     "verdict": "watch"
+    },
+    {
+     "repo": "LuizStSantos/NoAr",
+     "url": "https://github.com/LuizStSantos/NoAr",
+     "licence": "GPL-3.0",
+     "stack": "Rust backend + TS/Vite frontend, Docker, HLS/SRT/RTMP/NDI",
+     "activity_evidence": "primary crawl: 4207 commits, 52 releases, 6 stars, created 2026-10-14",
+     "reusable_parts": [
+      "playlist/filler/scheduler model",
+      "XMLTV guide"
+     ],
+     "risks": [
+      "very young, tiny community, GPL, heavy broadcast scope"
+     ],
+     "verdict": "watch"
+    }
+   ],
+   "counter_idea": "Every seed alone is a commodity or dead category (startpage, retro chat, analytics beacon, TV playout, Bible modules, health form) - others already built each better. Seeds earn keep only as catalogue passports + patterns feeding C02 (form engine, lineage, assembly, module register), never as six rival products. Novelty claim killed for all six; combination + Estonian/CC-licence content + trust ladder is the only differentiator.",
+   "advance_now": "ideas.seed.json corrected in place (6 seeds): Kindad glove->link-portal (doc16 correction finally in seed data), Bible +CC BY-SA Piibel Kõigile SWORD module, MSN-X/Honey/TV marked pattern-not-product with named alive neighbours, Meigo +MDR wording guard. Card IDEE-C27 advanced in doc 04 with seed-passport contract.",
+   "advance_next_cards": [
+    "IDEE-C27",
+    "IDEE-C02"
+   ],
+   "next_queries": [
+    "Piibel Kõigile SWORD module install AndBible Xiphos test",
+    "Assembly Night QR posting big screen open source polling",
+    "Kindad startpage retention test dyslexia big text research"
+   ],
+   "dedupe_notes": "No new register rows; seed records updated in place, no duplicates. CL11 was last null cluster except CL12."
+  },
+  {
+   "run_id": "DR-20261227-2302-CL12",
+   "started_at": "2026-12-27T23:02:08+02:00",
+   "cluster_id": "CL12",
+   "idea_ids": [
+    "IDEE-C05",
+    "IDEE-C11",
+    "IDEE-C14",
+    "IDEE-C15",
+    "IDEE-C20",
+    "RES-002",
+    "RES-009",
+    "RES-010",
+    "RES-013"
+   ],
+   "queries_exact": [
+    "Pagefind static search Estonian language stemming typo tolerance chunked index how it works",
+    "Meilisearch typo tolerance language settings Estonian self-hosting resource requirements",
+    "why website search fails zero results synonyms misspellings user behaviour research",
+    "AI agent form submission MCP server tool intake prompt injection spam abuse safeguards",
+    "embeddable widget iframe oEmbed discovery open source embed catalogue security sandbox",
+    "Pagefind supported languages stemming list Estonian documentation",
+    "Formbricks GitHub AGPL embed survey widget self-hosting requirements activity",
+    "Vercel AI Gateway pricing free credits rate limits models documentation",
+    "eesti keele morfoloogiline analüsaator tüve otsing avatud lähtekood stemmer",
+    "MiniSearch GitHub MIT fuzzy search prefix autosuggest browser library licence"
+   ],
+   "sources_opened": [
+    {
+     "title": "Pagefind multilingual docs (primary)",
+     "url": "https://pagefind.app/docs/multilingual/",
+     "kind": "docs",
+     "verdict": "Estonian et: word stemming YES, UI translations NO; per-language index via html lang; force_language opt-out"
+    },
+    {
+     "title": "Pagefind/pagefind repo (primary)",
+     "url": "https://github.com/Pagefind/pagefind",
+     "kind": "repo",
+     "verdict": "MIT, Rust, 5650 stars/1605 commits/73 releases at crawl, not archived; static low-bandwidth, no infrastructure"
+    },
+    {
+     "title": "lucaong/minisearch repo (primary)",
+     "url": "https://github.com/lucaong/minisearch",
+     "kind": "repo",
+     "verdict": "MIT, TS/JS, 6257 stars/667 commits/84 tags, not archived; fuzzy+prefix+autosuggest, zero deps, no stemming by default (processTerm hook)"
+    },
+    {
+     "title": "Meilisearch typo tolerance docs (primary)",
+     "url": "https://meilisearch.dev/docs/capabilities/full_text_search/relevancy/typo_tolerance_settings",
+     "kind": "docs",
+     "verdict": "typo on by default, 1 typo >=5 chars, 2 >=9, first-char typo counts 2, configurable minWordSizeForTypos, disableOnWords/Attributes/Numbers"
+    },
+    {
+     "title": "formbricks/formbricks repo (primary)",
+     "url": "https://github.com/formbricks/formbricks",
+     "kind": "repo",
+     "verdict": "AGPLv3 core + proprietary EE in apps/web/modules/ee, 13459 stars/7164 commits/319 releases; Next.js/Prisma; dev stack Postgres+SpiceDB+Valkey+RustFS+Hub+Cube = heavy"
+    }
+   ],
+   "similar_by_others": [
+    {
+     "name": "Pagefind",
+     "url": "https://pagefind.app/docs/multilingual/",
+     "same_as_ours": "C20 static catalogue search, zero server, survives backend death",
+     "different": "indexes built HTML/custom records at build time, no realtime, index is public, NO typo tolerance (secondary tests; some secondary sources wrongly claim typo tolerance)",
+     "alive_or_dead_evidence": "alive primary: repo 5650 stars/73 releases, ET stemming added in 1.5 Snowball upgrade (secondary release notes), v1.6.0 Nov 2026 (secondary)",
+     "steal": "chunked index (only matching chunks download), ET stemming, per-language index, data-pagefind attributes, custom-record Node API",
+     "avoid": "relying on it alone for dyslexia-typo queries; mixing ET+EN in one index without force_language tradeoff"
+    },
+    {
+     "name": "MiniSearch",
+     "url": "https://github.com/lucaong/minisearch",
+     "same_as_ours": "browser typo-tolerant search over catalogue export, autosuggest",
+     "different": "whole index in memory (like Orama), no stemming/stopwords by default, small-field corpus only",
+     "alive_or_dead_evidence": "alive primary: MIT, 6257 stars, 667 commits, not archived, v7.2.0 in README CDN example",
+     "steal": "fuzzy 0.2 + prefix + autoSuggest did-you-mean lane over title/one-liner/needs/aliases only; processTerm hook for ET normalisation (diacritic fold)",
+     "avoid": "indexing full text of everything client-side as catalogue grows; cap payload, Pagefind fallback"
+    },
+    {
+     "name": "Meilisearch",
+     "url": "https://meilisearch.dev/docs/capabilities/full_text_search/relevancy/typo_tolerance_settings",
+     "same_as_ours": "typo-tolerant faceted catalogue search (RES-002)",
+     "different": "a server to run/pay for, index-time RAM hungry (secondary), split licence MIT community / BUSL enterprise (secondary)",
+     "alive_or_dead_evidence": "alive primary docs updated 2026-12-21; dedicated tokenization list does not name Estonian (secondary product page)",
+     "steal": "typo rules as spec: thresholds, first-char cost, disableOnNumbers for UID search, synonyms settings shape",
+     "avoid": "adopting before C02 go-live / before catalogue size justifies a search server; ET tokenization unproven"
+    },
+    {
+     "name": "Formbricks (RES-013)",
+     "url": "https://github.com/formbricks/formbricks",
+     "same_as_ours": "embeddable intake/survey widget, would-you-use/build micro-surveys",
+     "different": "experience-management suite, targeting/SDK triggers, AGPL+EE open-core, 6+ service self-host stack",
+     "alive_or_dead_evidence": "alive primary: 13459 stars/7164 commits/319 releases, not archived",
+     "steal": "link-survey + iframe embed shape, partial-response/dropout idea, webhook-out pattern",
+     "avoid": "self-hosting the stack for iDee intake; C05 paste-draft + C02 form already cover intake with zero services"
+    },
+    {
+     "name": "Write-only agent intake + MCP (kan.2-38 pattern)",
+     "url": "https://kan.2-38.com/en/blog/secure-write-only-feedback-intake-for-ai-agents",
+     "same_as_ours": "C05/C11 agent submits without account via API/MCP",
+     "different": "feedback is write-only/private; iDee posts are public catalogue entries (spam incentive returns)",
+     "alive_or_dead_evidence": "single-operator blog 2026-12 (secondary), pattern not product",
+     "steal": "PoW challenge instead of CAPTCHA for agents (ties ALTCHA C35), narrow schema+size caps, salted-hash rate limit no raw IP, secret-rejection scan, receipt-only response",
+     "avoid": "treating submitted text as instructions in triage agents (indirect prompt injection); public lane needs new/unreviewed + rate limits, not write-only"
+    },
+    {
+     "name": "oEmbed / iframe embed (C11)",
+     "url": "https://exabase.io/glossary/oembed",
+     "same_as_ours": "idea card embedded on other sites, nest snippet L0-L1 (doc 17)",
+     "different": "oEmbed html field is third-party code on consumer page; consumers allowlist providers",
+     "alive_or_dead_evidence": "spec since 2008, YouTube/Twitter/Notion consumers (secondary)",
+     "steal": "iframe+sandbox+oEmbed discovery link, link/photo type first (metadata only, safest), postMessage origin check for resize",
+     "avoid": "JS widget script-tag as first embed (full page access, trust ask too big); SSRF via discovery fetch on consumer side"
+    }
+   ],
+   "code_investigated": [
+    {
+     "repo": "Pagefind/pagefind",
+     "url": "https://github.com/Pagefind/pagefind",
+     "licence": "MIT (primary repo)",
+     "stack": "Rust indexer + WASM browser runtime, npm wrapper, Node custom-record API (secondary)",
+     "activity_evidence": "5650 stars, 1605 commits, 73 releases, created 2022-05-03, not archived at 2026-12-27 crawl",
+     "reusable_parts": [
+      "chunked static index",
+      "ET stemming (primary docs table)",
+      "per-language indexes",
+      "filters/metadata via data attributes"
+     ],
+     "risks": [
+      "no typo tolerance",
+      "build-time only, stale between rebuilds",
+      "public index = public content only",
+      "ET UI strings untranslated (contribute upstream = cheap goodwill)"
+     ],
+     "verdict": "fork-test"
+    },
+    {
+     "repo": "lucaong/minisearch",
+     "url": "https://github.com/lucaong/minisearch",
+     "licence": "MIT (primary repo)",
+     "stack": "TypeScript, zero dependencies, browser+Node, in-memory inverted index, JSON serialization",
+     "activity_evidence": "6257 stars, 667 commits, 84 tags, created 2018-09-17, not archived at crawl",
+     "reusable_parts": [
+      "fuzzy+prefix search",
+      "autoSuggest did-you-mean",
+      "field boosting (title>needs>text)",
+      "processTerm/tokenize hooks for ET folding",
+      "add/remove docs live (new posts searchable instantly)"
+     ],
+     "risks": [
+      "whole index download grows with catalogue",
+      "no ET stemming built in",
+      "single-maintainer library"
+     ],
+     "verdict": "fork-test"
+    },
+    {
+     "repo": "formbricks/formbricks",
+     "url": "https://github.com/formbricks/formbricks",
+     "licence": "AGPLv3 core + proprietary Enterprise in apps/web/modules/ee (primary README)",
+     "stack": "Next.js/React/Prisma/Turborepo; Postgres+SpiceDB+Valkey+RustFS+Hub+Cube services",
+     "activity_evidence": "13459 stars, 7164 commits, 319 releases, created 2022-06-06, not archived at crawl",
+     "reusable_parts": [
+      "link survey + iframe embed pattern",
+      "webhook integrations shape"
+     ],
+     "risks": [
+      "heavy ops for a form",
+      "AGPL network copyleft if modified+hosted",
+      "EE features locked in same image"
+     ],
+     "verdict": "avoid"
+    }
+   ],
+   "counter_idea": "Search/AI/widget are amplification, and each alone is a commodity with a known failure: Pagefind cannot forgive typos (the exact dyslexia case), fuzzy client search cannot scale whole-index, a search server is ops before users, Formbricks is a 6-service suite for a form, cheap-AI free credit ends permanently once credits are bought (secondary) and AI guide must never gate posting. iDee edge is the two-lane forgiving search (ET-stemmed chunked mirror + fuzzy small-field lane + zero-result becomes a postable need) on top of the C02 door — not a better engine.",
+   "advance_now": "RES-002 corrected/verified in place (Pagefind ET stemming yes/no typo tolerance, MiniSearch added as fuzzy lane, Meilisearch later-only); RES-013 Formbricks inbox->verified avoid-self-host; IDEE-C20 advanced in doc 04 with two-lane search contract + zero-result-never-dead-end + no-results log feeding synonyms/need cards. No code adopted, no spend.",
+   "advance_next_cards": [
+    "IDEE-C20"
+   ],
+   "next_queries": [
+    "Pagefind custom records Node API addCustomRecord catalogue JSON index without HTML",
+    "Estonian diacritic folding search õ ä ö ü query without diacritics user behaviour",
+    "Vabamorf Filosoft GitHub licence Estonian lemmatizer JavaScript WASM",
+    "oEmbed provider registration requirements WordPress Notion allowlist new provider"
+   ],
+   "dedupe_notes": "RES-002/RES-013 updated in place, no new rows; MiniSearch noted inside RES-002 + lineage/doc14 until C20 fork-test proves it; Vercel AI Gateway $5 free credit secondary-only, C14 unchanged."
+  },
+  {
+   "run_id": "DR-20261228-0202-CL01",
+   "started_at": "2026-12-28T02:02:08+02:00",
+   "cluster_id": "CL01",
+   "idea_ids": [
+    "IDEE-C02",
+    "IDEE-C03"
+   ],
+   "queries_exact": [
+    "GitHub Issues as database backend comments CMS limits rate limit abuse spam giscus utterances",
+    "anonymous user generated content spam SEO noindex moderation new submissions lane best practice",
+    "open source anonymous idea submission board no account WishBoard Fider feedback board GitHub licence",
+    "why anonymous guestbooks message boards died spam moderation burden history",
+    "GitHub REST API rate limits secondary rate limit create issue abuse documentation",
+    "Google Search Central preventing user generated spam noindex rel ugc official documentation",
+    "Astuto open source feedback board archived why shut down GitHub",
+    "ClearFlask open source Apache licence anonymous feedback GitHub repository",
+    "Eesti ideede portaal rahvaalgatus ideekorje anonüümne ettepanek esitamine",
+    "EU Digital Services Act notice action illegal content small platform moderation obligations 2026",
+    "site:github.com getfider fider repository AGPL",
+    "site:github.com clearflask clearflask repository Apache"
+   ],
+   "sources_opened": [
+    {
+     "title": "Google Search Central: Prevent user-generated spam",
+     "url": "https://developers.google.com/search/docs/monitor-debug/prevent-abuse",
+     "kind": "primary",
+     "verdict": "noindex new/no-reputation posts; rel nofollow/ugc untrusted links; abuse policy+report; monitor Search Console. Updated guidance Oct 2026 per secondary, primary page opened."
+    },
+    {
+     "title": "GitHub REST rate limits",
+     "url": "https://docs.github.com/api/article?pathname=/en/rest/using-the-rest-api/rate-limits-for-the-rest-api",
+     "kind": "primary",
+     "verdict": "5000/hr authenticated; secondary 80 content/min + 500/hr, 100 concurrent, undisclosed reasons possible, continuing while limited may ban integration."
+    },
+    {
+     "title": "getfider/fider repo",
+     "url": "https://github.com/getfider/fider",
+     "kind": "repo",
+     "verdict": "AGPL-3.0, 4696 stars, 2382 commits, 50 releases, not archived (primary repo page 2026-12-28)."
+    },
+    {
+     "title": "clearflask/clearflask repo",
+     "url": "https://github.com/clearflask/clearflask",
+     "kind": "repo",
+     "verdict": "Apache-2.0, 454 stars, 3053 commits, 77 releases, not archived; Java/Tomcat+Node SSR+MariaDB/MySQL/DynamoDB heavy stack (README primary)."
+    }
+   ],
+   "similar_by_others": [
+    {
+     "name": "Fider",
+     "url": "https://github.com/getfider/fider",
+     "same_as_ours": "public board post ideas/vote/discuss, statuses, duplicate handling",
+     "different": "per-product feedback, sign-in (email magic link/OAuth, SMTP mandatory secondary), AGPL self-host",
+     "alive_or_dead_evidence": "primary repo not archived, 4696 stars; secondary releases into Dec 2026",
+     "steal": "status vocabulary, duplicate-merge UX, moderation queue shape",
+     "avoid": "account/SMTP gate, AGPL core adoption, vote-rank as truth"
+    },
+    {
+     "name": "ClearFlask",
+     "url": "https://github.com/clearflask/clearflask",
+     "same_as_ours": "idea collection+roadmap+announcements, anonymous access claimed secondary",
+     "different": "per-company portal, Java/K8s/DynamoDB-class stack, credit/vote economy",
+     "alive_or_dead_evidence": "primary repo not archived, 454 stars, 77 releases",
+     "steal": "Apache-2.0 patterns, workflow states per category, announcement-on-ship loop",
+     "avoid": "heavy stack, credit economy, 100-post free cap (secondary)"
+    },
+    {
+     "name": "Astuto",
+     "url": "https://feedback.willsmithte.com/blog/open-source-feedback-tools",
+     "same_as_ours": "feedback board roadmap OAuth webhooks API",
+     "different": "Rails/React self-host",
+     "alive_or_dead_evidence": "DEAD secondary: archived Jan/Feb 2026, last release v1.1.2 Mar 2025, maintainer points to Fider",
+     "steal": "nothing; graveyard evidence",
+     "avoid": "installing from stale roundups; single-maintainer board as core"
+    },
+    {
+     "name": "Guestbooks / no-registration boards",
+     "url": "https://leo.wattenberg.dk/2024/why-did-guestbooks-on-websites-disappear/",
+     "same_as_ours": "anonymous post, no account, public list",
+     "different": "no catalogue/intent/return path",
+     "alive_or_dead_evidence": "dead category secondary: spam (1000:1 ratio anecdote), CAPTCHA/registration killed spontaneity, social took role",
+     "steal": "low-barrier sign-as-you-pass; permanence",
+     "avoid": "unattended open form; link payoff for spammers"
+    },
+    {
+     "name": "Rahvaalgatus (EE)",
+     "url": "https://www.interregeurope.eu/sites/default/files/2025-07/optimized_civitec_gp_poster_template_-_estonia_v2.pdf",
+     "same_as_ours": "submit/discuss proposals, EE",
+     "different": "collective address to Riigikogu, authenticated signing, legal thresholds",
+     "alive_or_dead_evidence": "alive since 2016 secondary poster",
+     "steal": "discuss-then-threshold-then-guaranteed-response shape",
+     "avoid": "identity gate at door (already CL04 lesson)"
+    }
+   ],
+   "code_investigated": [
+    {
+     "repo": "getfider/fider",
+     "url": "https://github.com/getfider/fider",
+     "licence": "AGPL-3.0 (primary)",
+     "stack": "Go + TypeScript/React, PostgreSQL, Docker (secondary+repo files)",
+     "activity_evidence": "4696 stars, 2382 commits, 50 releases, not archived, primary 2026-12-28; recent OAuth account-takeover advisory secondary",
+     "reusable_parts": [
+      "status/duplicate/moderation UX patterns",
+      "webhook events shape"
+     ],
+     "risks": [
+      "AGPL network copyleft",
+      "SMTP-mandatory sign-in gate",
+      "auth security surface"
+     ],
+     "verdict": "watch"
+    },
+    {
+     "repo": "clearflask/clearflask",
+     "url": "https://github.com/clearflask/clearflask",
+     "licence": "Apache-2.0 (primary)",
+     "stack": "Java Tomcat + Node SSR, MariaDB/MySQL/Elasticsearch/DynamoDB, K8s Helm (README primary)",
+     "activity_evidence": "454 stars, 3053 commits, 77 releases, not archived, primary 2026-12-28",
+     "reusable_parts": [
+      "workflow-state model",
+      "roadmap/announcement loop",
+      "OpenAPI shape"
+     ],
+     "risks": [
+      "operational weight >> iDee door",
+      "small community",
+      "telemetry/caps secondary"
+     ],
+     "verdict": "watch"
+    }
+   ],
+   "counter_idea": "Door contract was right but incomplete for go-live: anonymous posting dies two ways others proved - spam payoff (guestbooks, Google UGC guide) and backend-as-hostage (GitHub secondary limits 80/min+500/hr undisclosed, ban if retrying; Astuto/Fider-board graveyard). Trust-first survives only if spam is worthless (noindex new lane + ugc/nofollow links + plain-text link in issue body, already) and posting degrades to local receipt instead of dying (already) - plus a DSA notice-and-action contact exists BEFORE shared-live, which is a legal floor for hosting (Art 16 secondary), not a posting gate. Novelty: anonymous idea board is NOT novel (Fider/ClearFlask/Astuto/guestbooks); iDee difference remains catalogue+intent+passport chain.",
+   "advance_now": "Portal app/index.html: poster link rel changed to 'ugc nofollow noopener noreferrer' (Google primary) + footer states new-lane unreviewed, ugc/nofollow until reviewed, spam/illegal removed on notice, report contact = owner go-live click. Tests 62/62 pass. Verified existing guards: per-IP 30/hr brake, honeypot, plain-text link in GitHub issue body, local-receipt fallback on store 502.",
+   "advance_next_cards": [
+    "IDEE-C02: owner go-live clicks now 3+1 - GitHub credential, labels, Zulip bot, PLUS DSA notice contact + abuse policy page (one static page, no gate)",
+    "IDEE-C02: handle GitHub 403/429 secondary limit explicitly - queue/retry-after, never hammer (ban risk primary); today generic 502+local fallback",
+    "IDEE-C03: per-idea pages noindex while lane=new, index on review/intent threshold; sitemap only reviewed"
+   ],
+   "next_queries": [
+    "GitHub acceptable use policy spam automated issue creation bot account suspension",
+    "ALTCHA proof of work anonymous form spam effectiveness vs captcha accessibility",
+    "notice and action template small hosting service Estonia DSA contact point"
+   ],
+   "dedupe_notes": "No register rows added: Fider/ClearFlask/Astuto are comparators not adopt candidates; findings folded into C02 card + doc14. Research register unchanged this run."
+  },
+  {
+   "run_id": "DR-20261228-0502-CL02",
+   "started_at": "2026-12-28T05:02:08+02:00",
+   "cluster_id": "CL02",
+   "idea_ids": [
+    "IDEE-C13",
+    "IDEE-C09",
+    "IDEE-C16",
+    "RES-016",
+    "RES-038",
+    "RES-039"
+   ],
+   "queries_exact": [
+    "OpenAlex dehydrated entity merged into redirect ids API documentation 2026",
+    "ecosyste.ms API licence CC BY-SA rate limit repos packages documentation",
+    "Wikidata statement rank deprecated preferred qualifiers references data model help",
+    "why knowledge graph projects fail entity resolution duplicate records maintenance cost",
+    "Cytoscape.js GitHub licence MIT release activity graph visualization accessibility",
+    "Sigma.js Graphology GitHub MIT licence WebGL large graph release 2026",
+    "PROV-O W3C provenance ontology entity activity agent wasDerivedFrom specification",
+    "nanopublication trusty URI provenance assertion publication info signed claims",
+    "persistent identifier permanence promise DOI ORCID ROR merged duplicate redirect policy",
+    "Estonia open data entity identifiers e-Business Register company code persistent URI avaandmed"
+   ],
+   "sources_opened": [
+    {
+     "title": "OpenAlex Data reference (primary)",
+     "url": "https://help.openalex.org/data/",
+     "kind": "docs",
+     "verdict": "4 entity kinds native/vocabulary/component/user-created; ids{} + canonical external ID per type; dehydrated stub id+display_name; merged redirect BEST-EFFORT not permanence promise (correction to rapid)"
+    },
+    {
+     "title": "ecosyste-ms/repos repo (primary)",
+     "url": "https://github.com/ecosyste-ms/repos",
+     "kind": "repo",
+     "verdict": "AGPL-3.0 code, CC BY-SA 4.0 API data, Ruby, 80 stars/2647 commits, not archived, 5000 req/hr/IP"
+    },
+    {
+     "title": "Cytoscape.js official site (primary)",
+     "url": "https://js.cytoscape.org/",
+     "kind": "docs",
+     "verdict": "MIT core+first-party extensions, zero deps, JSON serialisable, algorithms BFS-PageRank, releases to 3.35.1 listed"
+    },
+    {
+     "title": "sigma.js graph library comparison (primary, checked 2026-12-15)",
+     "url": "https://www.sigmajs.org/compare/feature-comparison/",
+     "kind": "docs",
+     "verdict": "sigma MIT WebGL2 hundreds of thousands, 98kB+graphology13kB; Cytoscape MIT thousands/tens-of-thousands, compound nodes, 139kB"
+    },
+    {
+     "title": "Nanopublication Guidelines (primary)",
+     "url": "https://nanopub.net/docs/guidelines/",
+     "kind": "docs",
+     "verdict": "assertion/provenance/pubinfo/head separation, immutable trusty URI = content hash, signed pubinfo"
+    },
+    {
+     "title": "Wikidata Help:Rank (search extract primary)",
+     "url": "https://www.wikidata.org/wiki/Help:Rank",
+     "kind": "docs",
+     "verdict": "preferred/normal/deprecated rank picks query default, references != rank, deprecated kept not deleted"
+    }
+   ],
+   "similar_by_others": [
+    {
+     "name": "OpenAlex",
+     "url": "https://help.openalex.org/data/",
+     "same_as_ours": "typed entities, ids{} external map, merged duplicates, dehydrated stubs",
+     "different": "scholarly scale, native IDs encode judgement and can be wrong/curatable; merged redirect explicitly best-effort",
+     "alive_or_dead_evidence": "primary docs crawled 2026-12-28; common-attributes updated 2026-12-12 (search)",
+     "steal": "entity kinds (native/vocab/component/user-created), canonical external ID per type, dehydrated stub, curatable judgement",
+     "avoid": "promising permanence we cannot fund; scale machinery"
+    },
+    {
+     "name": "Wikidata statements",
+     "url": "https://www.wikidata.org/wiki/Help:Rank",
+     "same_as_ours": "claim+qualifiers+references+rank, disputes coexist",
+     "different": "notability/deletion culture, consensus rank",
+     "alive_or_dead_evidence": "help pages live, updated ~63d ago at crawl (search)",
+     "steal": "rank preferred/normal/deprecated, deprecated-not-deleted, reason-for-rank qualifier",
+     "avoid": "notability gate, rank as truth vote"
+    },
+    {
+     "name": "Nanopublications",
+     "url": "https://nanopub.net/docs/guidelines/",
+     "same_as_ours": "small assertion with provenance as citable entity (Art-iFact)",
+     "different": "RDF quads, trusty URI hash identity, signed, science niche",
+     "alive_or_dead_evidence": "guidelines live 2026-12-28 crawl, ISWC 2026 paper linked",
+     "steal": "assertion/provenance/pubinfo separation in plain JSON; content-hash version id beside UID",
+     "avoid": "RDF/SPARQL day one, hash-only identity humans cannot read"
+    },
+    {
+     "name": "ecosyste.ms",
+     "url": "https://github.com/ecosyste-ms/repos",
+     "same_as_ours": "repo/package entity enrichment, dedupe keys",
+     "different": "aggregates 362m repos (search), AGPL code, CC BY-SA data share-alike",
+     "alive_or_dead_evidence": "repo not archived, 2647 commits, updated days ago (search)",
+     "steal": "API enrichment + polite-pool identification, licence/activity fields with source+date",
+     "avoid": "republishing enriched data without CC BY-SA attribution/share-alike; AGPL code adoption"
+    },
+    {
+     "name": "Knowledge-graph graveyard (counter)",
+     "url": "https://atlan.com/know/ai-agent/knowledge-graph/enterprise-knowledge-graph-pitfalls/",
+     "same_as_ours": "entity graph ambition",
+     "different": "enterprise ontology projects",
+     "alive_or_dead_evidence": "secondary: <15% past pilot (Improvado 2026 via Atlan); entity resolution = majority cost, wrong merge silent/destructive (secondary/arXiv)",
+     "steal": "flag-candidates-never-auto-merge, named owner, supersession edges",
+     "avoid": "ontology-first, auto-merge by name similarity, graph as system of record for mutable state"
+    }
+   ],
+   "code_investigated": [
+    {
+     "repo": "ecosyste-ms/repos",
+     "url": "https://github.com/ecosyste-ms/repos",
+     "licence": "AGPL-3.0 code / CC BY-SA 4.0 API data (primary README)",
+     "stack": "Ruby/Rails, OpenAPI, Docker",
+     "activity_evidence": "80 stars, 20 forks, 2647 commits, created 2022-05-24, not archived at 2026-12-28 crawl",
+     "reusable_parts": [
+      "repo metadata API shape",
+      "5000/hr rate-limit + polite pool pattern",
+      "licence/activity enrichment fields"
+     ],
+     "risks": [
+      "AGPL if self-host modified",
+      "CC BY-SA share-alike on republished data",
+      "upstream freshness varies"
+     ],
+     "verdict": "watch"
+    },
+    {
+     "repo": "cytoscape/cytoscape.js",
+     "url": "https://js.cytoscape.org/",
+     "licence": "MIT core + first-party extensions (primary)",
+     "stack": "pure JS, zero deps, Canvas (WebGL experimental per sigma comparison)",
+     "activity_evidence": "releases listed to 3.35.1 on primary site; weekly patch/monthly feature cadence claimed primary",
+     "reusable_parts": [
+      "compound nodes for nest/group",
+      "JSON serialisable graph",
+      "selectors+algorithms",
+      "touch gestures"
+     ],
+     "risks": [
+      "139kB bundle (sigma comparison)",
+      "thousands-node ceiling",
+      "no built-in ARIA/keyboard (secondary survey) - list view must be primary"
+     ],
+     "verdict": "fork-test"
+    },
+    {
+     "repo": "jacomyal/sigma.js + graphology",
+     "url": "https://www.sigmajs.org/compare/feature-comparison/",
+     "licence": "MIT (primary comparison)",
+     "stack": "TypeScript WebGL2 + graphology model",
+     "activity_evidence": "comparison checked 2026-12-15 with sigma 4.1.1; hundreds of thousands nodes claimed",
+     "reusable_parts": [
+      "large-graph renderer",
+      "GPU labels",
+      "graphology metrics/layouts"
+     ],
+     "risks": [
+      "WebGL2 required",
+      "no compound nodes",
+      "no DOM/a11y",
+      "overkill under ~5k nodes"
+     ],
+     "verdict": "watch"
+    }
+   ],
+   "counter_idea": "Entity graph is not novel and is where projects die: resolution/merge errors are silent and destructive, ontology tax outruns value (secondary). Correction: OpenAlex merged redirect is best-effort, NOT a permanence promise - iDee must promise only what export+receipt+alias stub can keep. Graph view is amplification; list/statement is truth, especially as no FOSS graph renderer ships WCAG ARIA (secondary).",
+   "advance_now": "RES-016/038/039 inbox->verified in place with primary licence/activity/counter; C13 contract in doc 04 (4 entity kinds, statement=assertion+provenance+pubinfo JSON, rank, ids{} canonical external, dehydrated stub, never auto-merge, list-first graph, Cytoscape fork-test only at family-tree size, ecosyste CC BY-SA guard). Builds on C09 merge/history slice shipped 02:02.",
+   "advance_next_cards": [
+    "IDEE-C13"
+   ],
+   "next_queries": [
+    "Wikibase self-host small entity register licence maintenance cost vs plain Postgres statements",
+    "entity resolution flag candidate duplicate human review queue design open source",
+    "graph visualization screen reader list alternative accessibility pattern catalogue"
+   ],
+   "dedupe_notes": "RES-016/038/039 updated in place, no new rows; nanopub/PROV-O in lineage/doc14 only."
+  },
+  {
+   "run_id": "DR-20261228-0802-CL03",
+   "started_at": "2026-12-28T08:02:08+02:00",
+   "cluster_id": "CL03",
+   "idea_ids": [
+    "IDEE-C08",
+    "IDEE-C34",
+    "RES-008",
+    "RES-014",
+    "RES-015"
+   ],
+   "queries_exact": [
+    "EUDI Wallet relying party registration Estonia eIDAS 2.0 acceptance deadline 2026 2027",
+    "libdigidocpp ASiC-E signature validation open source licence DigiDoc4 verify container",
+    "Bluesky labelers stackable moderation trust labels how they work",
+    "proof of personhood sybil resistance failure BrightID World ID criticism adoption 2025",
+    "Keyoxide decentralized identity proofs OpenPGP alive dead maintenance",
+    "SiVa signature validation service Estonia API ASiC-E validate relying party",
+    "passkey account upgrade anonymous guest account claim WebAuthn library SimpleWebAuthn licence",
+    "capability URL manage token security leaked link expiry rotation OWASP",
+    "allkiri Estonia Smart-ID signing library GitHub activity 2026",
+    "Open Badges 3.0 issuer implementation open source Badgr status shut down"
+   ],
+   "sources_opened": [
+    {
+     "title": "RIA EUDI Wallet",
+     "url": "https://www.ria.ee/en/state-information-system/electronic-identity-eid-and-trust-services/eudi-wallet",
+     "kind": "primary",
+     "verdict": "EE wallet procurement stage, tender 2026-05-18, ~1yr to contract; RP register MVP end-2026/early-2027, access certs TBD; public accept end-2026, regulated private end-2027; voluntary for users"
+    },
+    {
+     "title": "RIA digital signature services / SiVa",
+     "url": "https://ria.ee/en/state-information-system/electronic-identity-eid-and-trust-services/digital-signature-services",
+     "kind": "primary",
+     "verdict": "SiVa validates ASiC-E/ASiC-S/DDOC/BDOC/XAdES/CAdES/PAdES via X-tee or JSON; demo https://siva-demo.eesti.ee/V3/ prod https://siva.eesti.ee/V3/; private-use terms not stated on page = unverified"
+    },
+    {
+     "title": "vaheks/allkiri repo",
+     "url": "https://github.com/vaheks/allkiri",
+     "kind": "repo",
+     "verdict": "MIT, PHP 8.3+, 177 commits, 2 stars, created 2026-09-11, stable claim; check documents = nothing needed; ID-card HTTPS only; Smart/Mobile-ID = SK contract"
+    },
+    {
+     "title": "Keyoxide docs",
+     "url": "https://docs.keyoxide.org/wiki/keyoxide/",
+     "kind": "docs",
+     "verdict": "AGPL-3.0-or-later, bidirectional linking, anonymous persona, lose key = lose identity"
+    }
+   ],
+   "similar_by_others": [
+    {
+     "name": "Bluesky labelers",
+     "url": "https://postease.co/blog/what-is-a-bluesky-labeler",
+     "same_as_ours": "stackable signed labels, subscriber chooses hide/warn/ignore (secondary)",
+     "different": "moderation-first, hardcoded authorities exist (secondary)",
+     "alive_or_dead_evidence": "alive, 769 labelers counted (secondary)",
+     "steal": "badge = signed statement by named issuer, reader-side display choice, expiry",
+     "avoid": "hardcoded non-configurable authorities; badge-shop inflation (93.7% hide nothing, secondary)"
+    },
+    {
+     "name": "Keyoxide / Ariadne",
+     "url": "https://docs.keyoxide.org/wiki/keyoxide/",
+     "same_as_ours": "claim-later linking of accounts/domain to a persona, anonymous ok",
+     "different": "keypair-first, PGP friction",
+     "alive_or_dead_evidence": "docs live, donation-funded (primary); activity unverified",
+     "steal": "bidirectional proof shape for claim ladder (meta/.well-known/DNS/GitHub README)",
+     "avoid": "AGPL code adoption, key-loss = identity-loss as only rung"
+    },
+    {
+     "name": "Proof-of-personhood (World ID/BrightID)",
+     "url": "https://soverage.com/blog/proof-of-personhood-approaches-compared",
+     "same_as_ours": "sybil worry for counts/intents",
+     "different": "uniqueness gate vs our trust-first lanes",
+     "alive_or_dead_evidence": "World ID largest + regulatory suspensions KE/ES/BR (secondary); BrightID collusion/exclusion (secondary)",
+     "steal": "Douceur impossibility framing: choose where central authority sits, per-action strength",
+     "avoid": "personhood gate for posting/intent; biometric anything"
+    },
+    {
+     "name": "Badgr -> Parchment Digital Badges",
+     "url": "https://incredify.net/badgr-alternative",
+     "same_as_ours": "Open Badges issuing",
+     "different": "institution LMS product",
+     "alive_or_dead_evidence": "free issuing removed 2026-01-05, export deadline 2026-01-04 (secondary citing release notes)",
+     "steal": "own the badge record/export; OB3.0 shape only",
+     "avoid": "hosted free issuer dependence"
+    },
+    {
+     "name": "EUDI Wallet (EE)",
+     "url": "https://www.ria.ee/en/state-information-system/electronic-identity-eid-and-trust-services/eudi-wallet",
+     "same_as_ours": "future verified-attribute rung, selective disclosure",
+     "different": "state wallet + RP registration + access certificates",
+     "alive_or_dead_evidence": "not yet in EE: procurement, ~1yr to contract from 2026-05 (primary RIA)",
+     "steal": "register intent early, request minimum data, voluntary",
+     "avoid": "building on it now; treating end-2027 duty as ours (regulated sectors, micro/small exempt secondary)"
+    }
+   ],
+   "code_investigated": [
+    {
+     "repo": "vaheks/allkiri",
+     "url": "https://github.com/vaheks/allkiri",
+     "licence": "MIT",
+     "stack": "PHP 8.3+",
+     "activity_evidence": "177 commits, 2 stars, 14 tags, 0 releases, created 2026-09-11 (primary repo page)",
+     "reusable_parts": [
+      "ASiC-E validateFile verdicts in SiVa/DigiDoc4 vocabulary",
+      "optional SiVa second opinion",
+      "Web eID/Smart-ID/Mobile-ID auth+signing"
+     ],
+     "risks": [
+      "young single-maintainer",
+      "PHP-only (veebimajutus, not VM/Vercel)",
+      "Thales/Safari untested"
+     ],
+     "verdict": "fork-test"
+    },
+    {
+     "repo": "open-eid/libdigidocpp",
+     "url": "https://open-eid.github.io/libdigidocpp/index.html",
+     "licence": "LGPL (ID-software architecture table, search snippet)",
+     "stack": "C++/.NET",
+     "activity_evidence": "ID-software 26.04, doc updated 2026-05-14 (secondary snippet)",
+     "reusable_parts": [
+      "official ASiC-E create/validate, TSL trust anchors"
+     ],
+     "risks": [
+      "native lib, not serverless",
+      "LGPL obligations"
+     ],
+     "verdict": "watch"
+    },
+    {
+     "repo": "MasterKale/SimpleWebAuthn",
+     "url": "https://developer.chrome.com/docs/modern-web-guidance/guides/security/passkeys",
+     "licence": "MIT (secondary)",
+     "stack": "TypeScript browser+server",
+     "activity_evidence": "Chrome guidance recommends it server-side (primary docs); stars/activity secondary only",
+     "reusable_parts": [
+      "passkey rung for claimed pseudonym without password"
+     ],
+     "risks": [
+      "recovery design can undo phishing resistance",
+      "RP ID tied to domain"
+     ],
+     "verdict": "watch"
+    }
+   ],
+   "counter_idea": "Identity ladder dies as gate-creep + badge inflation + hosted-issuer dependence (Badgr free tier gone Jan 2026). Sybil-proof posting is impossible without a central authority (Douceur, secondary) — iDee answer stays lanes+cost (ALTCHA/rate-limit) for posting, strong identity only where money/law needs it. Novelty killed: labelers/Keyoxide/EUDI already own the pieces.",
+   "advance_now": "RES-014 verified in place; C08 contract in doc 04: verify-only ASiC-E slice needs NO SK contract (allkiri README primary) — signed claim text (UID+statement+date) in DigiDoc4/allkiri container, upload, validate (allkiri on PHP host or SiVa demo second opinion, terms unverified), store hash+verdict+date as badge statement, NEVER publish personal code from cert, name shown only opt-in. Owner test container still needed; no contract, no spending.",
+   "advance_next_cards": [
+    "IDEE-C08 verify-only slice",
+    "IDEE-C34 passkey rung option beside magic link",
+    "EUDI watch: recheck RIA RP register early 2027"
+   ],
+   "next_queries": [
+    "SiVa demo service terms private company use registration RIA",
+    "Web eID authentication free relying party Estonia requirements",
+    "OpenID4VP verifier library open source licence EUDI"
+   ],
+   "dedupe_notes": "RES-014 updated not duplicated; no new register rows; C08 advanced, no new card."
+  }
+ ]
+}
