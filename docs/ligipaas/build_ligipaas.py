@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
 """Generate ligipaas/index.html from doc 25 (access routes philosophy+tech).
-Publish-by-default + AI-radar rule (owner 2026-12-28): chat copy may stay,
-never the only copy. Regenerate + redeploy when doc 25 changes.
+v11 (2026-12-28, owner screenshot anger): FULL screen width, TWO columns desktop,
+dense 15px/1.45, compact route-map sections (no huge sparse dashed cards),
+FULL doc 25 text (nothing dropped), visible version history v1..current with
+honest labels incl. bad versions as õppetund (intermediate no-info-change
+versions stay and are shown). v1 restored from GitHub Maailmaparandus/iDee
+earliest docs/ligipaas commit 3c4b147458 (was missing on disk/live/Drive).
+Publish-by-default + AI-radar rule: chat copy may stay, never the only copy.
 Secret-scans doc 25 first; refuses to build on token shapes."""
 import html, pathlib, re, sys
 
 ROOT = pathlib.Path.home() / "workspace"
 DOC = ROOT / "goals/startupideas-idee-catalogue-build/files/25-ligipaasuteede-filosoofia-ja-tehnoloogia.md"
 OUT = ROOT / "startupideas-idee/zip-tests/ligipaas/index.html"
+VERSION = 11
 doc = DOC.read_text(encoding="utf-8")
 E = html.escape
 
@@ -35,12 +41,12 @@ def md_block(text):
             if all(set(c) <= set("-: ") for c in cells):
                 continue
             if not in_table:
-                out.append("<table>"); in_table, first_row = True, True
+                out.append('<div class="tw"><table>'); in_table, first_row = True, True
             tag = "th" if first_row else "td"; first_row = False
             out.append("<tr>" + "".join(f"<{tag}>{md_inline(c)}</{tag}>" for c in cells) + "</tr>")
             continue
         if in_table:
-            out.append("</table>"); in_table = False
+            out.append("</table></div>"); in_table = False
         m = re.match(r"^(#{2,3}) (.*)", line)
         if m:
             if in_list: out.append("</ul>"); in_list = False
@@ -60,72 +66,109 @@ def md_block(text):
                 if in_list: out.append("</ul>"); in_list = False
                 out.append(f"<p>{md_inline(line)}</p>")
     if in_list: out.append("</ul>")
-    if in_table: out.append("</table>")
+    if in_table: out.append("</table></div>")
     return "\n".join(out)
 
-# wrap each ## section in a searchable card
 parts = re.split(r"(?m)^(## .*)$", doc)
 intro = md_block(parts[0])
-cards = []
+sections = []
 for i in range(1, len(parts), 2):
     body = parts[i + 1] if i + 1 < len(parts) else ""
-    hero = " hero" if parts[i].startswith("## 7.") else ""
-    cards.append(f'<section class="card{hero}" data-search>{md_block(parts[i] + body)}</section>')
+    wide = " wide" if parts[i].startswith("## 7.") else ""
+    sections.append(f'<section class="sec{wide}" data-search>{md_block(parts[i] + body)}</section>')
+
+# Honest version history, derived 2026-12-28 from file diffs + GitHub commits.
+# Intermediate versions where INFO did not change stay and are shown (owner rule):
+# they are evidence of how bad design/mess was produced. Never hide/delete them.
+HISTORY = [
+ (1, "info + disain", "esma-deploy, doc 25 täistekst esimest korda lehel",
+  "õppetund: 900px kitsas veerg, versioonimärk puudus; fail oli kettalt/live'ist/Drive'ist kadunud, taastatud 2026-12-28 GitHubi varaseimast commitist 3c4b147458"),
+ (2, "info", "tere-lehe link lisandus",
+  "õppetund: ikka 900px kitsas, parem pool ekraanist tühi"),
+ (3, "info + disain", "versioonimärk + render-check + loendamisreegel (iga deploy = +1)",
+  "õppetund: kleepuv riba võis sisu katta, ikka 900px kitsas"),
+ (4, "ainult disain", "maksimum-disain, marsruudikaardi ilme",
+  "õppetund: suured hõredad katkendjoonega kaardid, kleepuv riba, kitsas"),
+ (5, "info", "info-koondlehe link lisandus, CSS jäi samaks",
+  "õppetund: disaini vead parandamata, ainult link juurde"),
+ (6, "ainult disain", "düsleksia-esikohal: sans, mõõdukas vahe 0.01em, kleepuvaid ribasid ei ole, serif ainult valikuna",
+  "õppetund: ikka 900px kitsas, pool ekraani tühi"),
+ (7, "ainult disain", "tihedus tasakaalu: 16.5px/1.55, laius 1120px",
+  "õppetund: ikka kitsas keskel, suured hõredad kaardid jäid"),
+ (8, "disain, info kadus", "versiooniriba lühendati üheks reaks",
+  "õppetund: loendamis- ja ajaloo-info kadus uuest versioonist (1411 → 1363 sõna) — uus versioon ei tohi vana infot maha jätta"),
+ (9, "ainult disain, info muutuseta", "kiri 17px, reavahe ja rea laius kohendatud",
+  "õppetund: vaheversioon ilma info muutuseta; kitsas ja hõre jäi alles"),
+ (10, "ainult disain, info muutuseta", "tihedam päis, taustapunktid maha, kontrast parandatud",
+  "õppetund: omaniku ekraanipildil ikka kitsas sisu, parem pool tühi, suured hõredad kaardid, versiooniajalugu lehel nähtamatu — sellest sai v11"),
+ (11, "disain + info", "PRAEGUNE: täislaius, kaks veergu, tihe 15px/1.45, doc 25 täistekst, versiooniajalugu v1..v11 nähtav, v1 taastatud",
+  "parandus v10 õppetunnile; vanad versioonid kõik alles ja lingitud"),
+]
+def hist_row(n, kind, what, lesson):
+    cell = f"<b>v{n} praegune</b>" if n == VERSION else f'<a href="vana-v{n}.html">v{n}</a>'
+    return f"<tr><td>{cell}</td><td>{E(kind)}</td><td>{E(what)}</td><td>{E(lesson)}</td></tr>"
+hist_rows = "".join(hist_row(*h) for h in HISTORY)
 
 page = f"""<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Ligipääsuteed ja AI-radarid — iDee</title>
 <style>
-body{{font-family:system-ui,sans-serif;max-width:1120px;margin:0 auto;padding:14px 20px;line-height:1.55;font-size:17px;letter-spacing:.01em;word-spacing:normal;text-align:left}}
-body.big{{font-size:23px;line-height:1.95;letter-spacing:.04em;word-spacing:.08em}}
-.card{{border:2px solid #333;border-radius:16px;padding:12px 16px;margin:10px 0}}
-.hero{{border-width:4px;background:#fffbe8}}
-button,input{{font-size:18px;padding:12px 16px;border-radius:10px}}
-input{{width:100%;box-sizing:border-box;margin:10px 0}}
-a{{font-weight:600}} .links a{{margin-right:16px}} .small{{color:#4c5540;font-size:.88em}}
-.verbar{{position:static;background:#fffbe8;border:2px solid #333;border-radius:12px;padding:8px 14px;z-index:5}}
-table{{border-collapse:collapse;width:100%}} td,th{{border:1px solid #999;padding:8px;vertical-align:top;text-align:left}}
-
-body{{background:#f6f1e3;color:#26301f;max-width:1120px;}}
-h1{{background:#2f6b3a;color:#fff8e6;padding:12px 18px;border-radius:8px 32px 8px 32px;font-size:1.55em;margin:8px 0;box-shadow:6px 6px 0 #e07a2f}}
-.card{{background:#fffdf4;border:2px dashed #2f6b3a;border-radius:14px;box-shadow:0 4px 0 #d8cfae}}
-.hero{{background:#fff3d6;border:3px solid #e07a2f}}
-a{{color:#1d5c8a}}.verbar{{background:#26301f;color:#ffe9b8;border-color:#e07a2f}}.verbar a{{color:#ffb26b}}
-input{{background:#fff;border:2px solid #2f6b3a}}
-button{{background:#a64e0f;color:#fff;border:0;font-weight:700}}
-td,th{{border-color:#b9ac7f}}tr:nth-child(even) td{{background:#f1ead2}}
-.links{{position:static;background:#f6f1e3ee;padding:10px;border:2px dashed #e07a2f;border-radius:12px;z-index:4}}
-h2{{color:#2f6b3a}}h3{{color:#9c4a0e}}
-/* dyslexia-first default v2026-12-28 */
-body{{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;letter-spacing:.01em;word-spacing:normal;line-height:1.55;text-align:left}}
-body.fancy{{font-family:Georgia,serif!important}}
-p,li{{max-width:75ch}}
-p{{margin:0 0 .7em}}
-li{{margin-bottom:.45em}}
-h1,h2,h3{{line-height:1.3;letter-spacing:.01em;text-align:left}}
-h2{{margin-top:1em}} ul{{margin:.4em 0}} li{{margin-bottom:.3em}}
-.verbar,.links{{position:static!important}}
-.verbar{{display:inline-block;font-size:.8em;padding:2px 8px;margin:2px 0;border:0;background:none}}
-.links{{padding:4px 8px;margin:4px 0;font-size:.88em}} h1{{font-size:1.3em!important;padding:6px 10px!important;margin:0!important}} button,input{{font-size:16px;padding:7px 12px}} input{{margin:4px 0}} :focus-visible{{outline:3px solid currentColor;outline-offset:2px}}
+*{{box-sizing:border-box}}
+body{{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#eef2e2;color:#22301c;margin:0;padding:8px 14px 20px;font-size:15px;line-height:1.45;letter-spacing:.01em;word-spacing:normal;text-align:left}}
+body.big{{font-size:21px;line-height:1.8;letter-spacing:.03em}}
+header{{border-bottom:3px solid #2f6b3a;padding-bottom:6px;margin-bottom:8px}}
+h1{{font-size:1.35em;margin:0;color:#1e4d27;display:inline}}
+.ver{{font-size:.85em;color:#40512f;margin-left:10px}}
+.ver a{{color:#9c4a0e;font-weight:700}}
+nav{{font-size:.88em;margin:4px 0}}
+nav a{{color:#1d5c8a;font-weight:600;margin-right:14px;white-space:nowrap}}
+.tools{{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 2px}}
+button{{font-size:14px;padding:5px 12px;border:0;border-radius:6px;background:#a64e0f;color:#fff;font-weight:700;cursor:pointer}}
+input{{font-size:15px;padding:6px 10px;border:2px solid #2f6b3a;border-radius:6px;flex:1;min-width:220px;background:#fff}}
+main{{columns:2;column-gap:26px;column-rule:1px solid #b9c69a}}
+@media(max-width:860px){{main{{columns:1}}}}
+.sec{{break-inside:avoid;border-left:4px solid #2f6b3a;background:#fbfcf4;padding:2px 12px 8px;margin:0 0 14px}}
+.sec.wide{{column-span:all;border-left-color:#e07a2f;background:#fff8ea}}
+h2{{font-size:1.12em;color:#1e4d27;margin:.55em 0 .3em;line-height:1.3}}
+h3{{font-size:1em;color:#9c4a0e;margin:.6em 0 .2em;line-height:1.3}}
+p{{margin:0 0 .55em}} ul{{margin:.25em 0 .55em;padding-left:1.25em}} li{{margin-bottom:.28em}}
+a{{color:#1d5c8a}} code{{background:#e4ead2;padding:0 3px;border-radius:3px;font-size:.92em}}
+.tw{{overflow-x:auto}} table{{border-collapse:collapse;width:100%;font-size:.93em}}
+td,th{{border:1px solid #a9b98a;padding:4px 7px;vertical-align:top;text-align:left}}
+th{{background:#2f6b3a;color:#fff8e6}} tr:nth-child(even) td{{background:#f0f3e0}}
+.hist{{column-span:all;border:2px solid #2f6b3a;background:#fbfcf4;padding:2px 12px 10px;margin:14px 0}}
+.small{{color:#4c5540;font-size:.88em}} :focus-visible{{outline:3px solid #e07a2f;outline-offset:2px}}
 </style></head><body id="top">
-<h1>🧭 Ligipääsuteed ja AI-radarid</h1>
-<p class="verbar"><b>Versioon 10 · uuendusi 10</b> · 2026-12-28 · <a href="vana-v9.html">vana v9</a> · <a href="#top">↑ üles</a></p>
-<p>Filosoofia ↔ tehnoloogia paarid: kuidas info liigub punktist A punkti B läbi AI-de ja hoppide, mis on olemas, mis jäljed eelmistest arvutitest, kus on lüngad — ja millised AI-radarid meil juba signaale sondavad. Chatikoopia võib jääda, aga kunagi mitte ainsa koopiana: see leht + GitHub + Drive on koopiad.</p>
-<p class="links"><b>Seotud infolehed:</b>
+<header>
+<h1>🧭 Ligipääsuteed ja AI-radarid</h1><span class="ver"><b>Versioon {VERSION} · uuendusi {VERSION}</b> · 2026-12-28 · <a href="#versioonid">versioonid v1–v{VERSION}</a> · <a href="#top">↑ üles</a></span>
+<nav><b>Seotud infolehed:</b>
 <a href="https://idee-info-eesti1.vercel.app/">🗺️ Info koondleht + Kuidas paremaks?</a>
 <a href="https://idee-uuringud-eesti1.vercel.app/">Süvauuringud</a>
 <a href="https://idee-tere-eesti1.vercel.app/">Tere, uus AI (taustakiri)</a>
 <a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside ja bugid</a>
 <a href="https://idee-teostamata-eesti1.vercel.app/">Teostamata ideed</a>
-<a href="https://idee-zip-tests-eesti1.vercel.app/">Zip-tests (Kindad, Meigo)</a></p>
-<p><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button> <button onclick="document.body.classList.toggle('fancy')">Ilukiri serif (valikuline)</button></p>
-<input id="q" type="search" placeholder="Otsi: radar, Zulip, mesh, SWORD, hop, lünk..." oninput="f()">
-<div data-search>{intro}</div>
-{''.join(cards)}
-<p class="small">Allikas: dokument 25 (ligipääsuteede filosoofia ja tehnoloogia). Leht genereeritakse sellest skriptiga build_ligipaas.py; uuendatakse dokumendi muutumisel. Avalik, aga noindex. Saladusi siin ei ole — võtmed elavad mujal.</p>
+<a href="https://idee-zip-tests-eesti1.vercel.app/">Zip-tests (Kindad, Meigo)</a></nav>
+<div class="tools"><button onclick="document.body.classList.toggle('big')">Suur kiri / düsleksia-vahed</button>
+<input id="q" type="search" placeholder="Otsi: radar, Zulip, mesh, SWORD, hop, lünk, versioon..." oninput="f()" aria-label="Otsi lehelt"></div>
+</header>
+<p data-search>Filosoofia ↔ tehnoloogia paarid: kuidas info liigub punktist A punkti B läbi AI-de ja hoppide, mis on olemas, mis jäljed eelmistest arvutitest, kus on lüngad — ja millised AI-radarid meil juba signaale sondavad. Chatikoopia võib jääda, aga kunagi mitte ainsa koopiana: see leht + GitHub + Drive on koopiad. V11 parandus omaniku ekraanipildi peale: sisu enam kitsas ei ole ega parem pool ekraanist tühi — täislaius ja kaks veergu; suured hõredad kaardid on asendatud tihedate sektsioonide ja tabelitega; versiooniajalugu v1–v{VERSION} on lehel nähtav ja iga vana versioon lingitud, ka need vaheversioonid, kus info ei muutunud ja ainult disain liikus — need on tõend ja õppetund, kuidas halb disain ja segadus tekkis, neid ei peideta ega kustutata. Uus versioon ei jäta vana infot maha: doc 25 täistekst on allpool tervikuna.</p>
+<main>
+<section class="sec" data-search><h2>25 — Ligipääsuteede filosoofia ja tehnoloogia (paarlehed)</h2>{intro}</section>
+{''.join(sections)}
+</main>
+<section class="hist" id="versioonid" data-search>
+<h2>Versiooniajalugu — kõik versioonid v1–v{VERSION}, igaüks lingitud</h2>
+<p>Loendamine: iga deploy = +1 uuendus. Iga versioon jääb alles ja nähtavaks, ka vaheversioonid, kus info ei muutunud — need näitavad ausalt, kuidas halb disain ja segadus tekkis. Halvad versioonid on märgitud õppetunnina, neid ei peideta ega kustutata kunagi. Sildid on tuletatud failide erinevustest ja GitHubi ajaloost 2026-12-28; mida ei teata, seda ei mõelda välja.</p>
+<div class="tw"><table><tr><th>Versioon</th><th>Muutuse liik</th><th>Mis muutus</th><th>Õppetund / märge</th></tr>{hist_rows}</table></div>
+</section>
+<p class="small">Allikas: dokument 25 (ligipääsuteede filosoofia ja tehnoloogia), täistekst tervikuna ülal, sh §7 AI-radarid ja Review-Advance. Leht genereeritakse sellest skriptiga build_ligipaas.py; uuendatakse dokumendi muutumisel ja iga uus versioon lisatakse ajalukku, vana jääb alles. Koopiad: GitHub Maailmaparandus/iDee docs/ligipaas/ ja Drive Startupideas-mirror. Avalik, aga noindex. Saladusi siin ei ole — võtmed elavad mujal.</p>
 <script>
 function f(){{const q=document.getElementById('q').value.toLowerCase();
 document.querySelectorAll('[data-search]').forEach(el=>{{el.style.display=el.textContent.toLowerCase().includes(q)?'':'none'}})}}
 </script></body></html>
 """
+# secret scan of final page too
+hits = sum(len(re.findall(p, page)) for p in SECRET)
+if hits:
+    sys.exit(f"REFUSING: {hits} secret shapes in generated page")
 OUT.write_text(page, encoding="utf-8")
-print("wrote", OUT, len(page.encode()), "bytes; sections", len(cards), "; secret shapes 0")
+print("wrote", OUT, len(page.encode()), "bytes; sections", len(sections), "; version", VERSION, "; secret shapes 0")
