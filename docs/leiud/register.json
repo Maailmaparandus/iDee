@@ -3259,7 +3259,7 @@
   },
   {
    "category": "wildcard / portable user space / offline passport",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "M",
    "found_at": "2026-12-28",
    "found_by": "hourly scout",
@@ -3273,13 +3273,18 @@
      "at": "2026-12-28",
      "by": "hourly scout angle3",
      "note": "Keep: one-file passport shape, 20+ years alive. Advance now: RES-093 relation + save-friction counter sharpened (Chromium self-save exists, elsewhere download-copy); stays inbox 74, primary licence fetch still owed. Advance next: fetch TiddlyWiki5 primary vs Offidia in C50 spike, pick smaller pattern. Risk+guard: never only copy, strip private fields."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16",
+     "note": "Keep: one-file app+data passport shape, alive since 2004. Advance now: inbox->verified score_total 74 unchanged; primary licence page fetched (BSD-3-Clause, v5.4.1, user content rights unchanged), independent checks report code pushed 2026-12-25 / v5.4.1 2026-07-10. Advance next: C50 spike compares TiddlyWiki-size file vs Offidia RES-093 vs plain JSON receipt; export must be read-only passport first, editable wiki second. Risk+guard: saving friction (helper/File System Access/download-copy, mobile clunky), no permissions/concurrent edit, whole file in memory, steep tiddler/filter model; copy lane only, strip private fields, never only copy, never blocks C02."
     }
    ],
    "id": "RES-079",
    "idee_use": "Advances C02/C11/C03 portability: steal the self-carrying file as an idea-passport export shape (one downloadable HTML that shows the idea, its history/relations and a re-post/import link offline, Kindad-style) and as a userspace seed a poster can keep on USB/email/Git; iDee register stays canonical, file is a copy that survives iDee/host death, never a posting gate.",
    "kind": "code",
-   "last_verified": "2026-12-28",
-   "license_or_cost": "BSD-3-Clause per independent Dec 2026 checks of the primary repo (primary licence file not fetched this run, stays inbox); free, no hosting needed for single-file use; plugins/media/user content keep own rights",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "BSD-3-Clause (primary licence page fetched 2026-12-29: tiddlywiki.com/static/License.html, v5.4.1, copyright Jeremy Ruston/UnaMesa, content stored remains user's); free, no hosting needed for single-file use; plugins/media/user content keep own rights",
    "name": "TiddlyWiki (single-file self-saving HTML wiki)",
    "relations": [
     {
@@ -3295,17 +3300,20 @@
      "rel": "Offidia (Dec 2026, MIT) proves the modern version: inert JSON block + Chromium File System Access self-save, code byte-identical; TiddlyWiki save friction counter now has a named fix lane, Chromium-only"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: saving is the friction - a browser page cannot simply write itself back (needs File System Access API/helper/extension/Node server/WebDAV; mobile/iOS save-as dance), no permissions or concurrent editing, whole wiki loads into memory (10k+ tiddlers slow), tiddler/filter/macro learning curve and dated UI, single file can contain executable scripts + private data if shared carelessly. Guard: export/viewer copy first (read + re-import), never the only copy, strip tokens/private fields, dyslexia-first skin is ours not TiddlyWiki default. ADVANCE 2026-12-28 angle3: Offidia RES-093 shows save friction is solvable in Chromium (grant once, write-back per edit) but Firefox/Safari/mobile still save-as - passport export must degrade to download-copy everywhere, self-save is progressive enhancement.",
+   "risk_counter": "COUNTER 2026-12-28: saving is the friction - a browser page cannot simply write itself back (needs File System Access API/helper/extension/Node server/WebDAV; mobile/iOS save-as dance), no permissions or concurrent editing, whole wiki loads into memory (10k+ tiddlers slow), tiddler/filter/macro learning curve and dated UI, single file can contain executable scripts + private data if shared carelessly. Guard: export/viewer copy first (read + re-import), never the only copy, strip tokens/private fields, dyslexia-first skin is ours not TiddlyWiki default. ADVANCE 2026-12-28 angle3: Offidia RES-093 shows save friction is solvable in Chromium (grant once, write-back per edit) but Firefox/Safari/mobile still save-as - passport export must degrade to download-copy everywhere, self-save is progressive enhancement. COUNTER 2026-12-29: independent review confirms single-file cannot save itself without helper/extension/Node/WebDAV and multi-user stops at last-write-wins; iDee passport export should therefore be generated read-only HTML+embedded JSON, not a live editable wiki, unless C50 proves save flow on phone.",
    "score_1_5": 4,
    "score_total": 74,
-   "source_url": "https://hostedsoftware.org/tools/tiddlywiki/",
+   "source_url": "https://tiddlywiki.com/static/License.html",
    "sources": [
     "https://hostedsoftware.org/tools/tiddlywiki/",
     "https://grasppy.com/radar/repo/TiddlyWiki/TiddlyWiki5/",
-    "https://dont-have-money.vercel.app/tool/tiddlywiki"
+    "https://dont-have-money.vercel.app/tool/tiddlywiki",
+    "https://tiddlywiki.com/static/License.html",
+    "https://selfhostindex.com/app/tiddlywiki/",
+    "https://en.wikipedia.org/wiki/TiddlyWiki"
    ],
-   "status": "inbox",
-   "url": "https://hostedsoftware.org/tools/tiddlywiki/",
+   "status": "verified",
+   "url": "https://tiddlywiki.com/static/License.html",
    "why_cool": "A whole wiki/notebook inside ONE self-contained HTML file (app + tiddlers + tags + search + plugins, optional AES encryption), no server/install/account, alive since 2004: independent checks Dec 2026 report BSD-3-Clause, v5.4.1 (2026-07-10), code pushed 2026-12-25, 396 commits/12mo; Node.js edition keeps tiddlers as files and can build the single-file copy."
   },
   {
