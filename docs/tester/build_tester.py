@@ -5,7 +5,7 @@ import json, pathlib, datetime, html, re
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = pathlib.Path(__file__).parent
 today = datetime.date.today().isoformat()
-VERSION = 2
+VERSION = 3
 gates = json.loads((ROOT/"data/varavad-register.json").read_text())["gates"]
 regs = json.loads((ROOT/"data/registrid-register.json").read_text())["registries"]
 gate_rows = [{"id":g["id"],"name":g["name"],"country":g["country"],"url":g["url"],
@@ -40,7 +40,7 @@ pre{background:#111;color:#eee;padding:12px;border-radius:8px;overflow:auto;max-
 body.big{font-size:20px;line-height:1.7}body.big pre{font-size:16px}
 </style></head><body>
 <header><h1>Endpointide tester — proovi ise, vali ise</h1>
-<p>Versioon __V__ · uuendusi 1 · __TODAY__ · versioonid: v1 <a href="vana-v1.html">vana-v1.html</a>, v__V__ (see leht)
+<p>Versioon __V__ · uuendusi 2 · __TODAY__ · versioonid: v1 <a href="vana-v1.html">vana-v1.html</a>, v2 <a href="vana-v2.html">vana-v2.html</a>, v__V__ (see leht)
 <button onclick="document.body.classList.toggle('big')">Suur tekst</button></p>
 <nav><a href="https://idee-juhtpaneel-eesti1.vercel.app/">Juhtpaneel</a>
 <a href="https://idee-varavad-eesti1.vercel.app/">Väravad</a>
@@ -123,6 +123,42 @@ API aadress on masinatele.</p>
 <span id="fcnt"></span>
 <div class="tw"><table id="ftab"><thead><tr><th>Nimi</th><th>Riik/sektor</th><th>Aadress</th><th>API / mood</th><th>Anonüümne</th></tr></thead><tbody>__ROWS__</tbody></table></div>
 
+
+<h2>5. GitHubi nimed — isikukonto või organisatsioon</h2>
+<p>MCP registri GitHubi nimeruum tuleb konto nimest: isikukonto <b>Jumalale</b> annab
+<code>io.github.jumalale/rakendus</code>, organisatsioon <b>Maailmaparandus</b> annab
+<code>io.github.maailmaparandus/rakendus</code>. Mõlemad on meie omad ja mõlemat saab kasutada
+eri endpointidele. Domeeninimi <code>ee.startupideas/rakendus</code> on neist sõltumatu ja püsivam.</p>
+<div class="grid">
+<div class="card"><h3>Isikukonto Jumalale</h3><p>Lihtne tee: <code>mcp-publisher login github</code>
+annab isikliku nimeruumi. Sobib katseteks ja isiklikele tööriistadele. Nimi sõltub ühest inimesest
+ja konto nimest.</p></div>
+<div class="card"><h3>Organisatsioon Maailmaparandus</h3><p>Brändi tee: organisatsiooni nimeruum
+nõuab, et avaldaja on organisatsiooni <b>Owner</b> ja avaldamine käib GitHub Actions OIDC või
+piiratud PAT teed, mitte tavalise sisselogimisega. Sobib avalikele toodetele, mitu inimest ja AI-d
+saavad sama nime all töötada.</p></div>
+<div class="card"><h3>Uued organisatsioonid reserveerivad nimed</h3><p>Iga uus GitHubi organisatsioon
+võtab oma nime igaveseks ära teiste eest ja annab uue nimeruumi, näiteks
+<code>io.github.arvutiministeerium/varavad</code>. Hea brändinimi tasub varakult kinni panna,
+enne kui keegi teine selle võtab. Kontosid siin ei looda, see on omaniku klikk.</p></div>
+<div class="card"><h3>Ümbernimetamine lõhub</h3><p>Konto või organisatsiooni ümbernimetamine muudab
+nimeruumi ja lingid; vana registrinimi ei liigu kaasa. Vali stabiilne brändinimi kohe alguses ja
+ära nimeta ümber. Sama kehtib domeeni kohta: domeen on kõige püsivam alus.</p></div>
+</div>
+<h3>Nimede saadavus, kontrollitud GitHubi avalikust API-st __TODAY__</h3>
+<div class="tw"><table><thead><tr><th>Nimi</th><th>Olek</th><th>Mida tähendab</th></tr></thead><tbody>
+<tr><td><code>Jumalale</code></td><td>olemas, isikukonto (meie)</td><td><code>io.github.jumalale/*</code> kasutatav</td></tr>
+<tr><td><code>Maailmaparandus</code></td><td>olemas, organisatsioon (meie)</td><td><code>io.github.maailmaparandus/*</code> Owner + OIDC/PAT teega</td></tr>
+<tr><td><code>startupideas</code></td><td>võetud (teine isikukonto)</td><td>GitHubi teed ei saa, domeenitee ee.startupideas jääb</td></tr>
+<tr><td><code>idee</code></td><td>võetud (teine isikukonto)</td><td>kasuta idee-ee varianti</td></tr>
+<tr><td><code>arvutiministeerium</code></td><td>kirjet ei leitud (404)</td><td>tõenäoliselt vaba organisatsiooniks</td></tr>
+<tr><td><code>linnapea</code></td><td>kirjet ei leitud (404)</td><td>tõenäoliselt vaba</td></tr>
+<tr><td><code>kriminaalpolitsei</code></td><td>kirjet ei leitud (404)</td><td>tõenäoliselt vaba, mitteametliku märgega</td></tr>
+<tr><td><code>sihtasutus</code></td><td>kirjet ei leitud (404)</td><td>tõenäoliselt vaba</td></tr>
+<tr><td><code>startupideas-ee</code>, <code>idee-ee</code>, <code>arvutiministeerium-ee</code>, <code>linnapea-ee</code>, <code>patt-ee</code>, <code>jumalale-ee</code></td><td>kirjet ei leitud (404)</td><td>-ee variandid tõenäoliselt vabad</td></tr>
+</tbody></table></div>
+<p class="m">404 ei garanteeri vabadust (nimi võib olla reserveeritud või blokeeritud);
+lõplik tõde selgub loomise hetkel. Kontrollitud __TODAY__, kontosid ei loodud.</p>
 <p class="m">Tester kasutab oma lubatud aadresside vahendajat (proxy, <code>/api/test</code>), sest mõni
 värav blokeerib brauseri otsepäringu. Proxy edastab ainult GET/POST päringu ilma
 saladusteta. curl näide töötab ka ilma proxy'ta.</p>

@@ -1,0 +1,226 @@
+<!doctype html><html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Endpointide tester — proovi ise, vali ise</title>
+<style>
+body{font-family:system-ui,sans-serif;font-size:16px;line-height:1.55;letter-spacing:.01em;margin:0;padding:14px}
+h1{font-size:24px;margin:0}h2{font-size:20px;margin:26px 0 8px;border-top:3px solid #333;padding-top:14px}
+header{border-bottom:2px solid #333;padding-bottom:8px}nav a{margin-right:14px;font-size:17px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:850px){.grid{grid-template-columns:1fr}}
+.card{border:2px solid #999;border-radius:10px;padding:12px}.card h3{margin:0 0 6px;font-size:17px}
+button{font-size:18px;padding:12px 20px;border-radius:10px;border:2px solid #333;background:#eef;cursor:pointer;margin:4px 4px 4px 0}
+button.run{background:#14532d;color:#fff;font-size:22px;padding:16px 34px}
+button.sel{background:#333;color:#fff}
+input,textarea,select{font-size:16px;padding:10px;width:100%;box-sizing:border-box}
+textarea{font-family:ui-monospace,monospace;min-height:110px}
+pre{background:#111;color:#eee;padding:12px;border-radius:8px;overflow:auto;max-height:480px;font-size:13.5px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere}
+.m{color:#333;font-size:15px;overflow-wrap:anywhere}p,li{max-width:68ch}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:6px;text-align:left;vertical-align:top}
+.stat{font-size:19px;font-weight:700}.ok{color:#14532d}.bad{color:#991b1b}
+body.big{font-size:20px;line-height:1.7}body.big pre{font-size:16px}
+</style></head><body>
+<header><h1>Endpointide tester — proovi ise, vali ise</h1>
+<p>Versioon 2 · uuendusi 1 · 2026-12-29 · versioonid: v1 <a href="vana-v1.html">vana-v1.html</a>, v2 (see leht)
+<button onclick="document.body.classList.toggle('big')">Suur tekst</button></p>
+<nav><a href="https://idee-juhtpaneel-eesti1.vercel.app/">Juhtpaneel</a>
+<a href="https://idee-varavad-eesti1.vercel.app/">Väravad</a>
+<a href="https://idee-endpointid-eesti1.vercel.app/">Endpointid</a>
+<a href="https://idee-aadressid-eesti1.vercel.app/">Aadressid</a>
+<a href="https://idee-registrid-eesti1.vercel.app/">Registrid</a></nav>
+<p><b>Siin saad iga endpointi (aadressi, kust andmeid küsida) ise käivitada.</b> Vali suur nupp, muuda parameetreid kui tahad,
+vajuta <b>KÄIVITA</b> ja näed kohe: mida saadeti, mida tagasi tuli, kui kiiresti ja kui palju.
+Allpool on kopeeritav kood, et ehitada sama asja peale oma frontend.</p></header>
+
+<h2>1. Vali endpoint ja käivita</h2>
+<div id="presets"><button id="b-search">Väravad: otsi väravaid (search_gates)</button><button id="b-get">Väravad: ühe värava täisinfo (get_gate)</button><button id="b-cards">Väravad: ligipääsukaardid (list_access_cards)</button><button id="b-tools">Väravad: tööriistade nimekiri (tools/list)</button><button id="b-gatesjson">Väravate register.json (kogu andmestik)</button><button id="b-fbi">FBI register.json</button><button id="b-feed">Päevaleidude RSS voog</button><button id="b-atv">Andmete teabevärav MCP: tööriistad</button><button id="b-atvsearch">Andmete teabevärav: otsi andmestikke (transport)</button><button id="b-registry">MCP register: otsi ridu (estonia)</button></div>
+<div class="card">
+<h3 id="ptitle">Vali ülal nupp</h3>
+<p id="pdesc" class="m"></p>
+<label><b>Aadress (URL)</b><input id="url"></label>
+<label><b>Meetod</b><select id="method"><option>GET</option><option>POST</option></select></label>
+<label><b>Saadetav sisu (JSON, POST korral)</b><textarea id="body"></textarea></label>
+<button class="run" onclick="run()">▶ KÄIVITA</button>
+<span id="stat" class="stat"></span>
+<h3>Saadetud päring</h3><pre id="req">—</pre>
+<h3>Tagasi tulnud vastus</h3><pre id="resp">Vajuta KÄIVITA nuppu.</pre>
+<h3>Mida väljad tähendavad</h3><div id="fields"></div>
+<h3>Kopeeri oma frontendi jaoks</h3>
+<p class="m">Sama kutse kolmes keeles. Kleebi oma lehele ja muuda disain oma maitse järgi —
+andmed tulevad samast kohast.</p>
+<b>curl (terminal)</b><pre id="snCurl"></pre>
+<b>JavaScript (veebileht)</b><pre id="snJs"></pre>
+<b>Python</b><pre id="snPy"></pre>
+</div>
+
+<h2>2. Andmebaasi loogika — andmed ei sõltu disainist</h2>
+<div class="grid">
+<div class="card"><h3>Baas on JSON register</h3>
+<p>Iga asi — värav, register, idee, endpoint — on üks kirje JSON failis:
+<code>id</code>, nimi, aadress, väljad, <code>version</code>, kontrollkuupäev, allikas.
+Leht on ainult üks vaade selle peale. Näited elus:
+<a href="https://idee-varavad-eesti1.vercel.app/register.json">väravate register.json</a>,
+<a href="https://idee-fbi-eesti1.vercel.app/register.json">FBI register.json</a>,
+<a href="register.json">selle lehe register.json</a>.</p></div>
+<div class="card"><h3>Üks andmestik, mitu nahka</h3>
+<p>Sama JSON peale saab teha suvalise disaini: tihe tabel, kaardid, kaart, otsing,
+mobiilivaade. Disain vahetub, andmed ja ID-d jäävad. Inimene või teine AI võtab
+JSON-i, loeb väljade tähendused siit lehelt ja ehitab oma frontendi — vibe-koodimise
+algus on ülal kopeeritav kood.</p></div>
+<div class="card"><h3>Versioonid liiguvad andmetega kaasa</h3>
+<p>Kirjel on versioon ja kuupäev, lehel on versiooninumber ja vanad versioonid
+<code>vana-vN.html</code> lingitud. Uus disain kannab üle: andmed + versioon + vanade
+versioonide lingid + allika ja litsentsi märge. Nii ei kao ajalugu disaini vahetades.</p></div>
+<div class="card"><h3>Eksport ja import</h3>
+<p>Register on tavaline fail: lae alla, pane GitHubi, Drive'i või oma serverisse,
+loe sisse ükskõik millises keeles. RSS voog annab uued kirjed tellijale.
+MCP tööriist annab sama andmestiku teisele AI-le küsimise peale.</p></div>
+</div>
+
+<h2>3. Aadressiread — mis on registris avaldatud ja mis on vaba</h2>
+<p>Ametlik MCP register on avalik nimekiri aadressil
+<code>registry.modelcontextprotocol.io</code>. Iga rida on ühe serveri nimi kujul
+<code>omanik/rakendus</code>, näiteks <code>ee.palgakalkulaator/estonian-payroll</code>.
+Vasak pool tuleb domeenist tagurpidi või GitHubi kontost, parem pool valib avaldaja ise.
+Nimi on pärast avaldamist püsiv. Allpool saad ridu elusalt vaadata ja nime vabadust kontrollida.</p>
+<div>
+<button onclick="rows('ee.')">ee. (Eesti domeenid)</button>
+<button onclick="rows('io.github.')">io.github. (GitHub)</button>
+<button onclick="rows('com.')">com. (firmad)</button>
+<button onclick="rows('eu.')">eu. (Euroopa)</button>
+<button onclick="rows('estonia')">estonia (teema)</button>
+</div>
+<label><b>Või kirjuta oma otsing / kontrollitav nimi</b>
+<input id="q" placeholder="näiteks varavad või ee.startupideas/varavad"></label>
+<button onclick="rows(document.getElementById('q').value)">Otsi ridu</button>
+<button onclick="checkName()">Kontrolli nime vabadust</button>
+<p id="rowstat" class="stat"></p>
+<div class="tw"><table id="rowtab"><thead><tr><th>Nimi (rida registris)</th><th>Kirjeldus</th><th>Versioon</th><th>Kaugots / sait</th></tr></thead><tbody></tbody></table></div>
+
+<h2>4. Riikide registrid ja väravad — elus lingid</h2>
+<p>35 väravat riikide kaupa ja 24 maailma registrit. Kliki aadressi ja näed päris kohta;
+API aadress on masinatele.</p>
+<label><b>Otsing</b><input id="fq" placeholder="otsi riiki, nime, MCP, API..." oninput="filt()"></label>
+<span id="fcnt"></span>
+<div class="tw"><table id="ftab"><thead><tr><th>Nimi</th><th>Riik/sektor</th><th>Aadress</th><th>API / mood</th><th>Anonüümne</th></tr></thead><tbody><tr><td>Eesti andmete teabevärav (andmed.eesti.ee)</td><td>EE</td><td><a href="https://andmed.eesti.ee/">https://andmed.eesti.ee/</a></td><td>https://andmed.eesti.ee/api/mcp</td><td>jah</td></tr><tr><td>e-Äriregistri avaandmed (RIK)</td><td>EE</td><td><a href="https://avaandmed.ariregister.rik.ee/">https://avaandmed.ariregister.rik.ee/</a></td><td>https://ariregister.rik.ee/est/api/autocomplete?q=Bolt&amp;company=true</td><td>jah</td></tr><tr><td>Statistikaameti statistika andmebaas</td><td>EE</td><td><a href="https://andmed.stat.ee/api/v1/et/stat">https://andmed.stat.ee/api/v1/et/stat</a></td><td>https://andmed.stat.ee/api/v1/et/stat</td><td>jah</td></tr><tr><td>Maa- ja Ruumiameti geoportaal</td><td>EE</td><td><a href="https://geoportaal.maaamet.ee/">https://geoportaal.maaamet.ee/</a></td><td>https://kaart.maaamet.ee/wms/alus?service=WMS&amp;request=GetCapabilities</td><td>jah</td></tr><tr><td>Keskkonnaportaal (Keskkonnaagentuur)</td><td>EE</td><td><a href="https://keskkonnaportaal.ee/avaandmed">https://keskkonnaportaal.ee/avaandmed</a></td><td>https://keskkonnaandmed.envir.ee/f_kliima_element</td><td>jah</td></tr><tr><td>TAI tervisestatistika andmebaas</td><td>EE</td><td><a href="https://statistika.tai.ee/">https://statistika.tai.ee/</a></td><td>https://statistika.tai.ee/api/v1/et/Andmebaas</td><td>jah</td></tr><tr><td>Riigi Teataja</td><td>EE</td><td><a href="https://www.riigiteataja.ee/">https://www.riigiteataja.ee/</a></td><td>https://www.riigiteataja.ee/avaandmed/ERT/</td><td>jah</td></tr><tr><td>e-riigi koodivaramu</td><td>EE</td><td><a href="https://koodivaramu.eesti.ee/">https://koodivaramu.eesti.ee/</a></td><td>https://koodivaramu.eesti.ee/api/v4/projects?per_page=1</td><td>jah</td></tr><tr><td>DIGAR ja Rahvusraamatukogu Digilab</td><td>EE</td><td><a href="https://www.digar.ee/">https://www.digar.ee/</a></td><td>https://data.digar.ee/repox/OAIHandler?verb=Identify</td><td>jah</td></tr><tr><td>Tallinna avaandmete API</td><td>EE</td><td><a href="https://avaandmed.tallinn.ee/">https://avaandmed.tallinn.ee/</a></td><td>https://avaandmed.tallinn.ee/</td><td>jah</td></tr><tr><td>X-tee teenuste kataloog</td><td>EE</td><td><a href="https://x-tee.ee/">https://x-tee.ee/</a></td><td>https://www.x-tee.ee/catalogue/EE/wsdls/index.json</td><td>jah</td></tr><tr><td>data.europa.eu</td><td>EU</td><td><a href="https://data.europa.eu/en">https://data.europa.eu/en</a></td><td>https://data.europa.eu/api/hub/search/search</td><td>jah</td></tr><tr><td>avoindata.fi (Suomi.fi Open Data)</td><td>FI</td><td><a href="https://www.avoindata.fi/en">https://www.avoindata.fi/en</a></td><td>https://avoindata.suomi.fi/data/api/3/action/package_search?rows=1</td><td>jah</td></tr><tr><td>Sveriges dataportal (dataportal.se)</td><td>SE</td><td><a href="https://www.dataportal.se/en">https://www.dataportal.se/en</a></td><td>https://admin.dataportal.se/store/search?type=solr&amp;query=rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset&amp;limit=1</td><td>jah</td></tr><tr><td>data.gov.lv</td><td>LV</td><td><a href="https://data.gov.lv/eng">https://data.gov.lv/eng</a></td><td>https://data.gov.lv/dati/eng/api/3/action/package_search?rows=1</td><td>jah</td></tr><tr><td>GovData (govdata.de)</td><td>DE</td><td><a href="https://www.govdata.de/">https://www.govdata.de/</a></td><td>https://www.govdata.de/ckan/api/3/action/package_search?rows=1</td><td>jah</td></tr><tr><td>data.overheid.nl</td><td>NL</td><td><a href="https://data.overheid.nl/en">https://data.overheid.nl/en</a></td><td>https://data.overheid.nl/data/api/3/action/package_search?rows=1</td><td>jah</td></tr><tr><td>Open Data DK (opendata.dk)</td><td>DK</td><td><a href="https://www.opendata.dk/">https://www.opendata.dk/</a></td><td>https://admin.opendata.dk/api/3/action/package_search?rows=1</td><td>jah</td></tr><tr><td>data.norge.no (Felles datakatalog)</td><td>NO</td><td><a href="https://data.norge.no/en">https://data.norge.no/en</a></td><td>https://search.api.fellesdatakatalog.digdir.no/search/datasets</td><td>jah</td></tr><tr><td>Otwarte Dane (dane.gov.pl)</td><td>PL</td><td><a href="https://dane.gov.pl/en">https://dane.gov.pl/en</a></td><td>https://api.dane.gov.pl/1.4/datasets?per_page=1</td><td>jah</td></tr><tr><td>data.gouv.fr</td><td>FR</td><td><a href="https://www.data.gouv.fr/">https://www.data.gouv.fr/</a></td><td>https://www.data.gouv.fr/api/1/datasets/?page_size=1</td><td>jah</td></tr><tr><td>datos.gob.es</td><td>ES</td><td><a href="https://datos.gob.es/en">https://datos.gob.es/en</a></td><td>https://datos.gob.es/apidata/catalog/dataset/title.json?_pageSize=1</td><td>jah</td></tr><tr><td>data.gov.ie</td><td>IE</td><td><a href="https://data.gov.ie/">https://data.gov.ie/</a></td><td>https://data.gov.ie/api/3/action/package_search?rows=1</td><td>jah</td></tr><tr><td>Národní katalog otevřených dat (data.gov.cz)</td><td>CZ</td><td><a href="https://data.gov.cz/english/">https://data.gov.cz/english/</a></td><td>https://data.gov.cz/sparql</td><td>jah</td></tr><tr><td>data.gov.uk / National Data Library</td><td>UK</td><td><a href="https://data.gov.uk/">https://data.gov.uk/</a></td><td>https://data.gov.uk/api/3/action/package_search?rows=1</td><td>jah</td></tr><tr><td>Data.gov / catalog.data.gov</td><td>US</td><td><a href="https://data.gov/">https://data.gov/</a></td><td>REST API</td><td>jah</td></tr><tr><td>Open Government Canada</td><td>CA</td><td><a href="https://open.canada.ca/en/open-data">https://open.canada.ca/en/open-data</a></td><td>https://open.canada.ca/data/api/3/action/package_search?rows=1</td><td>jah</td></tr><tr><td>data.gov.sg</td><td>SG</td><td><a href="https://data.gov.sg/">https://data.gov.sg/</a></td><td>https://api-production.data.gov.sg/v2/public/api/datasets?limit=1</td><td>jah</td></tr><tr><td>World Bank Data</td><td>GLOBAL</td><td><a href="https://data.worldbank.org/">https://data.worldbank.org/</a></td><td>https://api.worldbank.org/v2/country/EE?format=json</td><td>jah</td></tr><tr><td>Eurostat</td><td>EU</td><td><a href="https://ec.europa.eu/eurostat">https://ec.europa.eu/eurostat</a></td><td>https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&amp;lang=en&amp;geo=EE&amp;time=2023</td><td>jah</td></tr><tr><td>OpenStreetMap / Overpass API</td><td>GLOBAL</td><td><a href="https://overpass-api.de/">https://overpass-api.de/</a></td><td>https://overpass-api.de/api/interpreter</td><td>jah</td></tr><tr><td>Wikidata Query Service</td><td>GLOBAL</td><td><a href="https://query.wikidata.org/">https://query.wikidata.org/</a></td><td>https://query.wikidata.org/sparql</td><td>jah</td></tr><tr><td>Internet Archive</td><td>GLOBAL</td><td><a href="https://archive.org/">https://archive.org/</a></td><td>https://archive.org/advancedsearch.php?q=test&amp;output=json&amp;rows=1</td><td>jah</td></tr><tr><td>GitHub</td><td>GLOBAL</td><td><a href="https://github.com/">https://github.com/</a></td><td>https://api.github.com/</td><td>jah</td></tr><tr><td>Hugging Face Datasets</td><td>GLOBAL</td><td><a href="https://huggingface.co/">https://huggingface.co/</a></td><td>https://huggingface.co/api/datasets?limit=1</td><td>jah</td></tr><tr><td>OpenAlex</td><td>teadus</td><td><a href="https://openalex.org">https://openalex.org</a></td><td>REST api.openalex.org · veeb+API</td><td>jah, võti soovituslik</td></tr><tr><td>ORCID</td><td>teadus</td><td><a href="https://orcid.org">https://orcid.org</a></td><td>pub.orcid.org REST · veeb+API</td><td>jah lugemine</td></tr><tr><td>Crossref</td><td>teadus</td><td><a href="https://www.crossref.org">https://www.crossref.org</a></td><td>api.crossref.org REST · API</td><td>jah</td></tr><tr><td>arXiv</td><td>teadus</td><td><a href="https://arxiv.org">https://arxiv.org</a></td><td>export.arxiv.org Atom · veeb+API</td><td>jah</td></tr><tr><td>ETIS</td><td>teadus</td><td><a href="https://www.etis.ee">https://www.etis.ee</a></td><td>avalik API piiratud · veeb</td><td>jah sirvimine</td></tr><tr><td>Europe PMC</td><td>tervis</td><td><a href="https://europepmc.org">https://europepmc.org</a></td><td>REST ebi.ac.uk · veeb+API</td><td>jah</td></tr><tr><td>IAEA INIS</td><td>energia</td><td><a href="https://inis.iaea.org">https://inis.iaea.org</a></td><td>piiratud · veeb</td><td>jah sirvimine</td></tr><tr><td>IAEA PRIS</td><td>energia</td><td><a href="https://pris.iaea.org/PRIS/home.aspx">https://pris.iaea.org/PRIS/home.aspx</a></td><td>ei avalikku · veeb</td><td>jah</td></tr><tr><td>ENTSO-E Transparency</td><td>energia</td><td><a href="https://transparency.entsoe.eu">https://transparency.entsoe.eu</a></td><td>API võtmega · veeb+API</td><td>veeb jah, API konto</td></tr><tr><td>EUR-Lex</td><td>oigus</td><td><a href="https://eur-lex.europa.eu">https://eur-lex.europa.eu</a></td><td>CELLAR/SPARQL · veeb+API</td><td>jah</td></tr><tr><td>Riigi Teataja</td><td>oigus</td><td><a href="https://www.riigiteataja.ee">https://www.riigiteataja.ee</a></td><td>piiratud · veeb</td><td>jah</td></tr><tr><td>Espacenet</td><td>patendid</td><td><a href="https://worldwide.espacenet.com">https://worldwide.espacenet.com</a></td><td>OPS API võtmega · veeb+API</td><td>veeb jah</td></tr><tr><td>WIPO PatentScope</td><td>patendid</td><td><a href="https://patentscope.wipo.int">https://patentscope.wipo.int</a></td><td>piiratud · veeb</td><td>jah</td></tr><tr><td>OpenCorporates</td><td>ettevotted</td><td><a href="https://opencorporates.com">https://opencorporates.com</a></td><td>API võtmega · veeb+API</td><td>veeb jah</td></tr><tr><td>GLEIF LEI</td><td>ettevotted</td><td><a href="https://www.gleif.org">https://www.gleif.org</a></td><td>api.gleif.org REST · API</td><td>jah</td></tr><tr><td>GeoNames</td><td>geo</td><td><a href="https://www.geonames.org">https://www.geonames.org</a></td><td>API kasutajanimega · veeb+API</td><td>veeb jah</td></tr><tr><td>OSM Nominatim</td><td>geo</td><td><a href="https://nominatim.openstreetmap.org">https://nominatim.openstreetmap.org</a></td><td>REST · API</td><td>jah piiranguga</td></tr><tr><td>ClinicalTrials.gov</td><td>tervis</td><td><a href="https://clinicaltrials.gov">https://clinicaltrials.gov</a></td><td>REST v2 · veeb+API</td><td>jah</td></tr><tr><td>npm registry</td><td>tarkvara</td><td><a href="https://www.npmjs.com">https://www.npmjs.com</a></td><td>registry.npmjs.org · API</td><td>jah</td></tr><tr><td>PyPI</td><td>tarkvara</td><td><a href="https://pypi.org">https://pypi.org</a></td><td>pypi.org JSON API · API</td><td>jah</td></tr><tr><td>Docker Hub</td><td>tarkvara</td><td><a href="https://hub.docker.com">https://hub.docker.com</a></td><td>hub.docker.com/v2 · veeb+API</td><td>jah lugemine</td></tr><tr><td>Hugging Face</td><td>ai</td><td><a href="https://huggingface.co">https://huggingface.co</a></td><td>huggingface.co/api · veeb+API</td><td>jah lugemine</td></tr><tr><td>Wikidata</td><td>teadus</td><td><a href="https://www.wikidata.org">https://www.wikidata.org</a></td><td>wbsearchentities + SPARQL · veeb+API+SPARQL</td><td>jah</td></tr><tr><td>data.europa.eu</td><td>andmed</td><td><a href="https://data.europa.eu">https://data.europa.eu</a></td><td>hub search API · veeb+API</td><td>jah</td></tr></tbody></table></div>
+
+<p class="m">Tester kasutab oma lubatud aadresside vahendajat (proxy, <code>/api/test</code>), sest mõni
+värav blokeerib brauseri otsepäringu. Proxy edastab ainult GET/POST päringu ilma
+saladusteta. curl näide töötab ka ilma proxy'ta.</p>
+<script>
+const DATA={"gates": [{"id": "ee-andmed-eesti", "name": "Eesti andmete teabevärav (andmed.eesti.ee)", "country": "EE", "url": "https://andmed.eesti.ee/", "api": "https://andmed.eesti.ee/api/mcp", "machine": ["MCP", "REST API", "RSS"], "anon": true, "licence": "kontrollimata"}, {"id": "ee-ariregister-avaandmed", "name": "e-Äriregistri avaandmed (RIK)", "country": "EE", "url": "https://avaandmed.ariregister.rik.ee/", "api": "https://ariregister.rik.ee/est/api/autocomplete?q=Bolt&company=true", "machine": ["REST API", "CSV download", "JSON download", "XML download"], "anon": true, "licence": "CC BY 4.0"}, {"id": "ee-statistikaamet-andmebaas", "name": "Statistikaameti statistika andmebaas", "country": "EE", "url": "https://andmed.stat.ee/api/v1/et/stat", "api": "https://andmed.stat.ee/api/v1/et/stat", "machine": ["REST API", "CSV download"], "anon": true, "licence": "CC BY-SA 4.0"}, {"id": "ee-geoportaal-maaruum", "name": "Maa- ja Ruumiameti geoportaal", "country": "EE", "url": "https://geoportaal.maaamet.ee/", "api": "https://kaart.maaamet.ee/wms/alus?service=WMS&request=GetCapabilities", "machine": ["WMS", "WFS"], "anon": true, "licence": "kontrollimata"}, {"id": "ee-keskkonnaportaal", "name": "Keskkonnaportaal (Keskkonnaagentuur)", "country": "EE", "url": "https://keskkonnaportaal.ee/avaandmed", "api": "https://keskkonnaandmed.envir.ee/f_kliima_element", "machine": ["REST API", "WMS", "WFS", "CSV download", "DCAT"], "anon": true, "licence": "CC-BY 4.0 (osa levitusi)"}, {"id": "ee-tai-tervisestatistika", "name": "TAI tervisestatistika andmebaas", "country": "EE", "url": "https://statistika.tai.ee/", "api": "https://statistika.tai.ee/api/v1/et/Andmebaas", "machine": ["REST API", "CSV download"], "anon": true, "licence": "kontrollimata"}, {"id": "ee-riigi-teataja", "name": "Riigi Teataja", "country": "EE", "url": "https://www.riigiteataja.ee/", "api": "https://www.riigiteataja.ee/avaandmed/ERT/", "machine": ["XML download"], "anon": true, "licence": "kontrollimata"}, {"id": "ee-koodivaramu", "name": "e-riigi koodivaramu", "country": "EE", "url": "https://koodivaramu.eesti.ee/", "api": "https://koodivaramu.eesti.ee/api/v4/projects?per_page=1", "machine": ["REST API", "Git"], "anon": true, "licence": "kontrollimata"}, {"id": "ee-digar-digilab", "name": "DIGAR ja Rahvusraamatukogu Digilab", "country": "EE", "url": "https://www.digar.ee/", "api": "https://data.digar.ee/repox/OAIHandler?verb=Identify", "machine": ["OAI-PMH", "XML download", "CSV download"], "anon": true, "licence": "CC0 1.0 (Digilabi metaandmed)"}, {"id": "ee-tallinn-avaandmed", "name": "Tallinna avaandmete API", "country": "EE", "url": "https://avaandmed.tallinn.ee/", "api": "https://avaandmed.tallinn.ee/", "machine": ["REST API"], "anon": true, "licence": "kontrollimata"}, {"id": "ee-x-tee-kataloog", "name": "X-tee teenuste kataloog", "country": "EE", "url": "https://x-tee.ee/", "api": "https://www.x-tee.ee/catalogue/EE/wsdls/index.json", "machine": ["WSDL", "OpenAPI"], "anon": "unverified", "licence": "kontrollimata"}, {"id": "eu-data-europa", "name": "data.europa.eu", "country": "EU", "url": "https://data.europa.eu/en", "api": "https://data.europa.eu/api/hub/search/search", "machine": ["REST API", "SPARQL", "DCAT-AP", "MCP (third-party)"], "anon": true, "licence": "unverified (per-dataset)"}, {"id": "fi-avoindata", "name": "avoindata.fi (Suomi.fi Open Data)", "country": "FI", "url": "https://www.avoindata.fi/en", "api": "https://avoindata.suomi.fi/data/api/3/action/package_search?rows=1", "machine": ["CKAN API"], "anon": "unverified", "licence": "kontrollimata"}, {"id": "se-dataportal", "name": "Sveriges dataportal (dataportal.se)", "country": "SE", "url": "https://www.dataportal.se/en", "api": "https://admin.dataportal.se/store/search?type=solr&query=rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset&limit=1", "machine": ["REST API", "SPARQL", "DCAT-AP"], "anon": true, "licence": "unverified (per-dataset)"}, {"id": "lv-data-gov", "name": "data.gov.lv", "country": "LV", "url": "https://data.gov.lv/eng", "api": "https://data.gov.lv/dati/eng/api/3/action/package_search?rows=1", "machine": ["CKAN API"], "anon": true, "licence": "CC0-1.0 näidistes; per-dataset"}, {"id": "de-govdata", "name": "GovData (govdata.de)", "country": "DE", "url": "https://www.govdata.de/", "api": "https://www.govdata.de/ckan/api/3/action/package_search?rows=1", "machine": ["CKAN API", "DCAT-AP"], "anon": true, "licence": "Datenlizenz Deutschland Zero 2.0 näidistes"}, {"id": "nl-data-overheid", "name": "data.overheid.nl", "country": "NL", "url": "https://data.overheid.nl/en", "api": "https://data.overheid.nl/data/api/3/action/package_search?rows=1", "machine": ["CKAN API"], "anon": true, "licence": "CC-BY 4.0 näidistes"}, {"id": "dk-opendata", "name": "Open Data DK (opendata.dk)", "country": "DK", "url": "https://www.opendata.dk/", "api": "https://admin.opendata.dk/api/3/action/package_search?rows=1", "machine": ["CKAN API"], "anon": true, "licence": "kontrollimata"}, {"id": "no-data-norge", "name": "data.norge.no (Felles datakatalog)", "country": "NO", "url": "https://data.norge.no/en", "api": "https://search.api.fellesdatakatalog.digdir.no/search/datasets", "machine": ["REST API", "SPARQL", "DCAT-AP", "MCP (third-party)"], "anon": true, "licence": "unverified (per-dataset)"}, {"id": "pl-dane-gov", "name": "Otwarte Dane (dane.gov.pl)", "country": "PL", "url": "https://dane.gov.pl/en", "api": "https://api.dane.gov.pl/1.4/datasets?per_page=1", "machine": ["REST API"], "anon": true, "licence": "kontrollimata"}, {"id": "fr-data-gouv", "name": "data.gouv.fr", "country": "FR", "url": "https://www.data.gouv.fr/", "api": "https://www.data.gouv.fr/api/1/datasets/?page_size=1", "machine": ["REST API"], "anon": true, "licence": "lov2 näidises"}, {"id": "es-datos-gob", "name": "datos.gob.es", "country": "ES", "url": "https://datos.gob.es/en", "api": "https://datos.gob.es/apidata/catalog/dataset/title.json?_pageSize=1", "machine": ["REST API", "DCAT-AP"], "anon": true, "licence": "kontrollimata"}, {"id": "ie-data-gov", "name": "data.gov.ie", "country": "IE", "url": "https://data.gov.ie/", "api": "https://data.gov.ie/api/3/action/package_search?rows=1", "machine": ["CKAN API"], "anon": true, "licence": "Segu näidistes: CC-BY-4.0 jt"}, {"id": "cz-data-gov", "name": "Národní katalog otevřených dat (data.gov.cz)", "country": "CZ", "url": "https://data.gov.cz/english/", "api": "https://data.gov.cz/sparql", "machine": ["SPARQL", "DCAT-AP"], "anon": "unverified", "licence": "kontrollimata"}, {"id": "uk-data-gov-uk", "name": "data.gov.uk / National Data Library", "country": "UK", "url": "https://data.gov.uk/", "api": "https://data.gov.uk/api/3/action/package_search?rows=1", "machine": ["CKAN API", "REST API"], "anon": true, "licence": "Open Government Licence v3.0 saidile; iga andmekogu litsents eraldi kontrollida"}, {"id": "us-data-gov", "name": "Data.gov / catalog.data.gov", "country": "US", "url": "https://data.gov/", "api": "", "machine": ["REST API"], "anon": true, "licence": "kontrollimata"}, {"id": "ca-open-canada", "name": "Open Government Canada", "country": "CA", "url": "https://open.canada.ca/en/open-data", "api": "https://open.canada.ca/data/api/3/action/package_search?rows=1", "machine": ["CKAN API", "REST API"], "anon": true, "licence": "Open Government Licence - Canada (esimese kirje license_title curl-vastuses)"}, {"id": "sg-data-gov-sg", "name": "data.gov.sg", "country": "SG", "url": "https://data.gov.sg/", "api": "https://api-production.data.gov.sg/v2/public/api/datasets?limit=1", "machine": ["REST API"], "anon": true, "licence": "kontrollimata"}, {"id": "world-world-bank", "name": "World Bank Data", "country": "GLOBAL", "url": "https://data.worldbank.org/", "api": "https://api.worldbank.org/v2/country/EE?format=json", "machine": ["REST API"], "anon": true, "licence": "kontrollimata"}, {"id": "eu-eurostat", "name": "Eurostat", "country": "EU", "url": "https://ec.europa.eu/eurostat", "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=en&geo=EE&time=2023", "machine": ["REST API", "JSON-stat"], "anon": true, "licence": "kontrollimata"}, {"id": "world-openstreetmap-overpass", "name": "OpenStreetMap / Overpass API", "country": "GLOBAL", "url": "https://overpass-api.de/", "api": "https://overpass-api.de/api/interpreter", "machine": ["REST API", "Overpass QL", "XML API"], "anon": true, "licence": "ODbL (Overpass vastuse copyright ja OSM capabilities license link)"}, {"id": "world-wikidata", "name": "Wikidata Query Service", "country": "GLOBAL", "url": "https://query.wikidata.org/", "api": "https://query.wikidata.org/sparql", "machine": ["SPARQL", "REST API", "MCP", "dumps"], "anon": true, "licence": "CC0 (Wikidata Data access leht otsingutulemuses)"}, {"id": "world-internet-archive", "name": "Internet Archive", "country": "GLOBAL", "url": "https://archive.org/", "api": "https://archive.org/advancedsearch.php?q=test&output=json&rows=1", "machine": ["REST API", "advancedsearch JSON"], "anon": true, "licence": "kontrollimata"}, {"id": "world-github", "name": "GitHub", "country": "GLOBAL", "url": "https://github.com/", "api": "https://api.github.com/", "machine": ["REST API", "MCP"], "anon": true, "licence": "kontrollimata"}, {"id": "world-hugging-face-datasets", "name": "Hugging Face Datasets", "country": "GLOBAL", "url": "https://huggingface.co/", "api": "https://huggingface.co/api/datasets?limit=1", "machine": ["REST API", "MCP"], "anon": true, "licence": "iga andmekogu kaardil eraldi, cardData.license"}], "regs": [{"name": "OpenAlex", "sector": "teadus", "url": "https://openalex.org", "mode": "veeb+API", "api": "REST api.openalex.org", "rss": "ei", "anon": "jah, võti soovituslik"}, {"name": "ORCID", "sector": "teadus", "url": "https://orcid.org", "mode": "veeb+API", "api": "pub.orcid.org REST", "rss": "ei", "anon": "jah lugemine"}, {"name": "Crossref", "sector": "teadus", "url": "https://www.crossref.org", "mode": "API", "api": "api.crossref.org REST", "rss": "jah (vood)", "anon": "jah"}, {"name": "arXiv", "sector": "teadus", "url": "https://arxiv.org", "mode": "veeb+API", "api": "export.arxiv.org Atom", "rss": "jah kategooriati", "anon": "jah"}, {"name": "ETIS", "sector": "teadus", "url": "https://www.etis.ee", "mode": "veeb", "api": "avalik API piiratud", "rss": "ei teada", "anon": "jah sirvimine"}, {"name": "Europe PMC", "sector": "tervis", "url": "https://europepmc.org", "mode": "veeb+API", "api": "REST ebi.ac.uk", "rss": "jah otsinguvoog", "anon": "jah"}, {"name": "IAEA INIS", "sector": "energia", "url": "https://inis.iaea.org", "mode": "veeb", "api": "piiratud", "rss": "ei", "anon": "jah sirvimine"}, {"name": "IAEA PRIS", "sector": "energia", "url": "https://pris.iaea.org/PRIS/home.aspx", "mode": "veeb", "api": "ei avalikku", "rss": "ei", "anon": "jah"}, {"name": "ENTSO-E Transparency", "sector": "energia", "url": "https://transparency.entsoe.eu", "mode": "veeb+API", "api": "API võtmega", "rss": "ei", "anon": "veeb jah, API konto"}, {"name": "EUR-Lex", "sector": "oigus", "url": "https://eur-lex.europa.eu", "mode": "veeb+API", "api": "CELLAR/SPARQL", "rss": "jah", "anon": "jah"}, {"name": "Riigi Teataja", "sector": "oigus", "url": "https://www.riigiteataja.ee", "mode": "veeb", "api": "piiratud", "rss": "jah", "anon": "jah"}, {"name": "Espacenet", "sector": "patendid", "url": "https://worldwide.espacenet.com", "mode": "veeb+API", "api": "OPS API võtmega", "rss": "ei", "anon": "veeb jah"}, {"name": "WIPO PatentScope", "sector": "patendid", "url": "https://patentscope.wipo.int", "mode": "veeb", "api": "piiratud", "rss": "jah otsing", "anon": "jah"}, {"name": "OpenCorporates", "sector": "ettevotted", "url": "https://opencorporates.com", "mode": "veeb+API", "api": "API võtmega", "rss": "ei", "anon": "veeb jah"}, {"name": "GLEIF LEI", "sector": "ettevotted", "url": "https://www.gleif.org", "mode": "API", "api": "api.gleif.org REST", "rss": "ei", "anon": "jah"}, {"name": "GeoNames", "sector": "geo", "url": "https://www.geonames.org", "mode": "veeb+API", "api": "API kasutajanimega", "rss": "ei", "anon": "veeb jah"}, {"name": "OSM Nominatim", "sector": "geo", "url": "https://nominatim.openstreetmap.org", "mode": "API", "api": "REST", "rss": "ei", "anon": "jah piiranguga"}, {"name": "ClinicalTrials.gov", "sector": "tervis", "url": "https://clinicaltrials.gov", "mode": "veeb+API", "api": "REST v2", "rss": "jah", "anon": "jah"}, {"name": "npm registry", "sector": "tarkvara", "url": "https://www.npmjs.com", "mode": "API", "api": "registry.npmjs.org", "rss": "jah", "anon": "jah"}, {"name": "PyPI", "sector": "tarkvara", "url": "https://pypi.org", "mode": "API", "api": "pypi.org JSON API", "rss": "jah", "anon": "jah"}, {"name": "Docker Hub", "sector": "tarkvara", "url": "https://hub.docker.com", "mode": "veeb+API", "api": "hub.docker.com/v2", "rss": "ei", "anon": "jah lugemine"}, {"name": "Hugging Face", "sector": "ai", "url": "https://huggingface.co", "mode": "veeb+API", "api": "huggingface.co/api", "rss": "ei", "anon": "jah lugemine"}, {"name": "Wikidata", "sector": "teadus", "url": "https://www.wikidata.org", "mode": "veeb+API+SPARQL", "api": "wbsearchentities + SPARQL", "rss": "jah", "anon": "jah"}, {"name": "data.europa.eu", "sector": "andmed", "url": "https://data.europa.eu", "mode": "veeb+API", "api": "hub search API", "rss": "jah", "anon": "jah"}]};
+const MCP="https://idee-varavad-eesti1.vercel.app/api/mcp";
+const call=(tool,args)=>({jsonrpc:"2.0",id:1,method:"tools/call",params:{name:tool,arguments:args}});
+const PRESETS=[
+{id:"search",t:"Väravad: otsi väravaid (search_gates)",url:MCP,method:"POST",
+ body:call("search_gates",{machine:"MCP",limit:10}),
+ d:"Meie oma MCP tööriist. Parameetrid: query vabatekst, country riigikood (EE, FI, EU), machine mood (MCP, API, SPARQL, RSS), anonymous_read true/false, limit arv.",
+ f:"total = mitu leiti. gates[] igaühel id, name, country, url, machine moodid, licence, checked kuupäev."},
+{id:"get",t:"Väravad: ühe värava täisinfo (get_gate)",url:MCP,method:"POST",
+ body:call("get_gate",{id:"ee-andmed-eesti"}),
+ d:"Ühe värava süvamaatriks id järgi. id saad eelmisest otsingust, näiteks ee-andmed-eesti.",
+ f:"operator operaator, allows mida lubab, modes moodid, counts mahud, history ajalugu, fingerprint sõrmejälg, ip_dns_card IP/DNS kaart, evidence tõend."},
+{id:"cards",t:"Väravad: ligipääsukaardid (list_access_cards)",url:MCP,method:"POST",
+ body:call("list_access_cards",{}),
+ d:"Kes millisele väravale ligi saab. Parameetrid: account konto nimi, gate_id värava id. Võtmete väärtusi ei ole, ainult kohtade nimed.",
+ f:"cards[] konto, värav, tase L0-L3, ulatus, olek, kus volitus elab (nimi), viimane kontroll."},
+{id:"tools",t:"Väravad: tööriistade nimekiri (tools/list)",url:MCP,method:"POST",
+ body:{jsonrpc:"2.0",id:1,method:"tools/list"},
+ d:"Mida see MCP server oskab. Nii küsib iga AI esimesena.",
+ f:"tools[] nimi, kirjeldus, inputSchema parameetrite kujuga."},
+{id:"gatesjson",t:"Väravate register.json (kogu andmestik)",url:"https://idee-varavad-eesti1.vercel.app/register.json",method:"GET",body:null,
+ d:"Kogu 35 värava andmestik ühe failina. See on baas, mille peale iga disain ehitatakse.",
+ f:"gates[] kõik väljad koos süvamaatriksi ja IP/DNS kaardiga. version ja kuupäevad faili alguses."},
+{id:"fbi",t:"FBI register.json",url:"https://idee-fbi-eesti1.vercel.app/register.json",method:"GET",body:null,
+ d:"Kriminaalregistri andmestik: ametliku avaliku FBI nimekirja kirjed ET/EN väljadega.",
+ f:"Kirjed stabiilse id, kategooria, staatuse, allika lingi ja kontrollkuupäevaga."},
+{id:"feed",t:"Päevaleidude RSS voog",url:"https://idee-registrid-eesti1.vercel.app/feed.xml",method:"GET",body:null,
+ d:"Uued leiud RSS kujul. Tellija paneb aadressi RSS lugejasse ja saab uued kirjed kohe.",
+ f:"item: title pealkiri, link, guid id, pubDate kuupäev, description kokkuvõte, category sektor."},
+{id:"atv",t:"Andmete teabevärav MCP: tööriistad",url:"https://andmed.eesti.ee/api/mcp",method:"POST",
+ body:{jsonrpc:"2.0",id:1,method:"tools/list"},
+ d:"Riigi värav. Anonüümne MCP, kontot ei vaja. Brauseri otsepäring on blokeeritud, tester läheb proxy kaudu; curl töötab otse.",
+ f:"tools[] riigi otsingutööriistad andmestike, teenuste ja kasutajalugude jaoks."},
+{id:"atvsearch",t:"Andmete teabevärav: otsi andmestikke (transport)",url:"https://andmed.eesti.ee/api/mcp",method:"POST",
+ body:call("find_datasets_semantic",{intent:"transport",lang:"et"}),
+ d:"Semantiline otsing eesti keeles, lemma ja tähendus. intent muuda oma sõnaks, näiteks tervis või haridus.",
+ f:"score 0-1 sobivus, relevanceReasons miks leiti (pealkiri, märksõna, kategooria, tähendus)."},
+{id:"registry",t:"MCP register: otsi ridu (estonia)",url:"https://registry.modelcontextprotocol.io/v0/servers?search=estonia&limit=10",method:"GET",body:null,
+ d:"Ametliku MCP registri avalik API. Nii näed, mis nimed on juba avaldatud.",
+ f:"servers[] server.name nimi, description, version, remotes kaugotsa aadress, _meta avaldamise kuupäevad."},
+];
+let cur=PRESETS[0];
+const P=document.getElementById('presets');
+PRESETS.forEach(p=>{let b=document.getElementById('b-'+p.id);if(!b){b=document.createElement('button');b.textContent=p.t;b.id='b-'+p.id;P.appendChild(b);}b.onclick=()=>pick(p);});
+function pick(p){cur=p;document.querySelectorAll('#presets button').forEach(x=>x.classList.remove('sel'));
+ document.getElementById('b-'+p.id).classList.add('sel');
+ document.getElementById('ptitle').textContent=p.t;
+ document.getElementById('pdesc').textContent=p.d;
+ document.getElementById('url').value=p.url;
+ document.getElementById('method').value=p.method;
+ document.getElementById('body').value=p.body?JSON.stringify(p.body,null,1):"";
+ document.getElementById('fields').innerHTML='<p>'+p.f+'</p>';snips();}
+function curReq(){let body=null;const t=document.getElementById('body').value.trim();
+ if(t){try{body=JSON.parse(t)}catch(e){body=t}}
+ return {url:document.getElementById('url').value.trim(),
+         method:document.getElementById('method').value,body};}
+function snips(){const r=curReq();const b=r.body?JSON.stringify(r.body):null;
+ document.getElementById('snCurl').textContent=
+  "curl -X "+r.method+" '"+r.url+"'"+(b?" \\\n  -H 'Content-Type: application/json' \\\n  -d '"+b.replace(/'/g,"'\\''")+"'":"");
+ document.getElementById('snJs').textContent=
+  "const r = await fetch('"+r.url+"', {method:'"+r.method+"'"+
+  (b?", headers:{'Content-Type':'application/json'}, body: JSON.stringify("+b+")":"")+
+  "});\nconst data = await r.json();\nconsole.log(data);";
+ document.getElementById('snPy').textContent=
+  "import requests\nr = requests."+r.method.toLowerCase()+"('"+r.url+"'"+
+  (b?", json="+b.replace(/true/g,"True").replace(/false/g,"False"):"")+")\nprint(r.status_code)\nprint(r.json())";}
+['url','method','body'].forEach(id=>document.getElementById(id).addEventListener('input',snips));
+async function proxy(url,method,body){
+ const r=await fetch('/api/test',{method:'POST',headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({url,method,body})});return r.json();}
+function pretty(t){try{return JSON.stringify(JSON.parse(t),null,1)}catch(e){return t}}
+async function run(){const r=curReq();const st=document.getElementById('stat');
+ document.getElementById('req').textContent=r.method+" "+r.url+"\n"+(r.body?JSON.stringify(r.body,null,1):"(sisu puudub)");
+ st.textContent="Küsin...";st.className="stat";
+ try{const d=await proxy(r.url,r.method,r.body);
+  st.textContent="Olek "+d.status+" · "+d.ms+" ms · "+d.size+" baiti"+(d.error?" · viga: "+d.error:"");
+  st.className="stat "+(d.status>=200&&d.status<400?"ok":"bad");
+  document.getElementById('resp').textContent=d.body?pretty(d.body):(d.error||"(tühi vastus)");
+ }catch(e){st.textContent="Päring ei õnnestunud: "+e;st.className="stat bad";}}
+async function rows(q){q=(q||"").trim();if(!q)return;
+ const st=document.getElementById('rowstat');st.textContent="Küsin registrit: "+q+" ...";
+ const url="https://registry.modelcontextprotocol.io/v0/servers?search="+encodeURIComponent(q)+"&limit=30";
+ try{const d=await proxy(url,"GET",null);const j=JSON.parse(d.body);
+  const list=(j.servers||[]).map(x=>x.server||x);
+  st.textContent="Leitud ridu näidatakse "+list.length+" (otsing: "+q+", olek "+d.status+", "+d.ms+" ms)";
+  document.querySelector('#rowtab tbody').innerHTML=list.map(s=>{
+   const rem=(s.remotes&&s.remotes[0]&&s.remotes[0].url)||s.websiteUrl||"";
+   return "<tr><td><code>"+esc(s.name)+"</code></td><td>"+esc(s.description||"")+"</td><td>"+
+    esc(s.version||"")+"</td><td>"+(rem?'<a href="'+esc(rem)+'">'+esc(rem)+"</a>":"pakett (npm/PyPI)")+"</td></tr>";}).join("")
+   ||'<tr><td colspan="4">Ridu ei leitud selle otsinguga.</td></tr>';
+ }catch(e){st.textContent="Registri päring ei õnnestunud: "+e;}}
+async function checkName(){let v=document.getElementById('q').value.trim().toLowerCase();
+ if(!v){document.getElementById('rowstat').textContent="Kirjuta nimi, näiteks varavad";return;}
+ const names=v.includes("/")?[v]:["ee.startupideas/"+v,"io.github.maailmaparandus/"+v];
+ const st=document.getElementById('rowstat');st.textContent="Kontrollin...";
+ let out=[];
+ for(const n of names){
+  const url="https://registry.modelcontextprotocol.io/v0/servers?search="+encodeURIComponent(n)+"&limit=30";
+  try{const d=await proxy(url,"GET",null);const j=JSON.parse(d.body);
+   const hit=(j.servers||[]).some(x=>(x.server||x).name===n);
+   out.push(n+": "+(hit?"REGISTRIS OLEMAS (võetud)":"kirjet ei leitud (tõenäoliselt vaba, avaldamine reserveerib)"));
+  }catch(e){out.push(n+": kontroll ebaõnnestus");}}
+ st.textContent=out.join("  ·  ");}
+function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+const ALL=[...DATA.gates.map(g=>({n:g.name,c:g.country,u:g.url,a:g.api||g.machine,an:g.anon?"jah":"ei/kontrollimata"})),
+ ...DATA.regs.map(r=>({n:r.name,c:r.sector,u:r.url,a:r.api+" · "+r.mode,an:r.anon}))];
+function filt(){const q=document.getElementById('fq').value.toLowerCase()
+  .normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+ const rows=ALL.filter(x=>!q||(x.n+" "+x.c+" "+x.a).toLowerCase()
+  .normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(q));
+ document.getElementById('fcnt').textContent=rows.length+" rida";
+ document.querySelector('#ftab tbody').innerHTML=rows.map(x=>
+  "<tr><td>"+esc(x.n)+"</td><td>"+esc(x.c)+'</td><td><a href="'+esc(x.u)+'">'+esc(x.u)+
+  "</a></td><td>"+esc(x.a)+"</td><td>"+esc(x.an)+"</td></tr>").join("")
+  ||'<tr><td colspan="5">Ei leitud. Proovi teist sõna.</td></tr>';}
+pick(PRESETS[0]);filt();rows('ee.');
+</script></body></html>
