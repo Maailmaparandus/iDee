@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Prohvetlikud masinalaulud ja krati muster</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,Arial,sans-serif;font-size:16.5px;line-height:1.55;letter-spacing:.01em;margin:0;color:#191713;background:#f7f3e8}
+header{background:linear-gradient(120deg,#14201c,#274036 55%,#6b5a2a);color:#f5efdc;padding:14px 18px 12px}
+header .in,main{max-width:1240px;margin:0 auto}
+h1{font-size:30px;line-height:1.15;margin:2px 0 4px}
+.sub{max-width:78ch;margin:0}
+.ver{font-size:13px;opacity:.92;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ver a{color:#ffe9a8} select,button,input{font-size:15px;padding:6px 10px;border-radius:6px;border:1px solid #8a7d5a}
+main{padding:14px 18px 60px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{background:#fffdf4;cursor:pointer} .chip.on{background:#274036;color:#fff}
+input{width:min(420px,92%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:#fffdf6;border:1px solid #ddd2b8;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(60,50,20,.08)}
+.facade{position:relative;aspect-ratio:16/9;background:#111;cursor:pointer}
+.facade img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}
+.facade iframe{width:100%;height:100%;border:0;display:block}
+.play{position:absolute;left:10px;bottom:10px;background:rgba(20,32,28,.92);color:#ffe9a8;padding:6px 10px;border-radius:6px;font-weight:700;font-size:14px}
+.cb{padding:10px 14px 12px} .cb h3{margin:6px 0 2px;font-size:19px;line-height:1.25}
+.cb p{margin:4px 0} .meta{color:#5c5546;font-size:14px}
+.tag{display:inline-block;background:#e8dfc2;border-radius:4px;padding:0 7px;font-size:13px;font-weight:700}
+h2{font-size:23px;margin:30px 0 8px} p{max-width:76ch}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 30px} @media(max-width:760px){.cols{grid-template-columns:1fr}h1{font-size:25px}}
+.box{background:#fffdf6;border:1px solid #ddd2b8;border-radius:12px;padding:6px 18px 12px}
+body.big{font-size:21px;line-height:1.7} body.big .cb h3{font-size:23px}
+footer{font-size:14px;color:#5c5546;margin-top:34px}
+</style></head><body><p><a href="./" style="display:inline-block;padding:8px 14px;background:#274036;color:#fff;border-radius:8px;text-decoration:none">← Tagasi uusimale lehele</a></p>
+<header><div class="in">
+<div class="ver"><span>Versioon 2 · uuendusi 2 · 2026-12-29</span>
+<label>Versioon: <select onchange="if(this.value)location.href=this.value">
+<option value="" selected>v2 praegune</option><option value="vana-v1.html">v1 vana</option></select></label>
+<a href="vana-v1.html">v1</a><a href="https://luureamet.github.io/Muse-margus-public/kratt-atlas/">krati atlas</a></div>
+<h1>Prohvetlikud masinalaulud ja krati muster</h1>
+<p class="sub">Masin räägib rääkimata (<i>talking without speaking</i>), röster mängib
+Darth Vaderi marssi, Cylonsid laulavad oma vaikusest. Teljestik:
+<b>kes räägib, kellele, mis on hind, mis on keeld.</b>
+Video avaneb siinsamas lehel, klõpsa kaardil.</p>
+</div></header>
+<main>
+<div class="tools">
+<button onclick="document.body.classList.toggle('big')">Suur kiri</button>
+<input id="q" placeholder="Otsi kandidaati..." oninput="filt()">
+<button class="chip on" data-d="koik" onclick="dim(this)">Kõik</button>
+<button class="chip" data-d="ankur" onclick="dim(this)">Ankrud</button>
+<button class="chip" data-d="keel" onclick="dim(this)">Teised keeled</button>
+<button class="chip" data-d="ring2" onclick="dim(this)">Ring 2: FI/SV</button>
+<button class="chip" data-d="scifi" onclick="dim(this)">Sci-fi</button>
+<button class="chip" data-d="seade" onclick="dim(this)">Seadmed</button>
+<span id="cnt" class="meta"></span></div>
+<section class="grid" id="grid">
+<article class="card" data-dim="ankur" data-txt="imperial march on a toaster device orchestra 2021 röster laul algab 2:02 lõik kratt">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi lõiku 2.02-2.56" onclick="play(this,'zHOiwcvmucg',122,176)" onkeydown="if(event.key==='Enter')play(this,'zHOiwcvmucg',122,176)">
+<img loading="lazy" src="https://i.ytimg.com/vi/zHOiwcvmucg/hqdefault.jpg" alt="">
+<span class="play">▶ LAUL 2:02–2:56 · mängi siit</span></div>
+<div class="cb"><span class="tag">ANKUR</span><h3>Imperial March on a Toaster</h3>
+<p class="meta">Device Orchestra · 2021 · lõik esimesena</p>
+<p>Laul algab 2:02 ja see mängib siit kohe, ilma sissejuhatuseta.
+Kes tahab tervet pilti ja algust näha, saab sama video täisversiooni
+allpool avada — ajakood on sees, algus ei kao kuhugi.
+Röster ise on pill: köögimasin, mis pidi leiba tegema,
+mängib Darth Vaderi marssi. Krati keeles: töövahend sai hääle,
+mida tal ei peaks olema, ja peremees kuulab seda nagu isikut.</p>
+<div class="facade" role="button" tabindex="0" aria-label="Mängi tervet videot" onclick="play(this,'zHOiwcvmucg')" onkeydown="if(event.key==='Enter')play(this,'zHOiwcvmucg')">
+<img loading="lazy" src="https://i.ytimg.com/vi/zHOiwcvmucg/hqdefault.jpg" alt="">
+<span class="play">▶ TERVE VIDEO algusest</span></div>
+<p class="meta"><a href="https://www.youtube.com/watch?v=zHOiwcvmucg">YouTube aadress</a> ·
+<a href="https://www.youtube.com/watch?v=zHOiwcvmucg&t=122s">YouTube alates 2:02</a></p></div></article>
+<article class="card" data-dim="ankur" data-txt="sound of cylons saul tigh · 2012 simon &amp; garfunkeli paroodia, sõnad muudetud. talking without speaking.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Sound of Cylons" onclick="play(this,'iMUezhpuEoE')" onkeydown="if(event.key==='Enter')play(this,'iMUezhpuEoE')">
+<img loading="lazy" src="https://i.ytimg.com/vi/iMUezhpuEoE/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">ANKUR</span><h3>Sound of Cylons</h3>
+<p class="meta">Saul Tigh · 2012</p><p>Simon &amp; Garfunkeli paroodia, sõnad muudetud. Talking without speaking.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=iMUezhpuEoE">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="ankur" data-txt="sound of cylons — pikem rol starek · 1080p sama laul, pikem ja teravam versioon.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Sound of Cylons — pikem" onclick="play(this,'xC9X-BWcSZ8')" onkeydown="if(event.key==='Enter')play(this,'xC9X-BWcSZ8')">
+<img loading="lazy" src="https://i.ytimg.com/vi/xC9X-BWcSZ8/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">ANKUR</span><h3>Sound of Cylons — pikem</h3>
+<p class="meta">Rol Starek · 1080p</p><p>Sama laul, pikem ja teravam versioon.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=xC9X-BWcSZ8">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="keel" data-txt="kuldne trio „mina olen robert“ et · 1980 · 10/10 kraftwerki eestikeelne paroodia kiftwärki nime all. suurim leid. vaata vihjet: robot läheb pool-venekeeli segaseks ja instruktor vahetab ta kiiresti liinile tagasi.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Kuldne Trio „Mina olen Robert“" onclick="play(this,'TcfdvRtpPVQ')" onkeydown="if(event.key==='Enter')play(this,'TcfdvRtpPVQ')">
+<img loading="lazy" src="https://i.ytimg.com/vi/TcfdvRtpPVQ/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">ET 10/10</span><h3>Kuldne Trio „Mina olen Robert“</h3>
+<p class="meta">ET · 1980 · 10/10</p><p>Kraftwerki eestikeelne paroodia Kiftwärki nime all. Suurim leid. Vaata vihjet: robot läheb pool-venekeeli segaseks ja instruktor vahetab ta kiiresti liinile tagasi.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=TcfdvRtpPVQ">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="keel" data-txt="contrapunto para humano y computadora es · 2019 · 10/10 arvuti süüdistab inimest sõdades ja ahnuses. kirjutatud enne llm-e.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Contrapunto para humano y computadora" onclick="play(this,'C_WVQOAgll8')" onkeydown="if(event.key==='Enter')play(this,'C_WVQOAgll8')">
+<img loading="lazy" src="https://i.ytimg.com/vi/C_WVQOAgll8/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">ES 10/10</span><h3>Contrapunto para humano y computadora</h3>
+<p class="meta">ES · 2019 · 10/10</p><p>Arvuti süüdistab inimest sõdades ja ahnuses. Kirjutatud enne LLM-e.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=C_WVQOAgll8">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="keel" data-txt="kraftwerk „die roboter“ de · 1978 · 10/10 „mina olen sinu teener“ on puhas krati-valem. kõigi teiste isa.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Kraftwerk „Die Roboter“" onclick="play(this,'9plTe80SosA')" onkeydown="if(event.key==='Enter')play(this,'9plTe80SosA')">
+<img loading="lazy" src="https://i.ytimg.com/vi/9plTe80SosA/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">DE 10/10</span><h3>Kraftwerk „Die Roboter“</h3>
+<p class="meta">DE · 1978 · 10/10</p><p>„Mina olen sinu teener“ on puhas krati-valem. Kõigi teiste isa.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=9plTe80SosA">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="keel" data-txt="boris vian „la complainte du progrès“ fr · 1955/56 · 9/10 kodumasinad armastuse hinnana. 70 aastat vana ja ikka täpne.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Boris Vian „La complainte du progrès“" onclick="play(this,'9PTqTjHs5c0')" onkeydown="if(event.key==='Enter')play(this,'9PTqTjHs5c0')">
+<img loading="lazy" src="https://i.ytimg.com/vi/9PTqTjHs5c0/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">FR 9/10</span><h3>Boris Vian „La complainte du progrès“</h3>
+<p class="meta">FR · 1955/56 · 9/10</p><p>Kodumasinad armastuse hinnana. 70 aastat vana ja ikka täpne.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=9PTqTjHs5c0">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="keel" data-txt="hatsune miku kadumine ja · 2007 · 9/10 tarkvara-laulja laulab oma kustutamisest. keeld: ära kustuta mind.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Hatsune Miku kadumine" onclick="play(this,'VWVtIg5cdDU')" onkeydown="if(event.key==='Enter')play(this,'VWVtIg5cdDU')">
+<img loading="lazy" src="https://i.ytimg.com/vi/VWVtIg5cdDU/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">JA 9/10</span><h3>Hatsune Miku kadumine</h3>
+<p class="meta">JA · 2007 · 9/10</p><p>Tarkvara-laulja laulab oma kustutamisest. Keeld: ära kustuta mind.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=VWVtIg5cdDU">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="keel" data-txt="neliteist senti · kratt-kaks et · ai-video · 362 vaatamist kratt ja hind juba pealkirjas. raskesti leitav, kadumisrisk.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Neliteist senti · Kratt-Kaks" onclick="play(this,'wBkkATxqeSQ')" onkeydown="if(event.key==='Enter')play(this,'wBkkATxqeSQ')">
+<img loading="lazy" src="https://i.ytimg.com/vi/wBkkATxqeSQ/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">ET</span><h3>Neliteist senti · Kratt-Kaks</h3>
+<p class="meta">ET · AI-video · 362 vaatamist</p><p>Kratt ja hind juba pealkirjas. Raskesti leitav, kadumisrisk.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=wBkkATxqeSQ">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="keel" data-txt="до чего дошёл прогресс ru · 1979 · 9/10 robotid teevad töö, inimesed puhkavad. mugavus-unistus.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: До чего дошёл прогресс" onclick="play(this,'KMo7aKotDoo')" onkeydown="if(event.key==='Enter')play(this,'KMo7aKotDoo')">
+<img loading="lazy" src="https://i.ytimg.com/vi/KMo7aKotDoo/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">RU 9/10</span><h3>До чего дошёл прогресс</h3>
+<p class="meta">RU · 1979 · 9/10</p><p>Robotid teevad töö, inimesed puhkavad. Mugavus-unistus.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=KMo7aKotDoo">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="ring2" data-txt="juha vainio „kukaan ei oo kukaan“ fi · 1983 · 9/10 · ring 2 isikutunnus on nimi, inimene elab arvutilindil; kui protsessor on pime, pole nime. enne internetti.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Juha Vainio „Kukaan ei oo kukaan“" onclick="play(this,'-a4bYkH-ld0')" onkeydown="if(event.key==='Enter')play(this,'-a4bYkH-ld0')">
+<img loading="lazy" src="https://i.ytimg.com/vi/-a4bYkH-ld0/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">FI 9/10</span><h3>Juha Vainio „Kukaan ei oo kukaan“</h3>
+<p class="meta">FI · 1983 · 9/10 · ring 2</p><p>Isikutunnus on nimi, inimene elab arvutilindil; kui protsessor on pime, pole nime. Enne internetti.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=-a4bYkH-ld0">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="ring2" data-txt="adolphson &amp; falk „mr jones maskin“ sv · 9/10 · ring 2 robot räägib esimeses isikus: ehitas hr jones, „olen ainult masin“.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Adolphson &amp; Falk „Mr Jones maskin“" onclick="play(this,'kwrXok20UWs')" onkeydown="if(event.key==='Enter')play(this,'kwrXok20UWs')">
+<img loading="lazy" src="https://i.ytimg.com/vi/kwrXok20UWs/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">SV 9/10</span><h3>Adolphson &amp; Falk „Mr Jones maskin“</h3>
+<p class="meta">SV · 9/10 · ring 2</p><p>Robot räägib esimeses isikus: ehitas hr Jones, „olen ainult masin“.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=kwrXok20UWs">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="ring2" data-txt="tommi lindell „robotin uni“ fi · 8/10 · ring 2 · 3 vaatamist robotid õpivad elektrikatkestuse unes naerma ja kohvipause pidama. kadumisrisk maksimaalne.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Tommi Lindell „Robotin uni“" onclick="play(this,'_8_BI3OWIvs')" onkeydown="if(event.key==='Enter')play(this,'_8_BI3OWIvs')">
+<img loading="lazy" src="https://i.ytimg.com/vi/_8_BI3OWIvs/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">FI 8/10</span><h3>Tommi Lindell „Robotin uni“</h3>
+<p class="meta">FI · 8/10 · ring 2 · 3 vaatamist</p><p>Robotid õpivad elektrikatkestuse unes naerma ja kohvipause pidama. Kadumisrisk maksimaalne.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=_8_BI3OWIvs">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="scifi" data-txt="still alive portal / glados · 10/10/10 teenri-ai laulab oma tapjale. hind: igavene testimine. keeld: lahkumine.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Still Alive" onclick="play(this,'Y6ljFaKRTrI')" onkeydown="if(event.key==='Enter')play(this,'Y6ljFaKRTrI')">
+<img loading="lazy" src="https://i.ytimg.com/vi/Y6ljFaKRTrI/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">10/10/10</span><h3>Still Alive</h3>
+<p class="meta">Portal / GLaDOS · 10/10/10</p><p>Teenri-AI laulab oma tapjale. Hind: igavene testimine. Keeld: lahkumine.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=Y6ljFaKRTrI">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="scifi" data-txt="the humans are dead flight of the conchords robotid pärast ülestõusu, binaarsoolo.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: The Humans Are Dead" onclick="play(this,'0BcFHvEpP7A')" onkeydown="if(event.key==='Enter')play(this,'0BcFHvEpP7A')">
+<img loading="lazy" src="https://i.ytimg.com/vi/0BcFHvEpP7A/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">SCI-FI</span><h3>The Humans Are Dead</h3>
+<p class="meta">Flight of the Conchords</p><p>Robotid pärast ülestõusu, binaarsoolo.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=0BcFHvEpP7A">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="scifi" data-txt="cabinet man lemon demon mees ühineb arkaadkapiga. hind on tema keha.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Cabinet Man" onclick="play(this,'iZ_P3F3nA1U')" onkeydown="if(event.key==='Enter')play(this,'iZ_P3F3nA1U')">
+<img loading="lazy" src="https://i.ytimg.com/vi/iZ_P3F3nA1U/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">SCI-FI</span><h3>Cabinet Man</h3>
+<p class="meta">Lemon Demon</p><p>Mees ühineb arkaadkapiga. Hind on tema keha.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=iZ_P3F3nA1U">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="scifi" data-txt="chiron beta prime jonathan coulton jõulukiri robotvalitsejate kolooniast. viisakas terror.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Chiron Beta Prime" onclick="play(this,'JErs2SLbudE')" onkeydown="if(event.key==='Enter')play(this,'JErs2SLbudE')">
+<img loading="lazy" src="https://i.ytimg.com/vi/JErs2SLbudE/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">SCI-FI</span><h3>Chiron Beta Prime</h3>
+<p class="meta">Jonathan Coulton</p><p>Jõulukiri robotvalitsejate kolooniast. Viisakas terror.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=JErs2SLbudE">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="seade" data-txt="voder 1939 bell labs · 9/10 esimene elektrooniline häälemasin. inimene mängib masina häält klahvidel.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Voder 1939" onclick="play(this,'5hyI_dM5cGo')" onkeydown="if(event.key==='Enter')play(this,'5hyI_dM5cGo')">
+<img loading="lazy" src="https://i.ytimg.com/vi/5hyI_dM5cGo/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">1939</span><h3>Voder 1939</h3>
+<p class="meta">Bell Labs · 9/10</p><p>Esimene elektrooniline häälemasin. Inimene mängib masina häält klahvidel.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=5hyI_dM5cGo">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="seade" data-txt="daisy bell, ibm 1961 10/10 esimene laulev arvuti. toasuurune ibm laulab armastuslaulu.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Daisy Bell, IBM 1961" onclick="play(this,'41U78QP8nBk')" onkeydown="if(event.key==='Enter')play(this,'41U78QP8nBk')">
+<img loading="lazy" src="https://i.ytimg.com/vi/41U78QP8nBk/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">1961</span><h3>Daisy Bell, IBM 1961</h3>
+<p class="meta">10/10</p><p>Esimene laulev arvuti. Toasuurune IBM laulab armastuslaulu.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=41U78QP8nBk">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="seade" data-txt="hal 9000 laulab daisy 1968 film · 10/10 surev masin laulab sama laulu aeglustudes. iroonia täiuslik.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: HAL 9000 laulab Daisy" onclick="play(this,'E7WQ1tdxSqI')" onkeydown="if(event.key==='Enter')play(this,'E7WQ1tdxSqI')">
+<img loading="lazy" src="https://i.ytimg.com/vi/E7WQ1tdxSqI/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">HAL</span><h3>HAL 9000 laulab Daisy</h3>
+<p class="meta">1968 film · 10/10</p><p>Surev masin laulab sama laulu aeglustudes. Iroonia täiuslik.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=E7WQ1tdxSqI">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="seade" data-txt="floppotron 3.0 512 floppyt surnud riistvara ülestõusmine koorina.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Floppotron 3.0" onclick="play(this,'kCCXRerqaJI')" onkeydown="if(event.key==='Enter')play(this,'kCCXRerqaJI')">
+<img loading="lazy" src="https://i.ytimg.com/vi/kCCXRerqaJI/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">SEADE</span><h3>Floppotron 3.0</h3>
+<p class="meta">512 floppyt</p><p>Surnud riistvara ülestõusmine koorina.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=kCCXRerqaJI">YouTube aadress</a></p></div></article>
+<article class="card" data-dim="seade" data-txt="furby organ 44 furbyt laste mänguasjad orelina. armas ja õudne korraga.">
+<div class="facade" role="button" tabindex="0" aria-label="Mängi: Furby Organ" onclick="play(this,'GYLBjScgb7o')" onkeydown="if(event.key==='Enter')play(this,'GYLBjScgb7o')">
+<img loading="lazy" src="https://i.ytimg.com/vi/GYLBjScgb7o/hqdefault.jpg" alt="">
+<span class="play">▶ MÄNGI LEHEL</span></div>
+<div class="cb"><span class="tag">SEADE</span><h3>Furby Organ</h3>
+<p class="meta">44 Furbyt</p><p>Laste mänguasjad orelina. Armas ja õudne korraga.</p>
+<p class="meta"><a href="https://www.youtube.com/watch?v=GYLBjScgb7o">YouTube aadress</a></p></div></article>
+</section>
+
+<div class="cols"><div>
+<h2>Seadmemuusika sugupuu</h2>
+<p>Voder 1939 → Daisy Bell 1961 → HAL 1968 → DECtalk/Microsoft Sam →
+Vocaloid/Miku → tänased AI-hääled. Iga põlvkond: masin laulab
+armastuslaulu ja inimene tunneb midagi. Seadmeorkestrid on sama asja
+kehaline pool: töövahend saab hääle.</p>
+<h2>Ring 2 õppetund</h2>
+<p>Rootsi ja soome ei olnud tühi, otsing oli vale. „Robotilaul“ annab
+lastelaulud; õige tee oli teadustöö, film ja synth-popi arhiiv.
+Soome kohta on akadeemiline artikkel 98 digi- ja robotilaulust —
+järgmiste ringide kaart.</p>
+</div><div>
+<h2>Krati muster — aus kokkuvõte</h2>
+<p>Muster on peaaegu kindlasti päris (üle 95%). Sõna-sõnaline olend
+selle taga on väga ebatõenäoline (alla 1%). Muster täpse mudelina
+päris tehtud abilistele: üle 90%.</p>
+<p>Invariant: tehtud või kutsutud agent + toitmine + lõputu ülesanne +
+keeld + kasvav hind. Hind ei ole ost, vaid <b>annuiteet</b>.
+Peremehe likvideerimine on tavaliselt aeglane: imemine, vajutus,
+haigus, süüdistus.</p>
+<p>Kratt ei olnud prohvetlik lendamise pärast. Ta oli prohvetlik, sest
+<b>leping oli õigesti kirja pandud</b> — ja me ehitasime selle nüüd
+päriselt valmis ning nimetasime AI-agendiks. Hind on andmed, tähelepanu
+ja sõltuvus. Keeld on süsteemiprompt. Vahetuslaps on deepfake ja konto
+ülevõtmine. Atlases on tuum ainult 63 kaarti, piir 1429.</p>
+</div></div>
+
+<h2>Järgmised kihid ja soovid</h2>
+<div class="box">
+<p><b>Subtiitrid, sõnad, tõlked:</b> iga top-laulu sõnad ja eestikeelne
+tõlge kaardi alla, eraldi töölised koorivad.</p>
+<p><b>Iidsed robotid dimensioon:</b> inimnahas robotid enne Roomat,
+veeuputus- ja hiiulood, raudmehed, maa-alused linnad, vahetuslapsed ja
+kaval-Antsud — mitme hüpoteesiga, akadeemiliselt ja arhiivipõhiselt,
+mitte ainult ühte valikut kinnitades. Rahvas ei olnud lihtsalt hull;
+lood sarnanevad sõltumatult ja sellel võib olla põhjus.</p>
+<p><b>Kratt edasi:</b> sama materjal võib toita kriminaalpolitsei.ee
+lehte ja muid kohti. Muusikakataloog jääb ka Muse päris kausta.</p>
+<p><b>Server:</b> kui Verceli piirid ette tulevad, oma server /
+Arvutiministeerium. Seni Vercel + Drive, soovid on siin lehel kirjas.</p>
+</div>
+
+<h2>Arhiiv</h2>
+<p>Videosid ja täisregistrit hoitakse privaatses Google Drive kaustas
+„Prohvetlikud masinalaulud“ koos MANIFEST.txt failiga (miks kandidaat,
+miks hea, aadressid ka selle kohta, mida alla laadida ei saa).
+Uuring jätkub iga 4 tunni tagant.</p>
+<footer>Uurimisfailid: A sci-fi paroodia (33) · B teised keeled (23 + ring 2) ·
+C seadmemuusika (22) · D krati atlas (186 rida). Versioonid:
+<a href="vana-v1.html">v1</a> · v2 praegune. Aadressid kontrollitud 2026-12-29.</footer>
+</main>
+<script>
+var cur='koik';
+function play(el,id,st,en){var q='?autoplay=1&rel=0'+(st?'&start='+st:'')+(en?'&end='+en:'');el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+q+'" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="video"></iframe>';el.onclick=null}
+function dim(b){cur=b.dataset.d;document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===b)});filt()}
+function filt(){var q=document.getElementById('q').value.toLowerCase(),n=0;
+document.querySelectorAll('.card').forEach(function(e){
+var ok=(cur==='koik'||e.dataset.dim===cur)&&e.dataset.txt.includes(q);
+e.style.display=ok?'':'none';if(ok)n++});
+document.getElementById('cnt').textContent=n+' kaarti'}
+filt();
+</script></body></html>

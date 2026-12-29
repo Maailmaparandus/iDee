@@ -1,0 +1,74 @@
+{
+ "_juhis": "Morse loogika: punkt=1 ühik, kriips=3, tähevahe=3, sõnavahe=7. Leht loeb selle faili, värv ja sõna dimensiooni järgi. Uuenda siin, leht võtab ise.",
+ "reeglid": {
+  "punkt": 1,
+  "kriips": 3,
+  "tahevahe": 3,
+  "sonavahe": 7
+ },
+ "tahestik": {
+  "A": ".-",
+  "B": "-...",
+  "C": "-.-.",
+  "D": "-..",
+  "E": ".",
+  "F": "..-.",
+  "G": "--.",
+  "H": "....",
+  "I": "..",
+  "J": ".---",
+  "K": "-.-",
+  "L": ".-..",
+  "M": "--",
+  "N": "-.",
+  "O": "---",
+  "P": ".--.",
+  "Q": "--.-",
+  "R": ".-.",
+  "S": "...",
+  "T": "-",
+  "U": "..-",
+  "V": "...-",
+  "W": ".--",
+  "X": "-..-",
+  "Y": "-.--",
+  "Z": "--..",
+  "0": "-----",
+  "1": ".----",
+  "2": "..---",
+  "3": "...--",
+  "4": "....-",
+  "5": ".....",
+  "6": "-....",
+  "7": "--...",
+  "8": "---..",
+  "9": "----."
+ },
+ "dimensioonid": {
+  "ankur": {
+   "varv": "roheline",
+   "sona": "KRATT",
+   "morse": "-.- .-. .- - -"
+  },
+  "keel": {
+   "varv": "sinine",
+   "sona": "ROBOT",
+   "morse": ".-. --- -... --- -"
+  },
+  "ring2": {
+   "varv": "oranz",
+   "sona": "LAUL",
+   "morse": ".-.. .- ..- .-.."
+  },
+  "scifi": {
+   "varv": "roosa",
+   "sona": "MARVIN",
+   "morse": "-- .- .-. ...- .. -."
+  },
+  "seade": {
+   "varv": "punane",
+   "sona": "DAISY",
+   "morse": "-.. .- .. ... -.--"
+  }
+ }
+}
