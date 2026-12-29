@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Registrite register ja päevaleiud</title>
+<style>
+body{font-family:system-ui,sans-serif;font-size:15.5px;line-height:1.5;letter-spacing:.01em;margin:0;padding:12px;max-width:none}
+header{border-bottom:2px solid #888;padding-bottom:6px} h1{font-size:22px;margin:0}
+.meta{color:#555;font-size:13px} .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.card{border:1px solid #bbb;border-radius:8px;padding:10px} p{max-width:65ch}
+button,input,select{font-size:15px;padding:6px} .big{font-size:19px;line-height:1.6}
+</style></head><body>
+<header><h1>Registrite register ja päevaleiud</h1>
+<p class="meta">Versioon 2 · uuendusi 1 · 24 registrit · kontrollitud 2026-12-29 ·
+<a href="https://idee-juhtpaneel-eesti1.vercel.app/">Juhtpaneel</a> ·
+<a href="https://idee-varavad-eesti1.vercel.app/">Väravad</a> ·
+<a href="https://idee-leiud-eesti1.vercel.app/">Leiud</a> ·
+<a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a></p>
+<p>Arvutiministeerium peab teadlikult aru saama, mis registrid maailmas olemas on, ka siis kui need on muuks otstarbeks ehitatud. Iga register on elusalt kontrollitud; tõrked on ausalt kirjas, mitte peidetud.</p>
+<button onclick="document.body.classList.toggle('big')">Suur kiri</button>
+<input id="q" placeholder="Otsi registrit" oninput="filt()">
+<select id="sec" onchange="filt()"><option value="">Kõik sektorid</option>
+<option>ai</option><option>andmed</option><option>energia</option><option>ettevotted</option><option>geo</option><option>oigus</option><option>patendid</option><option>tarkvara</option><option>teadus</option><option>tervis</option></select>
+<span id="cnt"></span></header>
+
+<h2>Registrid sektoriti</h2><div class="grid" id="grid"><article class="card" data-sector="teadus"><h3><a href="https://openalex.org">OpenAlex</a></h3>
+<p class="meta">teadus · veeb+API · anonüümne: jah, võti soovituslik</p><p>Tööd, autorid, asutused, tsitaadid; professori jälg</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: REST api.openalex.org<br>RSS: ei<br>
+Tõend 2026-12-29: API 429 rate-limit kontrollil — elus, aga piiranguga</p></details></article><article class="card" data-sector="teadus"><h3><a href="https://orcid.org">ORCID</a></h3>
+<p class="meta">teadus · veeb+API · anonüümne: jah lugemine</p><p>Teadlase püsiv ID, tööd ja afiliatsioonid</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: pub.orcid.org REST<br>RSS: ei<br>
+Tõend 2026-12-29: API 200 JSON</p></details></article><article class="card" data-sector="teadus"><h3><a href="https://www.crossref.org">Crossref</a></h3>
+<p class="meta">teadus · API · anonüümne: jah</p><p>DOI metaandmed, publikatsioonid</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: api.crossref.org REST<br>RSS: jah (vood)<br>
+Tõend 2026-12-29: API 200 JSON</p></details></article><article class="card" data-sector="teadus"><h3><a href="https://arxiv.org">arXiv</a></h3>
+<p class="meta">teadus · veeb+API · anonüümne: jah</p><p>Eeltrükid füüsika/energia/AI</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: export.arxiv.org Atom<br>RSS: jah kategooriati<br>
+Tõend 2026-12-29: API 200 Atom</p></details></article><article class="card" data-sector="teadus"><h3><a href="https://www.etis.ee">ETIS</a></h3>
+<p class="meta">teadus · veeb · anonüümne: jah sirvimine</p><p>Eesti teadusinfo, projektid, publikatsioonid</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: avalik API piiratud<br>RSS: ei teada<br>
+Tõend 2026-12-29: veeb 200</p></details></article><article class="card" data-sector="tervis"><h3><a href="https://europepmc.org">Europe PMC</a></h3>
+<p class="meta">tervis · veeb+API · anonüümne: jah</p><p>Biomeditsiini kirjandus</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: REST ebi.ac.uk<br>RSS: jah otsinguvoog<br>
+Tõend 2026-12-29: API 200 JSON</p></details></article><article class="card" data-sector="energia"><h3><a href="https://inis.iaea.org">IAEA INIS</a></h3>
+<p class="meta">energia · veeb · anonüümne: jah sirvimine</p><p>Tuumaenergia kirjandus üle maailma</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: piiratud<br>RSS: ei<br>
+Tõend 2026-12-29: ühendus katkes kontrollil — märgitud kontrollimata</p></details></article><article class="card" data-sector="energia"><h3><a href="https://pris.iaea.org/PRIS/home.aspx">IAEA PRIS</a></h3>
+<p class="meta">energia · veeb · anonüümne: jah</p><p>Reaktorite andmebaas: olek, võimsus, ajalugu</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: ei avalikku<br>RSS: ei<br>
+Tõend 2026-12-29: veeb 200</p></details></article><article class="card" data-sector="energia"><h3><a href="https://transparency.entsoe.eu">ENTSO-E Transparency</a></h3>
+<p class="meta">energia · veeb+API · anonüümne: veeb jah, API konto</p><p>Euroopa elektri tootmine/tarbimine/hinnad</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: API võtmega<br>RSS: ei<br>
+Tõend 2026-12-29: veeb 200</p></details></article><article class="card" data-sector="oigus"><h3><a href="https://eur-lex.europa.eu">EUR-Lex</a></h3>
+<p class="meta">oigus · veeb+API · anonüümne: jah</p><p>EL õigus, energia- ja tuumadirektiivid</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: CELLAR/SPARQL<br>RSS: jah<br>
+Tõend 2026-12-29: veeb 202</p></details></article><article class="card" data-sector="oigus"><h3><a href="https://www.riigiteataja.ee">Riigi Teataja</a></h3>
+<p class="meta">oigus · veeb · anonüümne: jah</p><p>Eesti õigusaktid</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: piiratud<br>RSS: jah<br>
+Tõend 2026-12-29: veeb 200</p></details></article><article class="card" data-sector="patendid"><h3><a href="https://worldwide.espacenet.com">Espacenet</a></h3>
+<p class="meta">patendid · veeb+API · anonüümne: veeb jah</p><p>Patendid maailmas</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: OPS API võtmega<br>RSS: ei<br>
+Tõend 2026-12-29: 403 botikaitse kontrollil</p></details></article><article class="card" data-sector="patendid"><h3><a href="https://patentscope.wipo.int">WIPO PatentScope</a></h3>
+<p class="meta">patendid · veeb · anonüümne: jah</p><p>Rahvusvahelised patenditaotlused</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: piiratud<br>RSS: jah otsing<br>
+Tõend 2026-12-29: veeb 200</p></details></article><article class="card" data-sector="ettevotted"><h3><a href="https://opencorporates.com">OpenCorporates</a></h3>
+<p class="meta">ettevotted · veeb+API · anonüümne: veeb jah</p><p>Firmad maailmas</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: API võtmega<br>RSS: ei<br>
+Tõend 2026-12-29: veeb 200</p></details></article><article class="card" data-sector="ettevotted"><h3><a href="https://www.gleif.org">GLEIF LEI</a></h3>
+<p class="meta">ettevotted · API · anonüümne: jah</p><p>Juriidiliste isikute LEI koodid</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: api.gleif.org REST<br>RSS: ei<br>
+Tõend 2026-12-29: API 200 JSON</p></details></article><article class="card" data-sector="geo"><h3><a href="https://www.geonames.org">GeoNames</a></h3>
+<p class="meta">geo · veeb+API · anonüümne: veeb jah</p><p>Kohanimed maailmas</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: API kasutajanimega<br>RSS: ei<br>
+Tõend 2026-12-29: veeb 200</p></details></article><article class="card" data-sector="geo"><h3><a href="https://nominatim.openstreetmap.org">OSM Nominatim</a></h3>
+<p class="meta">geo · API · anonüümne: jah piiranguga</p><p>Geokodeerimine, kohad</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: REST<br>RSS: ei<br>
+Tõend 2026-12-29: API 200 JSON</p></details></article><article class="card" data-sector="tervis"><h3><a href="https://clinicaltrials.gov">ClinicalTrials.gov</a></h3>
+<p class="meta">tervis · veeb+API · anonüümne: jah</p><p>Kliinilised uuringud</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: REST v2<br>RSS: jah<br>
+Tõend 2026-12-29: API 200 JSON</p></details></article><article class="card" data-sector="tarkvara"><h3><a href="https://www.npmjs.com">npm registry</a></h3>
+<p class="meta">tarkvara · API · anonüümne: jah</p><p>JavaScripti paketid</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: registry.npmjs.org<br>RSS: jah<br>
+Tõend 2026-12-29: API 200 JSON</p></details></article><article class="card" data-sector="tarkvara"><h3><a href="https://pypi.org">PyPI</a></h3>
+<p class="meta">tarkvara · API · anonüümne: jah</p><p>Pythoni paketid</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: pypi.org JSON API<br>RSS: jah<br>
+Tõend 2026-12-29: API 200 JSON</p></details></article><article class="card" data-sector="tarkvara"><h3><a href="https://hub.docker.com">Docker Hub</a></h3>
+<p class="meta">tarkvara · veeb+API · anonüümne: jah lugemine</p><p>Konteineripildid</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: hub.docker.com/v2<br>RSS: ei<br>
+Tõend 2026-12-29: API 200 JSON</p></details></article><article class="card" data-sector="ai"><h3><a href="https://huggingface.co">Hugging Face</a></h3>
+<p class="meta">ai · veeb+API · anonüümne: jah lugemine</p><p>AI mudelid ja andmestikud</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: huggingface.co/api<br>RSS: ei<br>
+Tõend 2026-12-29: API 200 JSON</p></details></article><article class="card" data-sector="teadus"><h3><a href="https://www.wikidata.org">Wikidata</a></h3>
+<p class="meta">teadus · veeb+API+SPARQL · anonüümne: jah</p><p>Entiteedid, inimesed, asutused</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: wbsearchentities + SPARQL<br>RSS: jah<br>
+Tõend 2026-12-29: API 200 JSON</p></details></article><article class="card" data-sector="andmed"><h3><a href="https://data.europa.eu">data.europa.eu</a></h3>
+<p class="meta">andmed · veeb+API · anonüümne: jah</p><p>EL andmekataloogide kataloog</p>
+<details><summary>Näita rohkem: nerd-kiht</summary><p>API: hub search API<br>RSS: jah<br>
+Tõend 2026-12-29: API 400 vale parameeter kontrollil — veeb elus varem tõendatud</p></details></article></div>
+<p id="empty" hidden>Tulemusi ei ole. Proovi teist sõna või sektorit.</p>
+
+<h2>Päevaleiud ja RSS tellimine</h2>
+<p>Iga uus leid saab kirje skeemiga: id, pealkiri, kuupäev, sektorid, märksõnad, URL, kokkuvõte, olek, allikregister.
+Inimene tellib RSS lugejasse ainult oma valdkonna voo ja saab uued leiud kohe kätte, ilma lehte külastamata.
+Praegu uuendatakse käsitsi iga uuringutsükli järel generaatoriga; automaatne cron on eelarve tõttu blokeeritud ja taimerid jäävad omaniku otsusel muutmata. Hiljem sama generaator croni alla.</p>
+<ul><li><a href="feed.xml">feed.xml</a> (109 kirjet)</li><li><a href="feed-teadus.xml">feed-teadus.xml</a> (5 kirjet)</li><li><a href="feed-energia.xml">feed-energia.xml</a> (1 kirjet)</li><li><a href="feed-ai.xml">feed-ai.xml</a> (70 kirjet)</li><li><a href="feed-tarkvara.xml">feed-tarkvara.xml</a> (39 kirjet)</li><li><a href="feed-eesti.xml">feed-eesti.xml</a> (18 kirjet)</li><li><a href="feed-rahastus.xml">feed-rahastus.xml</a> (17 kirjet)</li><li><a href="feed-muu.xml">feed-muu.xml</a> (17 kirjet)</li></ul>
+<h3>Viimased leiud</h3><ul><li>2026-12-29 RES-109 sTARTUp Day + sTARTUp Pitching (Tartu) [eesti]</li><li>2026-12-29 RES-108 Hooandja (Estonian reward crowdfunding) [ai, eesti, rahastus]</li><li>2026-12-29 RES-107 KÜSK NULA social-innovation incubator + start grant (ideekorje) [eesti, rahastus]</li><li>2026-12-29 RES-106 Keyoxide (decentralized identity proofs, DOIP/OpenPGP) [ai]</li><li>2026-12-29 RES-105 Open Badges 3.0 (1EdTech, W3C Verifiable Credential badges) [rahastus]</li><li>2026-12-29 RES-104 Smart-ID Relying Party API + Authentigate (SK ID Solutions) [ai, eesti]</li><li>2026-12-29 RES-103 Coolify (self-hosted PaaS, own VPS) [muu]</li><li>2026-12-29 RES-102 Keystatic (Git-backed CMS, no DB) [muu]</li><li>2026-12-29 RES-101 Cloudflare Workers + D1 + R2 (static catalogue + anonymous post exit ramp) [tarkvara]</li><li>2026-12-29 RES-100 CollectionBuilder (Lib-Static static collection catalogue) [ai, tarkvara]</li></ul>
+
+<h2>Näidiskaart: emeriitprofessor, tuumafüüsika ja energia</h2>
+<article class="card"><p>Kujuteldav, aga tüüpiline juhtum: vana professor, kelle töö on laiali kümnetes registrites.
+Biograafiat ei leiutata; siin on küsimused ja kohad, kust vastused leitavad on.</p>
+<ul>
+<li><b>Kus tema töö leitav on:</b> OpenAlex ja Crossref (publikatsioonid, tsitaadid), ORCID (püsiv ID), ETIS (Eesti projektid), arXiv (eeltrükid), IAEA INIS (tuumakirjandus), Wikidata (entiteet)</li>
+<li><b>Valdkonna seis:</b> IAEA PRIS (reaktorid), ENTSO-E (elekter), EUR-Lex (õigus), Espacenet/WIPO (patendid)</li>
+<li><b>Hirmud ja tõed — küsimustena, mitte väidetena:</b> kas tema ala teadmised kaovad koos põlvkonnaga? kas ohutuskultuur püsib? mida ta arvab väikeste modulaarreaktorite lubadustest? milline osa tema tööst on digitaalselt säilinud ja milline ainult paberil?</li>
+<li><b>Meie pakkumine:</b> tema töö koondkaart ühes kohas, RSS valdkonna uutest leidudest, arhiveerimine avatud litsentsi korral</li>
+</ul></article>
+
+<h2>Versioonid</h2><ul>
+<li><a href="vana-v1.html">v1</a> esimene register ja vood</li>
+<li>v2 praegune: registrid, sektorivood, professori kaart</li></ul>
+<script>
+function filt(){var q=document.getElementById('q').value.toLowerCase(),s=document.getElementById('sec').value,n=0;
+document.querySelectorAll('#grid .card').forEach(function(c){var ok=(!s||c.dataset.sector==s)&&c.textContent.toLowerCase().includes(q);
+c.style.display=ok?'':'none';if(ok)n++;});
+document.getElementById('cnt').textContent=n+' registrit';
+document.getElementById('empty').hidden=n>0;}
+filt();
+</script></body></html>

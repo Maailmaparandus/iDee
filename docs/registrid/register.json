@@ -1,0 +1,348 @@
+{
+ "generated": "2026-12-29",
+ "version": 2,
+ "registries": [
+  {
+   "name": "OpenAlex",
+   "sector": "teadus",
+   "url": "https://openalex.org",
+   "mode": "veeb+API",
+   "api": "REST api.openalex.org",
+   "rss": "ei",
+   "anonymous": "jah, võti soovituslik",
+   "evidence": "API 429 rate-limit kontrollil — elus, aga piiranguga",
+   "use": "Tööd, autorid, asutused, tsitaadid; professori jälg",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "ORCID",
+   "sector": "teadus",
+   "url": "https://orcid.org",
+   "mode": "veeb+API",
+   "api": "pub.orcid.org REST",
+   "rss": "ei",
+   "anonymous": "jah lugemine",
+   "evidence": "API 200 JSON",
+   "use": "Teadlase püsiv ID, tööd ja afiliatsioonid",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Crossref",
+   "sector": "teadus",
+   "url": "https://www.crossref.org",
+   "mode": "API",
+   "api": "api.crossref.org REST",
+   "rss": "jah (vood)",
+   "anonymous": "jah",
+   "evidence": "API 200 JSON",
+   "use": "DOI metaandmed, publikatsioonid",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "arXiv",
+   "sector": "teadus",
+   "url": "https://arxiv.org",
+   "mode": "veeb+API",
+   "api": "export.arxiv.org Atom",
+   "rss": "jah kategooriati",
+   "anonymous": "jah",
+   "evidence": "API 200 Atom",
+   "use": "Eeltrükid füüsika/energia/AI",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "ETIS",
+   "sector": "teadus",
+   "url": "https://www.etis.ee",
+   "mode": "veeb",
+   "api": "avalik API piiratud",
+   "rss": "ei teada",
+   "anonymous": "jah sirvimine",
+   "evidence": "veeb 200",
+   "use": "Eesti teadusinfo, projektid, publikatsioonid",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Europe PMC",
+   "sector": "tervis",
+   "url": "https://europepmc.org",
+   "mode": "veeb+API",
+   "api": "REST ebi.ac.uk",
+   "rss": "jah otsinguvoog",
+   "anonymous": "jah",
+   "evidence": "API 200 JSON",
+   "use": "Biomeditsiini kirjandus",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "IAEA INIS",
+   "sector": "energia",
+   "url": "https://inis.iaea.org",
+   "mode": "veeb",
+   "api": "piiratud",
+   "rss": "ei",
+   "anonymous": "jah sirvimine",
+   "evidence": "ühendus katkes kontrollil — märgitud kontrollimata",
+   "use": "Tuumaenergia kirjandus üle maailma",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "IAEA PRIS",
+   "sector": "energia",
+   "url": "https://pris.iaea.org/PRIS/home.aspx",
+   "mode": "veeb",
+   "api": "ei avalikku",
+   "rss": "ei",
+   "anonymous": "jah",
+   "evidence": "veeb 200",
+   "use": "Reaktorite andmebaas: olek, võimsus, ajalugu",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "ENTSO-E Transparency",
+   "sector": "energia",
+   "url": "https://transparency.entsoe.eu",
+   "mode": "veeb+API",
+   "api": "API võtmega",
+   "rss": "ei",
+   "anonymous": "veeb jah, API konto",
+   "evidence": "veeb 200",
+   "use": "Euroopa elektri tootmine/tarbimine/hinnad",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "EUR-Lex",
+   "sector": "oigus",
+   "url": "https://eur-lex.europa.eu",
+   "mode": "veeb+API",
+   "api": "CELLAR/SPARQL",
+   "rss": "jah",
+   "anonymous": "jah",
+   "evidence": "veeb 202",
+   "use": "EL õigus, energia- ja tuumadirektiivid",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Riigi Teataja",
+   "sector": "oigus",
+   "url": "https://www.riigiteataja.ee",
+   "mode": "veeb",
+   "api": "piiratud",
+   "rss": "jah",
+   "anonymous": "jah",
+   "evidence": "veeb 200",
+   "use": "Eesti õigusaktid",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Espacenet",
+   "sector": "patendid",
+   "url": "https://worldwide.espacenet.com",
+   "mode": "veeb+API",
+   "api": "OPS API võtmega",
+   "rss": "ei",
+   "anonymous": "veeb jah",
+   "evidence": "403 botikaitse kontrollil",
+   "use": "Patendid maailmas",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "WIPO PatentScope",
+   "sector": "patendid",
+   "url": "https://patentscope.wipo.int",
+   "mode": "veeb",
+   "api": "piiratud",
+   "rss": "jah otsing",
+   "anonymous": "jah",
+   "evidence": "veeb 200",
+   "use": "Rahvusvahelised patenditaotlused",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "OpenCorporates",
+   "sector": "ettevotted",
+   "url": "https://opencorporates.com",
+   "mode": "veeb+API",
+   "api": "API võtmega",
+   "rss": "ei",
+   "anonymous": "veeb jah",
+   "evidence": "veeb 200",
+   "use": "Firmad maailmas",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "GLEIF LEI",
+   "sector": "ettevotted",
+   "url": "https://www.gleif.org",
+   "mode": "API",
+   "api": "api.gleif.org REST",
+   "rss": "ei",
+   "anonymous": "jah",
+   "evidence": "API 200 JSON",
+   "use": "Juriidiliste isikute LEI koodid",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "GeoNames",
+   "sector": "geo",
+   "url": "https://www.geonames.org",
+   "mode": "veeb+API",
+   "api": "API kasutajanimega",
+   "rss": "ei",
+   "anonymous": "veeb jah",
+   "evidence": "veeb 200",
+   "use": "Kohanimed maailmas",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "OSM Nominatim",
+   "sector": "geo",
+   "url": "https://nominatim.openstreetmap.org",
+   "mode": "API",
+   "api": "REST",
+   "rss": "ei",
+   "anonymous": "jah piiranguga",
+   "evidence": "API 200 JSON",
+   "use": "Geokodeerimine, kohad",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "ClinicalTrials.gov",
+   "sector": "tervis",
+   "url": "https://clinicaltrials.gov",
+   "mode": "veeb+API",
+   "api": "REST v2",
+   "rss": "jah",
+   "anonymous": "jah",
+   "evidence": "API 200 JSON",
+   "use": "Kliinilised uuringud",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "npm registry",
+   "sector": "tarkvara",
+   "url": "https://www.npmjs.com",
+   "mode": "API",
+   "api": "registry.npmjs.org",
+   "rss": "jah",
+   "anonymous": "jah",
+   "evidence": "API 200 JSON",
+   "use": "JavaScripti paketid",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "PyPI",
+   "sector": "tarkvara",
+   "url": "https://pypi.org",
+   "mode": "API",
+   "api": "pypi.org JSON API",
+   "rss": "jah",
+   "anonymous": "jah",
+   "evidence": "API 200 JSON",
+   "use": "Pythoni paketid",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Docker Hub",
+   "sector": "tarkvara",
+   "url": "https://hub.docker.com",
+   "mode": "veeb+API",
+   "api": "hub.docker.com/v2",
+   "rss": "ei",
+   "anonymous": "jah lugemine",
+   "evidence": "API 200 JSON",
+   "use": "Konteineripildid",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Hugging Face",
+   "sector": "ai",
+   "url": "https://huggingface.co",
+   "mode": "veeb+API",
+   "api": "huggingface.co/api",
+   "rss": "ei",
+   "anonymous": "jah lugemine",
+   "evidence": "API 200 JSON",
+   "use": "AI mudelid ja andmestikud",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Wikidata",
+   "sector": "teadus",
+   "url": "https://www.wikidata.org",
+   "mode": "veeb+API+SPARQL",
+   "api": "wbsearchentities + SPARQL",
+   "rss": "jah",
+   "anonymous": "jah",
+   "evidence": "API 200 JSON",
+   "use": "Entiteedid, inimesed, asutused",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "data.europa.eu",
+   "sector": "andmed",
+   "url": "https://data.europa.eu",
+   "mode": "veeb+API",
+   "api": "hub search API",
+   "rss": "jah",
+   "anonymous": "jah",
+   "evidence": "API 400 vale parameeter kontrollil — veeb elus varem tõendatud",
+   "use": "EL andmekataloogide kataloog",
+   "checked": "2026-12-29"
+  }
+ ],
+ "finds_schema": {
+  "id": "RES-xxx",
+  "title": "str",
+  "date": "YYYY-MM-DD",
+  "sectors": [
+   "teadus|energia|ai|tarkvara|eesti|rahastus|muu"
+  ],
+  "keywords": [
+   "str"
+  ],
+  "url": "str",
+  "summary": "str",
+  "status": "str",
+  "source_register": "str"
+ },
+ "feeds": [
+  {
+   "file": "feed.xml",
+   "items": 109
+  },
+  {
+   "file": "feed-teadus.xml",
+   "items": 5
+  },
+  {
+   "file": "feed-energia.xml",
+   "items": 1
+  },
+  {
+   "file": "feed-ai.xml",
+   "items": 70
+  },
+  {
+   "file": "feed-tarkvara.xml",
+   "items": 39
+  },
+  {
+   "file": "feed-eesti.xml",
+   "items": 18
+  },
+  {
+   "file": "feed-rahastus.xml",
+   "items": 17
+  },
+  {
+   "file": "feed-muu.xml",
+   "items": 17
+  }
+ ],
+ "updater": {
+  "now": "käsitsi iga uuringutsükli järel generaatoriga",
+  "later": "cron kui eelarve lubab (praegu blokeeritud, taimerid omaniku otsusel muutmata)",
+  "subscribe": "RSS lugejasse feed-<sektor>.xml aadress; märksõna järgi filtreerib lugeja või genereeritakse uus voog"
+ }
+}

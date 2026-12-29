@@ -1,0 +1,24 @@
+OpenAlex | teadus | https://openalex.org | veeb+API | anon: jah, võti soovituslik | API 429 rate-limit kontrollil — elus, aga piiranguga
+ORCID | teadus | https://orcid.org | veeb+API | anon: jah lugemine | API 200 JSON
+Crossref | teadus | https://www.crossref.org | API | anon: jah | API 200 JSON
+arXiv | teadus | https://arxiv.org | veeb+API | anon: jah | API 200 Atom
+ETIS | teadus | https://www.etis.ee | veeb | anon: jah sirvimine | veeb 200
+Europe PMC | tervis | https://europepmc.org | veeb+API | anon: jah | API 200 JSON
+IAEA INIS | energia | https://inis.iaea.org | veeb | anon: jah sirvimine | ühendus katkes kontrollil — märgitud kontrollimata
+IAEA PRIS | energia | https://pris.iaea.org/PRIS/home.aspx | veeb | anon: jah | veeb 200
+ENTSO-E Transparency | energia | https://transparency.entsoe.eu | veeb+API | anon: veeb jah, API konto | veeb 200
+EUR-Lex | oigus | https://eur-lex.europa.eu | veeb+API | anon: jah | veeb 202
+Riigi Teataja | oigus | https://www.riigiteataja.ee | veeb | anon: jah | veeb 200
+Espacenet | patendid | https://worldwide.espacenet.com | veeb+API | anon: veeb jah | 403 botikaitse kontrollil
+WIPO PatentScope | patendid | https://patentscope.wipo.int | veeb | anon: jah | veeb 200
+OpenCorporates | ettevotted | https://opencorporates.com | veeb+API | anon: veeb jah | veeb 200
+GLEIF LEI | ettevotted | https://www.gleif.org | API | anon: jah | API 200 JSON
+GeoNames | geo | https://www.geonames.org | veeb+API | anon: veeb jah | veeb 200
+OSM Nominatim | geo | https://nominatim.openstreetmap.org | API | anon: jah piiranguga | API 200 JSON
+ClinicalTrials.gov | tervis | https://clinicaltrials.gov | veeb+API | anon: jah | API 200 JSON
+npm registry | tarkvara | https://www.npmjs.com | API | anon: jah | API 200 JSON
+PyPI | tarkvara | https://pypi.org | API | anon: jah | API 200 JSON
+Docker Hub | tarkvara | https://hub.docker.com | veeb+API | anon: jah lugemine | API 200 JSON
+Hugging Face | ai | https://huggingface.co | veeb+API | anon: jah lugemine | API 200 JSON
+Wikidata | teadus | https://www.wikidata.org | veeb+API+SPARQL | anon: jah | API 200 JSON
+data.europa.eu | andmed | https://data.europa.eu | veeb+API | anon: jah | API 400 vale parameeter kontrollil — veeb elus varem tõendatud
