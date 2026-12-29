@@ -1,0 +1,31 @@
+{
+ "@context": {
+  "dcat": "http://www.w3.org/ns/dcat#",
+  "dct": "http://purl.org/dc/terms/"
+ },
+ "@type": "dcat:Dataset",
+ "dct:title": "FBI Most Wanted register (unofficial compilation)",
+ "dct:description": "Unofficial initiative. Not FBI, police or Interpol. Official info always at source link.",
+ "dct:issued": "2026-12-29",
+ "dct:language": [
+  "et",
+  "en"
+ ],
+ "dcat:distribution": [
+  {
+   "@type": "dcat:Distribution",
+   "dcat:accessURL": "https://idee-fbi-eesti1.vercel.app/register.json",
+   "dct:format": "JSON"
+  },
+  {
+   "@type": "dcat:Distribution",
+   "dcat:accessURL": "https://idee-fbi-eesti1.vercel.app/feed.xml",
+   "dct:format": "RSS"
+  },
+  {
+   "@type": "dcat:Distribution",
+   "dcat:accessURL": "https://idee-fbi-eesti1.vercel.app/index.html",
+   "dct:format": "HTML"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# FBI Most Wanted register (unofficial)
+Unofficial initiative. Not FBI, police or Interpol. Official info always at source link.
+Data: https://idee-fbi-eesti1.vercel.app/register.json
+DCAT-AP: https://idee-fbi-eesti1.vercel.app/dcat-ap.json
+RSS: https://idee-fbi-eesti1.vercel.app/feed.xml
+Entries: 57, current: 10, checked 2026-12-29
