@@ -67,7 +67,7 @@ cards = []
 for g in sorted(gates, key=lambda x: (x["country"] != "EE", x["country"], x["name"])):
     mach = " ".join(f'<span class="tag">{esc(m)}</span>' for m in g.get("machine", []))
     search = esc(" ".join([g["id"], g["name"], g["country"], g.get("catalogue_what", ""),
-                           " ".join(g.get("machine", [])), g.get("fit_for_idee", ""), g.get("operator",""), g["url"]]).lower())
+                           " ".join(g.get("machine", [])), g.get("fit_for_idee", ""), g.get("operator",""), g.get("licence",""), g.get("counts",""), str(g.get("allows",{})), str(g.get("cross_registry",{})), str(g.get("fingerprint",{})), " ".join(h.get("what","") for h in g.get("history",[])), g["url"]]).lower())
     cards.append(f'''<article class="card" id="{g['id']}" data-country="{esc(g['country'])}"
  data-mcp="{1 if g in mcp else 0}" data-api="{1 if g in api else 0}"
  data-anon="{1 if g.get('anonymous_read') is True else 0}" data-off="{1 if g.get('offline_export') is True else 0}"
@@ -114,7 +114,7 @@ audit_sections = """<section class="card" style="margin-top:10px"><h2>Passiivne 
 <p>Enne väravaga töötamist ei tea keegi, mis selle sees on, mis režiimides see töötab ja millal see paremaks läks. Seepärast on iga värava kaardil <b>süvamaatriks</b>: operaator, mida lubab (lugemine, kirjutamine, postitamine, registreerimine, anonüümne või kontoga, piirangud, litsents), režiimid (API, MCP, SPARQL, RSS, DCAT, bulk, offline), maht, keeled, ristregistrid, ajalugu kuupäevadega ja passiivne sõrmejälg. Teadmata on ausalt teadmata, mitte välja mõeldud.</p>
 <p><b>Kontrolli astmed:</b></p>
 <ul>
-<li><b>Aste 0 — passiivne avalik:</b> ainult avalik tõend — HTTP päised, TLS sertifikaadi väljastaja ja aegumine, DNS, robots.txt, sitemap, .well-known/security.txt, olekuleht, avalik koodihoidla, avalikud skannimisandmebaasid (näiteks Shodan/Censys avalikud andmed, kus litsents lubab) ja ristregistrite võrdlus. Kedagi ei puudutata.</li>
+<li><b>Aste 0 — passiivne avalik:</b> ainult avalik tõend — HTTP päised, TLS sertifikaadi väljastaja ja aegumine, DNS, robots.txt, sitemap, .well-known/security.txt, olekuleht, avalik koodihoidla, ristregistrite võrdlus. Võimalikud lisaallikad, kus litsents lubab: avalikud skannimisandmebaasid (näiteks Shodan/Censys avalikud andmed). Kedagi ei puudutata.</li>
 <li><b>Aste 1 — viisakas põhi:</b> ühendume ainult teenuse enda avaldatud portidele (80/443, API lõpp-punkt) nagu tavaline klient ja loeme, mida server ise kuulutab (Server päis, TLS, operatsioonisüsteemi vihjed, mida server ise välja annab). Portide läbikammimist ei tehta. See leht on tehtud astmetega 0 ja 1.</li>
 <li><b>Aste 2 — aktiivne sõrmejälg ja portide skannimine:</b> ainult oma või kirjalikult volitatud süsteemidel. Suuremad skannimised tulevad hiljem teiste teenuste ja arvutite kaudu, kui selleks on õige koht ja luba. IoT ja teiste registrite ristkontroll kuulub samuti tulevase audititeenuse juurde.</li>
 </ul>
@@ -148,7 +148,7 @@ body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
 .hidden{{display:none}} footer{{margin-top:14px;border-top:2px solid #d8d2c4;padding-top:8px;font-size:.9em}}
 </style></head><body>
 <header><h1>Väravate kataloog</h1>
-<div class="ver">Versioon {VERSION} · uuendusi {UPDATES} · genereeritud {now} EET · {len(gates)} väravat ({esc(", ".join(f"{k} {v}" for k,v in sorted(by_country.items())))}) · MCP {len(mcp)} · API/SPARQL {len(api)} · anonüümne lugemine {len(anon)} · offline eksport {len(offl)}</div>
+<div class="ver">Versioon {VERSION} · uuendusi {UPDATES} · genereeritud {now} EET · {len(gates)} väravat · MCP {len(mcp)} · API/SPARQL {len(api)} · anonüümne lugemine {len(anon)} · offline eksport {len(offl)}</div>
 <nav><a href="register.txt">register.txt</a><a href="register.json">register.json</a><a href="feed.xml">RSS</a>
 <a href="https://idee-info-eesti1.vercel.app/">Info koondleht</a><a href="https://idee-uuringud-eesti1.vercel.app/">Süvauuringud</a><a href="https://idee-ligipaas-eesti1.vercel.app/">Ligipääsuteed</a></nav>
 <div class="controls">
@@ -162,7 +162,7 @@ body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
 <button id="fontminus" aria-label="Väiksem kiri">A-</button><button id="fontplus" aria-label="Suurem kiri">A+</button>
 <span id="count"></span></div><p>Meie oma kataloog ja frontend kõigist andmeväravatest: Eesti, Euroopa, naabrid ja maailm. Töötab ka <b>offline</b> — lae see üks HTML-fail alla ja ava ilma võrguta, andmed on faili sees. Uueneb kord nädalas: kas on uusi väravaid ja millised võõrad väravad meile sobiksid.</p>
 </header>
-<section class="card" style="margin-bottom:10px"><h2>Kui palju väravaid üldse on</h2>
+<details class="card" style="margin-bottom:10px"><summary><b>Kui palju väravaid üldse on</b> (43 000+ kataloogi, 109 342 MCP serverit — ava täpsemalt)</summary>
 <p>Käsitsi kõiki üles lugeda ei saa ega tohi proovida. Maailmas on kümneid tuhandeid katalooge, seega on see leht <b>kureeritud kiht</b>: väravad, mida me ise kontrollisime ja mis iDeele sobivad. Selle all on <b>korjatavad registrid</b>, kust masin saab tuhandeid kirjeid, ja peal <b>nädalane radar</b>, mis vaatab, kas uusi väravaid on tekkinud.</p>
 <ul>
 <li><b>dataportals-registry</b> (oktoober 2026): üle <b>43 000 kataloogi</b> kokku — geoportaalid 24 752, teadusrepod 8 404, avaandmete portaalid 5 967 (umbes 5 700 aktiivset), indikaatoriportaalid 3 405, riigilipuga märgitud 613.</li>
@@ -171,7 +171,7 @@ body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
 <li><b>Eesti andmete teabevärav</b>: 8 517 kirjet (oktoober 2026). <b>RIHA</b>: 1 373 süsteemi, 446 organisatsiooni. RIHA võib tulevikus andmed.eesti.ee sisse sulanduda (eelnõu, Riigi Teatajas oktoobris kontrollimata).</li>
 </ul>
 <p><b>Kolm kihti:</b> 1) kureeritud väravad siin lehel, igaüks tõendiga kontrollitud; 2) korjatavad registrid (dataportals, data.europa.eu, MCP register) masinlugemiseks; 3) nädalane diff-radar, mis toob uued väravad ja muutunud võimalused kureeritud kihti.</p>
-</section>
+</details>
 <main class="grid" id="grid">
 {''.join(cards)}
 </main>
@@ -182,13 +182,13 @@ body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
 <p>Allikas: <code>data/varavad-register.json</code>, iga värav kontrollitud kuupäevaga, tõend iga kaardi all. Kontrollimata väited on ausalt märgitud. Offline: salvesta leht (Ctrl+S) või lae register.json alla.</p></footer>
 <script>
 var cards=[].slice.call(document.querySelectorAll('#grid .card'));
-function fold(s){{return s.toLowerCase().replace(/[õö]/g,'o').replace(/ä/g,'a').replace(/ü/g,'u')}}
+function fold(s){{return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}}
 function apply(){{
  var q=fold(document.getElementById('q').value.trim()),c=document.getElementById('country').value;
  var m=document.getElementById('f-mcp').checked,a=document.getElementById('f-api').checked;
  var an=document.getElementById('f-anon').checked,of=document.getElementById('f-off').checked,n=0;
  cards.forEach(function(el){{
-  var ok=(!q||fold(el.dataset.search).indexOf(q)>-1)&&(!c||el.dataset.country===c)
+  var hay=fold(el.dataset.search); var ok=(!q||q.split(/\s+/).every(function(t){{return hay.indexOf(t)>-1}}))&&(!c||el.dataset.country===c)
    &&(!m||el.dataset.mcp==='1')&&(!a||el.dataset.api==='1')
    &&(!an||el.dataset.anon==='1')&&(!of||el.dataset.off==='1');
   el.classList.toggle('hidden',!ok); if(ok)n++;
@@ -200,7 +200,7 @@ function apply(){{
  document.getElementById(id).addEventListener('input',apply);
  document.getElementById(id).addEventListener('change',apply);}});
 var big=document.getElementById('big');
-big.onclick=function(){{var on=document.body.classList.toggle('big');big.setAttribute('aria-pressed',on)}};
+big.onclick=function(){{document.body.style.fontSize='';var on=document.body.classList.toggle('big');big.setAttribute('aria-pressed',on)}};
 var fs=15.5;
 document.getElementById('fontplus').onclick=function(){{fs=Math.min(24,fs+1.5);document.body.style.fontSize=fs+'px'}};
 document.getElementById('fontminus').onclick=function(){{fs=Math.max(12,fs-1.5);document.body.style.fontSize=fs+'px'}};

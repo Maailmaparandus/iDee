@@ -25,7 +25,7 @@
    "api_url": "https://andmed.eesti.ee/api/mcp",
    "anonymous_read": true,
    "auth_write": true,
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "et",
     "en"
@@ -242,7 +242,7 @@
    "api_url": "https://kaart.maaamet.ee/wms/alus?service=WMS&request=GetCapabilities",
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "et",
     "en"
@@ -384,7 +384,7 @@
    "api_url": "https://statistika.tai.ee/api/v1/et/Andmebaas",
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "et",
     "en"
@@ -452,7 +452,7 @@
    "api_url": "https://www.riigiteataja.ee/avaandmed/ERT/",
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "et",
     "en"
@@ -519,7 +519,7 @@
    "api_url": "https://koodivaramu.eesti.ee/api/v4/projects?per_page=1",
    "anonymous_read": true,
    "auth_write": true,
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "et",
     "en"
@@ -662,7 +662,7 @@
    "api_url": "https://avaandmed.tallinn.ee/",
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "et",
     "en"
@@ -696,7 +696,7 @@
    "fingerprint": {
     "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
     "checked": "2026-12-29",
-    "http_status": 405,
+    "http_status": "405 HEAD päringule (GET võib erineda, vt tõend)",
     "server_header": "uvicorn",
     "powered_by": "ei avaldata",
     "tls_version": "TLSv1.3",
@@ -727,7 +727,7 @@
    "api_url": "https://www.x-tee.ee/catalogue/EE/wsdls/index.json",
    "anonymous_read": "unverified",
    "auth_write": true,
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "et",
     "en"
@@ -816,7 +816,7 @@
     "DCAT-AP",
     "MCP (third-party)"
    ],
-   "counts": "216 kataloogi (API, 2026-12-29); ~1,73M andmestikku (okt 2026)",
+   "counts": "216 kataloogi (API 2026-12-29; okt 2026 oli 213); andmestikke ~1,73M okt 2026, v3 tõendis 2 102 519 — eri loendusviisid, mõlemad kuupäevaga",
    "history": [
     {
      "date": "2026-10",
@@ -870,7 +870,7 @@
    "api_url": "https://avoindata.suomi.fi/data/api/3/action/package_search?rows=1",
    "anonymous_read": "unverified",
    "auth_write": true,
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "fi",
     "sv",
@@ -890,7 +890,7 @@
    "modes": [
     "CKAN API"
    ],
-   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "counts": "2 495 andmekogu (v3 tõend, 2026-12-29)",
    "history": [
     {
      "date": "2026-12-29",
@@ -905,7 +905,7 @@
    "fingerprint": {
     "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
     "checked": "2026-12-29",
-    "http_status": 403,
+    "http_status": "403 HEAD päringule (GET võib erineda, vt tõend)",
     "server_header": "awselb/2.0",
     "powered_by": "ei avaldata",
     "tls_version": "TLSv1.3",
@@ -1085,7 +1085,7 @@
     "CKAN API",
     "DCAT-AP"
    ],
-   "counts": "172 993 andmekogu (CKAN API, 2026-12-29)",
+   "counts": "172 993 andmekogu (CKAN API v4 kontroll); v3 tõendis 173 004 — vahe 11, kataloog elab",
    "history": [
     {
      "date": "2026-12-29",
@@ -1200,7 +1200,7 @@
    "api_url": "https://admin.opendata.dk/api/3/action/package_search?rows=1",
    "anonymous_read": true,
    "auth_write": true,
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "da",
     "en"
@@ -1219,7 +1219,7 @@
    "modes": [
     "CKAN API"
    ],
-   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "counts": "629 andmekogu (v3 tõend, 2026-12-29)",
    "history": [
     {
      "date": "2026-12-29",
@@ -1284,7 +1284,7 @@
    "allows": {
     "read": "anonüümne",
     "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
-    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+    "rate_limits": "10 päringut/min (dokumentatsioon, v3 tõend)"
    },
    "modes": [
     "REST API",
@@ -1341,7 +1341,7 @@
    "api_url": "https://api.dane.gov.pl/1.4/datasets?per_page=1",
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "pl",
     "en"
@@ -1360,7 +1360,7 @@
    "modes": [
     "REST API"
    ],
-   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "counts": "30 772 andmekogu (v3 tõend, 2026-12-29)",
    "history": [
     {
      "date": "2026-12-29",
@@ -1425,7 +1425,7 @@
    "modes": [
     "REST API"
    ],
-   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "counts": "78 357 andmekogu (v3 tõend, 2026-12-29)",
    "history": [
     {
      "date": "2026-12-29",
@@ -1471,7 +1471,7 @@
    "api_url": "https://datos.gob.es/apidata/catalog/dataset/title.json?_pageSize=1",
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "es",
     "en"
@@ -1604,7 +1604,7 @@
    "api_url": "https://data.gov.cz/sparql",
    "anonymous_read": "unverified",
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "cs",
     "en"
@@ -1738,7 +1738,7 @@
    "api_url": null,
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "en"
    ],
@@ -1869,7 +1869,7 @@
    "api_url": "https://api-production.data.gov.sg/v2/public/api/datasets?limit=1",
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "en"
    ],
@@ -1932,7 +1932,7 @@
    "api_url": "https://api.worldbank.org/v2/country/EE?format=json",
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "en"
    ],
@@ -1965,7 +1965,7 @@
    "fingerprint": {
     "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
     "checked": "2026-12-29",
-    "http_status": "ei vastanud kontrollil (curl 000), v3 tõend olemas",
+    "http_status": "ei vastanud v4 kontrollil 2026-12-29; anonüümne lugemine v3 tõendi järgi",
     "server_header": "ei avaldata",
     "powered_by": "ei avaldata",
     "tls_version": "TLSv1.3",
@@ -1975,7 +1975,7 @@
     "security_headers": [],
     "robots_txt": "olek 403",
     "sitemap_xml": "olek 403",
-    "wellknown_security_txt": "olek None",
+    "wellknown_security_txt": "kontrollimata (server ei vastanud)",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
    }
@@ -1993,7 +1993,7 @@
    "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=en&geo=EE&time=2023",
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "en"
    ],
@@ -2193,7 +2193,7 @@
    "api_url": "https://archive.org/advancedsearch.php?q=test&output=json&rows=1",
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "en"
    ],
@@ -2259,7 +2259,7 @@
    "api_url": "https://api.github.com/",
    "anonymous_read": true,
    "auth_write": "unverified",
-   "licence": "unverified",
+   "licence": "kontrollimata",
    "languages": [
     "en"
    ],
