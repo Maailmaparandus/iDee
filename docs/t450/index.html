@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang=et><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<meta name=robots content=noindex><title>t450 kihiline ligipääs — stardipakk</title>
+<style>body{font-family:system-ui,sans-serif;font-size:16px;line-height:1.55;letter-spacing:.01em;margin:0;padding:12px 18px;max-width:1400px}
+p{max-width:65ch;margin:.4em 0} .li{margin-left:1em} h1{font-size:24px;margin:.2em 0} h2{font-size:19px;margin:1em 0 .3em}
+table{border-collapse:collapse;margin:.6em 0} td{border:1px solid #999;padding:5px 9px;vertical-align:top}
+pre{background:#f4f1ea;padding:10px;overflow:auto;font-size:13.5px;line-height:1.45}
+.bar{font-size:13px;border-bottom:1px solid #ccc;padding-bottom:6px;margin-bottom:8px}
+button{font-size:15px;padding:4px 12px} body.big{font-size:21px;line-height:1.65}
+input{font-size:15px;padding:4px 8px;width:220px} .cols{columns:2;column-gap:36px} @media(max-width:800px){.cols{columns:1}}
+</style></head><body>
+<div class=bar>Versioon 1 · uuendusi 1 · versioonid: v1 (see leht) ·
+<a href="https://idee-ligipaas-eesti1.vercel.app/">ligipääs</a> ·
+<a href="https://idee-loimed-eesti1.vercel.app/">lõimed</a> ·
+<a href="https://idee-info-eesti1.vercel.app/">kõik lehed</a>
+<button onclick="document.body.classList.toggle('big')">Suur kiri</button>
+<input id=q placeholder="Otsi lehelt" oninput="var q=this.value.toLowerCase();document.querySelectorAll('p,h2,tr').forEach(function(e){e.style.display=e.textContent.toLowerCase().includes(q)?'':'none'})">
+</div><div class=cols><h1>41 — t450 kihilise ligipääsu stardipakk</h1>
+<p>Kuupäev: 2026-12-29. Seis ausalt: <b>t450 ei ole veel ühendatud.</b> LAN masinad</p>
+<p>ei olnud 2026-12-28 kontrollis kättesaadavad. See pakk ei väida, et sild töötab.</p>
+<p>Alus: dok 24 kihiline kaart. Leht: https://idee-t450-eesti1.vercel.app/</p>
+<h2>1. Otsus ühe lehega: VPS või kodune alati-sees sõlm</h2>
+<table>
+<tr><td>Küsimus</td><td>VPS (väike, oma)</td><td>Kodune alati-sees sõlm</td></tr>
+<tr><td>Kättesaadavus</td><td>üleval ka siis, kui kodu vool/net maas</td><td>sõltub kodu voolust ja netist</td></tr>
+<tr><td>Avalik aadress</td><td>jah, stabiilne, TLS lihtne</td><td>NAT taga, vaja tunnelit või DDNS</td></tr>
+<tr><td>Hind</td><td>väike kuutasu</td><td>riistvara olemas, elekter</td></tr>
+<tr><td>Andmed</td><td>kontrolltasand võõras masinas, liiklus krüpteeritud</td><td>kõik kodus</td></tr>
+<tr><td>Wake-on-LAN t450-le</td><td>ei ulatu LAN-i</td><td>jah, samas võrgus</td></tr>
+<tr><td>Hooldus</td><td>uuendused, varukoopia</td><td>uuendused, ketas, voolukatkestus</td></tr>
+<tr><td>Kui see sureb</td><td>mesh kontroll maas, Syncthing töötab edasi</td><td>sama, pluss LAN ärataja maas</td></tr>
+</table>
+<p><b>Soovitus: VPS esimeseks kihiks, kodune sõlm teiseks.</b></p>
+<p>Headscale kontrolltasand väikesele VPS-ile: stabiilne aadress, kodu voolukatkestus</p>
+<p>ei tapa mesh-i. Kodune alati-sees sõlm Syncthingi keskuseks ja Wake-on-LAN</p>
+<p>äratajaks t450 jaoks. Kumbki kiht töötab teiseta. Kui VPS-i veel ei ole, alusta</p>
+<p>koduse sõlmega, aga ära jäta seda ainsaks teeks.</p>
+<h2>2. Kiht A — Headscale 0.29.9 (mesh-VPN)</h2>
+<p>Versioon kontrollitud 2026-12-29: <b>0.29.9 on stabiilne</b> (22.12.2026),</p>
+<p>0.30.0 on beeta ja seda ei kasutata. Kliendid: Tailscale rakendus 1.80.0 või uuem.</p>
+<p>Seadistusmustand (kohahoidjad, saladusi siin ei ole):</p>
+<pre><code>
+# /etc/headscale/config.yaml — MUSTAND, täida kohahoidjad ise
+server_url: https://&lt;SINu-DOMEEN&gt;:443
+listen_addr: 0.0.0.0:8080
+metrics_listen_addr: 127.0.0.1:9090
+grpc_listen_addr: 127.0.0.1:50443
+noise:
+  private_key_path: /var/lib/headscale/noise_private.key
+prefixes:
+  v4: 100.64.0.0/10
+  v6: fd7a:115c:a1e0::/48
+derp:
+  server:
+    enabled: true
+    region_id: 999
+    region_code: &quot;oma&quot;
+    region_name: &quot;Oma DERP&quot;
+    stun_listen_addr: &quot;0.0.0.0:3478&quot;
+  urls: []
+  auto_update_enabled: false
+database:
+  type: sqlite
+  sqlite:
+    path: /var/lib/headscale/db.sqlite
+dns:
+  magic_dns: true
+  base_domain: &lt;SINu-SISEDOMEEN&gt;
+  nameservers:
+    global: [&lt;DNS-AADRESS&gt;]
+policy:
+  mode: file
+  path: /etc/headscale/policy.hujson
+log:
+  level: info
+</code></pre>
+<p>Paigaldusjärjekord:</p>
+<p class=li>1. VPS + domeen, TLS pöördproksi (Caddy või nginx) server_url-i ette.</p>
+<p class=li>2. Headscale 0.29.9 pakett, teenus käima, <code>headscale health</code> roheline.</p>
+<p class=li>3. Kasutaja luua, ühekordne eelautentimisvõti ainult turvahoidlasse.</p>
+<p class=li>4. t450 klient: <code>tailscale up --login-server https://&lt;SINu-DOMEEN&gt; --authkey &lt;VOOTI-TURVAHOIDLAST&gt;</code></p>
+<p class=li>5. Poliitika: vaikimisi keelatud, luba ainult vajalikud paarid (agent -&gt; t450 SSH).</p>
+<p class=li>• <b>Avamine:</b> sammud 1–5, iga masin eraldi võtmega.</p>
+<p class=li>• <b>Kontroll:</b> <code>headscale nodes list</code> näitab t450 online; ping mesh-aadressile;</p>
+<p>  SSH ainult mesh-i kaudu; koduruuteris avalikku porti ei avata.</p>
+<p class=li>• <b>Sulgemine:</b> masin eemaldada (<code>headscale nodes delete</code>), võti tühistada;</p>
+<p>  kogu kihi sulgemiseks teenus seisma ja DNS kirje ära. Syncthing ei sõltu sellest.</p>
+<h2>3. Kiht B — Syncthing (varutee, sõltumatu)</h2>
+<p>Failikanal, mis töötab ka siis, kui mesh maas. Kaustad: <code>käsud/</code> (sisse),</p>
+<p><code>tulemused/</code> (välja), <code>arhiiv/</code> (ainult lugemine). Iga masin oma seade-ID-ga,</p>
+<p>ühendused ainult kinnitatud seadmete vahel, relay lubatud varuteena.</p>
+<p class=li>• <b>Avamine:</b> Syncthing t450-le ja kodusele sõlmele (või VPS-ile), kaustad jagada,</p>
+<p>  seadmed üksteist kinnitada. Seade-ID ei ole saladus, võtmed jäävad masinasse.</p>
+<p class=li>• <b>Kontroll:</b> testfail <code>käsud/</code> kausta, ilmub teises masinas; tulemus tagasi</p>
+<p>  <code>tulemused/</code> kausta; offline test: net maha, fail järjekorda, net tagasi, sünkib.</p>
+<p class=li>• <b>Sulgemine:</b> kaust jagamisest eemaldada või seade kustutada; teised kihid</p>
+<p>  ei muutu. Käsud kaustas on whitelist: ainult kokkulepitud toimingud, logitud.</p>
+<h2>4. Kiht C — ärataja ja hädakanal</h2>
+<p>Kodune sõlm saadab Wake-on-LAN t450-le samas LAN-is. Hädaabiks Zulip bot</p>
+<p>whitelist käskudega (status/wake/sync), juba olemas dok 24 järgi.</p>
+<p class=li>• <b>Avamine:</b> WoL t450 BIOS-is ja võrgukaardil lubada, ärataja skript kodusele sõlmele.</p>
+<p class=li>• <b>Kontroll:</b> t450 uni, ärataja käsk, masin vastab mesh-is või Syncthingis.</p>
+<p class=li>• <b>Sulgemine:</b> WoL keelata või ärataja eemaldada; mesh ja sünk töötavad edasi.</p>
+<h2>5. Järjekord ja aus seis</h2>
+<p class=li>1. Vali VPS (soovitus) või kodune sõlm esimeseks.</p>
+<p class=li>2. Headscale 0.29.9 üles, üks testmasin enne t450-t.</p>
+<p class=li>3. Syncthing kaustatest koduse sõlmega.</p>
+<p class=li>4. t450 mõlemasse kihti, kontrollid kirja dok 24 registrisse.</p>
+<p class=li>5. Alles siis on ühendus olemas. Praegu ei ole.</p>
+<p>Review-Advance: Keep — dok 24 kihid ja põhimõte iga kiht eraldi avatav/suletav.</p>
+<p>Advance now — otsustusleht + 0.29.9 mustand + Syncthing varutee ühes pakis, leht live.</p>
+<p>Advance next — VPS valik omanikult, siis slice 1 ühe testmasinaga.</p>
+<p>Risk — kontrolltasand ühe VPS-i peal; guard — Syncthing ja Zulip sõltumatud,</p>
+<p>varukoopia /var/lib/headscale enne uuendust, uuendus ühe minor-versiooni kaupa.</p></div></body></html>
