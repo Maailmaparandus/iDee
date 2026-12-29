@@ -3100,7 +3100,7 @@
   },
   {
    "category": "monetisation / recurring donation / pledge-to-unclaimed",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "S",
    "found_at": "2026-12-28",
    "found_by": "hourly scout",
@@ -3109,13 +3109,18 @@
      "at": "2026-12-28",
      "by": "hourly scout angle12",
      "note": "Keep: 0% cut + immediate-to-recipient + unclaimed-pledge claim mechanic. Advance now: added inbox 71 (use22+cool14+novel12+reuse12+alive8+evidence8-risk5); licence not fetched so NOT verified. Advance next: ET recipient/Stripe-EE check + profile-link shape. Risk+guard: donation-only/no rewards; lane labelling, never blocks C02."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16",
+     "note": "Keep: 0% cut + immediate-to-recipient + pledge-to-unclaimed claim mechanic. Advance now: inbox->verified score_total 71 unchanged - primary FAQ (0% cut, 3%/5.1% processor averages, donations-only, chargeback/tax on recipient) + primary repo CC0 but explicitly not self-hostable (21088 commits, not archived) + independent Dec 2026 checks (limited reach, Stripe 41 countries). Advance next: ET recipient/Stripe-EE check only when a creator asks for the lane; label money lanes who-holds/fee/gate in C10/C21. Risk+guard: centralized processor-gated lane, not sovereignty; link-out only, never blocks C02."
     }
    ],
    "id": "RES-074",
    "idee_use": "Advances C10/C03: cheapest sponsor lane to link from an idea passport, and its pledge-to-unclaimed-account mechanic is a model for iDee intent toward creators not yet on iDee — claim by proving control, never by iDee holding money.",
    "kind": "site",
-   "last_verified": "2026-12-28",
-   "license_or_cost": "0% platform cut; processor fees only (primary FAQ: last-year average 3% Stripe, 5.1% PayPal). Open project/non-profit; code licence not fetched this run.",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "0% platform cut verified primary FAQ 2026-12-29 (funded by donations to its own account); processor fees only, last-year average 3% Stripe / 5.1% PayPal; code CC0 Public Domain Dedication verified primary repo 2026-12-29, but webapp explicitly NOT self-hostable (centralized trusted third party, fork needs new name/logo)",
    "name": "Liberapay (no-cut recurring donations)",
    "relations": [
     {
@@ -3123,15 +3128,17 @@
      "rel": "Liberapay = no custody, no cut, no rewards; Open Collective = host custody + ledger + 10% — offer both, creator picks"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: donations only — no contract/reward/tiers, one-time gifts not properly supported, recipient needs Stripe/PayPal + own tax handling, chargebacks fall on recipient, no discovery. Guard: present as pure-support lane beside reward/fiscal-host lanes, wording never promises deliverables; never blocks C02.",
+   "risk_counter": "VERIFIED counter 2026-12-29: donations only - no contract/reward/tiers, one-time gifts not properly supported (primary FAQ), recipient needs own Stripe/PayPal + own tax handling (tax-deductibility probably not, primary), chargebacks fall on recipient, no discovery/limited reach (independent Dec 2026), Stripe suitable in only 41 countries (independent) so processor is the real gate, and CC0 code does not buy sovereignty: primary repo says not self-hostable, centralized trusted third party. Guard: pure-support link-out lane beside reward/fiscal-host lanes (RES-073/075/108), wording never promises deliverables, profile-link authenticity via connected social accounts, never blocks C02, iDee never holds money.",
    "score_1_5": 4,
    "score_total": 71,
    "source_url": "https://liberapay.com/about/faq",
    "sources": [
     "https://liberapay.com/about/faq",
-    "https://europeanpurpose.com/tool/liberapay"
+    "http://github.com:443/liberapay/liberapay.com",
+    "https://europeanpurpose.com/tool/liberapay",
+    "https://toolgpa.com/tools/liberapay"
    ],
-   "status": "inbox",
+   "status": "verified",
    "url": "https://liberapay.com/about/faq",
    "why_cool": "French non-profit, 11 years running, takes NO cut (funded by donations to itself); weekly recurring donations $0.01-$100/week per patron (cap = anti-dependence), money goes immediately to recipient's own Stripe/PayPal (not a wallet since 2018), totals public by default, and pledges can be made to an unclaimed account on another platform (e.g. GitHub) claimable only by its controller."
   },

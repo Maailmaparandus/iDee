@@ -1,5 +1,5 @@
-iDee LEIUD - research register raw text, generated 2026-12-29 12:27 EET
-109 entries: dead 1, inbox 23, parked 1, verified 84
+iDee LEIUD - research register raw text, generated 2026-12-29 13:29 EET
+109 entries: dead 1, inbox 22, parked 1, verified 85
 
 [RES-109] sTARTUp Day + sTARTUp Pitching (Tartu) | verified | score 64 | site | Estonia startup festival / pitching
   url: https://www.startupday.ee/program/pitching
@@ -316,14 +316,14 @@ iDee LEIUD - research register raw text, generated 2026-12-29 12:27 EET
   relations: RES-073 Goteo matchfunding = institution amplifies crowd; fiscal host = custody/ledger — combine in C10 threshold moment
   sources: https://democratictech.fund/stories/goteo/ https://crowdinform.com/en/crowdfunding-platforms/goteo https://pro.europeana.eu/index.php/post/goteo-and-the-case-for-match-funding
 
-[RES-074] Liberapay (no-cut recurring donations) | inbox | score 71 | site | monetisation / recurring donation / pledge-to-unclaimed
+[RES-074] Liberapay (no-cut recurring donations) | verified | score 71 | site | monetisation / recurring donation / pledge-to-unclaimed
   url: https://liberapay.com/about/faq
   why: French non-profit, 11 years running, takes NO cut (funded by donations to itself); weekly recurring donations $0.01-$100/week per patron (cap = anti-dependence), money goes immediately to recipient's own Stripe/PayPal (not a wallet since 2018), totals public by default, and pledges can be made to an unclaimed account on another platform (e.g. GitHub) claimable only by its controller.
   idee_use: Advances C10/C03: cheapest sponsor lane to link from an idea passport, and its pledge-to-unclaimed-account mechanic is a model for iDee intent toward creators not yet on iDee — claim by proving control, never by iDee holding money.
-  risk: COUNTER 2026-12-28: donations only — no contract/reward/tiers, one-time gifts not properly supported, recipient needs Stripe/PayPal + own tax handling, chargebacks fall on recipient, no discovery. Guard: present as pure-support lane beside reward/fiscal-host lanes, wording never promises deliverables; never blocks C02.
-  licence/cost: 0% platform cut; processor fees only (primary FAQ: last-year average 3% Stripe, 5.1% PayPal). Open project/non-profit; code licence not fetched this run. | effort S | found 2026-12-28 by hourly scout
+  risk: VERIFIED counter 2026-12-29: donations only - no contract/reward/tiers, one-time gifts not properly supported (primary FAQ), recipient needs own Stripe/PayPal + own tax handling (tax-deductibility probably not, primary), chargebacks fall on recipient, no discovery/limited reach (independent Dec 2026), Stripe suitable in only 41 countries (independent) so processor is the real gate, and CC0 code does not buy sovereignty: primary repo says not self-hostable, centralized trusted third party. Guard: pure-support link-out lane beside reward/fiscal-host lanes (RES-073/075/108), wording never promises deliverables, profile-link authenticity via connected social accounts, never blocks C02, iDee never holds money.
+  licence/cost: 0% platform cut verified primary FAQ 2026-12-29 (funded by donations to its own account); processor fees only, last-year average 3% Stripe / 5.1% PayPal; code CC0 Public Domain Dedication verified primary repo 2026-12-29, but webapp explicitly NOT self-hostable (centralized trusted third party, fork needs new name/logo) | effort S | found 2026-12-28 by hourly scout
   relations: RES-073 Liberapay = no custody, no cut, no rewards; Open Collective = host custody + ledger + 10% — offer both, creator picks
-  sources: https://liberapay.com/about/faq https://europeanpurpose.com/tool/liberapay
+  sources: https://liberapay.com/about/faq http://github.com:443/liberapay/liberapay.com https://europeanpurpose.com/tool/liberapay https://toolgpa.com/tools/liberapay
 
 [RES-073] Open Collective / Open Source Collective fiscal hosting | verified | score 72 | site | monetisation / fiscal host / transparent ledger
   url: https://oscollective.org/projects/
