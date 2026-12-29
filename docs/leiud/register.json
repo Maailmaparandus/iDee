@@ -2551,15 +2551,22 @@
   },
   {
    "category": "Estonia civic / collective address",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "S",
    "found_at": "2026-12-28",
    "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16",
+     "note": "Keep: threshold->guaranteed-response-with-deadline as earned amplification + local 1% lane. Advance now: inbox->verified, score_total 69->71 (evidence up: primary live Dec 2026 initiatives + free/state-funded cost + Interreg 2016-2024 counts 554/823727/158/99 + legal deadlines 30d/3mo/6mo). Advance next: C21 ready-for-Rahvaalgatus checklist incl local lane + status_checked_date. Risk+guard: identity/threshold gate + response!=adoption; graduation lane only, never door."
+    }
+   ],
    "id": "RES-062",
    "idee_use": "Advances C02/C03/C21 as graduation lane + design pattern: iDee civic ideas (K4) get a 'ready for Rahvaalgatus?' checklist (1000 signatures, ET petition text, contact person, 3-page reasons) in C21 router, and iDee copies threshold->guaranteed-response-with-deadline as earned amplification over open posting",
    "kind": "site",
-   "last_verified": "2026-12-28",
-   "license_or_cost": "Free to use per sources checked (maintained by Estonian Cooperation Assembly with Riigikogu Chancellery); no fee found, primary site terms not fetched this run - stays inbox",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Free to use verified 2026-12-29 (primary site live, no fee; Interreg Europe Jan 2025: running costs state budget EUR25,528/yr + digital signing EUR8,647 from donations, 1.5 FTE); signers must be permanent residents 16+ with digital signature for parliament lane",
    "name": "Rahvaalgatus (citizen initiative to Riigikogu)",
    "relations": [
     {
@@ -2571,19 +2578,22 @@
      "rel": "Startup Estonia company gate vs Rahvaalgatus signature gate; both C21 graduation lanes, neither is the door"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: threshold is a gate by law (1000 identified 16+ residents, same proposal once per 2 years, ET text to parliament) and response != adoption - early years 16 initiatives reached parliament in 2 years with few becoming law, later commentary (TalTech/BTI 2024 retelling) says follow-up often vanishes in institutions, dialogue/compromise culture did not develop, ranting/populism/manipulation present. Guard: iDee door stays anonymous/open for pre-threshold ideas, Rahvaalgatus is one honest graduation lane with odds shown, never promise law change.",
+   "risk_counter": "VERIFIED counter 2026-12-29: threshold+identity gate by law (1000 identified permanent residents 16+, up to 3 pages reasons, same proposal once per 2 years, Board decides proceedings within 30 days, committee discusses in 3 months/decides in 6) and response != adoption - committee may reject, forward, or resolve otherwise; only 158/554 proposals reached Parliament 2016-2024, follow-up can vanish in institutions, dialogue culture thin. Guard: iDee door stays anonymous/open pre-threshold, Rahvaalgatus is one honest C21 graduation lane with odds/deadlines shown, never promise law change, never blocks C02.",
    "score_1_5": 4,
-   "score_total": 69,
+   "score_total": 71,
    "source_url": "https://kogu.ee/en/2016/03/09/rahvaalgatus-ee-a-website-that-enables-to-collectively-address-the-estonian-parliament-riigikogu-is-launched/",
    "sources": [
     "https://kogu.ee/en/2016/03/09/rahvaalgatus-ee-a-website-that-enables-to-collectively-address-the-estonian-parliament-riigikogu-is-launched/",
     "https://www.opengovpartnership.org/stories/rahvaalgatus-ee-yet-another-e-platform-for-civic-engagement-no-a-process-of-democratic-renewal-instead/",
     "https://taltech.ee/en/news/kulli-taro-democracy-looking-way-forward-everywhere-world",
-    "https://veebiarhiiv.digar.ee/a/20260413085634mp_/https://e-estonia.com/wp-content/uploads/factsheet_participatory-democracy.pdf"
+    "https://veebiarhiiv.digar.ee/a/20260413085634mp_/https://e-estonia.com/wp-content/uploads/factsheet_participatory-democracy.pdf",
+    "https://rahvaalgatus.ee/",
+    "https://www.inimoigustegiid.ee/en/themes/civic-participation/public-initiatives/legislative-initiatives",
+    "https://www.interregeurope.eu/index.php/good-practices/citizen-initiative-portal"
    ],
-   "status": "inbox",
-   "url": "https://kogu.ee/en/2016/03/09/rahvaalgatus-ee-a-website-that-enables-to-collectively-address-the-estonian-parliament-riigikogu-is-launched/",
-   "why_cool": "Working proof an idea portal can have a real-world threshold + guaranteed response: discuss/co-create a collective address, collect 1000 digital signatures from permanent residents 16+, Riigikogu board decides in 30 days, committee discusses within 3 months with creator invited, decides within 6; national proceedings auto-updated via parliament public API + own open-data API (factsheet), expanded to local level 2020, most-used EE digital participation channel per factsheet"
+   "status": "verified",
+   "url": "https://rahvaalgatus.ee/",
+   "why_cool": "Live Estonian citizen-initiative portal (primary fetched 2026-12-29, Dec 2026 initiatives collecting): discuss/co-create, collect digital signatures, send to Riigikogu (1000 signatures) or local government (1% of eligible residents), follow proceedings; 2016-2024: 751 discussions, 554 proposals, 823,727 signatures, 158 submitted to Parliament, 99 to local governments (Interreg Europe)"
   },
   {
    "category": "catalogue pattern / EE public-sector AI+MCP register",

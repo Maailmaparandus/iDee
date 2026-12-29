@@ -98,11 +98,11 @@ footer{{padding:16px 18px;color:#5a6b60;font-size:13px}}
 <input id="q" type="search" placeholder="Otsi: nimi, kategooria, RES-101, cloudflare, passport...">
 <select id="st"><option value="">Kõik staatused</option><option>verified</option><option>inbox</option><option>parked</option><option>dead</option></select>
 <select id="sort"><option value="new">Uusimad ees</option><option value="score">Skoor kõrgeim</option></select>
-<button id="bigbtn" aria-pressed="false">Suur kiri</button><button id="densbtn">Tihe vaade</button>
+<span class="fontctl"><button type="button" aria-label="Väiksem kiri" title="Väiksem kiri" onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)-1)+'px'">−</button> font <button type="button" aria-label="Suurem kiri" title="Suurem kiri" onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)+1)+'px'">+</button></span><button id="densbtn">Tihe vaade</button>
 <span id="n"></span></div>
 <div class="grid" id="grid">{''.join(cards)}</div></main>
 <footer>Allikas: research-register.json (masinregister) + doc 10 (inimregister). Scout lisab iga tund, leht genereeritakse registrist uuesti.
-Versioonid: v{VERSION} praegune · <a href="vana-v1.html">v1</a>. Skoor = score_total 0-100, tähed/laadimised on tõend, mitte skoor. Risk/vastukaal on igal kaardil kohustuslik.</footer>
+Versioonid: v{VERSION} praegune · <a href="vana-v1.html">v1</a> · <a href="vana-v17.html">v17</a>. Skoor = score_total 0-100, tähed/laadimised on tõend, mitte skoor. Risk/vastukaal on igal kaardil kohustuslik.</footer>
 <script>
 const cards=[...document.querySelectorAll('.card')],q=document.getElementById('q'),st=document.getElementById('st'),sort=document.getElementById('sort'),grid=document.getElementById('grid'),n=document.getElementById('n');
 function norm(s){{return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}}
