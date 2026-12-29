@@ -3040,7 +3040,7 @@
   },
   {
    "category": "monetisation / fiscal host / transparent ledger",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "M",
    "found_at": "2026-12-28",
    "found_by": "hourly scout",
@@ -3049,31 +3049,44 @@
      "at": "2026-12-28",
      "by": "hourly scout angle12",
      "note": "Keep: fiscal-host + public ledger is the custody answer C10 already pointed at. Advance now: added inbox 72 (use22+cool16+novel9+reuse12+alive10+evidence8-risk5); licence/self-host not fetched so NOT verified. Advance next: EU host + ET eligibility/fee check. Risk+guard: 10% rent + host gate; link-out only, never blocks C02."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16",
+     "note": "Keep: fiscal host + public ledger, iDee never custody. Advance now: inbox->verified score_total72 unchanged - primary OSE apply docs + OCE FAQ (EUR, no-entity, 10% OCE / 8-10% OSE, admins real identity to host), MIT platform licence + OFiCo stewardship independent (Wikipedia), OCF dissolution counter (600+ collectives). Advance next: C10 money-lane template fields host/fee/eligibility/exit/ledger-export; ET tax/VAT note before any recommendation. Risk+guard: host can die or decline; link-out only, never gates C02."
     }
    ],
    "id": "RES-073",
    "idee_use": "Advances C10/C21: when pledge-intent threshold is met, link out to a fiscal host of this shape (host holds money, public ledger) — iDee never escrow/custody; steal transparent-ledger + expense-approval fields for the money Art-iFact.",
    "kind": "site",
-   "last_verified": "2026-12-28",
-   "license_or_cost": "Service, not self-host licence checked this run; OSC 10% incoming + processor fees (primary). Platform plans/host fees vary by host (independent guide: typically 4-10%) — re-verify per host before recommending.",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Platform code MIT (Wikipedia citing repo LICENSE; repo github.com/opencollective/opencollective) - but hosted service + fiscal host is the usable lane, self-host not checked as supported. OSC host 10% incoming + processor fees; Open Source Europe (Belgium ASBL, EUR balance) 8% online + Stripe/PayPal, 10% bank transfer/grants (primary profile); Open Collective Europe Foundation admin contribution 10% of funds received (primary FAQ). Re-verify per host before recommending.",
    "name": "Open Collective / Open Source Collective fiscal hosting",
    "relations": [
     {
      "id": "RES-026",
      "rel": "OpenVC = investor discovery; Open Collective = sponsor money actually held by host with public ledger — different lanes in C21/C10"
+    },
+    {
+     "id": "RES-083",
+     "rel": "OCF host dissolution 2024 = Cohost lesson in money lane: platform/host sunset + exit terms stated before money moves"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: host is a gatekeeper (eligibility = open-source ecosystem for OSC, agreements need host sign-off, expense approval workflow, USD denomination for OSC) and 10%+processor is real rent on small sums; public ledger exposes amounts some sponsors/creators won't want. Guard: link-out option only beside Liberapay/Hooandja lanes, pledge-intent stays free/anonymous, never blocks C02, iDee holds no money.",
+   "risk_counter": "COUNTER 2026-12-28: host is a gatekeeper (eligibility = open-source ecosystem for OSC, agreements need host sign-off, expense approval workflow, USD denomination for OSC) and 10%+processor is real rent on small sums; public ledger exposes amounts some sponsors/creators won't want. Guard: link-out option only beside Liberapay/Hooandja lanes, pledge-intent stays free/anonymous, never blocks C02, iDee holds no money. COUNTER 2026-12-29 host-death: Open Collective Foundation (separate 501c3 host, 5% fee) dissolved 2024-12-31, 600+ collectives had to move/close/spend down - platform survived under OFiCo (2024), host did not. Guard: iDee money-lane card must name host-exit (move collective, remaining-funds rule in hosting agreement) beside fee/eligibility, keep pledge-intent + ledger export on iDee side so a host death loses custody route, never the record or the door (C02).",
    "score_1_5": 4,
    "score_total": 72,
    "source_url": "https://oscollective.org/projects/",
    "sources": [
     "https://oscollective.org/projects/",
-    "https://github.com/lxcardoza993/awesome-oss-sponsorship/blob/HEAD/docs/open-collective.md"
+    "https://github.com/lxcardoza993/awesome-oss-sponsorship/blob/HEAD/docs/open-collective.md",
+    "https://www.opensourceeurope.org/docs/getting-started/how-to-apply/",
+    "https://www.oceurope.org/faq",
+    "https://en.wikipedia.org/wiki/Open_Collective",
+    "https://goodkeep.org/blog/open-collective-foundation-alternatives"
    ],
-   "status": "inbox",
+   "status": "verified",
    "url": "https://oscollective.org/projects/",
-   "why_cool": "Fiscal host lends legal status + bank account to unincorporated collectives: sponsors pay host, host pays expenses, every income/expense on a real-time public budget. OSC primary: 3,500+ OSS projects, 10% of incoming funds + processor fees, no hidden fees, card/PayPal/wire, can hold domains/IP and sign agreements."
+   "why_cool": "Fiscal host lends legal status + bank account to unincorporated collectives: sponsors pay host, host pays expenses, every income/expense on a real-time public budget. OSC primary: 3,500+ OSS projects, 10% of incoming funds + processor fees, no hidden fees, card/PayPal/wire, can hold domains/IP and sign agreements. EU lanes now primary-checked 2026-12-29: Open Source Europe hosts OSS initiatives based anywhere, EUR balance, no own legal entity, 1 admin (2 recommended, real identities known to host, public pseudonym allowed), first response target 7 business days after completed form; OCE Foundation hosts public-benefit nonprofit groups without separate legal organisation, no minimum balance, EUR/USD profiles."
   },
   {
    "category": "monetisation / recurring donation / pledge-to-unclaimed",

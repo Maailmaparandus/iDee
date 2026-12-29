@@ -1,5 +1,5 @@
-iDee LEIUD - research register raw text, generated 2026-12-29 08:28 EET
-109 entries: dead 1, inbox 27, parked 1, verified 80
+iDee LEIUD - research register raw text, generated 2026-12-29 09:27 EET
+109 entries: dead 1, inbox 26, parked 1, verified 81
 
 [RES-109] sTARTUp Day + sTARTUp Pitching (Tartu) | verified | score 64 | site | Estonia startup festival / pitching
   url: https://www.startupday.ee/program/pitching
@@ -325,14 +325,14 @@ iDee LEIUD - research register raw text, generated 2026-12-29 08:28 EET
   relations: RES-073 Liberapay = no custody, no cut, no rewards; Open Collective = host custody + ledger + 10% — offer both, creator picks
   sources: https://liberapay.com/about/faq https://europeanpurpose.com/tool/liberapay
 
-[RES-073] Open Collective / Open Source Collective fiscal hosting | inbox | score 72 | site | monetisation / fiscal host / transparent ledger
+[RES-073] Open Collective / Open Source Collective fiscal hosting | verified | score 72 | site | monetisation / fiscal host / transparent ledger
   url: https://oscollective.org/projects/
-  why: Fiscal host lends legal status + bank account to unincorporated collectives: sponsors pay host, host pays expenses, every income/expense on a real-time public budget. OSC primary: 3,500+ OSS projects, 10% of incoming funds + processor fees, no hidden fees, card/PayPal/wire, can hold domains/IP and sign agreements.
+  why: Fiscal host lends legal status + bank account to unincorporated collectives: sponsors pay host, host pays expenses, every income/expense on a real-time public budget. OSC primary: 3,500+ OSS projects, 10% of incoming funds + processor fees, no hidden fees, card/PayPal/wire, can hold domains/IP and sign agreements. EU lanes now primary-checked 2026-12-29: Open Source Europe hosts OSS initiatives based anywhere, EUR balance, no own legal entity, 1 admin (2 recommended, real identities known to host, public pseudonym allowed), first response target 7 business days after completed form; OCE Foundation hosts public-benefit nonprofit groups without separate legal organisation, no minimum balance, EUR/USD profiles.
   idee_use: Advances C10/C21: when pledge-intent threshold is met, link out to a fiscal host of this shape (host holds money, public ledger) — iDee never escrow/custody; steal transparent-ledger + expense-approval fields for the money Art-iFact.
-  risk: COUNTER 2026-12-28: host is a gatekeeper (eligibility = open-source ecosystem for OSC, agreements need host sign-off, expense approval workflow, USD denomination for OSC) and 10%+processor is real rent on small sums; public ledger exposes amounts some sponsors/creators won't want. Guard: link-out option only beside Liberapay/Hooandja lanes, pledge-intent stays free/anonymous, never blocks C02, iDee holds no money.
-  licence/cost: Service, not self-host licence checked this run; OSC 10% incoming + processor fees (primary). Platform plans/host fees vary by host (independent guide: typically 4-10%) — re-verify per host before recommending. | effort M | found 2026-12-28 by hourly scout
-  relations: RES-026 OpenVC = investor discovery; Open Collective = sponsor money actually held by host with public ledger — different lanes in C21/C10
-  sources: https://oscollective.org/projects/ https://github.com/lxcardoza993/awesome-oss-sponsorship/blob/HEAD/docs/open-collective.md
+  risk: COUNTER 2026-12-28: host is a gatekeeper (eligibility = open-source ecosystem for OSC, agreements need host sign-off, expense approval workflow, USD denomination for OSC) and 10%+processor is real rent on small sums; public ledger exposes amounts some sponsors/creators won't want. Guard: link-out option only beside Liberapay/Hooandja lanes, pledge-intent stays free/anonymous, never blocks C02, iDee holds no money. COUNTER 2026-12-29 host-death: Open Collective Foundation (separate 501c3 host, 5% fee) dissolved 2024-12-31, 600+ collectives had to move/close/spend down - platform survived under OFiCo (2024), host did not. Guard: iDee money-lane card must name host-exit (move collective, remaining-funds rule in hosting agreement) beside fee/eligibility, keep pledge-intent + ledger export on iDee side so a host death loses custody route, never the record or the door (C02).
+  licence/cost: Platform code MIT (Wikipedia citing repo LICENSE; repo github.com/opencollective/opencollective) - but hosted service + fiscal host is the usable lane, self-host not checked as supported. OSC host 10% incoming + processor fees; Open Source Europe (Belgium ASBL, EUR balance) 8% online + Stripe/PayPal, 10% bank transfer/grants (primary profile); Open Collective Europe Foundation admin contribution 10% of funds received (primary FAQ). Re-verify per host before recommending. | effort M | found 2026-12-28 by hourly scout
+  relations: RES-026 OpenVC = investor discovery; Open Collective = sponsor money actually held by host with public ledger — different lanes in C21/C10, RES-083 OCF host dissolution 2024 = Cohost lesson in money lane: platform/host sunset + exit terms stated before money moves
+  sources: https://oscollective.org/projects/ https://github.com/lxcardoza993/awesome-oss-sponsorship/blob/HEAD/docs/open-collective.md https://www.opensourceeurope.org/docs/getting-started/how-to-apply/ https://www.oceurope.org/faq https://en.wikipedia.org/wiki/Open_Collective https://goodkeep.org/blog/open-collective-foundation-alternatives
 
 [RES-072] IIIF Presentation manifests + Mirador/Universal Viewer | inbox | score 69 | tool | Art-iFact gallery / manifest / annotation
   url: https://training.iiif.io/intro-to-iiif/UNIVERSAL_VIEWER_AND_MIRADOR.html
