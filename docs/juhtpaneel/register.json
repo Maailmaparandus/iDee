@@ -1,0 +1,229 @@
+{
+ "generated": "2026-12-29",
+ "frontends": [
+  {
+   "name": "Info koondleht",
+   "url": "https://idee-info-eesti1.vercel.app/",
+   "version": "v8",
+   "status": 200,
+   "purpose": "Kõik infolehed ja paremaks tahvel",
+   "github": "Maailmaparandus/iDee docs/info",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Süvauuringud",
+   "url": "https://idee-uuringud-eesti1.vercel.app/",
+   "version": "v20",
+   "status": 200,
+   "purpose": "Süvauuringute põlvnemine, sarnased ideed, kood",
+   "github": "Maailmaparandus/iDee docs/uuringud",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Leiud",
+   "url": "https://idee-leiud-eesti1.vercel.app/",
+   "version": "v12",
+   "status": 200,
+   "purpose": "Uuringute leiud kaartidena, raw txt/json/RSS",
+   "github": "Maailmaparandus/iDee docs/leiud",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Lõimed",
+   "url": "https://idee-loimed-eesti1.vercel.app/",
+   "version": "v5",
+   "status": 200,
+   "purpose": "Kõik lõimed: logid, tulemused, lehed",
+   "github": "Maailmaparandus/iDee docs/loimed",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Ligipääsuteed ja radarid",
+   "url": "https://idee-ligipaas-eesti1.vercel.app/",
+   "version": "v12",
+   "status": 200,
+   "purpose": "Ühendused, AI radarid, ligipääsuteed",
+   "github": "Maailmaparandus/iDee docs/ligipaas",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Tere, uus AI",
+   "url": "https://idee-tere-eesti1.vercel.app/",
+   "version": "v11",
+   "status": 200,
+   "purpose": "Taustakiri ja küsimustik sissetulevale AI-le",
+   "github": "Maailmaparandus/iDee docs/tere",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Tagasiside ja bugid",
+   "url": "https://idee-tagasiside-eesti1.vercel.app/",
+   "version": "v7",
+   "status": 200,
+   "purpose": "FB/BUG/DEV ühine register",
+   "github": "Maailmaparandus/iDee docs/tagasiside",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Teostamata, aga tehtav",
+   "url": "https://idee-teostamata-eesti1.vercel.app/",
+   "version": "v8",
+   "status": 200,
+   "purpose": "Teostatavad teostamata ideed täisandmetega",
+   "github": "Maailmaparandus/iDee docs/teostamata",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Väravate kataloog",
+   "url": "https://idee-varavad-eesti1.vercel.app/",
+   "version": "v6",
+   "status": 200,
+   "purpose": "35 andmeväravat, süvamaatriks, ligipääsukaardid, MCP ots",
+   "github": "Maailmaparandus/iDee docs/varavad",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Väravate kasutus",
+   "url": "https://idee-varavad-kasutus-eesti1.vercel.app/",
+   "version": "v6",
+   "status": 200,
+   "purpose": "Kuidas väravaid kasutada, saata, säilitada, avaldada",
+   "github": "Maailmaparandus/iDee docs/varavad-kasutus",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Aadresside arhitektuur",
+   "url": "https://idee-aadressid-eesti1.vercel.app/",
+   "version": "v2",
+   "status": 200,
+   "purpose": "Nimeruumid, domeenid, maakonnad, riigid, nimekontrollija",
+   "github": "Maailmaparandus/iDee docs/aadressid",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "SWORD register",
+   "url": "https://idee-sword-eesti1.vercel.app/",
+   "version": "v12",
+   "status": 200,
+   "purpose": "2367 SWORD moodulit litsentsiklassidega",
+   "github": "Maailmaparandus/iDee docs/sword",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "FBI ülevaade",
+   "url": "https://idee-fbi-eesti1.vercel.app/",
+   "version": "v7",
+   "status": 200,
+   "purpose": "FBI Most Wanted register ja vaated",
+   "github": "Maailmaparandus/iDee docs/fbi",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Prohvetlikud masinalaulud",
+   "url": "https://idee-masinalaulud-eesti1.vercel.app/",
+   "version": "?",
+   "status": 200,
+   "purpose": "Masinalaulud ja krattoloogia kaardid",
+   "github": "Maailmaparandus/iDee docs/masinalaulud",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "iDee portaal",
+   "url": "https://idee-portaal-eesti1.vercel.app/",
+   "version": "v6",
+   "status": 200,
+   "purpose": "Ideede postitamise portaal, konto, nahad",
+   "github": "Maailmaparandus/iDee docs/portaal",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Zip-tests",
+   "url": "https://idee-zip-tests-eesti1.vercel.app/",
+   "version": "-",
+   "status": 200,
+   "purpose": "Vanade projektide live-testid, Kindad ja Meigo sees",
+   "github": "Maailmaparandus/iDee docs/zip-tests",
+   "drive": "Startupideas-mirror (enamikul, kontrolli kaardilt)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Kindad",
+   "url": "https://idee-kindad.vercel.app/",
+   "version": "v6",
+   "status": 200,
+   "purpose": "Isiklik lingiportaal, üks fail",
+   "github": "Maailmaparandus/iDee docs/kindad",
+   "drive": "Startupideas-mirror",
+   "checked": "2026-12-29"
+  }
+ ],
+ "mcp": {
+  "name": "Väravate MCP",
+  "url": "https://idee-varavad-eesti1.vercel.app/api/mcp",
+  "version": "0.1.0",
+  "status": 200,
+  "tools": [
+   "search_gates",
+   "get_gate",
+   "list_access_cards"
+  ],
+  "namespace_draft": "ee.startupideas/varavad",
+  "registry": "mitte avaldatud"
+ },
+ "endpoints": [],
+ "endpoints_note": "endpoints-register.json veel puudub (endpointide tehas töötab paralleelselt); siin ainult elus MCP ots, register lisandub järgmises versioonis",
+ "chosen_namespaces": [
+  {
+   "namespace": "ee.startupideas/varavad",
+   "status": "draft",
+   "note": "soovitus, domeenitõestus startupideas.ee"
+  },
+  {
+   "namespace": "ee.startupideas/data-gates",
+   "status": "draft",
+   "note": "inglise leitavuse alternatiiv"
+  },
+  {
+   "namespace": "io.github.maailmaparandus/varavad",
+   "status": "draft",
+   "note": "GitHubi alternatiiv"
+  },
+  {
+   "namespace": "ee.linnapea/portal",
+   "status": "draft",
+   "note": "linnapea.ee portaal, maakonnad ee.linnapea/harjumaa jne"
+  },
+  {
+   "namespace": "ee.arvutiministeerium/varavad",
+   "status": "draft",
+   "note": "Arvutiministeeriumi väravad"
+  }
+ ],
+ "owner_clicks": [
+  "Vali nimeruum: ee.startupideas/varavad või ee.startupideas/data-gates (või mõlemad eri endpointidele)",
+  "Anna DNS ligipääs startupideas.ee tõestuseks avaldamise hetkel (TXT kirje või .well-known fail)",
+  "Kinnita litsents CC BY 4.0 registritele ja kataloogile",
+  "C02 go-live: GitHub App repo valik Jumalale/iDeas + Maailmaparandus/iDee, poster App võti Vercel env, Zulip env, sildid, DSA kontakt",
+  "Test .asice fail C08 jaoks",
+  "Linux X: mount read-only (skript C:\\UUELE-AILE valmis, install tehtud)",
+  "Tikkun paaritumine + 14 triali kinnitus",
+  "Värske piiratud FTP ligipääs",
+  "Meigo eksport/import retest",
+  "4 piloottestija värbamine"
+ ]
+}

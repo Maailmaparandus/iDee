@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+import json,pathlib,datetime,html
+ROOT=pathlib.Path(__file__).resolve().parents[2]; OUT=pathlib.Path(__file__).parent
+today=datetime.date.today().isoformat()
+# live-checked 2026-12-29 probe: slug,name,version,status,purpose,github path
+F=[
+("info","Info koondleht","v8",200,"Kõik infolehed ja paremaks tahvel","docs/info"),
+("uuringud","Süvauuringud","v20",200,"Süvauuringute põlvnemine, sarnased ideed, kood","docs/uuringud"),
+("leiud","Leiud","v12",200,"Uuringute leiud kaartidena, raw txt/json/RSS","docs/leiud"),
+("loimed","Lõimed","v5",200,"Kõik lõimed: logid, tulemused, lehed","docs/loimed"),
+("ligipaas","Ligipääsuteed ja radarid","v12",200,"Ühendused, AI radarid, ligipääsuteed","docs/ligipaas"),
+("tere","Tere, uus AI","v11",200,"Taustakiri ja küsimustik sissetulevale AI-le","docs/tere"),
+("tagasiside","Tagasiside ja bugid","v7",200,"FB/BUG/DEV ühine register","docs/tagasiside"),
+("teostamata","Teostamata, aga tehtav","v8",200,"Teostatavad teostamata ideed täisandmetega","docs/teostamata"),
+("varavad","Väravate kataloog","v6",200,"35 andmeväravat, süvamaatriks, ligipääsukaardid, MCP ots","docs/varavad"),
+("varavad-kasutus","Väravate kasutus","v6",200,"Kuidas väravaid kasutada, saata, säilitada, avaldada","docs/varavad-kasutus"),
+("aadressid","Aadresside arhitektuur","v2",200,"Nimeruumid, domeenid, maakonnad, riigid, nimekontrollija","docs/aadressid"),
+("sword","SWORD register","v12",200,"2367 SWORD moodulit litsentsiklassidega","docs/sword"),
+("fbi","FBI ülevaade","v7",200,"FBI Most Wanted register ja vaated","docs/fbi"),
+("masinalaulud","Prohvetlikud masinalaulud","?",200,"Masinalaulud ja krattoloogia kaardid","docs/masinalaulud"),
+("portaal","iDee portaal","v6",200,"Ideede postitamise portaal, konto, nahad","docs/portaal"),
+("zip-tests","Zip-tests","-",200,"Vanade projektide live-testid, Kindad ja Meigo sees","docs/zip-tests"),
+]
+front=[{"name":n,"url":f"https://idee-{s}-eesti1.vercel.app/","version":v,"status":st,"purpose":p,"github":f"Maailmaparandus/iDee {g}","drive":"Startupideas-mirror (enamikul, kontrolli kaardilt)","checked":today} for s,n,v,st,p,g in F]
+front.append({"name":"Kindad","url":"https://idee-kindad.vercel.app/","version":"v6","status":200,"purpose":"Isiklik lingiportaal, üks fail","github":"Maailmaparandus/iDee docs/kindad","drive":"Startupideas-mirror","checked":today})
+ep_path=ROOT/"data/endpoints-register.json"
+endpoints=[]
+if ep_path.exists():
+    d=json.loads(ep_path.read_text()); endpoints=d.get("endpoints",d) if isinstance(d,(dict,list)) else []
+    if isinstance(endpoints,dict): endpoints=list(endpoints.values())
+ep_note="endpoints-register.json loetud" if endpoints else "endpoints-register.json veel puudub (endpointide tehas töötab paralleelselt); siin ainult elus MCP ots, register lisandub järgmises versioonis"
+mcp={"name":"Väravate MCP","url":"https://idee-varavad-eesti1.vercel.app/api/mcp","version":"0.1.0","status":200,"tools":["search_gates","get_gate","list_access_cards"],"namespace_draft":"ee.startupideas/varavad","registry":"mitte avaldatud"}
+chosen=[
+ {"namespace":"ee.startupideas/varavad","status":"draft","note":"soovitus, domeenitõestus startupideas.ee"},
+ {"namespace":"ee.startupideas/data-gates","status":"draft","note":"inglise leitavuse alternatiiv"},
+ {"namespace":"io.github.maailmaparandus/varavad","status":"draft","note":"GitHubi alternatiiv"},
+ {"namespace":"ee.linnapea/portal","status":"draft","note":"linnapea.ee portaal, maakonnad ee.linnapea/harjumaa jne"},
+ {"namespace":"ee.arvutiministeerium/varavad","status":"draft","note":"Arvutiministeeriumi väravad"},
+]
+clicks=["Vali nimeruum: ee.startupideas/varavad või ee.startupideas/data-gates (või mõlemad eri endpointidele)",
+"Anna DNS ligipääs startupideas.ee tõestuseks avaldamise hetkel (TXT kirje või .well-known fail)",
+"Kinnita litsents CC BY 4.0 registritele ja kataloogile",
+"C02 go-live: GitHub App repo valik Jumalale/iDeas + Maailmaparandus/iDee, poster App võti Vercel env, Zulip env, sildid, DSA kontakt",
+"Test .asice fail C08 jaoks","Linux X: mount read-only (skript C:\\UUELE-AILE valmis, install tehtud)",
+"Tikkun paaritumine + 14 triali kinnitus","Värske piiratud FTP ligipääs","Meigo eksport/import retest","4 piloottestija värbamine"]
+reg={"generated":today,"frontends":front,"mcp":mcp,"endpoints":endpoints,"endpoints_note":ep_note,"chosen_namespaces":chosen,"owner_clicks":clicks}
+(OUT/"register.json").write_text(json.dumps(reg,ensure_ascii=False,indent=1))
+(ROOT/"data/juhtpaneel-register.json").write_text(json.dumps(reg,ensure_ascii=False,indent=1))
+def cards(items,fn): return "".join(fn(x) for x in items)
+fc=cards(front,lambda x:f'<article class="card"><h3><a href="{x["url"]}">{html.escape(x["name"])}</a> <span class="v">{x["version"]}</span></h3><p>{html.escape(x["purpose"])}</p><p class="m">{x["url"]}<br>Olek {x["status"]} kontrollitud {x["checked"]} · GitHub {html.escape(x["github"])} · Drive {html.escape(x["drive"])}</p></article>')
+cc=cards(chosen,lambda x:f'<tr><td><code>{x["namespace"]}</code></td><td>{x["status"]}</td><td>{html.escape(x["note"])}</td></tr>')
+cl="".join(f"<li>{html.escape(c)}</li>" for c in clicks)
+ep_html=f"<p>{html.escape(ep_note)}. Kirjeid registris: {len(endpoints)}.</p>" + (cards(endpoints[:60],lambda x:f'<article class="card"><h3>{html.escape(str(x.get("name",x.get("id","?"))))}</h3><p class="m">{html.escape(json.dumps(x,ensure_ascii=False)[:400])}</p></article>') if endpoints else "")
+page=f"""<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Juhtpaneel — frontendid, endpointid, nimeruumid</title>
+<style>body{{font-family:system-ui,sans-serif;font-size:15.5px;line-height:1.5;letter-spacing:.01em;margin:0;padding:12px;max-width:none}}h1{{font-size:22px;margin:0}}h2{{font-size:18px;margin:18px 0 6px}}header{{border-bottom:2px solid #333;padding-bottom:6px}}.grid{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}@media(max-width:800px){{.grid{{grid-template-columns:1fr}}}}.card{{border:1px solid #bbb;border-radius:8px;padding:10px}}.card h3{{margin:0 0 4px;font-size:16px}}.v{{background:#eef;border-radius:4px;padding:1px 6px}}.m{{color:#444;font-size:13.5px;word-break:break-all}}input,button{{font-size:16px;padding:8px}}input{{width:min(420px,90%)}}table{{border-collapse:collapse}}td,th{{border:1px solid #bbb;padding:6px;text-align:left}}body.big{{font-size:19px;line-height:1.65}}nav a{{margin-right:12px}}</style></head><body>
+<header><h1>Juhtpaneel</h1><p>Versioon 1 · uuendusi 0 · {today} · versioonid: v1 (see) · <a href="register.json">register.json</a> <button onclick="document.body.classList.toggle('big')">Suur kiri</button></p>
+<nav><a href="https://idee-info-eesti1.vercel.app/">Info</a><a href="https://idee-varavad-eesti1.vercel.app/">Väravad</a><a href="https://idee-varavad-kasutus-eesti1.vercel.app/">Kasutus</a><a href="https://idee-aadressid-eesti1.vercel.app/">Aadressid</a><a href="https://idee-loimed-eesti1.vercel.app/">Lõimed</a></nav>
+<p>Kõik frontendid ühel lehel, endpointid, nimeruumi valija elusa registrikontrolliga ja omaniku klikid ühe nimekirjana. Otsing: <input id="q" placeholder="otsi lehte, eesmärki, aadressi" oninput="filt()"></p></header>
+<h2>Nimeruumi valija — millise aadressi endale valid</h2>
+<p>Kirjuta nimi, näiteks <code>varavad</code> või <code>linnapea</code>. Kontrollin elusalt ametlikku MCP registrit mõlema kuju jaoks: <code>ee.startupideas/&lt;nimi&gt;</code> (domeen startupideas.ee tagurpidi, tõestad domeeni kontrolli) ja <code>io.github.maailmaparandus/&lt;nimi&gt;</code> (GitHubi konto). Parem pool on vaba valik, nimi on pärast avaldamist püsiv.</p>
+<p><input id="ns" placeholder="nimi, nt varavad"> <button onclick="checkNs()">Kontrolli registrist</button></p><p id="nsres" aria-live="polite"></p>
+<p>Skeemi näited: domeen <code>ee.linnapea/portal</code>, maakond <code>ee.linnapea/harjumaa</code> või <code>harjumaa.linnapea.ee</code>, riik <code>ee.startupideas/fi-portal</code> või oma domeeniga <code>fi.&lt;domeen&gt;/portal</code>, partner <code>ee.startupideas/partner-rakendus</code> reeglitega.</p>
+<table><tr><th>Valitud nimeruum</th><th>Olek</th><th>Märge</th></tr>{cc}</table>
+<h2>Endpointid</h2>
+<article class="card"><h3>Väravate MCP ots elus</h3><p><code>{mcp["url"]}</code> versioon {mcp["version"]}, ainult lugemine, anonüümne. Tööriistad: {", ".join(mcp["tools"])}. Nimeruumi mustand <code>{mcp["namespace_draft"]}</code>, registrisse mitte avaldatud.</p></article>
+{ep_html}
+<h2>Frontendid ({len(front)} elus kontrollitud {today})</h2><div class="grid" id="grid">{fc}</div>
+<h2>Omaniku klikid ühe nimekirjana</h2><ol>{cl}</ol>
+<script>
+function filt(){{const q=document.getElementById('q').value.toLowerCase();document.querySelectorAll('#grid .card').forEach(c=>c.style.display=c.textContent.toLowerCase().includes(q)?'':'none');}}
+async function one(name){{const r=await fetch('https://registry.modelcontextprotocol.io/v0/servers?search='+encodeURIComponent(name)+'&limit=100');if(!r.ok)throw new Error(r.status);const j=await r.json();const names=(j.servers||[]).map(s=>(s.server&&s.server.name)||s.name).filter(Boolean);return names.filter(n=>n===name);}}
+async function checkNs(){{const v=document.getElementById('ns').value.trim().toLowerCase().replace(/[^a-z0-9-]/g,'-');const out=document.getElementById('nsres');if(!v){{out.textContent='Kirjuta nimi kõigepealt.';return;}}out.textContent='Küsin registrit...';try{{const a='ee.startupideas/'+v,b='io.github.maailmaparandus/'+v;const [ra,rb]=await Promise.all([one(a),one(b)]);out.innerHTML='<code>'+a+'</code>: '+(ra.length?'registris olemas':'kirjet ei leitud')+'<br><code>'+b+'</code>: '+(rb.length?'registris olemas':'kirjet ei leitud')+'<br>Kontrollitud '+new Date().toISOString().slice(0,10)+'. Kirje puudumine ei garanteeri, et nimi on vaba; avaldamine reserveerib nime.';}}catch(e){{out.textContent='Päring ei õnnestunud brauserist. Ava otse: registry.modelcontextprotocol.io/v0/servers?search='+encodeURIComponent(v);}}}}
+document.getElementById('ns').addEventListener('keydown',e=>{{if(e.key==='Enter')checkNs();}});
+</script></body></html>"""
+assert "★" not in page
+(OUT/"index.html").write_text(page)
+print("frontends",len(front),"endpoints",len(endpoints),"bytes",len(page))
