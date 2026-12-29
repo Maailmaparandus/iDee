@@ -3962,7 +3962,7 @@
   },
   {
    "category": "register pattern / receipts / static projections",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "S",
    "found_at": "2026-12-28",
    "found_by": "hourly scout",
@@ -3971,13 +3971,18 @@
      "at": "2026-12-28",
      "by": "hourly scout angle3",
      "note": "Keep: quote+Wayback+number-check receipts, one dataset five static views, no fake total score. Advance now: added inbox score_total 72 (use24+cool16+novel9+reuse12+alive8+evidence8-risk5), primary fetch owed. Advance next: fetch primary/repo, confirm MIT/CC-BY + export shape. Risk+guard: manual curation scale; pattern only."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16",
+     "note": "Keep: quote+Wayback+number-check receipts, one dataset many static projections, no fake total score. Advance now: inbox->verified, primary site live 609 changes/192 services 2026-12-29 (grown from 478/157), MIT code + CC BY 4.0 data primary README/HF card, score_total 72->74 (use24+cool16+novel9+reuse12+alive8+evidence10-risk5); canonical repo NotAFlightRisk noted vs antoleod fork. Advance next: no card (74<75); fold receipts-check shape (quote-in-source + number-in-source script) into C09/C11 claim statements as optional earned layer. Risk+guard: definitional dilution (inflation rises vs degradation) + manual curation does not scale; neutral wording, receipts never gate C02."
     }
    ],
    "id": "RES-094",
    "idee_use": "Advances C03/C11/C09: steal receipts discipline for catalogue claims (source quote + Wayback copy + number-in-source check per entry) and one-dataset-many-projections (showcase/table/feed/export from same register JSON); per-change grade without fake total score is the honest ranking shape for C04. Never blocks C02 posting - receipts are an earned layer.",
    "kind": "site",
-   "last_verified": "2026-12-28",
-   "license_or_cost": "Code MIT + data CC BY 4.0 per independent Emerged read 2026-12-26 (primary site/repo not fetched this run, stays inbox); free, no ads/affiliate, cookie-free count only",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Code MIT + data CC BY 4.0 verified 2026-12-29 on primary README/site + Hugging Face dataset card (credit The Enshittification Index with link; quotes in sources belong to their authors); free static site, no account needed to read/export",
    "name": "Enshittification Index (one sourced dataset, five static views)",
    "relations": [
     {
@@ -3993,18 +3998,21 @@
      "rel": "One's Vibe census + this index: dated evidence over vibes for catalogue lanes"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: primary not fetched (host from independent sources only), counts drift between reports (157 vs 162 services, 2468 vs 2469 receipts), curation is small-team manual labour that does not scale to open posting, quote copying has copyright limits, hall-of-shame framing invites disputes/defamation risk if iDee copies tone. Guard: steal checks/projections, neutral wording, receipts optional-but-labelled, verify primary+licence before any reuse.",
+   "risk_counter": "VERIFIED counter 2026-12-29: definitional dilution is the loudest independent criticism (HN thread via xhtml.jp/Librem summaries: ordinary inflation-level price rises lumped with real degradation/bait-and-switch, modest entries dilute serious ones, at least one entry called backwards - Amazon Prime ads-as-add-on; About/methodology called thin, AI-built writing dismissed as slop by some). Curation is small-team manual labour that does not scale to open posting, quote copying has copyright limits (HF card: quotes belong to authors), hall-of-shame tone invites disputes if iDee copies it, canonical repo is NotAFlightRisk/enshittification per README/HF - search also surfaces a fork (antoleod, created 2026-12-20) so cite canonical only. Guard: steal checks/projections, neutral wording, receipts optional-but-labelled earned layer, never a posting gate.",
    "score_1_5": 4,
-   "score_total": 72,
-   "source_url": "https://www.emerged.app/p/enshittification-index",
+   "score_total": 74,
+   "source_url": "https://enshittification.peng.ly/",
    "sources": [
+    "https://enshittification.peng.ly/",
+    "https://huggingface.co/datasets/NotAFlightRisk/enshittification-index",
+    "https://github.com/antoleod/enshittification",
     "https://www.emerged.app/p/enshittification-index",
-    "https://www.techdeveloper.in/blog/rebuilding-the-enshittification-index-pattern-one-dataset-five-static-views-zero-backend",
-    "https://www.tech-pulse.online/article/the-enshittification-index-one-site-is-keeping-score-of-big-techs-2469-broken-promises"
+    "https://www.xhtml.jp/g/g652345/p/p6778996596",
+    "https://www.techdeveloper.in/blog/rebuilding-the-enshittification-index-pattern-one-dataset-five-static-views-zero-backend"
    ],
-   "status": "inbox",
+   "status": "verified",
    "url": "https://enshittification.peng.ly/",
-   "why_cool": "Show HN 'Everything Is Shit Now' Dec 2026: ~478 dated degradations across ~157-162 services since 2005, every entry sourced from the company's own post/filing first, each source with copied quote + Wayback copy, a script checks every number in an entry appears in its sources (re-run every 4 weeks). One append-only dataset rendered as wall/latest/price-league/your-bill calculator/Atom feed/JSON+CSV export, zero backend, static files anywhere. No total score per service - grades per change only."
+   "why_cool": "Show HN 'Everything Is Shit Now' Dec 2026, still growing: primary site 2026-12-29 shows 609 dated degradations at 192 services since 2005 (was 478/157 at launch reports), every entry written from its sources (company post/filing first), each source with copied quote + Wayback copy, script checks quote-in-source and every number-in-entry on each PR and every 4 weeks. One YAML-per-service dataset rendered as wall/latest/price-league/your-bill/Atom feed/JSON+CSV export + Hugging Face CSVs, zero backend, static files anywhere. No total score per service - grades 1-5 per change only."
   },
   {
    "category": "scout automation / liveness / agent tooling",
