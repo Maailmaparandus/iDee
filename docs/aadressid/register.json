@@ -1,0 +1,82 @@
+{
+ "checked": "2026-12-29",
+ "mcp_names_free": [
+  "ee.startupideas/*",
+  "io.github.maailmaparandus/*",
+  "startupideas",
+  "varavad"
+ ],
+ "domains": [
+  {
+   "domain": "startupideas.ee",
+   "title": "StartupIdeas.ee Galerii",
+   "live": "HTTP 500 täna, leht olemas",
+   "ownership": "omanik teatas"
+  },
+  {
+   "domain": "linnapea.ee",
+   "title": "Linnapea.ee – Koosloome ja Vastutuse Portaal",
+   "live": "200",
+   "ownership": "omanik teatas"
+  },
+  {
+   "domain": "jumalale.ee",
+   "title": "Piibel — 33 tõlget",
+   "live": "200",
+   "ownership": "omanik teatas"
+  },
+  {
+   "domain": "kriminaalpolitsei.ee",
+   "title": "Kriminaal!Politsei!",
+   "live": "200",
+   "ownership": "omanik teatas"
+  },
+  {
+   "domain": "arvutiministeerium.ee",
+   "title": "Arvutiministeerium",
+   "live": "200",
+   "ownership": "omanik teatas"
+  },
+  {
+   "domain": "idee.ee",
+   "title": "idee.ee",
+   "live": "200",
+   "ownership": "kontrollitud, omand teadmata"
+  },
+  {
+   "domain": "patt.ee",
+   "title": "",
+   "live": "HTTPS ei vastanud täna",
+   "ownership": "omanik teatas"
+  },
+  {
+   "domain": "sihtasutus.ee",
+   "title": "",
+   "live": "HTTPS ei vastanud täna",
+   "ownership": "omanik teatas"
+  }
+ ],
+ "counties": [
+  "harjumaa",
+  "hiiumaa",
+  "ida-virumaa",
+  "jogevamaa",
+  "jarvamaa",
+  "laanemaa",
+  "laane-virumaa",
+  "polvamaa",
+  "parnumaa",
+  "raplamaa",
+  "saaremaa",
+  "tartumaa",
+  "valgamaa",
+  "viljandimaa",
+  "vorumaa"
+ ],
+ "scheme": {
+  "mcp": "ee.<domeen>/<rakendus>",
+  "county": "ee.<domeen>/<maakond>-<rakendus>",
+  "country": "<riigikood>.<domeen>/<rakendus> või ee.<domeen>/<riigikood>-<rakendus>",
+  "partner": "ee.startupideas/<partner>-<rakendus>"
+ }
+}
