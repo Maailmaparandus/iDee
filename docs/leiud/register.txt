@@ -1,5 +1,5 @@
-iDee LEIUD - research register raw text, generated 2026-12-29 04:31 EET
-109 entries: dead 1, inbox 31, parked 1, verified 76
+iDee LEIUD - research register raw text, generated 2026-12-29 05:28 EET
+109 entries: dead 1, inbox 30, parked 1, verified 77
 
 [RES-109] sTARTUp Day + sTARTUp Pitching (Tartu) | verified | score 64 | site | Estonia startup festival / pitching
   url: https://www.startupday.ee/program/pitching
@@ -37,14 +37,14 @@ iDee LEIUD - research register raw text, generated 2026-12-29 04:31 EET
   relations: RES-058 passkey = device claim, Keyoxide = cross-account claim, Smart-ID = person claim: three different rungs, label honestly, RES-105 Keyoxide proof could be evidence inside an Open Badge achievement
   sources: https://docs.keyoxide.org/wiki/keyoxide/ https://codeberg.org/keyoxide/keyoxide-web https://blog.keyoxide.org/keyoxide-cli-released/
 
-[RES-105] Open Badges 3.0 (1EdTech, W3C Verifiable Credential badges) | inbox | score 77 | tool | identity/trust portable badges
+[RES-105] Open Badges 3.0 (1EdTech, W3C Verifiable Credential badges) | verified | score 79 | tool | identity/trust portable badges
   url: https://openbadgespec.org/
   why: Badge = signed W3C Verifiable Credential (OpenBadgeCredential, VC-JWT or Data Integrity proof, DID or salted-hash subject, Bitstring Status List revocation, JSON or baked PNG/SVG): anyone verifies issuer+unchanged without phoning iDee's server, badge survives in holder wallet even if portal dies.
   idee_use: Advances C08/C02 trust ladder: iDee-issued badges (verified identity, first post, sponsor, collaborator) as portable signed credentials the poster owns and shows anywhere; issuing is an upgrade after posting, never a gate, and badge JSON rides in C11 export/passport.
-  risk: COUNTER 2026-12-29: crypto proves who issued, not that criteria meant anything (issuer-trust problem), 2.0 badges not 3.0-conformant so ecosystem split, wallet/DID UX still nerdy for ordinary posters, key management for issuer signing key = new secret to guard/rotate, revocation status list must stay hosted or badges look stale. Guard: plain-language badge page beside credential, criteria+evidence in every badge, issuer key in vault with rotation plan, badge never required to post/read.
-  licence/cost: Open standard (1EdTech, final 3.0 2024-05-29, maintenance 1.4.5 Jun 2026 per independent); own issuer implementation free, 1EdTech conformance/certification programme separate/paid-shaped - licence terms primary owed, hence inbox not verified. | effort M | found 2026-12-29 by hourly scout
+  risk: COUNTER 2026-12-29: crypto proves who issued, not that criteria meant anything (issuer-trust problem), 2.0 badges not 3.0-conformant so ecosystem split, wallet/DID UX still nerdy for ordinary posters, key management for issuer signing key = new secret to guard/rotate, revocation status list must stay hosted or badges look stale. Guard: plain-language badge page beside credential, criteria+evidence in every badge, issuer key in vault with rotation plan, badge never required to post/read. VERIFIED counter 2026-12-29: checking never emerges on its own - independent post-mortem: employers/universities did not query badges, adverse selection stigmatised alternative credentials; mid-2025 only 40% of badge platforms issued any 3.0 (1EdTech/Credential Engine via Pressbooks), most badges still 2.0 hosted-verification that dies with issuer server; signed badge proves issuer+unchanged, not assessment quality. Guard: badge value must be visible on iDee passport/plain page first (checking happens where reader already is), criteria+evidence+endorsement in badge, wallet portability is bonus not the pitch, never gate.
+  licence/cost: Spec free to implement: 1EdTech Final Release 2024-05-27, maintenance revisions to 2026-06-15 (primary cert guide), participant IP commitments RF RAND required+optional (primary IP disclosures); own issuer free. 1EdTech conformance certification is separate: included in paid membership, no per-test charge for members, expires yearly / if membership lapses (primary 1edtech.org) - iDee must NOT claim certified without membership; conformant-shaped != certified. | effort M | found 2026-12-29 by hourly scout
   relations: RES-059 Web eID/Smart-ID proves person; Open Badge carries the resulting claim portably, RES-104 Smart-ID claim in, Open Badge credential out - badge survives without repeat SK transactions
-  sources: https://openbadgespec.org/ https://certdirectory.io/blog/what-are-open-badges-3-0-verifiable-credentials-explained https://www.creadefy.com/blog/open-badges-explained
+  sources: https://openbadgespec.org/ https://certdirectory.io/blog/what-are-open-badges-3-0-verifiable-credentials-explained https://www.creadefy.com/blog/open-badges-explained https://standards.1edtech.org/open-badges/specifications/standards/v3p0/cert https://www.imsglobal.org/node/208021 https://www.1edtech.org/certification/get-certified https://pressbooks.com/skills-based-learning/digital-badge-verification/ https://www.extol.work/essays/eight-laws-from-the-graveyard
 
 [RES-104] Smart-ID Relying Party API + Authentigate (SK ID Solutions) | verified | score 69 | site | identity/trust Smart-ID Estonia/Baltics
   url: https://www.smart-id.com/e-service-providers/integration-process/

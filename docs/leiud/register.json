@@ -4387,7 +4387,7 @@
   },
   {
    "category": "identity/trust portable badges",
-   "confidence": "medium",
+   "confidence": "high",
    "effort": "M",
    "found_at": "2026-12-29",
    "found_by": "hourly scout",
@@ -4396,13 +4396,18 @@
      "at": "2026-12-29",
      "by": "hourly scout angle7 rotation2",
      "note": "Keep: portable signed badge exactly matches badge-as-upgrade house rule. Advance now: spec primary located (redirect to IMS) + 2 independent explainers agree, score_total 77 (use24+cool16+novel9+reuse15+alive10+evidence8-risk5), inbox until licence/certification terms read primary. Advance next: card IDEE-C54 issuer spike. Risk+guard: issuer-trust + signing-key custody; criteria in badge, plain page beside it."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16 backlog brake inbox31>30",
+     "note": "Keep: portable signed badge = badge-as-upgrade. Advance now: inbox->verified, score_total 77->79 (use24+cool16+novel9+reuse15+alive10+evidence10-risk5); primary cert guide Final 2024-05-27 revisions to 2026-06-15, RF RAND IP, certification membership-only annual (do not claim certified), independent checking-never-emerges + 40% 3.0 adoption counter added. Advance next: C54 spike reads this, plain passport page first, wallet second. Risk+guard: nobody checks badges outside iDee; value visible where reader already is, never a gate."
     }
    ],
    "id": "RES-105",
    "idee_use": "Advances C08/C02 trust ladder: iDee-issued badges (verified identity, first post, sponsor, collaborator) as portable signed credentials the poster owns and shows anywhere; issuing is an upgrade after posting, never a gate, and badge JSON rides in C11 export/passport.",
    "kind": "tool",
    "last_verified": "2026-12-29",
-   "license_or_cost": "Open standard (1EdTech, final 3.0 2024-05-29, maintenance 1.4.5 Jun 2026 per independent); own issuer implementation free, 1EdTech conformance/certification programme separate/paid-shaped - licence terms primary owed, hence inbox not verified.",
+   "license_or_cost": "Spec free to implement: 1EdTech Final Release 2024-05-27, maintenance revisions to 2026-06-15 (primary cert guide), participant IP commitments RF RAND required+optional (primary IP disclosures); own issuer free. 1EdTech conformance certification is separate: included in paid membership, no per-test charge for members, expires yearly / if membership lapses (primary 1edtech.org) - iDee must NOT claim certified without membership; conformant-shaped != certified.",
    "name": "Open Badges 3.0 (1EdTech, W3C Verifiable Credential badges)",
    "relations": [
     {
@@ -4414,16 +4419,21 @@
      "rel": "Smart-ID claim in, Open Badge credential out - badge survives without repeat SK transactions"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-29: crypto proves who issued, not that criteria meant anything (issuer-trust problem), 2.0 badges not 3.0-conformant so ecosystem split, wallet/DID UX still nerdy for ordinary posters, key management for issuer signing key = new secret to guard/rotate, revocation status list must stay hosted or badges look stale. Guard: plain-language badge page beside credential, criteria+evidence in every badge, issuer key in vault with rotation plan, badge never required to post/read.",
+   "risk_counter": "COUNTER 2026-12-29: crypto proves who issued, not that criteria meant anything (issuer-trust problem), 2.0 badges not 3.0-conformant so ecosystem split, wallet/DID UX still nerdy for ordinary posters, key management for issuer signing key = new secret to guard/rotate, revocation status list must stay hosted or badges look stale. Guard: plain-language badge page beside credential, criteria+evidence in every badge, issuer key in vault with rotation plan, badge never required to post/read. VERIFIED counter 2026-12-29: checking never emerges on its own - independent post-mortem: employers/universities did not query badges, adverse selection stigmatised alternative credentials; mid-2025 only 40% of badge platforms issued any 3.0 (1EdTech/Credential Engine via Pressbooks), most badges still 2.0 hosted-verification that dies with issuer server; signed badge proves issuer+unchanged, not assessment quality. Guard: badge value must be visible on iDee passport/plain page first (checking happens where reader already is), criteria+evidence+endorsement in badge, wallet portability is bonus not the pitch, never gate.",
    "score_1_5": 4,
-   "score_total": 77,
+   "score_total": 79,
    "source_url": "https://openbadgespec.org/",
    "sources": [
     "https://openbadgespec.org/",
     "https://certdirectory.io/blog/what-are-open-badges-3-0-verifiable-credentials-explained",
-    "https://www.creadefy.com/blog/open-badges-explained"
+    "https://www.creadefy.com/blog/open-badges-explained",
+    "https://standards.1edtech.org/open-badges/specifications/standards/v3p0/cert",
+    "https://www.imsglobal.org/node/208021",
+    "https://www.1edtech.org/certification/get-certified",
+    "https://pressbooks.com/skills-based-learning/digital-badge-verification/",
+    "https://www.extol.work/essays/eight-laws-from-the-graveyard"
    ],
-   "status": "inbox",
+   "status": "verified",
    "url": "https://openbadgespec.org/",
    "why_cool": "Badge = signed W3C Verifiable Credential (OpenBadgeCredential, VC-JWT or Data Integrity proof, DID or salted-hash subject, Bitstring Status List revocation, JSON or baked PNG/SVG): anyone verifies issuer+unchanged without phoning iDee's server, badge survives in holder wallet even if portal dies."
   },
