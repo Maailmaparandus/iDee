@@ -1,5 +1,32 @@
-iDee LEIUD - research register raw text, generated 2026-12-29 02:42 EET
-103 entries: dead 1, inbox 29, parked 1, verified 72
+iDee LEIUD - research register raw text, generated 2026-12-29 03:28 EET
+106 entries: dead 1, inbox 30, parked 1, verified 74
+
+[RES-106] Keyoxide (decentralized identity proofs, DOIP/OpenPGP) | verified | score 66 | code | identity/trust account linking
+  url: https://codeberg.org/keyoxide/keyoxide-web
+  why: Bidirectional-linking identity proofs with no central account: signed profile/OpenPGP key claims GitHub/domain/Fediverse/etc, each account points back, any client verifies locally; self-hostable AGPL web client, doip.js library Apache-2.0, donation-funded, no ads/tracking.
+  idee_use: Advances C08/C05 claim rung for nerds: poster optionally proves same-person across GitHub/site/socials by pasting a Keyoxide profile/fingerprint, shown as linked-accounts statement on passport; complements passkey/Smart-ID rungs, anonymous posting untouched.
+  risk: COUNTER 2026-12-29: OpenPGP key handling excludes ordinary users (lose private key = lose identity, docs say so), proof proves account-holding not person/quality, some services need proxy verification (trust shift), small single-maintainer/foundation project, impostor value only if viewers actually check. Guard: nerd rung only, label exactly what was proven + checked date, re-verify periodically, never gate or rank by it alone.
+  licence/cost: AGPL-3.0-or-later primary docs fetched 2026-12-29 (doip.js Apache-2.0); free to use/host, no fees; AGPL copyleft if embedding web client code - link/verify via library instead. | effort M | found 2026-12-29 by hourly scout
+  relations: RES-058 passkey = device claim, Keyoxide = cross-account claim, Smart-ID = person claim: three different rungs, label honestly, RES-105 Keyoxide proof could be evidence inside an Open Badge achievement
+  sources: https://docs.keyoxide.org/wiki/keyoxide/ https://codeberg.org/keyoxide/keyoxide-web https://blog.keyoxide.org/keyoxide-cli-released/
+
+[RES-105] Open Badges 3.0 (1EdTech, W3C Verifiable Credential badges) | inbox | score 77 | tool | identity/trust portable badges
+  url: https://openbadgespec.org/
+  why: Badge = signed W3C Verifiable Credential (OpenBadgeCredential, VC-JWT or Data Integrity proof, DID or salted-hash subject, Bitstring Status List revocation, JSON or baked PNG/SVG): anyone verifies issuer+unchanged without phoning iDee's server, badge survives in holder wallet even if portal dies.
+  idee_use: Advances C08/C02 trust ladder: iDee-issued badges (verified identity, first post, sponsor, collaborator) as portable signed credentials the poster owns and shows anywhere; issuing is an upgrade after posting, never a gate, and badge JSON rides in C11 export/passport.
+  risk: COUNTER 2026-12-29: crypto proves who issued, not that criteria meant anything (issuer-trust problem), 2.0 badges not 3.0-conformant so ecosystem split, wallet/DID UX still nerdy for ordinary posters, key management for issuer signing key = new secret to guard/rotate, revocation status list must stay hosted or badges look stale. Guard: plain-language badge page beside credential, criteria+evidence in every badge, issuer key in vault with rotation plan, badge never required to post/read.
+  licence/cost: Open standard (1EdTech, final 3.0 2024-05-29, maintenance 1.4.5 Jun 2026 per independent); own issuer implementation free, 1EdTech conformance/certification programme separate/paid-shaped - licence terms primary owed, hence inbox not verified. | effort M | found 2026-12-29 by hourly scout
+  relations: RES-059 Web eID/Smart-ID proves person; Open Badge carries the resulting claim portably, RES-104 Smart-ID claim in, Open Badge credential out - badge survives without repeat SK transactions
+  sources: https://openbadgespec.org/ https://certdirectory.io/blog/what-are-open-badges-3-0-verifiable-credentials-explained https://www.creadefy.com/blog/open-badges-explained
+
+[RES-104] Smart-ID Relying Party API + Authentigate (SK ID Solutions) | verified | score 69 | site | identity/trust Smart-ID Estonia/Baltics
+  url: https://www.smart-id.com/e-service-providers/integration-process/
+  why: Private-sector route to Baltic eID without TARA: free demo/test accounts with no contract, REST RP API (v3 Smart-ID+), or Authentigate OIDC wrapping Smart-ID/Mobile-ID/ID-card/eParaksts so iDee builds a standard OIDC client instead of every eID screen/poll/verify flow.
+  idee_use: Advances C08 verified-badge rung (never C02 gate): optional Smart-ID claim/signing badge for EE/LV/LT posters who have no card reader, Authentigate OIDC first, direct RP API only at volume; anonymous posting untouched.
+  risk: COUNTER 2026-12-29: EUR60/mo minimum is real rent for a trust-first catalogue with few badge claims (Authentigate EUR29 still rent), private scheme not on EC notified eID list, account renewal every 3 years, personal code returned = GDPR-minimise to badge statement/hash, API/TLS changes on SK deadlines, UT thesis: most EE private firms skip eID because benefit < integration cost. Guard: badge rung only after verify-only ASiC-E slice proves demand, per-claim cost shown, Web eID free lane beside it, never a gate.
+  licence/cost: Commercial, primary SK price list fetched 2026-12-29: Smart-ID from EUR0.109/transaction, EUR60/mo minimum (550 tx, valid 01.06.2026, VAT excl); Mobile-ID EUR0.109/EUR33 min; Authentigate Starter EUR29/mo incl 100 tx (valid 01.06.2025); signing adds timestamp EUR0.036/EUR36 min + OCSP; demo free, live needs service agreement + RPUUID + IP whitelist. | effort M | found 2026-12-29 by hourly scout
+  relations: RES-059 paid phone lane beside free ID-card Web eID lane; same C08 badge, different friction/rent, RES-014 allkiri already speaks Smart-ID/Mobile-ID signing; SK contract is the missing piece, not code
+  sources: https://www.smart-id.com/e-service-providers/integration-process/ https://www.skidsolutions.eu/price-list/ https://maniruzzamanjubayer.com/blog/smart-id-mobile-id-integration
 
 [RES-103] Coolify (self-hosted PaaS, own VPS) | verified | score 66 | code | self-hosted PaaS / Vercel exit
   url: https://github.com/coollabsio/coolify
@@ -403,7 +430,7 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:42 EET
   idee_use: Advances C08 verified-badge rung: ID-card claim/signing for posters who have a reader, via allkiri PHP (RES-014) or official Java/.NET/PHP validation libs; badge statement only, never a gate
   risk: Counter 2026-12-28: no official JS/Node server validation library (Java/.NET/PHP only), so iDee JS stack needs allkiri PHP sidecar or own token validation; card+reader+extension friction excludes phone-only posters; certificate carries personal code = GDPR-minimise (store badge statement/hash, not code); TARA state auth is government-sector only (RIA primary) so private iDee cannot shortcut via TARA - direct Web eID/SK or broker only. Guard: optional rung, verify-only first, data minimisation, Smart-ID/ASiC-E upload lane beside it.
   licence/cost: Open source per component (ID-software mainly LGPL/BSD/MIT; .NET validation lib MIT) - check each component; no per-login fee for ID-card route, user needs ID-software+reader+PIN | effort M | found 2026-12-28 by hourly scout
-  relations: RES-014 allkiri wraps Web eID for PHP; official route is the reference, RES-015 Undersign.js older JS signing alternative, now parked stale
+  relations: RES-014 allkiri wraps Web eID for PHP; official route is the reference, RES-015 Undersign.js older JS signing alternative, now parked stale, RES-104 cost ladder 2026-12-29: Web eID ID-card no per-login fee vs Smart-ID EUR60/mo min vs Authentigate EUR29/mo - free lane first, paid phone lane only on proven badge demand
   sources: https://www.id.ee/en/developer-and-administrator/developers/web-eid https://open-eid.github.io/ https://www.ria.ee/en/state-information-system/electronic-identity-eid-and-trust-services/authentication-services
 
 [RES-058] SimpleWebAuthn (passkeys without an auth framework) | verified | score 72 | code | identity/trust passkeys

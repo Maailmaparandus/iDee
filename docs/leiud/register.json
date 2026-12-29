@@ -2395,12 +2395,17 @@
      "at": "2026-12-28",
      "by": "hourly scout angle7",
      "note": "Keep: official, alive, multi-country card support. Advance now: verified primary+licence-shape+aliveness+independent, score_total 73 (use24+cool16+novel9+reuse9+alive10+evidence10-risk5); TARA gov-only counter recorded so no worker plans on it. Advance next: C08 test-card flow only after verify-only ASiC-E slice. Risk+guard: reader friction + personal-code minimisation; optional badge, never gate."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle7 rotation2 counter",
+     "note": "Keep: official free ID-card lane. Advance now: SK primary price list gives the paid-lane comparison (Smart-ID EUR0.109/EUR60min, Authentigate EUR29/100tx) so C08 ordering is evidence-based: verify-only ASiC-E -> Web eID -> Authentigate/Smart-ID on demand; score_total 73 unchanged. Advance next: none until C08 slice. Risk+guard: rent + personal-code minimisation; badge never gate."
     }
    ],
    "id": "RES-059",
    "idee_use": "Advances C08 verified-badge rung: ID-card claim/signing for posters who have a reader, via allkiri PHP (RES-014) or official Java/.NET/PHP validation libs; badge statement only, never a gate",
    "kind": "code",
-   "last_verified": "2026-12-28",
+   "last_verified": "2026-12-29",
    "license_or_cost": "Open source per component (ID-software mainly LGPL/BSD/MIT; .NET validation lib MIT) - check each component; no per-login fee for ID-card route, user needs ID-software+reader+PIN",
    "name": "Web eID (official ID-card web auth/signing)",
    "relations": [
@@ -2411,6 +2416,10 @@
     {
      "id": "RES-015",
      "rel": "Undersign.js older JS signing alternative, now parked stale"
+    },
+    {
+     "id": "RES-104",
+     "rel": "cost ladder 2026-12-29: Web eID ID-card no per-login fee vs Smart-ID EUR60/mo min vs Authentigate EUR29/mo - free lane first, paid phone lane only on proven badge demand"
     }
    ],
    "risk_counter": "Counter 2026-12-28: no official JS/Node server validation library (Java/.NET/PHP only), so iDee JS stack needs allkiri PHP sidecar or own token validation; card+reader+extension friction excludes phone-only posters; certificate carries personal code = GDPR-minimise (store badge statement/hash, not code); TARA state auth is government-sector only (RIA primary) so private iDee cannot shortcut via TARA - direct Web eID/SK or broker only. Guard: optional rung, verify-only first, data minimisation, Smart-ID/ASiC-E upload lane beside it.",
@@ -4193,30 +4202,24 @@
    "why_cool": "University of Idaho Lib-Static templates: spreadsheet of metadata + assets folder + config -> Jekyll static collection/exhibit site with browse, item pages, map, timeline, subject cloud, client search and downloadable data derivatives, no server/database to keep alive"
   },
   {
-   "id": "RES-101",
-   "name": "Cloudflare Workers + D1 + R2 (static catalogue + anonymous post exit ramp)",
-   "kind": "tool",
    "category": "static hosting / serverless SQLite / object storage",
-   "url": "https://developers.cloudflare.com/d1/platform/pricing",
-   "source_url": "https://developers.cloudflare.com/d1/platform/pricing",
-   "why_cool": "Static assets free/unlimited + Worker endpoint + D1 serverless SQLite (free 5M rows read/day, 100k written/day, 5GB, primary docs) + R2 10GB free-egress object storage: whole C02 door (static catalogue, anonymous POST, idea rows, media) on one cheap platform with no non-commercial Hobby clause found; Workers Paid $5/mo/account vs Vercel Pro $20/seat (independent Dec 2026 checks).",
-   "idee_use": "Advances C02/C15/C18 as the named exit-ramp arm: mirror static catalogue + anonymous-post Worker writing to D1 with JSON export (C11) as truth, so Vercel metering/plan rules can never tax or gate posting; proposed card IDEE-C53.",
-   "license_or_cost": "Proprietary hosted service, no licence to adopt; Workers Free 100k dynamic req/day + 10ms CPU, D1 free as above, R2 free 10GB/1M Class A/10M Class B then billed (no hard stop, price rises $0.015->$0.0185/GB-mo 2027); Workers Paid $5/mo/account. Verified primary D1 pricing page 2026-12-29 + 2 independent Dec 2026 cost checks.",
-   "effort": "M",
-   "score_1_5": 4,
-   "score_total": 79,
-   "status": "verified",
    "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-29: free D1 hard-fails past daily caps since 2026-09-01 until UTC midnight (primary changelog) - a viral day could refuse posts, the exact north-star failure; 10ms free CPU caps crypto/validation; R2 overage bills instead of blocking (surprise-bill lane, card required); D1 is SQLite-shaped but hosted-only, export/restore must be proven not assumed; another US platform dependency. Guard: C53 tests cap behaviour + export round-trip + spend alerts, static catalogue stays readable when writes cap, queue/retry receipt never silent refusal, Vercel lane stays until evidence picks.",
-   "found_by": "hourly scout",
+   "effort": "M",
    "found_at": "2026-12-29",
-   "last_verified": "2026-12-29",
-   "sources": [
-    "https://developers.cloudflare.com/d1/platform/pricing",
-    "https://www.malilion.com/en/articles/2026-12-01/cloudflare-free-plan-data",
-    "https://kristianole.com/vercel-alternatives/",
-    "https://blog.chaosyn.com/en/posts/indie-developer-zero-and-low-cost-stack-2027/"
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle6 rotation2",
+     "note": "Keep: cheapest commercial-legal static+post+DB+files stack found. Advance now: verified primary D1 pricing + independent cost checks, score_total 79 (use24+cool16+novel9+reuse15+alive10+evidence10-risk5). Advance next: IDEE-C53 exit-ramp mirror test. Risk+guard: daily-cap post refusal + R2 bill-overage; queue receipt + export proof + spend alert, never blocks C02 on Vercel lane."
+    }
    ],
+   "id": "RES-101",
+   "idee_use": "Advances C02/C15/C18 as the named exit-ramp arm: mirror static catalogue + anonymous-post Worker writing to D1 with JSON export (C11) as truth, so Vercel metering/plan rules can never tax or gate posting; proposed card IDEE-C53.",
+   "kind": "tool",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Proprietary hosted service, no licence to adopt; Workers Free 100k dynamic req/day + 10ms CPU, D1 free as above, R2 free 10GB/1M Class A/10M Class B then billed (no hard stop, price rises $0.015->$0.0185/GB-mo 2027); Workers Paid $5/mo/account. Verified primary D1 pricing page 2026-12-29 + 2 independent Dec 2026 cost checks.",
+   "name": "Cloudflare Workers + D1 + R2 (static catalogue + anonymous post exit ramp)",
    "relations": [
     {
      "id": "RES-057",
@@ -4231,38 +4234,39 @@
      "rel": "Astro team joined Cloudflare Jan 2026; Astro static output deploys here natively"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-29: free D1 hard-fails past daily caps since 2026-09-01 until UTC midnight (primary changelog) - a viral day could refuse posts, the exact north-star failure; 10ms free CPU caps crypto/validation; R2 overage bills instead of blocking (surprise-bill lane, card required); D1 is SQLite-shaped but hosted-only, export/restore must be proven not assumed; another US platform dependency. Guard: C53 tests cap behaviour + export round-trip + spend alerts, static catalogue stays readable when writes cap, queue/retry receipt never silent refusal, Vercel lane stays until evidence picks.",
+   "score_1_5": 4,
+   "score_total": 79,
+   "source_url": "https://developers.cloudflare.com/d1/platform/pricing",
+   "sources": [
+    "https://developers.cloudflare.com/d1/platform/pricing",
+    "https://www.malilion.com/en/articles/2026-12-01/cloudflare-free-plan-data",
+    "https://kristianole.com/vercel-alternatives/",
+    "https://blog.chaosyn.com/en/posts/indie-developer-zero-and-low-cost-stack-2027/"
+   ],
+   "status": "verified",
+   "url": "https://developers.cloudflare.com/d1/platform/pricing",
+   "why_cool": "Static assets free/unlimited + Worker endpoint + D1 serverless SQLite (free 5M rows read/day, 100k written/day, 5GB, primary docs) + R2 10GB free-egress object storage: whole C02 door (static catalogue, anonymous POST, idea rows, media) on one cheap platform with no non-commercial Hobby clause found; Workers Paid $5/mo/account vs Vercel Pro $20/seat (independent Dec 2026 checks)."
+  },
+  {
+   "category": "git CMS / curator editing",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-29",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-29",
      "by": "hourly scout angle6 rotation2",
-     "note": "Keep: cheapest commercial-legal static+post+DB+files stack found. Advance now: verified primary D1 pricing + independent cost checks, score_total 79 (use24+cool16+novel9+reuse15+alive10+evidence10-risk5). Advance next: IDEE-C53 exit-ramp mirror test. Risk+guard: daily-cap post refusal + R2 bill-overage; queue receipt + export proof + spend alert, never blocks C02 on Vercel lane."
+     "note": "Keep: no-DB file CMS. Advance now: verified primary MIT/not-archived + independent, score_total 68 (use18+cool16+novel9+reuse12+alive8+evidence10-risk5). Advance next: none, parked curator lane. Risk+guard: experimental + GitHub gate; curator-only, never C02 door."
     }
-   ]
-  },
-  {
-   "id": "RES-102",
-   "name": "Keystatic (Git-backed CMS, no DB)",
-   "kind": "code",
-   "category": "git CMS / curator editing",
-   "url": "https://github.com/Thinkmill/keystatic",
-   "source_url": "https://github.com/Thinkmill/keystatic",
-   "why_cool": "Schema-generated admin UI edits Markdown/YAML/JSON files in own repo, no database, local/GitHub/Cloud modes; content stays diffable files the static site already reads, save = commit = rebuild.",
-   "idee_use": "Advances C03/C11 curator lane only: friendly editing of seed/passport JSON files by trusted editors without a DB or raw-GitHub friction; explicitly NOT the public C02 door (GitHub write-access gate), parked until catalogue files hurt to edit.",
-   "license_or_cost": "MIT verified primary 2026-12-29 (Thinkmill, not archived, 1173 commits, 2581 stars evidence only); core free no paid tier, optional Cloud free <=3 users/team, Pro from $10/mo (independent).",
-   "effort": "M",
-   "score_1_5": 3,
-   "score_total": 68,
-   "status": "verified",
-   "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-29: README still says experimental, 0.6 series, many open issues (independent Dec 2026); GitHub mode editors need GitHub account + repo write access via GitHub App - a gate iDee refuses at posting; needs Next/Astro/Remix + Node host for admin route, iDee is plain HTML today; rebuild-per-save latency. Guard: curator-only, pin version, files remain truth so leaving is free, never blocks C02.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-29",
-   "last_verified": "2026-12-29",
-   "sources": [
-    "https://github.com/Thinkmill/keystatic",
-    "https://www.neugi.com/riset/artikel?slug=riset-647-keystatic",
-    "https://outstatic.com/blog/keystatic-vs-outstatic"
    ],
+   "id": "RES-102",
+   "idee_use": "Advances C03/C11 curator lane only: friendly editing of seed/passport JSON files by trusted editors without a DB or raw-GitHub friction; explicitly NOT the public C02 door (GitHub write-access gate), parked until catalogue files hurt to edit.",
+   "kind": "code",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "MIT verified primary 2026-12-29 (Thinkmill, not archived, 1173 commits, 2581 stars evidence only); core free no paid tier, optional Cloud free <=3 users/team, Pro from $10/mo (independent).",
+   "name": "Keystatic (Git-backed CMS, no DB)",
    "relations": [
     {
      "id": "RES-055",
@@ -4273,51 +4277,182 @@
      "rel": "CollectionBuilder spreadsheet-curator vs Keystatic form-curator over same static files"
     }
    ],
-   "history": [
-    {
-     "at": "2026-12-29",
-     "by": "hourly scout angle6 rotation2",
-     "note": "Keep: no-DB file CMS. Advance now: verified primary MIT/not-archived + independent, score_total 68 (use18+cool16+novel9+reuse12+alive8+evidence10-risk5). Advance next: none, parked curator lane. Risk+guard: experimental + GitHub gate; curator-only, never C02 door."
-    }
-   ]
+   "risk_counter": "COUNTER 2026-12-29: README still says experimental, 0.6 series, many open issues (independent Dec 2026); GitHub mode editors need GitHub account + repo write access via GitHub App - a gate iDee refuses at posting; needs Next/Astro/Remix + Node host for admin route, iDee is plain HTML today; rebuild-per-save latency. Guard: curator-only, pin version, files remain truth so leaving is free, never blocks C02.",
+   "score_1_5": 3,
+   "score_total": 68,
+   "source_url": "https://github.com/Thinkmill/keystatic",
+   "sources": [
+    "https://github.com/Thinkmill/keystatic",
+    "https://www.neugi.com/riset/artikel?slug=riset-647-keystatic",
+    "https://outstatic.com/blog/keystatic-vs-outstatic"
+   ],
+   "status": "verified",
+   "url": "https://github.com/Thinkmill/keystatic",
+   "why_cool": "Schema-generated admin UI edits Markdown/YAML/JSON files in own repo, no database, local/GitHub/Cloud modes; content stays diffable files the static site already reads, save = commit = rebuild."
   },
   {
-   "id": "RES-103",
-   "name": "Coolify (self-hosted PaaS, own VPS)",
-   "kind": "code",
    "category": "self-hosted PaaS / Vercel exit",
-   "url": "https://github.com/coollabsio/coolify",
-   "source_url": "https://github.com/coollabsio/coolify",
-   "why_cool": "Apache-2.0 self-hostable Vercel/Heroku alternative: git-push deploys, PR previews, rollbacks, 360+ one-click services/databases, auto-HTTPS, backups, MCP server for agents - on any SSH server (VPS/Pi/old laptop); stopping Coolify leaves resources running.",
-   "idee_use": "Advances C15/C18 long-term sovereignty lane: when iDee outgrows hosted free tiers, one small VPS runs portal + DB + user-HTML apps with Vercel-like deploys and no per-seat/meter rent; parked until VPS decision, never blocks C02.",
-   "license_or_cost": "Apache-2.0 verified primary 2026-12-29 (not archived, 739 releases, 68803 stars evidence only); self-hosted free no paywall, pay VPS only (~EUR5.49/mo class, independent); optional Cloud $5/mo dashboard.",
-   "effort": "L",
-   "score_1_5": 3,
-   "score_total": 66,
-   "status": "verified",
    "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-29: we become ops - wants fresh whole server (2 CPU/2GB/10GB min), dashboard is root-over-SSH high-value target, huge fast-moving releases with breaking changes (independent reviews), builds on small box can stall it, backups/SMTP/updates ours. Guard: parked sovereignty option, harden + separate build server if adopted, export-first, never blocks C02.",
-   "found_by": "hourly scout",
+   "effort": "L",
    "found_at": "2026-12-29",
-   "last_verified": "2026-12-29",
-   "sources": [
-    "https://github.com/coollabsio/coolify",
-    "https://devshot.co/reviews/coolify-review",
-    "https://blog.uptime.bet/coolify-self-hosted-paas-heroku-vercel-alternative-docker/"
-   ],
-   "relations": [
-    {
-     "id": "RES-101",
-     "rel": "hosted exit ramp (Cloudflare) vs sovereign exit (Coolify VPS) - same anti-lock-in ladder, different ops price"
-    }
-   ],
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-29",
      "by": "hourly scout angle6 rotation2",
      "note": "Keep: own-Vercel sovereignty. Advance now: verified primary Apache-2.0/not-archived + independent, score_total 66 (use18+cool16+novel6+reuse12+alive10+evidence10-risk5), effort L so no card. Advance next: parked until VPS decision. Risk+guard: ops/root-dashboard; harden, export-first."
     }
-   ]
+   ],
+   "id": "RES-103",
+   "idee_use": "Advances C15/C18 long-term sovereignty lane: when iDee outgrows hosted free tiers, one small VPS runs portal + DB + user-HTML apps with Vercel-like deploys and no per-seat/meter rent; parked until VPS decision, never blocks C02.",
+   "kind": "code",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Apache-2.0 verified primary 2026-12-29 (not archived, 739 releases, 68803 stars evidence only); self-hosted free no paywall, pay VPS only (~EUR5.49/mo class, independent); optional Cloud $5/mo dashboard.",
+   "name": "Coolify (self-hosted PaaS, own VPS)",
+   "relations": [
+    {
+     "id": "RES-101",
+     "rel": "hosted exit ramp (Cloudflare) vs sovereign exit (Coolify VPS) - same anti-lock-in ladder, different ops price"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-29: we become ops - wants fresh whole server (2 CPU/2GB/10GB min), dashboard is root-over-SSH high-value target, huge fast-moving releases with breaking changes (independent reviews), builds on small box can stall it, backups/SMTP/updates ours. Guard: parked sovereignty option, harden + separate build server if adopted, export-first, never blocks C02.",
+   "score_1_5": 3,
+   "score_total": 66,
+   "source_url": "https://github.com/coollabsio/coolify",
+   "sources": [
+    "https://github.com/coollabsio/coolify",
+    "https://devshot.co/reviews/coolify-review",
+    "https://blog.uptime.bet/coolify-self-hosted-paas-heroku-vercel-alternative-docker/"
+   ],
+   "status": "verified",
+   "url": "https://github.com/coollabsio/coolify",
+   "why_cool": "Apache-2.0 self-hostable Vercel/Heroku alternative: git-push deploys, PR previews, rollbacks, 360+ one-click services/databases, auto-HTTPS, backups, MCP server for agents - on any SSH server (VPS/Pi/old laptop); stopping Coolify leaves resources running."
+  },
+  {
+   "category": "identity/trust Smart-ID Estonia/Baltics",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-29",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle7 rotation2",
+     "note": "Keep: only private-sector Smart-ID route + OIDC shortcut. Advance now: verified primary price list + integration page + independent guide, score_total 69 (use24+cool12+novel6+reuse12+alive10+evidence10-risk5), effort M, no card (<75, rent decision is owner's). Advance next: demo-account spike only if C08 badge demand shown. Risk+guard: monthly minimum rent + personal-code minimisation; optional rung never gate."
+    }
+   ],
+   "id": "RES-104",
+   "idee_use": "Advances C08 verified-badge rung (never C02 gate): optional Smart-ID claim/signing badge for EE/LV/LT posters who have no card reader, Authentigate OIDC first, direct RP API only at volume; anonymous posting untouched.",
+   "kind": "site",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Commercial, primary SK price list fetched 2026-12-29: Smart-ID from EUR0.109/transaction, EUR60/mo minimum (550 tx, valid 01.06.2026, VAT excl); Mobile-ID EUR0.109/EUR33 min; Authentigate Starter EUR29/mo incl 100 tx (valid 01.06.2025); signing adds timestamp EUR0.036/EUR36 min + OCSP; demo free, live needs service agreement + RPUUID + IP whitelist.",
+   "name": "Smart-ID Relying Party API + Authentigate (SK ID Solutions)",
+   "relations": [
+    {
+     "id": "RES-059",
+     "rel": "paid phone lane beside free ID-card Web eID lane; same C08 badge, different friction/rent"
+    },
+    {
+     "id": "RES-014",
+     "rel": "allkiri already speaks Smart-ID/Mobile-ID signing; SK contract is the missing piece, not code"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-29: EUR60/mo minimum is real rent for a trust-first catalogue with few badge claims (Authentigate EUR29 still rent), private scheme not on EC notified eID list, account renewal every 3 years, personal code returned = GDPR-minimise to badge statement/hash, API/TLS changes on SK deadlines, UT thesis: most EE private firms skip eID because benefit < integration cost. Guard: badge rung only after verify-only ASiC-E slice proves demand, per-claim cost shown, Web eID free lane beside it, never a gate.",
+   "score_1_5": 4,
+   "score_total": 69,
+   "source_url": "https://www.smart-id.com/e-service-providers/integration-process/",
+   "sources": [
+    "https://www.smart-id.com/e-service-providers/integration-process/",
+    "https://www.skidsolutions.eu/price-list/",
+    "https://maniruzzamanjubayer.com/blog/smart-id-mobile-id-integration"
+   ],
+   "status": "verified",
+   "url": "https://www.smart-id.com/e-service-providers/integration-process/",
+   "why_cool": "Private-sector route to Baltic eID without TARA: free demo/test accounts with no contract, REST RP API (v3 Smart-ID+), or Authentigate OIDC wrapping Smart-ID/Mobile-ID/ID-card/eParaksts so iDee builds a standard OIDC client instead of every eID screen/poll/verify flow."
+  },
+  {
+   "category": "identity/trust portable badges",
+   "confidence": "medium",
+   "effort": "M",
+   "found_at": "2026-12-29",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle7 rotation2",
+     "note": "Keep: portable signed badge exactly matches badge-as-upgrade house rule. Advance now: spec primary located (redirect to IMS) + 2 independent explainers agree, score_total 77 (use24+cool16+novel9+reuse15+alive10+evidence8-risk5), inbox until licence/certification terms read primary. Advance next: card IDEE-C54 issuer spike. Risk+guard: issuer-trust + signing-key custody; criteria in badge, plain page beside it."
+    }
+   ],
+   "id": "RES-105",
+   "idee_use": "Advances C08/C02 trust ladder: iDee-issued badges (verified identity, first post, sponsor, collaborator) as portable signed credentials the poster owns and shows anywhere; issuing is an upgrade after posting, never a gate, and badge JSON rides in C11 export/passport.",
+   "kind": "tool",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Open standard (1EdTech, final 3.0 2024-05-29, maintenance 1.4.5 Jun 2026 per independent); own issuer implementation free, 1EdTech conformance/certification programme separate/paid-shaped - licence terms primary owed, hence inbox not verified.",
+   "name": "Open Badges 3.0 (1EdTech, W3C Verifiable Credential badges)",
+   "relations": [
+    {
+     "id": "RES-059",
+     "rel": "Web eID/Smart-ID proves person; Open Badge carries the resulting claim portably"
+    },
+    {
+     "id": "RES-104",
+     "rel": "Smart-ID claim in, Open Badge credential out - badge survives without repeat SK transactions"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-29: crypto proves who issued, not that criteria meant anything (issuer-trust problem), 2.0 badges not 3.0-conformant so ecosystem split, wallet/DID UX still nerdy for ordinary posters, key management for issuer signing key = new secret to guard/rotate, revocation status list must stay hosted or badges look stale. Guard: plain-language badge page beside credential, criteria+evidence in every badge, issuer key in vault with rotation plan, badge never required to post/read.",
+   "score_1_5": 4,
+   "score_total": 77,
+   "source_url": "https://openbadgespec.org/",
+   "sources": [
+    "https://openbadgespec.org/",
+    "https://certdirectory.io/blog/what-are-open-badges-3-0-verifiable-credentials-explained",
+    "https://www.creadefy.com/blog/open-badges-explained"
+   ],
+   "status": "inbox",
+   "url": "https://openbadgespec.org/",
+   "why_cool": "Badge = signed W3C Verifiable Credential (OpenBadgeCredential, VC-JWT or Data Integrity proof, DID or salted-hash subject, Bitstring Status List revocation, JSON or baked PNG/SVG): anyone verifies issuer+unchanged without phoning iDee's server, badge survives in holder wallet even if portal dies."
+  },
+  {
+   "category": "identity/trust account linking",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-29",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle7 rotation2",
+     "note": "Keep: no-account cross-platform proof fits trust-first. Advance now: verified primary docs licence AGPL + independent, score_total 66 (use18+cool16+novel12+reuse9+alive8+evidence8-risk5), effort M no card. Advance next: paste-fingerprint verify spike inside C08 if nerd demand. Risk+guard: PGP friction + proxy trust; optional labelled rung."
+    }
+   ],
+   "id": "RES-106",
+   "idee_use": "Advances C08/C05 claim rung for nerds: poster optionally proves same-person across GitHub/site/socials by pasting a Keyoxide profile/fingerprint, shown as linked-accounts statement on passport; complements passkey/Smart-ID rungs, anonymous posting untouched.",
+   "kind": "code",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "AGPL-3.0-or-later primary docs fetched 2026-12-29 (doip.js Apache-2.0); free to use/host, no fees; AGPL copyleft if embedding web client code - link/verify via library instead.",
+   "name": "Keyoxide (decentralized identity proofs, DOIP/OpenPGP)",
+   "relations": [
+    {
+     "id": "RES-058",
+     "rel": "passkey = device claim, Keyoxide = cross-account claim, Smart-ID = person claim: three different rungs, label honestly"
+    },
+    {
+     "id": "RES-105",
+     "rel": "Keyoxide proof could be evidence inside an Open Badge achievement"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-29: OpenPGP key handling excludes ordinary users (lose private key = lose identity, docs say so), proof proves account-holding not person/quality, some services need proxy verification (trust shift), small single-maintainer/foundation project, impostor value only if viewers actually check. Guard: nerd rung only, label exactly what was proven + checked date, re-verify periodically, never gate or rank by it alone.",
+   "score_1_5": 3,
+   "score_total": 66,
+   "source_url": "https://docs.keyoxide.org/wiki/keyoxide/",
+   "sources": [
+    "https://docs.keyoxide.org/wiki/keyoxide/",
+    "https://codeberg.org/keyoxide/keyoxide-web",
+    "https://blog.keyoxide.org/keyoxide-cli-released/"
+   ],
+   "status": "verified",
+   "url": "https://codeberg.org/keyoxide/keyoxide-web",
+   "why_cool": "Bidirectional-linking identity proofs with no central account: signed profile/OpenPGP key claims GitHub/domain/Fediverse/etc, each account points back, any client verifies locally; self-hostable AGPL web client, doip.js library Apache-2.0, donation-funded, no ads/tracking."
   }
  ],
  "north_star": "Portal catalogue where everyone posts their idea directly from our site; trust first, safety/amplification earned later.",
