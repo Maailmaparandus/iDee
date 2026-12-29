@@ -1,0 +1,246 @@
+VARAVATE KASUTUS raw, generated 2026-12-29 12:21 EET, gates 35, send-capable verified 6, tested 11
+
+ee-andmed-eesti | EE | Eesti andmete teabevärav (andmed.eesti.ee)
+ use: veebis sirvimine ja otsing: https://andmed.eesti.ee/; küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega; API päring: masin küsib JSON-i, näidis-URL kaardil; RSS tellimus: uued kirjed tulevad ise kohale; bulk allalaadimine: kogu andmestik failina, töötab offline
+ formats: JSON (REST API), MCP (AI tööriistad), RSS licence: kontrollimata
+ send: jah (tõendatud) - JAH, organisatsiooniga: andmevaldaja registreerib oma andmestiku kirjelduse (mitte andmeid endid), et teised leiaksid ja taaskasutaksid. Konto + organisatsiooni liikmesus, API võti/OAuth. Inimene ilma organisatsioonita siia ei saada.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: TESTITUD 2026-12-29 MCP anonüümselt: find_datasets_semantic intent=transport lang=et → 200, top skoor 0.936 «Veondusettevõtete sõitjatevedu…», relevanceReasons title/keyword/category/description/semantic. RSS /api/rss/feed → 200 application/rss+xml. NB: argument limit ei ole lubatud (validation error), jäta ära.
+
+ee-ariregister-avaandmed | EE | e-Äriregistri avaandmed (RIK)
+ use: veebis sirvimine ja otsing: https://avaandmed.ariregister.rik.ee/; API päring: masin küsib JSON-i, näidis-URL kaardil; bulk allalaadimine: kogu andmestik failina, töötab offline
+ formats: CSV, JSON, JSON (REST API), XML licence: CC BY 4.0
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: TESTITUD 2026-12-29 autocomplete q=Bolt → 200 JSON, Bolt App Services AS reg 17449106, staatus R.
+
+ee-statistikaamet-andmebaas | EE | Statistikaameti statistika andmebaas
+ use: veebis sirvimine ja otsing: https://andmed.stat.ee/api/v1/et/stat; API päring: masin küsib JSON-i, näidis-URL kaardil; bulk allalaadimine: kogu andmestik failina, töötab offline
+ formats: CSV, JSON (REST API) licence: CC BY-SA 4.0
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: TESTITUD 2026-12-29 PxWeb puu /api/v1/et/stat → 200 JSON: keskkond, majandus, rahvastik, sotsiaalelu, rahvaloendus, lõpetatud tabelid.
+
+ee-geoportaal-maaruum | EE | Maa- ja Ruumiameti geoportaal
+ use: veebis sirvimine ja otsing: https://geoportaal.maaamet.ee/; bulk allalaadimine: kogu andmestik failina, töötab offline; kaardikiht GIS programmis (WMS/WFS)
+ formats: WFS geoandmed, WMS kaart licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+ee-keskkonnaportaal | EE | Keskkonnaportaal (Keskkonnaagentuur)
+ use: veebis sirvimine ja otsing: https://keskkonnaportaal.ee/avaandmed; API päring: masin küsib JSON-i, näidis-URL kaardil; bulk allalaadimine: kogu andmestik failina, töötab offline; kaardikiht GIS programmis (WMS/WFS)
+ formats: CSV, DCAT-AP, JSON (REST API), WFS geoandmed, WMS kaart licence: CC-BY 4.0 (osa levitusi)
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+ee-tai-tervisestatistika | EE | TAI tervisestatistika andmebaas
+ use: veebis sirvimine ja otsing: https://statistika.tai.ee/; API päring: masin küsib JSON-i, näidis-URL kaardil; bulk allalaadimine: kogu andmestik failina, töötab offline
+ formats: CSV, JSON (REST API) licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+ee-riigi-teataja | EE | Riigi Teataja
+ use: veebis sirvimine ja otsing: https://www.riigiteataja.ee/; bulk allalaadimine: kogu andmestik failina, töötab offline
+ formats: XML licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+ee-koodivaramu | EE | e-riigi koodivaramu
+ use: veebis sirvimine ja otsing: https://koodivaramu.eesti.ee/; API päring: masin küsib JSON-i, näidis-URL kaardil; bulk allalaadimine: kogu andmestik failina, töötab offline
+ formats: Git, JSON (REST API) licence: kontrollimata
+ send: jah (tõendatud) - JAH, kontoga: riigi tarkvara koodirepod (Git push). Miks: e-riigi kood avalikuks ja taaskasutatavaks. Konto vajalik.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+ee-digar-digilab | EE | DIGAR ja Rahvusraamatukogu Digilab
+ use: veebis sirvimine ja otsing: https://www.digar.ee/; bulk allalaadimine: kogu andmestik failina, töötab offline
+ formats: CSV, OAI-PMH XML, XML licence: CC0 1.0 (Digilabi metaandmed)
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: TESTITUD 2026-12-29 OAI-PMH verb=Identify → 200 XML, REPOX Repository, protocolVersion 2.0.
+
+ee-tallinn-avaandmed | EE | Tallinna avaandmete API
+ use: veebis sirvimine ja otsing: https://avaandmed.tallinn.ee/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (REST API) licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+ee-x-tee-kataloog | EE | X-tee teenuste kataloog
+ use: veebis sirvimine ja otsing: https://x-tee.ee/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: OpenAPI, WSDL licence: kontrollimata
+ send: jah (tõendatud) - JAH, asutusega: X-tee liikme teenuste kirjeldused (WSDL/OpenAPI), et teised asutused saaksid teenust kasutada. Liikmelisus vajalik, tavainimene ei saada.
+ save: madal - ligipääs/litsents ebaselge; enne salvestamist kontrollida tingimusi
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+eu-data-europa | EU | data.europa.eu
+ use: veebis sirvimine ja otsing: https://data.europa.eu/en; küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega; API päring: masin küsib JSON-i, näidis-URL kaardil; SPARQL päring: täpne küsimus graafi vastu, vastus tabelina
+ formats: DCAT-AP, JSON (REST API), MCP (AI tööriistad), SPARQL/RDF licence: unverified (per-dataset)
+ send: jah (tõendatud) - JAH, kataloogi kaudu: riiklikud kataloogid korjatakse automaatselt; otsene saatmine on kataloogi haldajale, mitte üksikule inimesele. Konto haldajale.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: TESTITUD 2026-12-29 hub search q=transport → 200 JSON, count 116453 tulemust.
+
+fi-avoindata | FI | avoindata.fi (Suomi.fi Open Data)
+ use: veebis sirvimine ja otsing: https://www.avoindata.fi/en; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (CKAN API) licence: kontrollimata
+ send: jah (tõendatud) - JAH, kontoga (registri järgi auth_write): andmestiku kirjelduse avaldamine CKAN portaalis. Miks: oma andmed leitavaks. Täpne protsess kontrollimata.
+ save: madal - ligipääs/litsents ebaselge; enne salvestamist kontrollida tingimusi
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+se-dataportal | SE | Sveriges dataportal (dataportal.se)
+ use: veebis sirvimine ja otsing: https://www.dataportal.se/en; API päring: masin küsib JSON-i, näidis-URL kaardil; SPARQL päring: täpne küsimus graafi vastu, vastus tabelina
+ formats: DCAT-AP, JSON (REST API), SPARQL/RDF licence: unverified (per-dataset)
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+lv-data-gov | LV | data.gov.lv
+ use: veebis sirvimine ja otsing: https://data.gov.lv/eng; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (CKAN API) licence: CC0-1.0 näidistes; per-dataset
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: TESTITUD 2026-12-29 CKAN package_search?rows=1 → 200 JSON, count 1586, esimese kirje license_id CC0-1.0.
+
+de-govdata | DE | GovData (govdata.de)
+ use: veebis sirvimine ja otsing: https://www.govdata.de/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: DCAT-AP, JSON (CKAN API) licence: Datenlizenz Deutschland Zero 2.0 näidistes
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+nl-data-overheid | NL | data.overheid.nl
+ use: veebis sirvimine ja otsing: https://data.overheid.nl/en; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (CKAN API) licence: CC-BY 4.0 näidistes
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+dk-opendata | DK | Open Data DK (opendata.dk)
+ use: veebis sirvimine ja otsing: https://www.opendata.dk/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (CKAN API) licence: kontrollimata
+ send: jah (tõendatud) - JAH, kontoga (registri järgi auth_write): andmestiku lisamine Open Data DK portaali. Täpne protsess kontrollimata.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+no-data-norge | NO | data.norge.no (Felles datakatalog)
+ use: veebis sirvimine ja otsing: https://data.norge.no/en; küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega; API päring: masin küsib JSON-i, näidis-URL kaardil; SPARQL päring: täpne küsimus graafi vastu, vastus tabelina
+ formats: DCAT-AP, JSON (REST API), MCP (AI tööriistad), SPARQL/RDF licence: unverified (per-dataset)
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+pl-dane-gov | PL | Otwarte Dane (dane.gov.pl)
+ use: veebis sirvimine ja otsing: https://dane.gov.pl/en; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (REST API) licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+fr-data-gouv | FR | data.gouv.fr
+ use: veebis sirvimine ja otsing: https://www.data.gouv.fr/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (REST API) licence: lov2 näidises
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+es-datos-gob | ES | datos.gob.es
+ use: veebis sirvimine ja otsing: https://datos.gob.es/en; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: DCAT-AP, JSON (REST API) licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+ie-data-gov | IE | data.gov.ie
+ use: veebis sirvimine ja otsing: https://data.gov.ie/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (CKAN API) licence: Segu näidistes: CC-BY-4.0 jt
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+cz-data-gov | CZ | Národní katalog otevřených dat (data.gov.cz)
+ use: veebis sirvimine ja otsing: https://data.gov.cz/english/; SPARQL päring: täpne küsimus graafi vastu, vastus tabelina
+ formats: DCAT-AP, SPARQL/RDF licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: madal - ligipääs/litsents ebaselge; enne salvestamist kontrollida tingimusi
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+uk-data-gov-uk | UK | data.gov.uk / National Data Library
+ use: veebis sirvimine ja otsing: https://data.gov.uk/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (CKAN API), JSON (REST API) licence: Open Government Licence v3.0 saidile; iga andmekogu litsents eraldi kontrollida
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: TESTITUD 2026-12-29 CKAN package_search?rows=1 → 200 JSON, count 62182; esimese kirje litsents tühi (null) — iga andmekogu litsents eraldi kontrollida.
+
+us-data-gov | US | Data.gov / catalog.data.gov
+ use: veebis sirvimine ja otsing: https://data.gov/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (REST API) licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+ca-open-canada | CA | Open Government Canada
+ use: veebis sirvimine ja otsing: https://open.canada.ca/en/open-data; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (CKAN API), JSON (REST API) licence: Open Government Licence - Canada (esimese kirje license_title curl-vastuses)
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+sg-data-gov-sg | SG | data.gov.sg
+ use: veebis sirvimine ja otsing: https://data.gov.sg/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (REST API) licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+world-world-bank | GLOBAL | World Bank Data
+ use: veebis sirvimine ja otsing: https://data.worldbank.org/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (REST API) licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: TESTITUD 2026-12-29 REST /v2/country/EE?format=json → 200, Estonia, pealinn Tallinn, sissetulek High income.
+
+eu-eurostat | EU | Eurostat
+ use: veebis sirvimine ja otsing: https://ec.europa.eu/eurostat; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON, JSON (REST API) licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: TESTITUD 2026-12-29 JSON-stat demo_pjan geo=EE time=2023 → 200, Population on 1 January, Eesti kokku 1365884.
+
+world-openstreetmap-overpass | GLOBAL | OpenStreetMap / Overpass API
+ use: veebis sirvimine ja otsing: https://overpass-api.de/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (REST API), Overpass QL, XML licence: ODbL (Overpass vastuse copyright ja OSM capabilities license link)
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+world-wikidata | GLOBAL | Wikidata Query Service
+ use: veebis sirvimine ja otsing: https://query.wikidata.org/; küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega; API päring: masin küsib JSON-i, näidis-URL kaardil; SPARQL päring: täpne küsimus graafi vastu, vastus tabelina; bulk allalaadimine: kogu andmestik failina, töötab offline
+ formats: JSON (REST API), MCP (AI tööriistad), SPARQL/RDF, dump failid licence: CC0 (Wikidata Data access leht otsingutulemuses)
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: kõrge - arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus
+ tested: TESTITUD 2026-12-29 SPARQL SELECT riigid LIMIT 3 → 200 sparql-results+json, Q29999/Q34020/Q34754.
+
+world-internet-archive | GLOBAL | Internet Archive
+ use: veebis sirvimine ja otsing: https://archive.org/; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON, JSON (REST API) licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)
+
+world-github | GLOBAL | GitHub
+ use: veebis sirvimine ja otsing: https://github.com/; küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (REST API), MCP (AI tööriistad) licence: kontrollimata
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: TESTITUD 2026-12-29 REST /repos/Maailmaparandus/iDee → 200 JSON, private=false.
+
+world-hugging-face-datasets | GLOBAL | Hugging Face Datasets
+ use: veebis sirvimine ja otsing: https://huggingface.co/; küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega; API päring: masin küsib JSON-i, näidis-URL kaardil
+ formats: JSON (REST API), MCP (AI tööriistad) licence: iga andmekogu kaardil eraldi, cardData.license
+ send: kontrollimata - Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.
+ save: keskmine - litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte
+ tested: testimata selles voorus (registri tõend kataloogis)

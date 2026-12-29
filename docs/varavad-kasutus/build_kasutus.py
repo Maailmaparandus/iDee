@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""Väravate kasutus: companion to Väravate kataloog. How a human uses each gate
+as a door: get data (formats), send data (what/why/how/account), save-worthy
+(time-sensitive, open licence). Derived from data/varavad-register.json +
+live-tested examples 2026-12-29. Nothing real was sent to any gate."""
+import json, html, pathlib, collections, datetime, shutil, re
+from zoneinfo import ZoneInfo
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+OUT = pathlib.Path(__file__).parent
+REG = ROOT / "data/varavad-register.json"
+d = json.load(open(REG)); gates = d["gates"]
+now = datetime.datetime.now(ZoneInfo("Europe/Tallinn")).strftime("%Y-%m-%d %H:%M")
+_blob = REG.read_text(encoding="utf-8")
+for _pat in [r"gh[pousr]_[A-Za-z0-9]{20,}", r"sk-[A-Za-z0-9]{20,}", r"AKIA[0-9A-Z]{16}",
+             r"BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY", r"[★☆✪✩⛤⛥]"]:
+    assert not re.search(_pat, _blob), f"guard hit {_pat}"
+
+# live-tested examples 2026-12-29 (real snippets, truncated)
+TESTED = {
+ "ee-andmed-eesti": "TESTITUD 2026-12-29 MCP anonüümselt: find_datasets_semantic intent=transport lang=et → 200, top skoor 0.936 «Veondusettevõtete sõitjatevedu…», relevanceReasons title/keyword/category/description/semantic. RSS /api/rss/feed → 200 application/rss+xml. NB: argument limit ei ole lubatud (validation error), jäta ära.",
+ "lv-data-gov": "TESTITUD 2026-12-29 CKAN package_search?rows=1 → 200 JSON, count 1586, esimese kirje license_id CC0-1.0.",
+ "uk-data-gov-uk": "TESTITUD 2026-12-29 CKAN package_search?rows=1 → 200 JSON, count 62182; esimese kirje litsents tühi (null) — iga andmekogu litsents eraldi kontrollida.",
+ "world-wikidata": "TESTITUD 2026-12-29 SPARQL SELECT riigid LIMIT 3 → 200 sparql-results+json, Q29999/Q34020/Q34754.",
+ "world-world-bank": "TESTITUD 2026-12-29 REST /v2/country/EE?format=json → 200, Estonia, pealinn Tallinn, sissetulek High income.",
+ "ee-statistikaamet-andmebaas": "TESTITUD 2026-12-29 PxWeb puu /api/v1/et/stat → 200 JSON: keskkond, majandus, rahvastik, sotsiaalelu, rahvaloendus, lõpetatud tabelid.",
+ "eu-eurostat": "TESTITUD 2026-12-29 JSON-stat demo_pjan geo=EE time=2023 → 200, Population on 1 January, Eesti kokku 1365884.",
+ "world-github": "TESTITUD 2026-12-29 REST /repos/Maailmaparandus/iDee → 200 JSON, private=false.",
+ "ee-digar-digilab": "TESTITUD 2026-12-29 OAI-PMH verb=Identify → 200 XML, REPOX Repository, protocolVersion 2.0.",
+ "ee-ariregister-avaandmed": "TESTITUD 2026-12-29 autocomplete q=Bolt → 200 JSON, Bolt App Services AS reg 17449106, staatus R.",
+ "eu-data-europa": "TESTITUD 2026-12-29 hub search q=transport → 200 JSON, count 116453 tulemust.",
+}
+SEND_VERIFIED = {
+ "ee-andmed-eesti": "JAH, organisatsiooniga: andmevaldaja registreerib oma andmestiku kirjelduse (mitte andmeid endid), et teised leiaksid ja taaskasutaksid. Konto + organisatsiooni liikmesus, API võti/OAuth. Inimene ilma organisatsioonita siia ei saada.",
+ "ee-koodivaramu": "JAH, kontoga: riigi tarkvara koodirepod (Git push). Miks: e-riigi kood avalikuks ja taaskasutatavaks. Konto vajalik.",
+ "ee-x-tee-kataloog": "JAH, asutusega: X-tee liikme teenuste kirjeldused (WSDL/OpenAPI), et teised asutused saaksid teenust kasutada. Liikmelisus vajalik, tavainimene ei saada.",
+ "eu-data-europa": "JAH, kataloogi kaudu: riiklikud kataloogid korjatakse automaatselt; otsene saatmine on kataloogi haldajale, mitte üksikule inimesele. Konto haldajale.",
+ "fi-avoindata": "JAH, kontoga (registri järgi auth_write): andmestiku kirjelduse avaldamine CKAN portaalis. Miks: oma andmed leitavaks. Täpne protsess kontrollimata.",
+ "dk-opendata": "JAH, kontoga (registri järgi auth_write): andmestiku lisamine Open Data DK portaali. Täpne protsess kontrollimata.",
+}
+OPEN_LIC = ("cc0","cc by","cc-by","ogl","open government licence","odbl","datenlizenz","lov2")
+def formats(g):
+    f=[]
+    for m in g.get("modes",[]):
+        ml=m.lower()
+        if "csv" in ml: f.append("CSV")
+        if "json" in ml: f.append("JSON")
+        if "xml" in ml: f.append("XML")
+        if "dcat" in ml: f.append("DCAT-AP")
+        if "sparql" in ml: f.append("SPARQL/RDF")
+        if "rss" in ml: f.append("RSS")
+        if "ckan" in ml: f.append("JSON (CKAN API)")
+        if "mcp" in ml: f.append("MCP (AI tööriistad)")
+        if "rest" in ml: f.append("JSON (REST API)")
+        if "wms" in ml: f.append("WMS kaart")
+        if "wfs" in ml: f.append("WFS geoandmed")
+        if "oai" in ml: f.append("OAI-PMH XML")
+        if "git" in ml: f.append("Git")
+        if "dump" in ml: f.append("dump failid")
+        if "wsdl" in ml: f.append("WSDL")
+        if "openapi" in ml: f.append("OpenAPI")
+        if "overpass" in ml: f.append("Overpass QL")
+    return sorted(set(f)) or ["kontrollimata"]
+def use_modes(g):
+    u=["veebis sirvimine ja otsing: "+g["url"]]
+    ms=" ".join(g.get("modes",[]))
+    if "MCP" in ms: u.append("küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega")
+    if "API" in ms or "CKAN" in ms: u.append("API päring: masin küsib JSON-i, näidis-URL kaardil")
+    if "SPARQL" in ms: u.append("SPARQL päring: täpne küsimus graafi vastu, vastus tabelina")
+    if "RSS" in ms: u.append("RSS tellimus: uued kirjed tulevad ise kohale")
+    if "download" in ms or "dump" in ms or g.get("offline_export") is True: u.append("bulk allalaadimine: kogu andmestik failina, töötab offline")
+    if "WMS" in ms or "WFS" in ms: u.append("kaardikiht GIS programmis (WMS/WFS)")
+    return u
+def save_assess(g):
+    lic=(g.get("licence") or "").lower()
+    open_lic=any(k in lic for k in OPEN_LIC)
+    if open_lic and g.get("counts"):
+        return ("kõrge","arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus")
+    if open_lic:
+        return ("keskmine","litsents lubab salvestada; salvestada tasub litsentsiteksti ja kirjeldusi, mis võivad kaduda")
+    if g.get("anonymous_read") is True:
+        return ("keskmine","litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte")
+    return ("madal","ligipääs/litsents ebaselge; enne salvestamist kontrollida tingimusi")
+rows=[]
+for g in gates:
+    prio,why=save_assess(g)
+    send=SEND_VERIFIED.get(g["id"])
+    rows.append({
+      "id":g["id"],"name":g["name"],"country":g["country"],"url":g["url"],
+      "use_modes":use_modes(g),"formats":formats(g),"licence":g.get("licence"),
+      "anonymous_read":g.get("anonymous_read"),"api_example":g.get("api_url"),
+      "counts":g.get("counts"),"tested_example":TESTED.get(g["id"],"testimata selles voorus (registri tõend kataloogis)"),
+      "send_capable":"jah (tõendatud)" if send else "kontrollimata",
+      "send_what_why_how":send or "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+      "save_priority":prio,"save_why":why,
+      "volatile":"andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli",
+    })
+send_count=sum(1 for r in rows if r["send_capable"].startswith("jah"))
+tested_count=len(TESTED)
+snap=json.load(open(ROOT/"data/varavad-snapshots/manifest.json"))
+usage={"register":"varavad-kasutus","created":"2026-12-29","updates":2,"generated":now,
+ "source":"data/varavad-register.json (35 väravat) + elus testid 2026-12-29",
+ "rule":"midagi päriselt ei saadetud; saatmine ainult kirjeldatud. Salvestamine: ainult selge avatud litsents, väike näidis, päritolu+kuupäev; bulk kraapimist pole",
+ "gates":rows,"snapshots":snap}
+(ROOT/"data/varavad-kasutus-register.json").write_text(json.dumps(usage,ensure_ascii=False,indent=1))
+shutil.copy(ROOT/"data/varavad-kasutus-register.json", OUT/"register.json")
+txt=[f"VARAVATE KASUTUS raw, generated {now} EET, gates {len(rows)}, send-capable verified {send_count}, tested {tested_count}"]
+for r in rows:
+    txt.append(f"\n{r['id']} | {r['country']} | {r['name']}\n use: {'; '.join(r['use_modes'])}\n formats: {', '.join(r['formats'])} licence: {r['licence']}\n send: {r['send_capable']} - {r['send_what_why_how']}\n save: {r['save_priority']} - {r['save_why']}\n tested: {r['tested_example']}")
+(OUT/"register.txt").write_text("\n".join(txt))
+items="".join(f"<item><title>{html.escape(r['name'])}</title><link>https://idee-varavad-kasutus-eesti1.vercel.app/#{r['id']}</link><guid>{r['id']}-kasutus</guid><description>{html.escape(r['send_capable']+'; salvestus '+r['save_priority'])}</description></item>" for r in rows)
+(OUT/"feed.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Väravate kasutus</title><link>https://idee-varavad-kasutus-eesti1.vercel.app/</link><description>kuidas väravaid kasutada, saata ja salvestada</description>{items}</channel></rss>')
+
+_vf=OUT/"version.txt"
+VERSION=int(_vf.read_text())+1 if _vf.exists() else 1
+if (OUT/"index.html").exists() and VERSION>1:
+    shutil.copy(OUT/"index.html", OUT/f"vana-v{VERSION-1}.html")
+_vf.write_text(str(VERSION))
+def esc(s): return html.escape(str(s))
+cards=""
+for r in rows:
+    cards+=f"""<article class="card" id="{r['id']}" data-send="{'jah' if r['send_capable'].startswith('jah') else 'ei'}" data-save="{r['save_priority']}" data-formats="{esc(' '.join(r['formats']).lower())}" data-text="{esc((r['name']+' '+r['country']+' '+' '.join(r['formats'])+' '+r['send_what_why_how']).lower())}">
+<h3>{esc(r['name'])} <span class="meta">{r['country']}</span></h3>
+<p><a href="{esc(r['url'])}">{esc(r['url'])}</a> · <a href="https://idee-varavad-eesti1.vercel.app/#{r['id']}">kataloogi kaart</a></p>
+<p><b>Kuidas kasutada:</b> {esc('; '.join(r['use_modes']))}</p>
+<p><b>Data kätte:</b> formaadid {esc(', '.join(r['formats']))}; litsents {esc(r['licence'])}; anonüümne lugemine {esc(r['anonymous_read'])}; maht {esc(r['counts'] or 'kontrollimata')}</p>
+<p><b>API näidis:</b> {esc(r['api_example'] or 'kontrollimata')}</p>
+<p><b>Testitud:</b> {esc(r['tested_example'])}</p>
+<p><b>Saata saab:</b> {esc(r['send_capable'])}. {esc(r['send_what_why_how'])}</p>
+<p><b>Salvestada tasub ({esc(r['save_priority'])}):</b> {esc(r['save_why'])}. {esc(r['volatile'])}.</p>
+</article>"""
+snap_rows="".join(f"<li>{esc(s.get('file') or 'metaandmete märge')} — {esc(s['licence'])} — {esc(s['date'])} — {esc(s['source'])}</li>" for s in snap["snapshots"])
+page=f"""<!DOCTYPE html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Väravate kasutus</title>
+<style>body{{font-family:system-ui,sans-serif;font-size:15.5px;line-height:1.5;letter-spacing:.01em;margin:0;padding:12px;background:#f7f5ef;color:#1c1a16}}
+a{{color:#14532d}}header{{max-width:none}}h1{{font-size:24px;margin:4px 0}}h2{{font-size:19px;margin:18px 0 6px}}h3{{font-size:16.5px;margin:2px 0 6px}}
+.meta{{color:#5a5548;font-size:13px}}.bar{{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}}
+input,select,button{{font:inherit;padding:6px 8px}}.grid{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+@media(max-width:800px){{.grid{{grid-template-columns:1fr}}}}
+.card{{background:#fff;border:1px solid #d8d2c4;border-radius:8px;padding:10px 12px}}p{{margin:5px 0;max-width:75ch}}
+.big{{font-size:19px;line-height:1.6}}</style></head><body>
+<header><h1>Väravate kasutus</h1>
+<p>Versioon {VERSION} · uuendusi 1 · {now} EET · <a href="https://idee-varavad-eesti1.vercel.app/">Väravate kataloog</a> · <a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a></p>
+<p>Kataloog ütleb, mis väravad olemas on. See leht ütleb, kuidas inimene neid uksena kasutab: mis data kätte saab ja mis formaadis, kuhu saab ise data saata ja miks, ning mis data on ajatundlik ja tasub endale koopia salvestada enne kui kaob. Midagi päriselt ei saadetud, saatmine on ainult kirjeldatud.</p>
+<p><b>{len(rows)} väravat · saatmine tõendatud {send_count} · elus testitud näiteid {tested_count} · snapshotid {len(snap['snapshots'])}</b></p>
+<div class="bar"><input id="q" type="search" placeholder="Otsi väravat, formaati, riiki" aria-label="Otsing">
+<select id="fsend" aria-label="Saatmine"><option value="">saatmine: kõik</option><option value="jah">saata saab (tõendatud)</option><option value="ei">kontrollimata</option></select>
+<select id="fsave" aria-label="Salvestus"><option value="">salvestus: kõik</option><option>kõrge</option><option>keskmine</option><option>madal</option></select>
+<select id="ffmt" aria-label="Formaat"><option value="">formaat: kõik</option><option>csv</option><option>json</option><option>xml</option><option>sparql</option><option>mcp</option><option>rss</option><option>dcat</option></select>
+<button id="big" aria-pressed="false">Suur kiri</button><span id="count" class="meta"></span></div>
+<p id="empty" hidden>Tulemusi ei ole. Proovi lühemat otsingut või tühjenda filtrid.</p></header>
+<h2>Salvestamise reegel ja esimesed snapshotid</h2>
+<p>Ajatundlik data: andmestike arvud, kirjeldused, litsentsitekstid ja staatus muutuvad või kaovad. Salvestada tasub väike metaandmete koopia kuupäeva ja päritoluga, ainult selge avatud litsentsi korral. Ebaselge litsentsi korral ainult märge, koopiat mitte. Bulk kraapimist ei tee, rate limit ja tingimusi austame.</p>
+<ul>{snap_rows}</ul>
+
+<h2>Avalda ise registritesse</h2>
+<p>Jah, saame oma MCP ja API samadesse registritesse avaldada, kus teised väravad on. Veel ei ole avaldatud. Teed ja näited, allikad kontrollitud 2026-12-29:</p>
+<ul>
+<li><b>Ametlik MCP register</b> (registry.modelcontextprotocol.io): server.json + mcp-publisher CLI, nimi io.github.* GitHubi tõendiga või domeeni DNS/HTTP tõendiga, register hoiab ainult metaandmeid, mitte koodi; preview olek, võib muutuda. Näide: io.github.Maailmaparandus/varavad-mcp. Allikas: https://agentsindex.org/guides/publish-mcp-server-to-official-registry/ (uuendatud 2026-11-18).</li>
+<li><b>Andmete teabevärav:</b> andmestiku kirjelduse registreerimine organisatsiooni kontoga; sealt korjab data.europa.eu Eesti kataloogi edasi. Näide: Väravate kataloogi register andmestikuna.</li>
+<li><b>data.europa.eu harvest:</b> kataloog peab andma DCAT-AP metaandmed OAI-PMH (eelistatud), CKAN API, SPARQL või RDF dump kaudu; taotlus kontaktvormiga, tüüp Get harvested. Allikas: https://dataeuropa.gitlab.io/data-provider-manual/how-to-publish/request-harvesting/ (kontrollitud 2026-12-29).</li>
+<li><b>dataportals-registry:</b> üle 43 000 kataloogi register; meie kataloog kandidaadiks, kui püsiv URL ja kirjeldus olemas. Täpne lisamise tee kontrollimata.</li>
+<li><b>APIs.guru:</b> OpenAPI spec stabiilsel URL-il, add-api vorm muutub GitHub issueks; järjekord võib olla aeglane, tuhanded töötlemata taotlused (2026-10 seis). Allikas: https://swipetolaunch.com/directories/apis-guru</li>
+<li><b>public-apis GitHub nimekiri:</b> pull request ühe reaga; reegel: päris tasuta ligipääs või tasuta tase, turundus-PR ei lähe läbi. Allikas: https://codetrendy.com/blog/where-to-list-an-api-marketplaces-catalogs (reeglid loetud 2026-12-17).</li>
+</ul>
+<p><b>Meie esimesed kandidaadid, veel avaldamata:</b> 1) Väravate kataloogi MCP, otsib väravaid ja nende võimalusi; vaja: MCP server avalikul URL-il, server.json, GitHubi namespace tõend. 2) iDee ideede API; vaja: OpenAPI spec stabiilsel URL-il, tasuta lugemine, siis APIs.guru ja public-apis. Sammud on kirjas, avaldamist ei ole tehtud.</p>
+<h2>Väravad kasutuse järgi</h2><main class="grid" id="grid">{cards}</main>
+<h2>Versioonid</h2><p>v{VERSION} esimene kasutusleht: 35 väravat, saatmine, formaadid, salvestusprioriteet, testitud näited, snapshotid. Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
+<script>
+const q=document.getElementById('q'),fs=document.getElementById('fsend'),fv=document.getElementById('fsave'),ff=document.getElementById('ffmt');
+function fold(s){{return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')}}
+function run(){{let n=0;document.querySelectorAll('.card').forEach(c=>{{
+ const ok=(!q.value||fold(c.dataset.text).includes(fold(q.value)))&&(!fs.value||c.dataset.send===fs.value)&&(!fv.value||c.dataset.save===fv.value)&&(!ff.value||c.dataset.formats.includes(ff.value));
+ c.style.display=ok?'':'none';if(ok)n++}});
+ document.getElementById('count').textContent=n+' väravat';document.getElementById('empty').hidden=n>0}}
+[q,fs,fv,ff].forEach(e=>e.addEventListener('input',run));run();
+document.getElementById('big').onclick=e=>{{document.body.classList.toggle('big');e.target.setAttribute('aria-pressed',document.body.classList.contains('big'))}};
+</script></body></html>"""
+assert not re.search(r"[★☆✪✩⛤⛥]",page)
+(OUT/"index.html").write_text(page)
+print("version",VERSION,"gates",len(rows),"send",send_count,"tested",tested_count,"bytes",len(page))
+print(collections.Counter(r["save_priority"] for r in rows))

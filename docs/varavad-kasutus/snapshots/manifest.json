@@ -1,0 +1,57 @@
+{
+ "created": "2026-12-29",
+ "rule": "ainult selge avatud litsentsiga väikesed näidised; ebaselge litsents = metaandmete märge, koopiat pole; bulk kraapimist pole",
+ "snapshots": [
+  {
+   "file": "ee-digar-identify.xml",
+   "source": "https://data.digar.ee/repox/OAIHandler?verb=Identify",
+   "licence": "CC0 1.0 (Digilabi metaandmed, registri järgi)",
+   "date": "2026-12-29",
+   "http_status": 200,
+   "content_type": "text/xml;charset=UTF-8",
+   "bytes": 1788,
+   "sha256": "a809b4660b5d86b6e10bd5146de99eab0347271b563ef2179868acedfd5fd00a",
+   "note": "väike näidis/metaandmed, mitte bulk; päritolu ja kuupäev manifestis"
+  },
+  {
+   "file": "world-wikidata-countries.json",
+   "source": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+WHERE+%7B+%3Fitem+wdt%3AP31+wd%3AQ6256+%7D+LIMIT+3&format=json",
+   "licence": "CC0 (Wikidata)",
+   "date": "2026-12-29",
+   "http_status": 200,
+   "content_type": "application/sparql-results+json;charset=utf-8",
+   "bytes": 424,
+   "sha256": "170811861ada65056b99e7c22de36fbfebebc521e9e6c5eb5f676654e0e65174",
+   "note": "väike näidis/metaandmed, mitte bulk; päritolu ja kuupäev manifestis"
+  },
+  {
+   "file": "ee-statistikaamet-tree.json",
+   "source": "https://andmed.stat.ee/api/v1/et/stat",
+   "licence": "CC BY-SA 4.0 (registri järgi)",
+   "date": "2026-12-29",
+   "http_status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 416,
+   "sha256": "5465114243cac5a56cf3513d420de938669179a86a25fef027fe4c8587471bdd",
+   "note": "väike näidis/metaandmed, mitte bulk; päritolu ja kuupäev manifestis"
+  },
+  {
+   "file": "ee-ariregister-bolt.json",
+   "source": "https://ariregister.rik.ee/est/api/autocomplete?q=Bolt&company=true",
+   "licence": "CC BY 4.0 (registri järgi)",
+   "date": "2026-12-29",
+   "http_status": 200,
+   "content_type": "application/json",
+   "bytes": 3437,
+   "sha256": "7e69dcfc646a36925f60b0e64690ab16e92c0da8642131c58f8197bbaf811c76",
+   "note": "väike näidis/metaandmed, mitte bulk; päritolu ja kuupäev manifestis"
+  },
+  {
+   "file": null,
+   "source": "https://andmed.eesti.ee/",
+   "licence": "kontrollimata",
+   "date": "2026-12-29",
+   "note": "metaandmete märge ainult: MCP otsing transport töötas anonüümselt, skoorid 0.936/0.899/0.872; sisu koopiat ei salvestatud, litsents kontrollimata"
+  }
+ ]
+}

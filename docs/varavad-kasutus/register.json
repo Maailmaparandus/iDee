@@ -1,0 +1,930 @@
+{
+ "register": "varavad-kasutus",
+ "created": "2026-12-29",
+ "updates": 2,
+ "generated": "2026-12-29 12:21",
+ "source": "data/varavad-register.json (35 väravat) + elus testid 2026-12-29",
+ "rule": "midagi päriselt ei saadetud; saatmine ainult kirjeldatud. Salvestamine: ainult selge avatud litsents, väike näidis, päritolu+kuupäev; bulk kraapimist pole",
+ "gates": [
+  {
+   "id": "ee-andmed-eesti",
+   "name": "Eesti andmete teabevärav (andmed.eesti.ee)",
+   "country": "EE",
+   "url": "https://andmed.eesti.ee/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://andmed.eesti.ee/",
+    "küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil",
+    "RSS tellimus: uued kirjed tulevad ise kohale",
+    "bulk allalaadimine: kogu andmestik failina, töötab offline"
+   ],
+   "formats": [
+    "JSON (REST API)",
+    "MCP (AI tööriistad)",
+    "RSS"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://andmed.eesti.ee/api/mcp",
+   "counts": "8 517 kirjet (okt 2026)",
+   "tested_example": "TESTITUD 2026-12-29 MCP anonüümselt: find_datasets_semantic intent=transport lang=et → 200, top skoor 0.936 «Veondusettevõtete sõitjatevedu…», relevanceReasons title/keyword/category/description/semantic. RSS /api/rss/feed → 200 application/rss+xml. NB: argument limit ei ole lubatud (validation error), jäta ära.",
+   "send_capable": "jah (tõendatud)",
+   "send_what_why_how": "JAH, organisatsiooniga: andmevaldaja registreerib oma andmestiku kirjelduse (mitte andmeid endid), et teised leiaksid ja taaskasutaksid. Konto + organisatsiooni liikmesus, API võti/OAuth. Inimene ilma organisatsioonita siia ei saada.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ee-ariregister-avaandmed",
+   "name": "e-Äriregistri avaandmed (RIK)",
+   "country": "EE",
+   "url": "https://avaandmed.ariregister.rik.ee/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://avaandmed.ariregister.rik.ee/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil",
+    "bulk allalaadimine: kogu andmestik failina, töötab offline"
+   ],
+   "formats": [
+    "CSV",
+    "JSON",
+    "JSON (REST API)",
+    "XML"
+   ],
+   "licence": "CC BY 4.0",
+   "anonymous_read": true,
+   "api_example": "https://ariregister.rik.ee/est/api/autocomplete?q=Bolt&company=true",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "TESTITUD 2026-12-29 autocomplete q=Bolt → 200 JSON, Bolt App Services AS reg 17449106, staatus R.",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ee-statistikaamet-andmebaas",
+   "name": "Statistikaameti statistika andmebaas",
+   "country": "EE",
+   "url": "https://andmed.stat.ee/api/v1/et/stat",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://andmed.stat.ee/api/v1/et/stat",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil",
+    "bulk allalaadimine: kogu andmestik failina, töötab offline"
+   ],
+   "formats": [
+    "CSV",
+    "JSON (REST API)"
+   ],
+   "licence": "CC BY-SA 4.0",
+   "anonymous_read": true,
+   "api_example": "https://andmed.stat.ee/api/v1/et/stat",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "TESTITUD 2026-12-29 PxWeb puu /api/v1/et/stat → 200 JSON: keskkond, majandus, rahvastik, sotsiaalelu, rahvaloendus, lõpetatud tabelid.",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ee-geoportaal-maaruum",
+   "name": "Maa- ja Ruumiameti geoportaal",
+   "country": "EE",
+   "url": "https://geoportaal.maaamet.ee/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://geoportaal.maaamet.ee/",
+    "bulk allalaadimine: kogu andmestik failina, töötab offline",
+    "kaardikiht GIS programmis (WMS/WFS)"
+   ],
+   "formats": [
+    "WFS geoandmed",
+    "WMS kaart"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://kaart.maaamet.ee/wms/alus?service=WMS&request=GetCapabilities",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ee-keskkonnaportaal",
+   "name": "Keskkonnaportaal (Keskkonnaagentuur)",
+   "country": "EE",
+   "url": "https://keskkonnaportaal.ee/avaandmed",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://keskkonnaportaal.ee/avaandmed",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil",
+    "bulk allalaadimine: kogu andmestik failina, töötab offline",
+    "kaardikiht GIS programmis (WMS/WFS)"
+   ],
+   "formats": [
+    "CSV",
+    "DCAT-AP",
+    "JSON (REST API)",
+    "WFS geoandmed",
+    "WMS kaart"
+   ],
+   "licence": "CC-BY 4.0 (osa levitusi)",
+   "anonymous_read": true,
+   "api_example": "https://keskkonnaandmed.envir.ee/f_kliima_element",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ee-tai-tervisestatistika",
+   "name": "TAI tervisestatistika andmebaas",
+   "country": "EE",
+   "url": "https://statistika.tai.ee/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://statistika.tai.ee/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil",
+    "bulk allalaadimine: kogu andmestik failina, töötab offline"
+   ],
+   "formats": [
+    "CSV",
+    "JSON (REST API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://statistika.tai.ee/api/v1/et/Andmebaas",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ee-riigi-teataja",
+   "name": "Riigi Teataja",
+   "country": "EE",
+   "url": "https://www.riigiteataja.ee/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://www.riigiteataja.ee/",
+    "bulk allalaadimine: kogu andmestik failina, töötab offline"
+   ],
+   "formats": [
+    "XML"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://www.riigiteataja.ee/avaandmed/ERT/",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ee-koodivaramu",
+   "name": "e-riigi koodivaramu",
+   "country": "EE",
+   "url": "https://koodivaramu.eesti.ee/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://koodivaramu.eesti.ee/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil",
+    "bulk allalaadimine: kogu andmestik failina, töötab offline"
+   ],
+   "formats": [
+    "Git",
+    "JSON (REST API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://koodivaramu.eesti.ee/api/v4/projects?per_page=1",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "jah (tõendatud)",
+   "send_what_why_how": "JAH, kontoga: riigi tarkvara koodirepod (Git push). Miks: e-riigi kood avalikuks ja taaskasutatavaks. Konto vajalik.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ee-digar-digilab",
+   "name": "DIGAR ja Rahvusraamatukogu Digilab",
+   "country": "EE",
+   "url": "https://www.digar.ee/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://www.digar.ee/",
+    "bulk allalaadimine: kogu andmestik failina, töötab offline"
+   ],
+   "formats": [
+    "CSV",
+    "OAI-PMH XML",
+    "XML"
+   ],
+   "licence": "CC0 1.0 (Digilabi metaandmed)",
+   "anonymous_read": true,
+   "api_example": "https://data.digar.ee/repox/OAIHandler?verb=Identify",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "TESTITUD 2026-12-29 OAI-PMH verb=Identify → 200 XML, REPOX Repository, protocolVersion 2.0.",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ee-tallinn-avaandmed",
+   "name": "Tallinna avaandmete API",
+   "country": "EE",
+   "url": "https://avaandmed.tallinn.ee/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://avaandmed.tallinn.ee/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (REST API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://avaandmed.tallinn.ee/",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ee-x-tee-kataloog",
+   "name": "X-tee teenuste kataloog",
+   "country": "EE",
+   "url": "https://x-tee.ee/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://x-tee.ee/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "OpenAPI",
+    "WSDL"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": "unverified",
+   "api_example": "https://www.x-tee.ee/catalogue/EE/wsdls/index.json",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "jah (tõendatud)",
+   "send_what_why_how": "JAH, asutusega: X-tee liikme teenuste kirjeldused (WSDL/OpenAPI), et teised asutused saaksid teenust kasutada. Liikmelisus vajalik, tavainimene ei saada.",
+   "save_priority": "madal",
+   "save_why": "ligipääs/litsents ebaselge; enne salvestamist kontrollida tingimusi",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "eu-data-europa",
+   "name": "data.europa.eu",
+   "country": "EU",
+   "url": "https://data.europa.eu/en",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://data.europa.eu/en",
+    "küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil",
+    "SPARQL päring: täpne küsimus graafi vastu, vastus tabelina"
+   ],
+   "formats": [
+    "DCAT-AP",
+    "JSON (REST API)",
+    "MCP (AI tööriistad)",
+    "SPARQL/RDF"
+   ],
+   "licence": "unverified (per-dataset)",
+   "anonymous_read": true,
+   "api_example": "https://data.europa.eu/api/hub/search/search",
+   "counts": "216 kataloogi (API 2026-12-29; okt 2026 oli 213); andmestikke ~1,73M okt 2026, v3 tõendis 2 102 519 — eri loendusviisid, mõlemad kuupäevaga",
+   "tested_example": "TESTITUD 2026-12-29 hub search q=transport → 200 JSON, count 116453 tulemust.",
+   "send_capable": "jah (tõendatud)",
+   "send_what_why_how": "JAH, kataloogi kaudu: riiklikud kataloogid korjatakse automaatselt; otsene saatmine on kataloogi haldajale, mitte üksikule inimesele. Konto haldajale.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "fi-avoindata",
+   "name": "avoindata.fi (Suomi.fi Open Data)",
+   "country": "FI",
+   "url": "https://www.avoindata.fi/en",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://www.avoindata.fi/en",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (CKAN API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": "unverified",
+   "api_example": "https://avoindata.suomi.fi/data/api/3/action/package_search?rows=1",
+   "counts": "2 495 andmekogu (v3 tõend, 2026-12-29)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "jah (tõendatud)",
+   "send_what_why_how": "JAH, kontoga (registri järgi auth_write): andmestiku kirjelduse avaldamine CKAN portaalis. Miks: oma andmed leitavaks. Täpne protsess kontrollimata.",
+   "save_priority": "madal",
+   "save_why": "ligipääs/litsents ebaselge; enne salvestamist kontrollida tingimusi",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "se-dataportal",
+   "name": "Sveriges dataportal (dataportal.se)",
+   "country": "SE",
+   "url": "https://www.dataportal.se/en",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://www.dataportal.se/en",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil",
+    "SPARQL päring: täpne küsimus graafi vastu, vastus tabelina"
+   ],
+   "formats": [
+    "DCAT-AP",
+    "JSON (REST API)",
+    "SPARQL/RDF"
+   ],
+   "licence": "unverified (per-dataset)",
+   "anonymous_read": true,
+   "api_example": "https://admin.dataportal.se/store/search?type=solr&query=rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset&limit=1",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "lv-data-gov",
+   "name": "data.gov.lv",
+   "country": "LV",
+   "url": "https://data.gov.lv/eng",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://data.gov.lv/eng",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (CKAN API)"
+   ],
+   "licence": "CC0-1.0 näidistes; per-dataset",
+   "anonymous_read": true,
+   "api_example": "https://data.gov.lv/dati/eng/api/3/action/package_search?rows=1",
+   "counts": "1 586 andmekogu (CKAN API, 2026-12-29)",
+   "tested_example": "TESTITUD 2026-12-29 CKAN package_search?rows=1 → 200 JSON, count 1586, esimese kirje license_id CC0-1.0.",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "de-govdata",
+   "name": "GovData (govdata.de)",
+   "country": "DE",
+   "url": "https://www.govdata.de/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://www.govdata.de/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "DCAT-AP",
+    "JSON (CKAN API)"
+   ],
+   "licence": "Datenlizenz Deutschland Zero 2.0 näidistes",
+   "anonymous_read": true,
+   "api_example": "https://www.govdata.de/ckan/api/3/action/package_search?rows=1",
+   "counts": "172 993 andmekogu (CKAN API v4 kontroll); v3 tõendis 173 004 — vahe 11, kataloog elab",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "nl-data-overheid",
+   "name": "data.overheid.nl",
+   "country": "NL",
+   "url": "https://data.overheid.nl/en",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://data.overheid.nl/en",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (CKAN API)"
+   ],
+   "licence": "CC-BY 4.0 näidistes",
+   "anonymous_read": true,
+   "api_example": "https://data.overheid.nl/data/api/3/action/package_search?rows=1",
+   "counts": "20 846 andmekogu (CKAN API, 2026-12-29)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "dk-opendata",
+   "name": "Open Data DK (opendata.dk)",
+   "country": "DK",
+   "url": "https://www.opendata.dk/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://www.opendata.dk/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (CKAN API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://admin.opendata.dk/api/3/action/package_search?rows=1",
+   "counts": "629 andmekogu (v3 tõend, 2026-12-29)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "jah (tõendatud)",
+   "send_what_why_how": "JAH, kontoga (registri järgi auth_write): andmestiku lisamine Open Data DK portaali. Täpne protsess kontrollimata.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "no-data-norge",
+   "name": "data.norge.no (Felles datakatalog)",
+   "country": "NO",
+   "url": "https://data.norge.no/en",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://data.norge.no/en",
+    "küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil",
+    "SPARQL päring: täpne küsimus graafi vastu, vastus tabelina"
+   ],
+   "formats": [
+    "DCAT-AP",
+    "JSON (REST API)",
+    "MCP (AI tööriistad)",
+    "SPARQL/RDF"
+   ],
+   "licence": "unverified (per-dataset)",
+   "anonymous_read": true,
+   "api_example": "https://search.api.fellesdatakatalog.digdir.no/search/datasets",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "pl-dane-gov",
+   "name": "Otwarte Dane (dane.gov.pl)",
+   "country": "PL",
+   "url": "https://dane.gov.pl/en",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://dane.gov.pl/en",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (REST API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://api.dane.gov.pl/1.4/datasets?per_page=1",
+   "counts": "30 772 andmekogu (v3 tõend, 2026-12-29)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "fr-data-gouv",
+   "name": "data.gouv.fr",
+   "country": "FR",
+   "url": "https://www.data.gouv.fr/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://www.data.gouv.fr/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (REST API)"
+   ],
+   "licence": "lov2 näidises",
+   "anonymous_read": true,
+   "api_example": "https://www.data.gouv.fr/api/1/datasets/?page_size=1",
+   "counts": "78 357 andmekogu (v3 tõend, 2026-12-29)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "es-datos-gob",
+   "name": "datos.gob.es",
+   "country": "ES",
+   "url": "https://datos.gob.es/en",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://datos.gob.es/en",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "DCAT-AP",
+    "JSON (REST API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://datos.gob.es/apidata/catalog/dataset/title.json?_pageSize=1",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ie-data-gov",
+   "name": "data.gov.ie",
+   "country": "IE",
+   "url": "https://data.gov.ie/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://data.gov.ie/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (CKAN API)"
+   ],
+   "licence": "Segu näidistes: CC-BY-4.0 jt",
+   "anonymous_read": true,
+   "api_example": "https://data.gov.ie/api/3/action/package_search?rows=1",
+   "counts": "23 118 andmekogu (CKAN API, 2026-12-29)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "cz-data-gov",
+   "name": "Národní katalog otevřených dat (data.gov.cz)",
+   "country": "CZ",
+   "url": "https://data.gov.cz/english/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://data.gov.cz/english/",
+    "SPARQL päring: täpne küsimus graafi vastu, vastus tabelina"
+   ],
+   "formats": [
+    "DCAT-AP",
+    "SPARQL/RDF"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": "unverified",
+   "api_example": "https://data.gov.cz/sparql",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "madal",
+   "save_why": "ligipääs/litsents ebaselge; enne salvestamist kontrollida tingimusi",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "uk-data-gov-uk",
+   "name": "data.gov.uk / National Data Library",
+   "country": "UK",
+   "url": "https://data.gov.uk/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://data.gov.uk/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (CKAN API)",
+    "JSON (REST API)"
+   ],
+   "licence": "Open Government Licence v3.0 saidile; iga andmekogu litsents eraldi kontrollida",
+   "anonymous_read": true,
+   "api_example": "https://data.gov.uk/api/3/action/package_search?rows=1",
+   "counts": "62 182 andmekogu (CKAN API, 2026-12-29)",
+   "tested_example": "TESTITUD 2026-12-29 CKAN package_search?rows=1 → 200 JSON, count 62182; esimese kirje litsents tühi (null) — iga andmekogu litsents eraldi kontrollida.",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "us-data-gov",
+   "name": "Data.gov / catalog.data.gov",
+   "country": "US",
+   "url": "https://data.gov/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://data.gov/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (REST API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": null,
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "ca-open-canada",
+   "name": "Open Government Canada",
+   "country": "CA",
+   "url": "https://open.canada.ca/en/open-data",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://open.canada.ca/en/open-data",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (CKAN API)",
+    "JSON (REST API)"
+   ],
+   "licence": "Open Government Licence - Canada (esimese kirje license_title curl-vastuses)",
+   "anonymous_read": true,
+   "api_example": "https://open.canada.ca/data/api/3/action/package_search?rows=1",
+   "counts": "48 624 andmekogu (CKAN API, 2026-12-29)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "sg-data-gov-sg",
+   "name": "data.gov.sg",
+   "country": "SG",
+   "url": "https://data.gov.sg/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://data.gov.sg/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (REST API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://api-production.data.gov.sg/v2/public/api/datasets?limit=1",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "world-world-bank",
+   "name": "World Bank Data",
+   "country": "GLOBAL",
+   "url": "https://data.worldbank.org/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://data.worldbank.org/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (REST API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://api.worldbank.org/v2/country/EE?format=json",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "TESTITUD 2026-12-29 REST /v2/country/EE?format=json → 200, Estonia, pealinn Tallinn, sissetulek High income.",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "eu-eurostat",
+   "name": "Eurostat",
+   "country": "EU",
+   "url": "https://ec.europa.eu/eurostat",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://ec.europa.eu/eurostat",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON",
+    "JSON (REST API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=en&geo=EE&time=2023",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "TESTITUD 2026-12-29 JSON-stat demo_pjan geo=EE time=2023 → 200, Population on 1 January, Eesti kokku 1365884.",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "world-openstreetmap-overpass",
+   "name": "OpenStreetMap / Overpass API",
+   "country": "GLOBAL",
+   "url": "https://overpass-api.de/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://overpass-api.de/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (REST API)",
+    "Overpass QL",
+    "XML"
+   ],
+   "licence": "ODbL (Overpass vastuse copyright ja OSM capabilities license link)",
+   "anonymous_read": true,
+   "api_example": "https://overpass-api.de/api/interpreter",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "world-wikidata",
+   "name": "Wikidata Query Service",
+   "country": "GLOBAL",
+   "url": "https://query.wikidata.org/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://query.wikidata.org/",
+    "küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil",
+    "SPARQL päring: täpne küsimus graafi vastu, vastus tabelina",
+    "bulk allalaadimine: kogu andmestik failina, töötab offline"
+   ],
+   "formats": [
+    "JSON (REST API)",
+    "MCP (AI tööriistad)",
+    "SPARQL/RDF",
+    "dump failid"
+   ],
+   "licence": "CC0 (Wikidata Data access leht otsingutulemuses)",
+   "anonymous_read": true,
+   "api_example": "https://query.wikidata.org/sparql",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "TESTITUD 2026-12-29 SPARQL SELECT riigid LIMIT 3 → 200 sparql-results+json, Q29999/Q34020/Q34754.",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "kõrge",
+   "save_why": "arvud ja kirjeldused muutuvad ajas; litsents lubab koopiat, väike metaandmete snapshot kuupäevaga on odav kindlustus",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "world-internet-archive",
+   "name": "Internet Archive",
+   "country": "GLOBAL",
+   "url": "https://archive.org/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://archive.org/",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON",
+    "JSON (REST API)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://archive.org/advancedsearch.php?q=test&output=json&rows=1",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "world-github",
+   "name": "GitHub",
+   "country": "GLOBAL",
+   "url": "https://github.com/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://github.com/",
+    "küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (REST API)",
+    "MCP (AI tööriistad)"
+   ],
+   "licence": "kontrollimata",
+   "anonymous_read": true,
+   "api_example": "https://api.github.com/",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "TESTITUD 2026-12-29 REST /repos/Maailmaparandus/iDee → 200 JSON, private=false.",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  },
+  {
+   "id": "world-hugging-face-datasets",
+   "name": "Hugging Face Datasets",
+   "country": "GLOBAL",
+   "url": "https://huggingface.co/",
+   "use_modes": [
+    "veebis sirvimine ja otsing: https://huggingface.co/",
+    "küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega",
+    "API päring: masin küsib JSON-i, näidis-URL kaardil"
+   ],
+   "formats": [
+    "JSON (REST API)",
+    "MCP (AI tööriistad)"
+   ],
+   "licence": "iga andmekogu kaardil eraldi, cardData.license",
+   "anonymous_read": true,
+   "api_example": "https://huggingface.co/api/datasets?limit=1",
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "tested_example": "testimata selles voorus (registri tõend kataloogis)",
+   "send_capable": "kontrollimata",
+   "send_what_why_how": "Kontrollimata: registris auth_write ei ole tõendatud. Ära eelda, et saata saab; tüüpiliselt on need lugemisväravad ja saatmine käib andmevaldaja konto kaudu. Midagi päriselt ei saadetud.",
+   "save_priority": "keskmine",
+   "save_why": "litsents kontrollimata: salvestada ainult metaandmete märge (arv, kuupäev, URL), sisu koopiat enne litsentsi kontrolli mitte",
+   "volatile": "andmestike arv, kirjeldused, litsentsitekst, staatus ja ajalugu võivad muutuda või kaduda; kuupäevaga snapshot näitab, mis millal oli"
+  }
+ ],
+ "snapshots": {
+  "created": "2026-12-29",
+  "rule": "ainult selge avatud litsentsiga väikesed näidised; ebaselge litsents = metaandmete märge, koopiat pole; bulk kraapimist pole",
+  "snapshots": [
+   {
+    "file": "ee-digar-identify.xml",
+    "source": "https://data.digar.ee/repox/OAIHandler?verb=Identify",
+    "licence": "CC0 1.0 (Digilabi metaandmed, registri järgi)",
+    "date": "2026-12-29",
+    "http_status": 200,
+    "content_type": "text/xml;charset=UTF-8",
+    "bytes": 1788,
+    "sha256": "a809b4660b5d86b6e10bd5146de99eab0347271b563ef2179868acedfd5fd00a",
+    "note": "väike näidis/metaandmed, mitte bulk; päritolu ja kuupäev manifestis"
+   },
+   {
+    "file": "world-wikidata-countries.json",
+    "source": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+WHERE+%7B+%3Fitem+wdt%3AP31+wd%3AQ6256+%7D+LIMIT+3&format=json",
+    "licence": "CC0 (Wikidata)",
+    "date": "2026-12-29",
+    "http_status": 200,
+    "content_type": "application/sparql-results+json;charset=utf-8",
+    "bytes": 424,
+    "sha256": "170811861ada65056b99e7c22de36fbfebebc521e9e6c5eb5f676654e0e65174",
+    "note": "väike näidis/metaandmed, mitte bulk; päritolu ja kuupäev manifestis"
+   },
+   {
+    "file": "ee-statistikaamet-tree.json",
+    "source": "https://andmed.stat.ee/api/v1/et/stat",
+    "licence": "CC BY-SA 4.0 (registri järgi)",
+    "date": "2026-12-29",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 416,
+    "sha256": "5465114243cac5a56cf3513d420de938669179a86a25fef027fe4c8587471bdd",
+    "note": "väike näidis/metaandmed, mitte bulk; päritolu ja kuupäev manifestis"
+   },
+   {
+    "file": "ee-ariregister-bolt.json",
+    "source": "https://ariregister.rik.ee/est/api/autocomplete?q=Bolt&company=true",
+    "licence": "CC BY 4.0 (registri järgi)",
+    "date": "2026-12-29",
+    "http_status": 200,
+    "content_type": "application/json",
+    "bytes": 3437,
+    "sha256": "7e69dcfc646a36925f60b0e64690ab16e92c0da8642131c58f8197bbaf811c76",
+    "note": "väike näidis/metaandmed, mitte bulk; päritolu ja kuupäev manifestis"
+   },
+   {
+    "file": null,
+    "source": "https://andmed.eesti.ee/",
+    "licence": "kontrollimata",
+    "date": "2026-12-29",
+    "note": "metaandmete märge ainult: MCP otsing transport töötas anonüümselt, skoorid 0.936/0.899/0.872; sisu koopiat ei salvestatud, litsents kontrollimata"
+   }
+  ]
+ }
+}
