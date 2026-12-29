@@ -2,7 +2,7 @@
  "register": "varavad-register",
  "name": "Väravate kataloog",
  "created": "2026-12-29",
- "updates": 1,
+ "updates": 2,
  "owner_instruction": "2026-12-29: our own catalogue+frontend over all gates, online and offline, weekly update for new gates and which foreign gates fit; separate project, GitHubbed, expandable. Arvutiministeerium master archive + access cards.",
  "tiers": {
   "curated": "this register, each gate evidence-checked",
@@ -33,7 +33,58 @@
    "offline_export": true,
    "checked": "2026-12-29",
    "evidence": "Avaleht 200; /api/datasets 200 JSON; /api/rss/feed 200 RSS; MCP initialize vastas andmete-portaal 1.0.0, avalikud otsingutööriistad anonüümsed, organisatsiooni tööriistad OAuth. CL12: lemma-otsing toa->tuba + multilingual-e5-small, relevanceReasons, SEMANTIC_SEARCH_UNAVAILABLE fallback; anonüümne MCP otsing transport kinnitatud elusalt 2026-12-29 skooridega 0.936/0.899.",
-   "fit_for_idee": "iDee peamine Eesti värav: masinaga andmestike otsing, ideede sidumine olemasolevate andmetega."
+   "fit_for_idee": "iDee peamine Eesti värav: masinaga andmestike otsing, ideede sidumine olemasolevate andmetega.",
+   "operator": "Riigi Infosüsteemi Amet (RIA)",
+   "operator_country": "EE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "konto/organisatsiooniga",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "MCP",
+    "REST API",
+    "RSS"
+   ],
+   "counts": "8 517 kirjet (okt 2026)",
+   "history": [
+    {
+     "date": "2026-12-02",
+     "what": "MCP tugi lisati (RIA blogi): AI rakendused saavad andmestikke otse otsida"
+    },
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "jah, kataloog: avaandmete-portaal",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "otsing registrist ametlikku kirjet ei leidnud (2026-12-29)"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "cloudflare",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Google Trust Services",
+    "tls_expiry": "Feb  9 11:26:41 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "permissions-policy"
+    ],
+    "robots_txt": "pole/404",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "olek 403",
+    "status_page": "kontrollimata",
+    "public_code": "avalik: koodivaramu.eesti.ee/andmete-teabevarav"
+   }
   },
   {
    "id": "ee-ariregister-avaandmed",
@@ -58,7 +109,56 @@
    "offline_export": true,
    "checked": "2026-12-29",
    "evidence": "Avaleht 200; autocomplete API 200 JSON. Täis-API/XML vajab RIK lepingut, autocomplete ei vaja.",
-   "fit_for_idee": "Ideede sidumine päris Eesti ettevõtete ja registrikoodidega."
+   "fit_for_idee": "Ideede sidumine päris Eesti ettevõtete ja registrikoodidega.",
+   "operator": "Registrite ja Infosüsteemide Keskus (RIK)",
+   "operator_country": "EE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "CSV download",
+    "JSON download",
+    "XML download"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "cloudflare",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Google Trust Services",
+    "tls_expiry": "Feb 17 18:06:03 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy",
+     "permissions-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "ee-statistikaamet-andmebaas",
@@ -81,7 +181,53 @@
    "offline_export": true,
    "checked": "2026-12-29",
    "evidence": "API juur 200 JSON; juhend: GET kataloog, POST tabelipäringud, csv/xlsx/json/json-stat2/sdmx.",
-   "fit_for_idee": "Ametlikud arvud turu, rahvastiku, piirkondade kohta masinloetavalt."
+   "fit_for_idee": "Ametlikud arvud turu, rahvastiku, piirkondade kohta masinloetavalt.",
+   "operator": "Statistikaamet",
+   "operator_country": "EE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "CSV download"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "ei avaldata",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Mar 23 23:10:08 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy"
+    ],
+    "robots_txt": "pole/404",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "ee-geoportaal-maaruum",
@@ -104,7 +250,51 @@
    "offline_export": true,
    "checked": "2026-12-29",
    "evidence": "Geoportaal 200, suunas maaruum.ee; WMS GetCapabilities 200 XML.",
-   "fit_for_idee": "Kohapõhiste ideede kaardistamine aluskaardi ja katastriandmetega."
+   "fit_for_idee": "Kohapõhiste ideede kaardistamine aluskaardi ja katastriandmetega.",
+   "operator": "Maa- ja Ruumiamet",
+   "operator_country": "EE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "WMS",
+    "WFS"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "cloudflare",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "DigiCert Inc",
+    "tls_expiry": "Feb 14 23:59:59 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "x-frame-options",
+     "x-content-type-options"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "ee-keskkonnaportaal",
@@ -130,7 +320,56 @@
    "offline_export": true,
    "checked": "2026-12-29",
    "evidence": "/avaandmed 200; kliima API 200 JSON; EELIS WFS 200 XML; kataloog DCAT 3.0 / DCAT AP 2.1.0, CSV allalaadimine.",
-   "fit_for_idee": "Keskkonna- ja loodusideede ametlikud andmekihid ühest kataloogist."
+   "fit_for_idee": "Keskkonna- ja loodusideede ametlikud andmekihid ühest kataloogist.",
+   "operator": "Keskkonnaagentuur / KEMIT (serveripäis)",
+   "operator_country": "EE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "WMS",
+    "WFS",
+    "CSV download",
+    "DCAT"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "KEMIT",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Mar 12 19:48:36 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "ee-tai-tervisestatistika",
@@ -153,7 +392,53 @@
    "offline_export": true,
    "checked": "2026-12-29",
    "evidence": "API juur 200 JSON; juhend: tasuta, API, px/xlsx/csv/json allalaadimine.",
-   "fit_for_idee": "Terviseideede taustaandmed koondtabelitest, ilma isikuandmeteta."
+   "fit_for_idee": "Terviseideede taustaandmed koondtabelitest, ilma isikuandmeteta.",
+   "operator": "Tervise Arengu Instituut",
+   "operator_country": "EE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "CSV download"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "Apache/2.4.72 (Debian)",
+    "powered_by": "ASP.NET",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Feb  4 09:58:30 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy"
+    ],
+    "robots_txt": "pole/404",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "ee-riigi-teataja",
@@ -175,7 +460,51 @@
    "offline_export": true,
    "checked": "2026-12-29",
    "evidence": "Avaleht 200; /avaandmed/ERT/ 200, xml zip failid kontrollsummadega, uuendatud 27-Dec-2026.",
-   "fit_for_idee": "Ideede õigusliku aluse kontroll seaduste täistekstidega."
+   "fit_for_idee": "Ideede õigusliku aluse kontroll seaduste täistekstidega.",
+   "operator": "Riigikantselei",
+   "operator_country": "EE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "XML download"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "cloudflare",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Mar 26 03:39:51 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "ee-koodivaramu",
@@ -198,7 +527,60 @@
    "offline_export": true,
    "checked": "2026-12-29",
    "evidence": "Avaleht suunas sisselogimisele; GitLab API /api/v4/projects 200 JSON anonüümselt. Kood kõigile avalik, esmane TARA ID-kaardiga.",
-   "fit_for_idee": "Riigi avatud koodi taaskasutus ja oma koodi avaldamise eeskuju."
+   "fit_for_idee": "Riigi avatud koodi taaskasutus ja oma koodi avaldamise eeskuju.",
+   "operator": "Riigi Infosüsteemi Amet (RIA)",
+   "operator_country": "EE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "konto/organisatsiooniga",
+    "rate_limits": {
+     "ratelimit-limit": "360",
+     "ratelimit-name": "throttle_unauthenticated_web",
+     "ratelimit-observed": "1",
+     "ratelimit-remaining": "359",
+     "ratelimit-reset": "1798538400"
+    }
+   },
+   "modes": [
+    "REST API",
+    "Git"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "cloudflare",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Google Trust Services",
+    "tls_expiry": "Feb 27 21:24:19 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy",
+     "permissions-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "ise on avaliku koodi hoidla (GitLab)"
+   }
   },
   {
    "id": "ee-digar-digilab",
@@ -222,7 +604,51 @@
    "offline_export": true,
    "checked": "2026-12-29",
    "evidence": "digar.ee 200; OAI-PMH Identify 200 XML; metaandmed CC0, EDM XML.",
-   "fit_for_idee": "Kultuuri- ja ajalooideede metaandmed masinloetavalt."
+   "fit_for_idee": "Kultuuri- ja ajalooideede metaandmed masinloetavalt.",
+   "operator": "Eesti Rahvusraamatukogu",
+   "operator_country": "EE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "OAI-PMH",
+    "XML download",
+    "CSV download"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "cloudflare",
+    "powered_by": "Phusion Passenger 5.0.28",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Google Trust Services",
+    "tls_expiry": "Mar 10 08:06:25 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "x-content-type-options"
+    ],
+    "robots_txt": "pole/404",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "ee-tallinn-avaandmed",
@@ -244,7 +670,49 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "200 HTML; GET /data/ parameetritega table/columns/filters/order_by/page/per_page, OpenAPI /docs.",
-   "fit_for_idee": "Tallinna linnaideede rikastamine linna andmetega."
+   "fit_for_idee": "Tallinna linnaideede rikastamine linna andmetega.",
+   "operator": "Tallinna linn",
+   "operator_country": "EE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 405,
+    "server_header": "uvicorn",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Sectigo Limited",
+    "tls_expiry": "Apr 29 23:59:59 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "content-security-policy",
+     "x-content-type-options"
+    ],
+    "robots_txt": "pole/404",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "ee-x-tee-kataloog",
@@ -267,7 +735,50 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "x-tee.ee 200; vana kataloogi index.json vastas HTML, mitte JSON, anonüümne masinlugemine tõendamata. RIA: teenuse detailvaatest WSDL/OpenAPI, ligipääsu taotlemine. RIHA: 1 373 süsteemi/446 organisatsiooni, võib sulanduda andmed.eesti.ee sisse (eelnõu, kontrollimata).",
-   "fit_for_idee": "Näitab riigi andmeteenuseid; ligipääs vajab liitumist, mitte anonüümne uks."
+   "fit_for_idee": "Näitab riigi andmeteenuseid; ligipääs vajab liitumist, mitte anonüümne uks.",
+   "operator": "Riigi Infosüsteemi Amet (RIA)",
+   "operator_country": "EE",
+   "allows": {
+    "read": "kontrollimata",
+    "write_post_register": "konto/organisatsiooniga",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "WSDL",
+    "OpenAPI"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "cloudflare",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Google Trust Services",
+    "tls_expiry": "Feb 14 09:23:43 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "x-content-type-options"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "eu-data-europa",
@@ -291,7 +802,61 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "Avaleht 200; POST search API 200 anonüümselt, count 2102519, esimene tabamus Eesti andmestik; kataloogide nimekiri 200 sh avaandmete-portaal; SPARQL data.europa.eu/sparql, kirjutamine vajab võtit.",
-   "fit_for_idee": "Üks värav kõigi EL kataloogide metaandmetele DCAT-AP kujul."
+   "fit_for_idee": "Üks värav kõigi EL kataloogide metaandmetele DCAT-AP kujul.",
+   "operator": "Euroopa Komisjon",
+   "operator_country": "EU",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "konto/organisatsiooniga",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "SPARQL",
+    "DCAT-AP",
+    "MCP (third-party)"
+   ],
+   "counts": "216 kataloogi (API, 2026-12-29); ~1,73M andmestikku (okt 2026)",
+   "history": [
+    {
+     "date": "2026-10",
+     "what": "213 kataloogi / 36 riiki / ~1,73M andmestikku"
+    },
+    {
+     "date": "2026-12-29",
+     "what": "API näitas 216 kataloogi"
+    },
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "ise on data.europa.eu",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "otsing registrist ametlikku kirjet ei leidnud; MCP on kolmanda osapoole oma"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "nginx",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Amazon",
+    "tls_expiry": "May  5 23:59:59 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "x-frame-options",
+     "x-content-type-options"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "olek 403",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "fi-avoindata",
@@ -314,7 +879,46 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "Curl 403 botikaitse; brauserinäit 2495 andmestikku, 74 API-t, 753 avaldajat; CKAN API ilma võtmeta lugemiseks otsingutulemuse järgi.",
-   "fit_for_idee": "Lähim naaberkataloog, CKAN-mudel; robot peab arvestama 403 kaitsega."
+   "fit_for_idee": "Lähim naaberkataloog, CKAN-mudel; robot peab arvestama 403 kaitsega.",
+   "operator": "Digi- ja rahvastikuandmete amet (DVV)",
+   "operator_country": "FI",
+   "allows": {
+    "read": "kontrollimata",
+    "write_post_register": "konto/organisatsiooniga",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "CKAN API"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 403,
+    "server_header": "awselb/2.0",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Amazon",
+    "tls_expiry": "Jul  7 01:47:07 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [],
+    "robots_txt": "olek 403",
+    "sitemap_xml": "olek 403",
+    "wellknown_security_txt": "olek 403",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "se-dataportal",
@@ -338,7 +942,55 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "/en 200; EntryStore Solr 200 anonüümselt DCAT; SPARQL POST 200; CKAN tee 404, pole CKAN.",
-   "fit_for_idee": "DCAT-AP + SPARQL tee ilma CKAN-ita."
+   "fit_for_idee": "DCAT-AP + SPARQL tee ilma CKAN-ita.",
+   "operator": "DIGG (Rootsi digitaalamet)",
+   "operator_country": "SE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "SPARQL",
+    "DCAT-AP"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "ei avaldata",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.2",
+    "tls_issuer": "Telia Finland Oyj",
+    "tls_expiry": "Feb 25 14:00:14 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy",
+     "permissions-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "lv-data-gov",
@@ -360,7 +1012,46 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "/eng 200; CKAN package_search 200 anonüümselt, count 1586, CC0-1.0.",
-   "fit_for_idee": "Balti naaber lihtsa anonüümse CKAN API-ga."
+   "fit_for_idee": "Balti naaber lihtsa anonüümse CKAN API-ga.",
+   "operator": "Läti riigi avaandmete portaal (täpne operaator kontrollimata)",
+   "operator_country": "LV",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "CKAN API"
+   ],
+   "counts": "1 586 andmekogu (CKAN API, 2026-12-29)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "jah, kataloog: data-gov-lv",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "ei avaldata",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.2",
+    "tls_issuer": "Sectigo Limited",
+    "tls_expiry": "Jun 19 23:59:59 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "olek 403",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "de-govdata",
@@ -382,7 +1073,53 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "Avaleht 200; CKAN 200 anonüümselt, count 173004.",
-   "fit_for_idee": "Suur CKAN-näide mahu ja föderaalse koondamise kohta."
+   "fit_for_idee": "Suur CKAN-näide mahu ja föderaalse koondamise kohta.",
+   "operator": "GovData Geschäftsstelle (täpne operaator kontrollimata)",
+   "operator_country": "DE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "CKAN API",
+    "DCAT-AP"
+   ],
+   "counts": "172 993 andmekogu (CKAN API, 2026-12-29)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "jah, kataloog: govdata",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "Apache",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "DigiCert Inc",
+    "tls_expiry": "May 12 23:59:59 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "nl-data-overheid",
@@ -404,7 +1141,52 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "/en 200; CKAN /data/api 200 anonüümselt, count 20846.",
-   "fit_for_idee": "Küps CKAN inglise liidesega, metaandmete võrdlusalus."
+   "fit_for_idee": "Küps CKAN inglise liidesega, metaandmete võrdlusalus.",
+   "operator": "KOOP / Hollandi siseministeerium (kontrollimata)",
+   "operator_country": "NL",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "CKAN API"
+   ],
+   "counts": "20 846 andmekogu (CKAN API, 2026-12-29)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "jah, kataloog: dataportaal-van-de-nederlandse-overheid",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "nginx",
+    "powered_by": "ei avaldata",
+    "tls_version": "teadmata",
+    "tls_issuer": "teadmata",
+    "tls_expiry": "teadmata",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy",
+     "permissions-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "dk-opendata",
@@ -426,7 +1208,51 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "Avaleht 200; API www peal 404, admin.opendata.dk peal 200 anonüümselt count 629; kirjutamine vajab CKAN võtit.",
-   "fit_for_idee": "API võib elada admin-hostil; omavalitsuste mudel Eesti linnadele."
+   "fit_for_idee": "API võib elada admin-hostil; omavalitsuste mudel Eesti linnadele.",
+   "operator": "opendata.dk (operaator kontrollimata)",
+   "operator_country": "DK",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "konto/organisatsiooniga",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "CKAN API"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "jah, kataloog: datavejviser",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "hide",
+    "powered_by": "Express",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Jan 29 19:57:53 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olek 500",
+    "wellknown_security_txt": "olek 415",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "no-data-norge",
@@ -452,7 +1278,56 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "/en 200; POST search API 200 anonüümselt PUBLIC; SPARQL 200; ametlikud dokid: autentimist pole, 10 päringut/min.",
-   "fit_for_idee": "Andmestikud, API-d ja mõisted ühes DCAT-graafis koos MCP-kihiga."
+   "fit_for_idee": "Andmestikud, API-d ja mõisted ühes DCAT-graafis koos MCP-kihiga.",
+   "operator": "Digitaliseringsdirektoratet",
+   "operator_country": "NO",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "SPARQL",
+    "DCAT-AP",
+    "MCP (third-party)"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "jah, kataloog: data-norge-no",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "otsing registrist ametlikku kirjet ei leidnud; MCP on kolmanda osapoole oma"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "nginx",
+    "powered_by": "Next.js",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "DigiCert Inc",
+    "tls_expiry": "Feb 19 23:59:59 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy",
+     "permissions-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "pl-dane-gov",
@@ -474,7 +1349,51 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "/en 200; api.dane.gov.pl 200 anonüümselt JSON:API, count 30772.",
-   "fit_for_idee": "JSON:API REST ilma CKAN-ita, teine masinliidese kuju."
+   "fit_for_idee": "JSON:API REST ilma CKAN-ita, teine masinliidese kuju.",
+   "operator": "Poola valitsuse avaandmete portaal (täpne operaator kontrollimata)",
+   "operator_country": "PL",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "jah, kataloog: dane-gov-pl",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "nginx",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.2",
+    "tls_issuer": "Asseco Data Systems S.A.",
+    "tls_expiry": "May  8 09:32:52 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "fr-data-gouv",
@@ -495,7 +1414,49 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "Avaleht 200; REST /api/1/datasets 200 anonüümselt, total 78357.",
-   "fit_for_idee": "Kogukonna avaldamise mudel kõige lähemal iDee otsepostitamisele."
+   "fit_for_idee": "Kogukonna avaldamise mudel kõige lähemal iDee otsepostitamisele.",
+   "operator": "DINUM / Etalab",
+   "operator_country": "FR",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "nginx/1.30.1",
+    "powered_by": "Nuxt",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Feb  1 14:16:21 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "es-datos-gob",
@@ -518,7 +1479,53 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "/en 200; apidata linked-data API 200 anonüümselt JSON.",
-   "fit_for_idee": "Linked-data API, kataloog RDF-sõbralikus kujus."
+   "fit_for_idee": "Linked-data API, kataloog RDF-sõbralikus kujus.",
+   "operator": "Hispaania digipöörde ministeerium / Red.es (kontrollimata)",
+   "operator_country": "ES",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "DCAT-AP"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "jah, kataloog: datos-gob-es",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "nginx",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Hellenic Academic and Research Institutions CA",
+    "tls_expiry": "Mar  3 17:48:31 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "olek 403",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "ie-data-gov",
@@ -539,7 +1546,50 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "Avaleht 200; CKAN 200 anonüümselt count 23118, high_value_dataset märgistus.",
-   "fit_for_idee": "Ingliskeelne CKAN kõrge väärtusega andmestike märgistusega."
+   "fit_for_idee": "Ingliskeelne CKAN kõrge väärtusega andmestike märgistusega.",
+   "operator": "Iirimaa avalike kulutuste ministeerium (kontrollimata)",
+   "operator_country": "IE",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "CKAN API"
+   ],
+   "counts": "23 118 andmekogu (CKAN API, 2026-12-29)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "jah, kataloog: data-gov-ie",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "nginx/1.30.7",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Feb 16 12:20:46 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "cz-data-gov",
@@ -562,7 +1612,51 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "/english/ 200; SPARQL otsingutulemustest, aga GET/POST päringud aegusid 2026-12-29, anonüümne lugemine kinnitamata.",
-   "fit_for_idee": "Puhas SPARQL/DCAT-AP arhitektuur, vajab uut elusustesti."
+   "fit_for_idee": "Puhas SPARQL/DCAT-AP arhitektuur, vajab uut elusustesti.",
+   "operator": "Tšehhi digiagentuur DIA (kontrollimata)",
+   "operator_country": "CZ",
+   "allows": {
+    "read": "kontrollimata",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "SPARQL",
+    "DCAT-AP"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "jah, kataloog: nkod-opendata-cz",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "ei avaldata",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "DigiCert Inc",
+    "tls_expiry": "Feb 28 23:59:59 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "x-frame-options",
+     "x-content-type-options"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "uk-data-gov-uk",
@@ -584,7 +1678,53 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "curl anonymous CKAN package_search 200, success=true, count=62182; homepage 200, title National Data Library",
-   "fit_for_idee": "CKAN package_search on hea lihtne mudel iDee ideekaartide masinloetavaks otsinguks."
+   "fit_for_idee": "CKAN package_search on hea lihtne mudel iDee ideekaartide masinloetavaks otsinguks.",
+   "operator": "Government Digital Service (GDS)",
+   "operator_country": "UK",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "CKAN API",
+    "REST API"
+   ],
+   "counts": "62 182 andmekogu (CKAN API, 2026-12-29)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "jah, kataloog: data-gov-uk",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "gunicorn",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "GlobalSign nv-sa",
+    "tls_expiry": "Jun  8 09:51:11 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "us-data-gov",
@@ -605,7 +1745,50 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "curl data.gov 200 and catalog.data.gov/dataset redirected catalog 200; tried catalog.data.gov/api/3/action/package_search and /data.json both 404, so no verified API URL claimed",
-   "fit_for_idee": "Hoiatusnäide: ilus kataloog ilma toimiva avaliku API-ta jätab AI-d ja arendajad ukse taha."
+   "fit_for_idee": "Hoiatusnäide: ilus kataloog ilma toimiva avaliku API-ta jätab AI-d ja arendajad ukse taha.",
+   "operator": "General Services Administration (GSA)",
+   "operator_country": "US",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "ei avaldata",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Jan 31 14:21:06 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "x-frame-options",
+     "x-content-type-options"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "ca-open-canada",
@@ -627,7 +1810,52 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "curl anonymous CKAN package_search 200, success=true, count=48624, license_id ca-ogl-lgo; open-data page 200",
-   "fit_for_idee": "Mitmekeelse riigi CKAN-mudel sobib eesti ja inglise keele koos hoidmiseks ühes kirjes."
+   "fit_for_idee": "Mitmekeelse riigi CKAN-mudel sobib eesti ja inglise keele koos hoidmiseks ühes kirjes.",
+   "operator": "Kanada Treasury Board Secretariat (kontrollimata)",
+   "operator_country": "CA",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "CKAN API",
+    "REST API"
+   ],
+   "counts": "48 624 andmekogu (CKAN API, 2026-12-29)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "ei avaldata",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Mar  2 14:07:41 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "sg-data-gov-sg",
@@ -648,7 +1876,49 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "curl homepage 200; old CKAN-style /api/action/package_search 404, but api-production v2 datasets endpoint 200 JSON code=0 with dataset name and description",
-   "fit_for_idee": "Väikeriigi puhas REST-kataloog on Eesti mõõdule lähedasem kui hiiglaslikud föderaalportaalid."
+   "fit_for_idee": "Väikeriigi puhas REST-kataloog on Eesti mõõdule lähedasem kui hiiglaslikud föderaalportaalid.",
+   "operator": "GovTech Singapore",
+   "operator_country": "SG",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "cloudflare",
+    "powered_by": "Next.js",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Google Trust Services",
+    "tls_expiry": "Mar  9 10:08:19 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "x-content-type-options"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "world-world-bank",
@@ -669,7 +1939,46 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "curl API anonymous 200 JSON, Estonia EST/EE, Europe and Central Asia, High income; data.worldbank.org homepage curl 403 bot-check page",
-   "fit_for_idee": "Näitab, kuidas üks lihtne JSON API annab igale ideele riigi ja konteksti taustaandmed."
+   "fit_for_idee": "Näitab, kuidas üks lihtne JSON API annab igale ideele riigi ja konteksti taustaandmed.",
+   "operator": "Maailmapank",
+   "operator_country": "GLOBAL",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": "ei vastanud kontrollil (curl 000), v3 tõend olemas",
+    "server_header": "ei avaldata",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Google Trust Services",
+    "tls_expiry": "Feb 12 10:00:38 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [],
+    "robots_txt": "olek 403",
+    "sitemap_xml": "olek 403",
+    "wellknown_security_txt": "olek None",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "eu-eurostat",
@@ -691,7 +2000,52 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "curl homepage 200; curl dissemination API anonymous 200 JSON-stat, label Population on 1 January by age and sex, geo EE, updated 2026-12-10",
-   "fit_for_idee": "Eesti ideedele saab Eurostatist ametliku võrdlusandmestiku otse API kaudu juurde panna."
+   "fit_for_idee": "Eesti ideedele saab Eurostatist ametliku võrdlusandmestiku otse API kaudu juurde panna.",
+   "operator": "Eurostat (Euroopa Komisjon)",
+   "operator_country": "EU",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": {
+     "x-rate-limit-remaining": "4"
+    }
+   },
+   "modes": [
+    "REST API",
+    "JSON-stat"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "rps",
+    "powered_by": "v5.15.0",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "GlobalSign nv-sa",
+    "tls_expiry": "Feb 15 08:31:04 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "x-frame-options",
+     "x-content-type-options"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   },
   {
    "id": "world-openstreetmap-overpass",
@@ -714,7 +2068,48 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "curl Overpass POST around Tallinn anonymous 200 JSON, timestamp_osm_base 2026-12-29, ODbL note; OSM api/0.6/capabilities 200 XML",
-   "fit_for_idee": "Kohapõhiste ideede juurde saab kaardiobjektid ja asukohad kogukonna andmetest siduda."
+   "fit_for_idee": "Kohapõhiste ideede juurde saab kaardiobjektid ja asukohad kogukonna andmetest siduda.",
+   "operator": "OpenStreetMap Foundation / Overpass API kogukond",
+   "operator_country": "GLOBAL",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "Overpass QL",
+    "XML API"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "nginx",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Feb 16 14:36:51 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "avalik (OSM/Overpass)"
+   }
   },
   {
    "id": "world-wikidata",
@@ -738,7 +2133,52 @@
    "offline_export": true,
    "checked": "2026-12-29",
    "evidence": "curl SPARQL SELECT LIMIT 1 anonymous 200 sparql-results+json; Data access page states CC0, dumps at dumps.wikimedia.org, read-only Wikidata MCP at wd-mcp.wmcloud.org/mcp/",
-   "fit_for_idee": "Ideekaartidele saab anda püsivad üksuse-ID-d ja seosed inimeste, kohtade ja teemadega."
+   "fit_for_idee": "Ideekaartidele saab anda püsivad üksuse-ID-d ja seosed inimeste, kohtade ja teemadega.",
+   "operator": "Wikimedia (Wikidata)",
+   "operator_country": "GLOBAL",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "SPARQL",
+    "REST API",
+    "MCP",
+    "dumps"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "registris on kolmandate osapoolte Wikidata MCP serverid, ametlik kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "Apache/2.4.71 (Debian)",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Mar  3 18:11:15 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "pole/404",
+    "status_page": "kontrollimata",
+    "public_code": "avalik (Wikimedia)"
+   }
   },
   {
    "id": "world-internet-archive",
@@ -760,7 +2200,51 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "curl advancedsearch anonymous 200 JSON, numFound=1010842 for q=test",
-   "fit_for_idee": "Ideedega seotud failide ja veebitõendite pikaajaline säilitamine on siit hea eeskuju."
+   "fit_for_idee": "Ideedega seotud failide ja veebitõendite pikaajaline säilitamine on siit hea eeskuju.",
+   "operator": "Internet Archive (mittetulundus)",
+   "operator_country": "GLOBAL",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "advancedsearch JSON"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ei kohaldu (MCP-d pole) või kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "nginx/1.26.3",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "GoDaddy.com, Inc.",
+    "tls_expiry": "Feb  9 22:02:42 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "referrer-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "pole/404",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "osaliselt avalik (kontrollimata)"
+   }
   },
   {
    "id": "world-github",
@@ -782,7 +2266,53 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "curl api.github.com anonymous 200 JSON; github.com/github/github-mcp-server 200, official GitHub MCP server repo",
-   "fit_for_idee": "Iga iDee projekt saab elada GitHubis ja kataloog hoiab ainult kaarti, linke ja olekut."
+   "fit_for_idee": "Iga iDee projekt saab elada GitHubis ja kataloog hoiab ainult kaarti, linke ja olekut.",
+   "operator": "GitHub, Inc. (Microsoft)",
+   "operator_country": "GLOBAL",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "MCP"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "registris on kolmandate osapoolte GitHub MCP serverid, ametlik kontrollimata"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "github.com",
+    "powered_by": "ei avaldata",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Let's Encrypt",
+    "tls_expiry": "Mar 27 23:42:09 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "content-security-policy",
+     "x-frame-options",
+     "x-content-type-options",
+     "referrer-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olek 406",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "platvorm ise on koodihoidla; enda kood suletud"
+   }
   },
   {
    "id": "world-hugging-face-datasets",
@@ -804,7 +2334,52 @@
    "offline_export": "unverified",
    "checked": "2026-12-29",
    "evidence": "curl api/datasets anonymous 200 JSON list gated=false; HF MCP docs 200; official MCP anonymous read-only discovery, writes need token",
-   "fit_for_idee": "Dataset-kaardi mudel sobib ideekaardile: autor, sildid, litsents, failid ja arutelu ühes kohas."
+   "fit_for_idee": "Dataset-kaardi mudel sobib ideekaardile: autor, sildid, litsents, failid ja arutelu ühes kohas.",
+   "operator": "Hugging Face, Inc.",
+   "operator_country": "GLOBAL",
+   "allows": {
+    "read": "anonüümne",
+    "write_post_register": "kontrollimata / tõenäoliselt ainult operaator",
+    "rate_limits": "päistes ei avaldata; dokumentatsioon kontrollimata"
+   },
+   "modes": [
+    "REST API",
+    "MCP"
+   ],
+   "counts": "kontrollimata (ei loendatud sel kontrollil)",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "what": "iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata"
+    }
+   ],
+   "cross_registry": {
+    "data_europa_eu": "kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29",
+    "dataportals_registry": "kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)",
+    "mcp_registry": "ametlik kirje leitud: co.huggingface/hf-mcp-server (2026-12-29)"
+   },
+   "fingerprint": {
+    "method": "passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud",
+    "checked": "2026-12-29",
+    "http_status": 200,
+    "server_header": "ei avaldata",
+    "powered_by": "huggingface-moon",
+    "tls_version": "TLSv1.3",
+    "tls_issuer": "Amazon",
+    "tls_expiry": "Feb 27 23:59:59 2027 GMT",
+    "dns_a_count": 1,
+    "security_headers": [
+     "strict-transport-security",
+     "x-frame-options",
+     "referrer-policy"
+    ],
+    "robots_txt": "olemas",
+    "sitemap_xml": "olemas",
+    "wellknown_security_txt": "olemas",
+    "status_page": "kontrollimata",
+    "public_code": "kontrollimata"
+   }
   }
- ]
+ ],
+ "deep_matrix_note": "v4 2026-12-29: per-gate deep matrix (operator, allows, modes, counts, history, cross-registry, passive fingerprint). Unknown marked unknown, never invented. No port scans of third parties."
 }

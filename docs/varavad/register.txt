@@ -1,4 +1,4 @@
-VARAVATE KATALOOG - raw text, generated 2026-12-29 11:56 EET, version 3
+VARAVATE KATALOOG - raw text, generated 2026-12-29 12:01 EET, version 4
 35 gates: CA 1, CZ 1, DE 1, DK 1, EE 11, ES 1, EU 2, FI 1, FR 1, GLOBAL 6, IE 1, LV 1, NL 1, NO 1, PL 1, SE 1, SG 1, UK 1, US 1
 MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
 
@@ -9,6 +9,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: Open Government Licence - Canada (esimese kirje license_title curl-vastuses) | languages: en | checked: 2026-12-29
   evidence: curl anonymous CKAN package_search 200, success=true, count=48624, license_id ca-ogl-lgo; open-data page 200
   fit: Mitmekeelse riigi CKAN-mudel sobib eesti ja inglise keele koos hoidmiseks ühes kirjes.
+  operator: Kanada Treasury Board Secretariat (kontrollimata) (CA) | counts: 48 624 andmekogu (CKAN API, 2026-12-29)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'ei avaldata', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Mar  2 14:07:41 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [cz-data-gov] Národní katalog otevřených dat (data.gov.cz) (CZ) https://data.gov.cz/english/
   what: Tšehhi riiklik avaandmete kataloog DCAT-AP lingitud andmetena.
@@ -17,6 +22,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: cs, en | checked: 2026-12-29
   evidence: /english/ 200; SPARQL otsingutulemustest, aga GET/POST päringud aegusid 2026-12-29, anonüümne lugemine kinnitamata.
   fit: Puhas SPARQL/DCAT-AP arhitektuur, vajab uut elusustesti.
+  operator: Tšehhi digiagentuur DIA (kontrollimata) (CZ) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'kontrollimata', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'jah, kataloog: nkod-opendata-cz', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'ei avaldata', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'DigiCert Inc', 'tls_expiry': 'Feb 28 23:59:59 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'x-frame-options', 'x-content-type-options'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [de-govdata] GovData (govdata.de) (DE) https://www.govdata.de/
   what: Saksamaa föderaalne avaandmete portaal liidu, liidumaade, omavalitsuste andmetega.
@@ -25,6 +35,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: Datenlizenz Deutschland Zero 2.0 näidistes | languages: de | checked: 2026-12-29
   evidence: Avaleht 200; CKAN 200 anonüümselt, count 173004.
   fit: Suur CKAN-näide mahu ja föderaalse koondamise kohta.
+  operator: GovData Geschäftsstelle (täpne operaator kontrollimata) (DE) | counts: 172 993 andmekogu (CKAN API, 2026-12-29)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'jah, kataloog: govdata', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'Apache', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'DigiCert Inc', 'tls_expiry': 'May 12 23:59:59 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [dk-opendata] Open Data DK (opendata.dk) (DK) https://www.opendata.dk/
   what: Taani omavalitsuste ja avalike asutuste avaandmete kataloog.
@@ -33,6 +48,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: da, en | checked: 2026-12-29
   evidence: Avaleht 200; API www peal 404, admin.opendata.dk peal 200 anonüümselt count 629; kirjutamine vajab CKAN võtit.
   fit: API võib elada admin-hostil; omavalitsuste mudel Eesti linnadele.
+  operator: opendata.dk (operaator kontrollimata) (DK) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'konto/organisatsiooniga', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'jah, kataloog: datavejviser', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'hide', 'powered_by': 'Express', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Jan 29 19:57:53 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'x-frame-options', 'x-content-type-options', 'referrer-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'olek 500', 'wellknown_security_txt': 'olek 415', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [ee-digar-digilab] DIGAR ja Rahvusraamatukogu Digilab (EE) https://www.digar.ee/
   what: Rahvusraamatukogu digiarhiiv, digiteeritud artiklid ja rahvusbibliograafia metaandmed.
@@ -41,6 +61,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: CC0 1.0 (Digilabi metaandmed) | languages: et, en | checked: 2026-12-29
   evidence: digar.ee 200; OAI-PMH Identify 200 XML; metaandmed CC0, EDM XML.
   fit: Kultuuri- ja ajalooideede metaandmed masinloetavalt.
+  operator: Eesti Rahvusraamatukogu (EE) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'cloudflare', 'powered_by': 'Phusion Passenger 5.0.28', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Google Trust Services', 'tls_expiry': 'Mar 10 08:06:25 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'x-content-type-options'], 'robots_txt': 'pole/404', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [ee-andmed-eesti] Eesti andmete teabevärav (andmed.eesti.ee) (EE) https://andmed.eesti.ee/
   what: Riigi avaandmete ja andmekirjelduste keskne kataloog ministeeriumide, ametite ja omavalitsuste andmestike kohta. 8 517 kirjet (okt 2026).
@@ -49,6 +74,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: et, en | checked: 2026-12-29
   evidence: Avaleht 200; /api/datasets 200 JSON; /api/rss/feed 200 RSS; MCP initialize vastas andmete-portaal 1.0.0, avalikud otsingutööriistad anonüümsed, organisatsiooni tööriistad OAuth. CL12: lemma-otsing toa->tuba + multilingual-e5-small, relevanceReasons, SEMANTIC_SEARCH_UNAVAILABLE fallback; anonüümne MCP otsing transport kinnitatud elusalt 2026-12-29 skooridega 0.936/0.899.
   fit: iDee peamine Eesti värav: masinaga andmestike otsing, ideede sidumine olemasolevate andmetega.
+  operator: Riigi Infosüsteemi Amet (RIA) (EE) | counts: 8 517 kirjet (okt 2026)
+  allows: {'read': 'anonüümne', 'write_post_register': 'konto/organisatsiooniga', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'jah, kataloog: avaandmete-portaal', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'otsing registrist ametlikku kirjet ei leidnud (2026-12-29)'}
+  history: [{'date': '2026-12-02', 'what': 'MCP tugi lisati (RIA blogi): AI rakendused saavad andmestikke otse otsida'}, {'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'cloudflare', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Google Trust Services', 'tls_expiry': 'Feb  9 11:26:41 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'permissions-policy'], 'robots_txt': 'pole/404', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'olek 403', 'status_page': 'kontrollimata', 'public_code': 'avalik: koodivaramu.eesti.ee/andmete-teabevarav'}
 
 [ee-keskkonnaportaal] Keskkonnaportaal (Keskkonnaagentuur) (EE) https://keskkonnaportaal.ee/avaandmed
   what: Keskkonna- ja ilmaandmete avaandmete kataloog kirjelduste, levituste ja teenustega.
@@ -57,6 +87,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: CC-BY 4.0 (osa levitusi) | languages: et, en | checked: 2026-12-29
   evidence: /avaandmed 200; kliima API 200 JSON; EELIS WFS 200 XML; kataloog DCAT 3.0 / DCAT AP 2.1.0, CSV allalaadimine.
   fit: Keskkonna- ja loodusideede ametlikud andmekihid ühest kataloogist.
+  operator: Keskkonnaagentuur / KEMIT (serveripäis) (EE) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'KEMIT', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Mar 12 19:48:36 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [ee-geoportaal-maaruum] Maa- ja Ruumiameti geoportaal (EE) https://geoportaal.maaamet.ee/
   what: Eesti ruumiandmete, aluskaartide, katastri, aadresside ja topograafia geoportaal.
@@ -65,6 +100,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: et, en | checked: 2026-12-29
   evidence: Geoportaal 200, suunas maaruum.ee; WMS GetCapabilities 200 XML.
   fit: Kohapõhiste ideede kaardistamine aluskaardi ja katastriandmetega.
+  operator: Maa- ja Ruumiamet (EE) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'cloudflare', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'DigiCert Inc', 'tls_expiry': 'Feb 14 23:59:59 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'x-frame-options', 'x-content-type-options'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [ee-riigi-teataja] Riigi Teataja (EE) https://www.riigiteataja.ee/
   what: Eesti ametlik väljaanne ja õigusaktide kataloog kehtivate tekstidega.
@@ -73,6 +113,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: et, en | checked: 2026-12-29
   evidence: Avaleht 200; /avaandmed/ERT/ 200, xml zip failid kontrollsummadega, uuendatud 27-Dec-2026.
   fit: Ideede õigusliku aluse kontroll seaduste täistekstidega.
+  operator: Riigikantselei (EE) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'cloudflare', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Mar 26 03:39:51 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [ee-statistikaamet-andmebaas] Statistikaameti statistika andmebaas (EE) https://andmed.stat.ee/api/v1/et/stat
   what: Eesti ametliku statistika tabelite kataloog majanduse, rahvastiku, tööturu kohta.
@@ -81,6 +126,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: CC BY-SA 4.0 | languages: et, en | checked: 2026-12-29
   evidence: API juur 200 JSON; juhend: GET kataloog, POST tabelipäringud, csv/xlsx/json/json-stat2/sdmx.
   fit: Ametlikud arvud turu, rahvastiku, piirkondade kohta masinloetavalt.
+  operator: Statistikaamet (EE) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'ei avaldata', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Mar 23 23:10:08 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy'], 'robots_txt': 'pole/404', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [ee-tai-tervisestatistika] TAI tervisestatistika andmebaas (EE) https://statistika.tai.ee/
   what: Eesti tervisestatistika tabelid sündide, surmade, haigestumise, ravi kohta.
@@ -89,6 +139,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: et, en | checked: 2026-12-29
   evidence: API juur 200 JSON; juhend: tasuta, API, px/xlsx/csv/json allalaadimine.
   fit: Terviseideede taustaandmed koondtabelitest, ilma isikuandmeteta.
+  operator: Tervise Arengu Instituut (EE) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'Apache/2.4.72 (Debian)', 'powered_by': 'ASP.NET', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Feb  4 09:58:30 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy'], 'robots_txt': 'pole/404', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [ee-tallinn-avaandmed] Tallinna avaandmete API (EE) https://avaandmed.tallinn.ee/
   what: Tallinna linna avaandmete universaalne API, andmestikud teabeväravas dokumenteeritud.
@@ -97,6 +152,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: et, en | checked: 2026-12-29
   evidence: 200 HTML; GET /data/ parameetritega table/columns/filters/order_by/page/per_page, OpenAPI /docs.
   fit: Tallinna linnaideede rikastamine linna andmetega.
+  operator: Tallinna linn (EE) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 405, 'server_header': 'uvicorn', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Sectigo Limited', 'tls_expiry': 'Apr 29 23:59:59 2027 GMT', 'dns_a_count': 1, 'security_headers': ['content-security-policy', 'x-content-type-options'], 'robots_txt': 'pole/404', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [ee-x-tee-kataloog] X-tee teenuste kataloog (EE) https://x-tee.ee/
   what: X-tee andmevahetuskihi iseteenindus ja andmeteenuste kataloog.
@@ -105,6 +165,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: et, en | checked: 2026-12-29
   evidence: x-tee.ee 200; vana kataloogi index.json vastas HTML, mitte JSON, anonüümne masinlugemine tõendamata. RIA: teenuse detailvaatest WSDL/OpenAPI, ligipääsu taotlemine. RIHA: 1 373 süsteemi/446 organisatsiooni, võib sulanduda andmed.eesti.ee sisse (eelnõu, kontrollimata).
   fit: Näitab riigi andmeteenuseid; ligipääs vajab liitumist, mitte anonüümne uks.
+  operator: Riigi Infosüsteemi Amet (RIA) (EE) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'kontrollimata', 'write_post_register': 'konto/organisatsiooniga', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'cloudflare', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Google Trust Services', 'tls_expiry': 'Feb 14 09:23:43 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'x-content-type-options'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [ee-koodivaramu] e-riigi koodivaramu (EE) https://koodivaramu.eesti.ee/
   what: Eesti e-riigi avaliku lähtekoodi GitLab-põhine koodivaramu.
@@ -113,6 +178,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: et, en | checked: 2026-12-29
   evidence: Avaleht suunas sisselogimisele; GitLab API /api/v4/projects 200 JSON anonüümselt. Kood kõigile avalik, esmane TARA ID-kaardiga.
   fit: Riigi avatud koodi taaskasutus ja oma koodi avaldamise eeskuju.
+  operator: Riigi Infosüsteemi Amet (RIA) (EE) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'konto/organisatsiooniga', 'rate_limits': {'ratelimit-limit': '360', 'ratelimit-name': 'throttle_unauthenticated_web', 'ratelimit-observed': '1', 'ratelimit-remaining': '359', 'ratelimit-reset': '1798538400'}}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'cloudflare', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Google Trust Services', 'tls_expiry': 'Feb 27 21:24:19 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy', 'permissions-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'ise on avaliku koodi hoidla (GitLab)'}
 
 [ee-ariregister-avaandmed] e-Äriregistri avaandmed (RIK) (EE) https://avaandmed.ariregister.rik.ee/
   what: Äriregistri ettevõtjate, isikute, osanike, kasusaajate ja majandusaasta aruannete avaandmed.
@@ -121,6 +191,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: CC BY 4.0 | languages: et, en | checked: 2026-12-29
   evidence: Avaleht 200; autocomplete API 200 JSON. Täis-API/XML vajab RIK lepingut, autocomplete ei vaja.
   fit: Ideede sidumine päris Eesti ettevõtete ja registrikoodidega.
+  operator: Registrite ja Infosüsteemide Keskus (RIK) (EE) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'cloudflare', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Google Trust Services', 'tls_expiry': 'Feb 17 18:06:03 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy', 'permissions-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [es-datos-gob] datos.gob.es (ES) https://datos.gob.es/en
   what: Hispaania riiklik avaandmete kataloog.
@@ -129,6 +204,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: es, en | checked: 2026-12-29
   evidence: /en 200; apidata linked-data API 200 anonüümselt JSON.
   fit: Linked-data API, kataloog RDF-sõbralikus kujus.
+  operator: Hispaania digipöörde ministeerium / Red.es (kontrollimata) (ES) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'jah, kataloog: datos-gob-es', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'nginx', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Hellenic Academic and Research Institutions CA', 'tls_expiry': 'Mar  3 17:48:31 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'olek 403', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [eu-eurostat] Eurostat (EU) https://ec.europa.eu/eurostat
   what: Euroopa Liidu statistika kataloog ja andmebaas liikmesriikide näitajatega.
@@ -137,6 +217,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: en | checked: 2026-12-29
   evidence: curl homepage 200; curl dissemination API anonymous 200 JSON-stat, label Population on 1 January by age and sex, geo EE, updated 2026-12-10
   fit: Eesti ideedele saab Eurostatist ametliku võrdlusandmestiku otse API kaudu juurde panna.
+  operator: Eurostat (Euroopa Komisjon) (EU) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': {'x-rate-limit-remaining': '4'}}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'rps', 'powered_by': 'v5.15.0', 'tls_version': 'TLSv1.3', 'tls_issuer': 'GlobalSign nv-sa', 'tls_expiry': 'Feb 15 08:31:04 2027 GMT', 'dns_a_count': 1, 'security_headers': ['x-frame-options', 'x-content-type-options'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [eu-data-europa] data.europa.eu (EU) https://data.europa.eu/en
   what: EL ja liikmesriikide avaandmete metaandmete ühiskataloog: 213 kataloogi, 36 riiki, umbes 1,73 miljonit andmestikku.
@@ -145,6 +230,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified (per-dataset) | languages: en | checked: 2026-12-29
   evidence: Avaleht 200; POST search API 200 anonüümselt, count 2102519, esimene tabamus Eesti andmestik; kataloogide nimekiri 200 sh avaandmete-portaal; SPARQL data.europa.eu/sparql, kirjutamine vajab võtit.
   fit: Üks värav kõigi EL kataloogide metaandmetele DCAT-AP kujul.
+  operator: Euroopa Komisjon (EU) | counts: 216 kataloogi (API, 2026-12-29); ~1,73M andmestikku (okt 2026)
+  allows: {'read': 'anonüümne', 'write_post_register': 'konto/organisatsiooniga', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'ise on data.europa.eu', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'otsing registrist ametlikku kirjet ei leidnud; MCP on kolmanda osapoole oma'}
+  history: [{'date': '2026-10', 'what': '213 kataloogi / 36 riiki / ~1,73M andmestikku'}, {'date': '2026-12-29', 'what': 'API näitas 216 kataloogi'}, {'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'nginx', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Amazon', 'tls_expiry': 'May  5 23:59:59 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'x-frame-options', 'x-content-type-options'], 'robots_txt': 'olemas', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'olek 403', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [fi-avoindata] avoindata.fi (Suomi.fi Open Data) (FI) https://www.avoindata.fi/en
   what: Soome riiklik avaandmete portaal andmestike, API-de, avaldajate kataloogiga.
@@ -153,6 +243,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: fi, sv, en | checked: 2026-12-29
   evidence: Curl 403 botikaitse; brauserinäit 2495 andmestikku, 74 API-t, 753 avaldajat; CKAN API ilma võtmeta lugemiseks otsingutulemuse järgi.
   fit: Lähim naaberkataloog, CKAN-mudel; robot peab arvestama 403 kaitsega.
+  operator: Digi- ja rahvastikuandmete amet (DVV) (FI) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'kontrollimata', 'write_post_register': 'konto/organisatsiooniga', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 403, 'server_header': 'awselb/2.0', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Amazon', 'tls_expiry': 'Jul  7 01:47:07 2027 GMT', 'dns_a_count': 1, 'security_headers': [], 'robots_txt': 'olek 403', 'sitemap_xml': 'olek 403', 'wellknown_security_txt': 'olek 403', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [fr-data-gouv] data.gouv.fr (FR) https://www.data.gouv.fr/
   what: Prantsusmaa avatud avalike andmete platvorm, asutused ja kogukond avaldavad.
@@ -161,6 +256,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: lov2 näidises | languages: fr | checked: 2026-12-29
   evidence: Avaleht 200; REST /api/1/datasets 200 anonüümselt, total 78357.
   fit: Kogukonna avaldamise mudel kõige lähemal iDee otsepostitamisele.
+  operator: DINUM / Etalab (FR) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'nginx/1.30.1', 'powered_by': 'Nuxt', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Feb  1 14:16:21 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [world-github] GitHub (GLOBAL) https://github.com/
   what: Koodihoidlate, projektide ja arendajate kataloog koos otsingu ja API-ga.
@@ -169,6 +269,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: en | checked: 2026-12-29
   evidence: curl api.github.com anonymous 200 JSON; github.com/github/github-mcp-server 200, official GitHub MCP server repo
   fit: Iga iDee projekt saab elada GitHubis ja kataloog hoiab ainult kaarti, linke ja olekut.
+  operator: GitHub, Inc. (Microsoft) (GLOBAL) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'registris on kolmandate osapoolte GitHub MCP serverid, ametlik kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'github.com', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Mar 27 23:42:09 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'olek 406', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'platvorm ise on koodihoidla; enda kood suletud'}
 
 [world-hugging-face-datasets] Hugging Face Datasets (GLOBAL) https://huggingface.co/
   what: Kogukonna andmekogude ja mudelite kataloog kaartide, siltide ja API-ga.
@@ -177,6 +282,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: iga andmekogu kaardil eraldi, cardData.license | languages: en | checked: 2026-12-29
   evidence: curl api/datasets anonymous 200 JSON list gated=false; HF MCP docs 200; official MCP anonymous read-only discovery, writes need token
   fit: Dataset-kaardi mudel sobib ideekaardile: autor, sildid, litsents, failid ja arutelu ühes kohas.
+  operator: Hugging Face, Inc. (GLOBAL) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ametlik kirje leitud: co.huggingface/hf-mcp-server (2026-12-29)'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'ei avaldata', 'powered_by': 'huggingface-moon', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Amazon', 'tls_expiry': 'Feb 27 23:59:59 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'x-frame-options', 'referrer-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [world-internet-archive] Internet Archive (GLOBAL) https://archive.org/
   what: Digitaalne arhiiv veebilehtede, tekstide, heli, video ja tarkvara kogudega.
@@ -185,6 +295,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: en | checked: 2026-12-29
   evidence: curl advancedsearch anonymous 200 JSON, numFound=1010842 for q=test
   fit: Ideedega seotud failide ja veebitõendite pikaajaline säilitamine on siit hea eeskuju.
+  operator: Internet Archive (mittetulundus) (GLOBAL) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'nginx/1.26.3', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'GoDaddy.com, Inc.', 'tls_expiry': 'Feb  9 22:02:42 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'referrer-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'osaliselt avalik (kontrollimata)'}
 
 [world-openstreetmap-overpass] OpenStreetMap / Overpass API (GLOBAL) https://overpass-api.de/
   what: Kogukonna loodud maailma kaardiandmed, mida saab Overpass päringutega otsida.
@@ -193,6 +308,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: ODbL (Overpass vastuse copyright ja OSM capabilities license link) | languages: en | checked: 2026-12-29
   evidence: curl Overpass POST around Tallinn anonymous 200 JSON, timestamp_osm_base 2026-12-29, ODbL note; OSM api/0.6/capabilities 200 XML
   fit: Kohapõhiste ideede juurde saab kaardiobjektid ja asukohad kogukonna andmetest siduda.
+  operator: OpenStreetMap Foundation / Overpass API kogukond (GLOBAL) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'nginx', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Feb 16 14:36:51 2027 GMT', 'dns_a_count': 1, 'security_headers': [], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'avalik (OSM/Overpass)'}
 
 [world-wikidata] Wikidata Query Service (GLOBAL) https://query.wikidata.org/
   what: Struktureeritud teadmusbaas üksuste, omaduste ja seostega kogu maailma kohta.
@@ -201,6 +321,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: CC0 (Wikidata Data access leht otsingutulemuses) | languages: multiple | checked: 2026-12-29
   evidence: curl SPARQL SELECT LIMIT 1 anonymous 200 sparql-results+json; Data access page states CC0, dumps at dumps.wikimedia.org, read-only Wikidata MCP at wd-mcp.wmcloud.org/mcp/
   fit: Ideekaartidele saab anda püsivad üksuse-ID-d ja seosed inimeste, kohtade ja teemadega.
+  operator: Wikimedia (Wikidata) (GLOBAL) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'registris on kolmandate osapoolte Wikidata MCP serverid, ametlik kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'Apache/2.4.71 (Debian)', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Mar  3 18:11:15 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'avalik (Wikimedia)'}
 
 [world-world-bank] World Bank Data (GLOBAL) https://data.worldbank.org/
   what: Maailmapanga riikide ja arengunäitajate andmebaas koos API-ga.
@@ -209,6 +334,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: en | checked: 2026-12-29
   evidence: curl API anonymous 200 JSON, Estonia EST/EE, Europe and Central Asia, High income; data.worldbank.org homepage curl 403 bot-check page
   fit: Näitab, kuidas üks lihtne JSON API annab igale ideele riigi ja konteksti taustaandmed.
+  operator: Maailmapank (GLOBAL) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 'ei vastanud kontrollil (curl 000), v3 tõend olemas', 'server_header': 'ei avaldata', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Google Trust Services', 'tls_expiry': 'Feb 12 10:00:38 2027 GMT', 'dns_a_count': 1, 'security_headers': [], 'robots_txt': 'olek 403', 'sitemap_xml': 'olek 403', 'wellknown_security_txt': 'olek None', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [ie-data-gov] data.gov.ie (IE) https://data.gov.ie/
   what: Iirimaa riiklik avaandmete portaal.
@@ -217,6 +347,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: Segu näidistes: CC-BY-4.0 jt | languages: en | checked: 2026-12-29
   evidence: Avaleht 200; CKAN 200 anonüümselt count 23118, high_value_dataset märgistus.
   fit: Ingliskeelne CKAN kõrge väärtusega andmestike märgistusega.
+  operator: Iirimaa avalike kulutuste ministeerium (kontrollimata) (IE) | counts: 23 118 andmekogu (CKAN API, 2026-12-29)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'jah, kataloog: data-gov-ie', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'nginx/1.30.7', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Feb 16 12:20:46 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options'], 'robots_txt': 'olemas', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [lv-data-gov] data.gov.lv (LV) https://data.gov.lv/eng
   what: Läti riiklik avaandmete portaal.
@@ -225,6 +360,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: CC0-1.0 näidistes; per-dataset | languages: lv, en | checked: 2026-12-29
   evidence: /eng 200; CKAN package_search 200 anonüümselt, count 1586, CC0-1.0.
   fit: Balti naaber lihtsa anonüümse CKAN API-ga.
+  operator: Läti riigi avaandmete portaal (täpne operaator kontrollimata) (LV) | counts: 1 586 andmekogu (CKAN API, 2026-12-29)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'jah, kataloog: data-gov-lv', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'ei avaldata', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.2', 'tls_issuer': 'Sectigo Limited', 'tls_expiry': 'Jun 19 23:59:59 2027 GMT', 'dns_a_count': 1, 'security_headers': [], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'olek 403', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [nl-data-overheid] data.overheid.nl (NL) https://data.overheid.nl/en
   what: Hollandi valitsuse avaandmete kataloog.
@@ -233,6 +373,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: CC-BY 4.0 näidistes | languages: nl, en | checked: 2026-12-29
   evidence: /en 200; CKAN /data/api 200 anonüümselt, count 20846.
   fit: Küps CKAN inglise liidesega, metaandmete võrdlusalus.
+  operator: KOOP / Hollandi siseministeerium (kontrollimata) (NL) | counts: 20 846 andmekogu (CKAN API, 2026-12-29)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'jah, kataloog: dataportaal-van-de-nederlandse-overheid', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'nginx', 'powered_by': 'ei avaldata', 'tls_version': 'teadmata', 'tls_issuer': 'teadmata', 'tls_expiry': 'teadmata', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'x-frame-options', 'x-content-type-options', 'referrer-policy', 'permissions-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [no-data-norge] data.norge.no (Felles datakatalog) (NO) https://data.norge.no/en
   what: Norra riiklik andmekataloog andmestike, API-de, mõistete, infomudelitega.
@@ -241,6 +386,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified (per-dataset) | languages: nb, nn, en | checked: 2026-12-29
   evidence: /en 200; POST search API 200 anonüümselt PUBLIC; SPARQL 200; ametlikud dokid: autentimist pole, 10 päringut/min.
   fit: Andmestikud, API-d ja mõisted ühes DCAT-graafis koos MCP-kihiga.
+  operator: Digitaliseringsdirektoratet (NO) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'jah, kataloog: data-norge-no', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'otsing registrist ametlikku kirjet ei leidnud; MCP on kolmanda osapoole oma'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'nginx', 'powered_by': 'Next.js', 'tls_version': 'TLSv1.3', 'tls_issuer': 'DigiCert Inc', 'tls_expiry': 'Feb 19 23:59:59 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy', 'permissions-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [pl-dane-gov] Otwarte Dane (dane.gov.pl) (PL) https://dane.gov.pl/en
   what: Poola riiklik avaandmete portaal.
@@ -249,6 +399,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: pl, en | checked: 2026-12-29
   evidence: /en 200; api.dane.gov.pl 200 anonüümselt JSON:API, count 30772.
   fit: JSON:API REST ilma CKAN-ita, teine masinliidese kuju.
+  operator: Poola valitsuse avaandmete portaal (täpne operaator kontrollimata) (PL) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'jah, kataloog: dane-gov-pl', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'nginx', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.2', 'tls_issuer': 'Asseco Data Systems S.A.', 'tls_expiry': 'May  8 09:32:52 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'x-frame-options', 'x-content-type-options', 'referrer-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [se-dataportal] Sveriges dataportal (dataportal.se) (SE) https://www.dataportal.se/en
   what: Rootsi riiklik andmeportaal DCAT-AP metaandmetega.
@@ -257,6 +412,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified (per-dataset) | languages: sv, en | checked: 2026-12-29
   evidence: /en 200; EntryStore Solr 200 anonüümselt DCAT; SPARQL POST 200; CKAN tee 404, pole CKAN.
   fit: DCAT-AP + SPARQL tee ilma CKAN-ita.
+  operator: DIGG (Rootsi digitaalamet) (SE) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'ei avaldata', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.2', 'tls_issuer': 'Telia Finland Oyj', 'tls_expiry': 'Feb 25 14:00:14 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy', 'permissions-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [sg-data-gov-sg] data.gov.sg (SG) https://data.gov.sg/
   what: Singapuri riigi andmekogude kataloog koos avaliku datasets API-ga.
@@ -265,6 +425,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: en | checked: 2026-12-29
   evidence: curl homepage 200; old CKAN-style /api/action/package_search 404, but api-production v2 datasets endpoint 200 JSON code=0 with dataset name and description
   fit: Väikeriigi puhas REST-kataloog on Eesti mõõdule lähedasem kui hiiglaslikud föderaalportaalid.
+  operator: GovTech Singapore (SG) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'cloudflare', 'powered_by': 'Next.js', 'tls_version': 'TLSv1.3', 'tls_issuer': 'Google Trust Services', 'tls_expiry': 'Mar  9 10:08:19 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'x-content-type-options'], 'robots_txt': 'olemas', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [uk-data-gov-uk] data.gov.uk / National Data Library (UK) https://data.gov.uk/
   what: Suurbritannia avaliku sektori andmekogude kataloog koos kirjelduste ja ressursilinkidega.
@@ -273,6 +438,11 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: Open Government Licence v3.0 saidile; iga andmekogu litsents eraldi kontrollida | languages: en | checked: 2026-12-29
   evidence: curl anonymous CKAN package_search 200, success=true, count=62182; homepage 200, title National Data Library
   fit: CKAN package_search on hea lihtne mudel iDee ideekaartide masinloetavaks otsinguks.
+  operator: Government Digital Service (GDS) (UK) | counts: 62 182 andmekogu (CKAN API, 2026-12-29)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'jah, kataloog: data-gov-uk', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'gunicorn', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': 'GlobalSign nv-sa', 'tls_expiry': 'Jun  8 09:51:11 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'content-security-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy'], 'robots_txt': 'olemas', 'sitemap_xml': 'pole/404', 'wellknown_security_txt': 'olemas', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}
 
 [us-data-gov] Data.gov / catalog.data.gov (US) https://data.gov/
   what: USA föderaalsete ja partnerite andmekogude koondkataloog.
@@ -281,3 +451,8 @@ MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
   licence: unverified | languages: en | checked: 2026-12-29
   evidence: curl data.gov 200 and catalog.data.gov/dataset redirected catalog 200; tried catalog.data.gov/api/3/action/package_search and /data.json both 404, so no verified API URL claimed
   fit: Hoiatusnäide: ilus kataloog ilma toimiva avaliku API-ta jätab AI-d ja arendajad ukse taha.
+  operator: General Services Administration (GSA) (US) | counts: kontrollimata (ei loendatud sel kontrollil)
+  allows: {'read': 'anonüümne', 'write_post_register': 'kontrollimata / tõenäoliselt ainult operaator', 'rate_limits': 'päistes ei avaldata; dokumentatsioon kontrollimata'}
+  cross-registry: {'data_europa_eu': 'kontrollimata / ei leitud 216 kataloogi nimekirjast 2026-12-29', 'dataportals_registry': 'kontrollimata (43 000+ kirje hulgas eraldi ei otsitud)', 'mcp_registry': 'ei kohaldu (MCP-d pole) või kontrollimata'}
+  history: [{'date': '2026-12-29', 'what': 'iDee kataloogis esmakordselt tõendiga kontrollitud (v3); varasem ajalugu teadmata'}]
+  fingerprint: {'method': 'passiivne avalik: HTTP päised, TLS sertifikaat, DNS, robots/sitemap/.well-known/security.txt olemasolu; portide skannimist ei tehtud', 'checked': '2026-12-29', 'http_status': 200, 'server_header': 'ei avaldata', 'powered_by': 'ei avaldata', 'tls_version': 'TLSv1.3', 'tls_issuer': "Let's Encrypt", 'tls_expiry': 'Jan 31 14:21:06 2027 GMT', 'dns_a_count': 1, 'security_headers': ['strict-transport-security', 'x-frame-options', 'x-content-type-options'], 'robots_txt': 'olemas', 'sitemap_xml': 'olemas', 'wellknown_security_txt': 'pole/404', 'status_page': 'kontrollimata', 'public_code': 'kontrollimata'}

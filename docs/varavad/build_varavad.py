@@ -44,7 +44,12 @@ for g in sorted(gates, key=lambda x: (x["country"], x["name"])):
             f"  anonymous_read: {g.get('anonymous_read')} | auth_write: {g.get('auth_write')} | offline_export: {g.get('offline_export')}",
             f"  licence: {g.get('licence','')} | languages: {', '.join(g.get('languages',[]))} | checked: {g.get('checked','')}",
             f"  evidence: {g.get('evidence','')}",
-            f"  fit: {g.get('fit_for_idee','')}", ""]
+            f"  fit: {g.get('fit_for_idee','')}",
+            f"  operator: {g.get('operator','teadmata')} ({g.get('operator_country','')}) | counts: {g.get('counts','')}",
+            f"  allows: {g.get('allows',{})}",
+            f"  cross-registry: {g.get('cross_registry',{})}",
+            f"  history: {g.get('history',[])}",
+            f"  fingerprint: {g.get('fingerprint',{})}", ""]
 (OUT / "register.txt").write_text("\n".join(txt), encoding="utf-8")
 items = "".join(
     f"<item><title>{html.escape(g['name']+' ('+g['country']+')')}</title>"
@@ -62,7 +67,7 @@ cards = []
 for g in sorted(gates, key=lambda x: (x["country"] != "EE", x["country"], x["name"])):
     mach = " ".join(f'<span class="tag">{esc(m)}</span>' for m in g.get("machine", []))
     search = esc(" ".join([g["id"], g["name"], g["country"], g.get("catalogue_what", ""),
-                           " ".join(g.get("machine", [])), g.get("fit_for_idee", ""), g["url"]]).lower())
+                           " ".join(g.get("machine", [])), g.get("fit_for_idee", ""), g.get("operator",""), g["url"]]).lower())
     cards.append(f'''<article class="card" id="{g['id']}" data-country="{esc(g['country'])}"
  data-mcp="{1 if g in mcp else 0}" data-api="{1 if g in api else 0}"
  data-anon="{1 if g.get('anonymous_read') is True else 0}" data-off="{1 if g.get('offline_export') is True else 0}"
@@ -77,6 +82,15 @@ for g in sorted(gates, key=lambda x: (x["country"] != "EE", x["country"], x["nam
 <li>Litsents: {esc(g.get('licence','kontrollimata'))} · Keeled: {esc(', '.join(g.get('languages',[])))}</li>
 <li>Sobivus iDeele: {esc(g.get('fit_for_idee',''))}</li>
 </ul>
+<details><summary>Süvamaatriks: operaator, õigused, ajalugu, sõrmejälg</summary>
+<ul>
+<li><b>Operaator:</b> {esc(g.get('operator','teadmata'))} ({esc(g.get('operator_country',''))})</li>
+<li><b>Mida lubab:</b> lugemine {esc(g.get('allows',{}).get('read',''))} · kirjutamine/postitamine/registreerimine {esc(g.get('allows',{}).get('write_post_register',''))} · piirangud (rate limit): {esc(g.get('allows',{}).get('rate_limits',''))}</li>
+<li><b>Režiimid:</b> {esc(', '.join(g.get('modes',[])))} · <b>Maht:</b> {esc(g.get('counts','kontrollimata'))}</li>
+<li><b>Ristregistrid:</b> data.europa.eu: {esc(g.get('cross_registry',{}).get('data_europa_eu',''))} · dataportals: {esc(g.get('cross_registry',{}).get('dataportals_registry',''))} · MCP register: {esc(g.get('cross_registry',{}).get('mcp_registry',''))}</li>
+<li><b>Ajalugu / millal paremaks läks:</b> {esc('; '.join(h.get('date','')+' '+h.get('what','') for h in g.get('history',[])) or 'teadmata')}</li>
+<li><b>Passiivne sõrmejälg</b> ({esc(g.get('fingerprint',{}).get('checked',''))}): HTTP {esc(g.get('fingerprint',{}).get('http_status',''))} · serveripäis {esc(g.get('fingerprint',{}).get('server_header',''))} · TLS {esc(g.get('fingerprint',{}).get('tls_version',''))}, väljastaja {esc(g.get('fingerprint',{}).get('tls_issuer',''))}, aegub {esc(g.get('fingerprint',{}).get('tls_expiry',''))} · DNS A kirjeid {esc(g.get('fingerprint',{}).get('dns_a_count',''))} · turvapäised {esc(', '.join(g.get('fingerprint',{}).get('security_headers',[])) or 'pole näha')} · robots.txt {esc(g.get('fingerprint',{}).get('robots_txt',''))} · sitemap {esc(g.get('fingerprint',{}).get('sitemap_xml',''))} · security.txt {esc(g.get('fingerprint',{}).get('wellknown_security_txt',''))} · olekuleht {esc(g.get('fingerprint',{}).get('status_page',''))} · avalik kood {esc(g.get('fingerprint',{}).get('public_code',''))}</li>
+</ul></details>
 <details><summary>Tõend</summary><p>{esc(g.get('evidence',''))}</p></details>
 </article>''')
 countries = "".join(f'<option value="{esc(c)}">{esc(c)} ({n})</option>' for c, n in sorted(by_country.items()))
@@ -96,8 +110,22 @@ access_section = f"""<section class="card" style="margin-top:10px"><h2>Arvutimin
 {acc_rows}</table></div>
 <p>Masinloetav: <a href="access-cards.json">access-cards.json</a> (eraldi failina kaasas, üksiku HTML-i salvestamisel lae ka see alla). Uus AI lisab oma read sinna, ei leiuta teiste omi.</p></section>"""
 
-versions = " · ".join([f'<a href="vana-v{i}.html">v{i}</a>' for i in range(1, VERSION)] +
-                       [f"<b>v{VERSION} (praegune)</b>"]) if VERSION > 1 else f'<b><a href="./">v{VERSION} (praegune, esimene)</a></b>'
+audit_sections = """<section class="card" style="margin-top:10px"><h2>Passiivne sõrmejälg: Arvutiministeeriumi auditi meetod</h2>
+<p>Enne väravaga töötamist ei tea keegi, mis selle sees on, mis režiimides see töötab ja millal see paremaks läks. Seepärast on iga värava kaardil <b>süvamaatriks</b>: operaator, mida lubab (lugemine, kirjutamine, postitamine, registreerimine, anonüümne või kontoga, piirangud, litsents), režiimid (API, MCP, SPARQL, RSS, DCAT, bulk, offline), maht, keeled, ristregistrid, ajalugu kuupäevadega ja passiivne sõrmejälg. Teadmata on ausalt teadmata, mitte välja mõeldud.</p>
+<p><b>Kontrolli astmed:</b></p>
+<ul>
+<li><b>Aste 0 — passiivne avalik:</b> ainult avalik tõend — HTTP päised, TLS sertifikaadi väljastaja ja aegumine, DNS, robots.txt, sitemap, .well-known/security.txt, olekuleht, avalik koodihoidla, avalikud skannimisandmebaasid (näiteks Shodan/Censys avalikud andmed, kus litsents lubab) ja ristregistrite võrdlus. Kedagi ei puudutata.</li>
+<li><b>Aste 1 — viisakas põhi:</b> ühendume ainult teenuse enda avaldatud portidele (80/443, API lõpp-punkt) nagu tavaline klient ja loeme, mida server ise kuulutab (Server päis, TLS, operatsioonisüsteemi vihjed, mida server ise välja annab). Portide läbikammimist ei tehta. See leht on tehtud astmetega 0 ja 1.</li>
+<li><b>Aste 2 — aktiivne sõrmejälg ja portide skannimine:</b> ainult oma või kirjalikult volitatud süsteemidel. Suuremad skannimised tulevad hiljem teiste teenuste ja arvutite kaudu, kui selleks on õige koht ja luba. IoT ja teiste registrite ristkontroll kuulub samuti tulevase audititeenuse juurde.</li>
+</ul>
+<p><b>Miks see väärtus on:</b> sama server võib pakkuda EL-le korralikku teenust ja samal ajal jagada mujal prahti. Ristregistrite ja avalike signaalide võrdlus näitab sellise vastuolu ära ilma kedagi skannimata. Meie korduvad auditid annavad sellele lisaväärtuse, mida ühekordne linkide nimekiri ei anna.</p></section>
+<section class="card" style="margin-top:10px"><h2>Audit kui teenus (kontseptsioon)</h2>
+<p>Süvaaudit, mille eest keegi võiks tulevikus maksta või mida sponsor toetaks: elusus ja vastamiskiirus, võimaluste maatriks (API/MCP/SPARQL/RSS/DCAT/bulk/offline), litsentsi selgus, muutuste valve (millal värav paremaks või halvemaks läks), ristregistrite kooskõla (data.europa.eu, dataportals, MCP register), passiivne sõrmejälg ja aruanne kuupäevadega tõenditega.</p>
+<p><b>Aus seis:</b> midagi ei ole veel müüdud ja ühtegi tasulist teenust ei ole loodud. See on kontseptsioon, mille alus on see kataloog.</p>
+<p><b>Omaniku visioon (kontrollimata):</b> linnapea.ee ja Euroopa kohalike institutsioonide ühendamine, hiljem maailmas — väravate kataloog ja audit oleks selle usalduskiht: iga kohalik institutsioon näeb, millised väravad on elus, mida need lubavad ja kes neid käitab.</p></section>"""
+_labels={1:'esimene kataloog',2:'sisult v1 koopia, õppetund',3:'otsingu parandus + ligipääsukaardid',4:'süvamaatriks + passiivne sõrmejälg + audititeenus'}
+versions = " · ".join([f'<a href="vana-v{i}.html">v{i} ({_labels.get(i,"")})</a>' for i in range(1, VERSION)] +
+                       [f"<b>v{VERSION} (praegune, {_labels.get(VERSION,'')})</b>"]) if VERSION > 1 else f'<b><a href="./">v{VERSION} (praegune, esimene)</a></b>'
 page = f'''<!DOCTYPE html><html lang="et"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
@@ -148,6 +176,7 @@ body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
 {''.join(cards)}
 </main>
 <p id="empty" class="hidden">Ühtegi väravat ei leitud selle otsinguga. Proovi lühemat sõna või võta filtrid maha. Kui tead väravat, mida siin pole, on see järgmise nädala uuenduse kandidaat.</p>
+{audit_sections}
 {access_section}
 <footer><p>Versioonid: {versions}</p>
 <p>Allikas: <code>data/varavad-register.json</code>, iga värav kontrollitud kuupäevaga, tõend iga kaardi all. Kontrollimata väited on ausalt märgitud. Offline: salvesta leht (Ctrl+S) või lae register.json alla.</p></footer>
