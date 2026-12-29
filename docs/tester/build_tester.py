@@ -5,7 +5,7 @@ import json, pathlib, datetime, html, re
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = pathlib.Path(__file__).parent
 today = datetime.date.today().isoformat()
-VERSION = 1
+VERSION = 2
 gates = json.loads((ROOT/"data/varavad-register.json").read_text())["gates"]
 regs = json.loads((ROOT/"data/registrid-register.json").read_text())["registries"]
 gate_rows = [{"id":g["id"],"name":g["name"],"country":g["country"],"url":g["url"],
@@ -40,19 +40,19 @@ pre{background:#111;color:#eee;padding:12px;border-radius:8px;overflow:auto;max-
 body.big{font-size:20px;line-height:1.7}body.big pre{font-size:16px}
 </style></head><body>
 <header><h1>Endpointide tester — proovi ise, vali ise</h1>
-<p>Versioon __V__ · uuendusi 0 · __TODAY__ · versioonid: v__V__ (see leht)
-<button onclick="document.body.classList.toggle('big')">Suur kiri</button></p>
+<p>Versioon __V__ · uuendusi 1 · __TODAY__ · versioonid: v1 <a href="vana-v1.html">vana-v1.html</a>, v__V__ (see leht)
+<button onclick="document.body.classList.toggle('big')">Suur tekst</button></p>
 <nav><a href="https://idee-juhtpaneel-eesti1.vercel.app/">Juhtpaneel</a>
 <a href="https://idee-varavad-eesti1.vercel.app/">Väravad</a>
 <a href="https://idee-endpointid-eesti1.vercel.app/">Endpointid</a>
 <a href="https://idee-aadressid-eesti1.vercel.app/">Aadressid</a>
 <a href="https://idee-registrid-eesti1.vercel.app/">Registrid</a></nav>
-<p><b>Siin saad iga endpointi ise käivitada.</b> Vali suur nupp, muuda parameetreid kui tahad,
+<p><b>Siin saad iga endpointi (aadressi, kust andmeid küsida) ise käivitada.</b> Vali suur nupp, muuda parameetreid kui tahad,
 vajuta <b>KÄIVITA</b> ja näed kohe: mida saadeti, mida tagasi tuli, kui kiiresti ja kui palju.
 Allpool on kopeeritav kood, et ehitada sama asja peale oma frontend.</p></header>
 
 <h2>1. Vali endpoint ja käivita</h2>
-<div id="presets"></div>
+<div id="presets">__PRESETS__</div>
 <div class="card">
 <h3 id="ptitle">Vali ülal nupp</h3>
 <p id="pdesc" class="m"></p>
@@ -121,9 +121,9 @@ Nimi on pärast avaldamist püsiv. Allpool saad ridu elusalt vaadata ja nime vab
 API aadress on masinatele.</p>
 <label><b>Otsing</b><input id="fq" placeholder="otsi riiki, nime, MCP, API..." oninput="filt()"></label>
 <span id="fcnt"></span>
-<div class="tw"><table id="ftab"><thead><tr><th>Nimi</th><th>Riik/sektor</th><th>Aadress</th><th>API / mood</th><th>Anonüümne</th></tr></thead><tbody></tbody></table></div>
+<div class="tw"><table id="ftab"><thead><tr><th>Nimi</th><th>Riik/sektor</th><th>Aadress</th><th>API / mood</th><th>Anonüümne</th></tr></thead><tbody>__ROWS__</tbody></table></div>
 
-<p class="m">Tester kasutab oma lubatud aadresside proxy't (<code>/api/test</code>), sest mõni
+<p class="m">Tester kasutab oma lubatud aadresside vahendajat (proxy, <code>/api/test</code>), sest mõni
 värav blokeerib brauseri otsepäringu. Proxy edastab ainult GET/POST päringu ilma
 saladusteta. curl näide töötab ka ilma proxy'ta.</p>
 <script>
@@ -170,8 +170,7 @@ const PRESETS=[
 ];
 let cur=PRESETS[0];
 const P=document.getElementById('presets');
-PRESETS.forEach(p=>{const b=document.createElement('button');b.textContent=p.t;b.id='b-'+p.id;
- b.onclick=()=>pick(p);P.appendChild(b);});
+PRESETS.forEach(p=>{let b=document.getElementById('b-'+p.id);if(!b){b=document.createElement('button');b.textContent=p.t;b.id='b-'+p.id;P.appendChild(b);}b.onclick=()=>pick(p);});
 function pick(p){cur=p;document.querySelectorAll('#presets button').forEach(x=>x.classList.remove('sel'));
  document.getElementById('b-'+p.id).classList.add('sel');
  document.getElementById('ptitle').textContent=p.t;
@@ -243,10 +242,18 @@ function filt(){const q=document.getElementById('fq').value.toLowerCase()
   "<tr><td>"+esc(x.n)+"</td><td>"+esc(x.c)+'</td><td><a href="'+esc(x.u)+'">'+esc(x.u)+
   "</a></td><td>"+esc(x.a)+"</td><td>"+esc(x.an)+"</td></tr>").join("")
   ||'<tr><td colspan="5">Ei leitud. Proovi teist sõna.</td></tr>';}
-pick(PRESETS[0]);filt();
+pick(PRESETS[0]);filt();rows('ee.');
 </script></body></html>
 """
-page = page.replace("__V__", str(VERSION)).replace("__TODAY__", today).replace("__DATA__", DATA)
+rows_html="".join(f"<tr><td>{html.escape(x['name'])}</td><td>{html.escape(x['country'])}</td><td><a href=\"{html.escape(x['url'])}\">{html.escape(x['url'])}</a></td><td>{html.escape(str(x['api'] or ', '.join(x['machine']) if isinstance(x['machine'],list) else x['api'] or x['machine']))}</td><td>{'jah' if x['anon'] else 'ei/kontrollimata'}</td></tr>" for x in gate_rows)
+rows_html+="".join(f"<tr><td>{html.escape(x['name'])}</td><td>{html.escape(x['sector'])}</td><td><a href=\"{html.escape(x['url'])}\">{html.escape(x['url'])}</a></td><td>{html.escape(x['api']+' · '+x['mode'])}</td><td>{html.escape(x['anon'])}</td></tr>" for x in reg_rows)
+presets_html="".join(f'<button id="b-{i}">{t}</button>' for i,t in [
+ ("search","Väravad: otsi väravaid (search_gates)"),("get","Väravad: ühe värava täisinfo (get_gate)"),
+ ("cards","Väravad: ligipääsukaardid (list_access_cards)"),("tools","Väravad: tööriistade nimekiri (tools/list)"),
+ ("gatesjson","Väravate register.json (kogu andmestik)"),("fbi","FBI register.json"),
+ ("feed","Päevaleidude RSS voog"),("atv","Andmete teabevärav MCP: tööriistad"),
+ ("atvsearch","Andmete teabevärav: otsi andmestikke (transport)"),("registry","MCP register: otsi ridu (estonia)")])
+page = page.replace("__V__", str(VERSION)).replace("__TODAY__", today).replace("__DATA__", DATA).replace("__ROWS__", rows_html).replace("__PRESETS__", presets_html)
 assert "★" not in page and "pentagram" not in page.lower()
 (OUT/"index.html").write_text(page)
 print("index", len(page), "gates", len(gate_rows), "regs", len(reg_rows))
