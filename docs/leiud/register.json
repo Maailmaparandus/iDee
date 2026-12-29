@@ -2596,13 +2596,18 @@
      "at": "2026-12-28",
      "by": "hourly scout angle9",
      "note": "Keep: file-per-entity + generated JSON/CSV/llms.txt views, stage/access terms. Advance now: OECD independent context added (national AI catalogue planned), relation to RES-064, counter sharpened (policy wind != repo verified), stays inbox score_total 71. Advance next: re-check commits/releases + whether RIA/catalogue links it; steal llms.txt generation for RES-066/C11. Risk+guard: snapshot staleness/unofficial community servers; pattern only, cite stage/access."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16",
+     "note": "Keep: file-per-entity + sources/stage/access + generated JSON/CSV/llms.txt/entry.json views, method-and-limits honesty. Advance now: inbox->verified score_total 71->68 (primary re-fetched MIT/not archived/12 commits unchanged, independent bestmcp index + OECD planned-catalogue context + Riigikontroll register-inflation counter; correction: experimental hobby project, not official state register, entries last checked 15 Dec 2026). Advance next: re-check commits/checked-date in Jan; if still frozen, park as pattern-only. Risk+guard: stale/inflated EE AI register + unofficial community servers; checked-date + stage on every iDee entity, pattern only, never dependency/gate for C02."
     }
    ],
    "id": "RES-063",
    "idee_use": "Advances C02/C13/C14 as pattern + neighbour: copy one-file-per-entity with sources/stage/access-terms and generated JSON/CSV/llms.txt views when iDee register passes 100 entries, and link its MCP/data-source entries from idea passports that need EE public data; catalogue-of-catalogues relation, never a dependency for posting",
    "kind": "dataset",
-   "last_verified": "2026-12-28",
-   "license_or_cost": "MIT verified primary repo 2026-12-28, free; entries describe third-party services with own access terms (account/key needed flags per MCP server)",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "MIT verified primary repo 2026-12-29 (code + catalog texts; register records keep publishers' terms, Tech Watch/AI Watch CC BY 4.0), free; entries describe third-party services with own access terms (account/key flags per MCP server)",
    "name": "Estonia Public AI Catalog (Riigi-Tugiteenuste-Keskus)",
    "relations": [
     {
@@ -2618,17 +2623,19 @@
      "rel": "its MCP-server entries are the EE slice of the official-registry world; iDee MCP (C44) would sit beside RIA data-portal MCP as neighbour, not state"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: two weeks old, 1 star/0 forks/0 releases - aliveness and maintenance unproven, no independent source yet (stays inbox), component counts explicitly are not a count of AI projects, community MCP servers listed are unofficial with no mandate from data owners (README own warning), snapshot registers go stale. Guard: steal schema/views pattern only, cite stage/access per entry, re-verify before linking live, iDee export stays self-owned. ADVANCE 2026-12-28 angle9: independent OECD 2026 confirms a national AI applications catalogue is planned state infrastructure (Digital Society Development Plan 2035), so the pattern has policy wind - but that does not verify this 2-week-old repo itself; stays inbox until repo aliveness/independent use shown.",
+   "risk_counter": "VERIFIED 2026-12-29 counter: primary README itself says experimental hobby project, not an official state register/production service, entry is not endorsement; entries last checked by 15 Dec 2026, still 12 commits/1 star/0 forks/0 releases at re-fetch, community MCP servers unofficial with no mandate from data owners, component counts are not a count of AI projects. Independent Riigikontroll overview: ministry list of 130 public-sector AI solutions gave no overview of recent years and experts believed many were not AI - EE AI registers inflate and go stale, so stage/source/checked-date fields are the whole value. OECD confirms a national AI applications catalogue is planned (Digital Society Development Plan 2035) but that does not make this repo that catalogue. Guard: steal schema/views + checked-date honesty only, cite stage/access per entry, re-verify before linking live, iDee export stays self-owned, never blocks C02.",
    "score_1_5": 4,
-   "score_total": 71,
+   "score_total": 68,
    "source_url": "https://github.com/Riigi-Tugiteenuste-Keskus/estonia-public-ai-catalog",
    "sources": [
     "https://github.com/Riigi-Tugiteenuste-Keskus/estonia-public-ai-catalog",
-    "https://www.oecd.org/en/publications/strengthening-the-innovative-capacity-of-the-public-sector-of-estonia_c2c09a06-en/full-report/the-emerging-field-of-ai_010695c7.html"
+    "https://www.oecd.org/en/publications/strengthening-the-innovative-capacity-of-the-public-sector-of-estonia_c2c09a06-en/full-report/the-emerging-field-of-ai_010695c7.html",
+    "https://bestmcp.it/open-data/estonia-public-ai-catalog/",
+    "https://riigikontroll.ee/en/audits/overview-development-ai-solutions-public-sector-organisations"
    ],
-   "status": "inbox",
+   "status": "verified",
    "url": "https://github.com/Riigi-Tugiteenuste-Keskus/estonia-public-ai-catalog",
-   "why_cool": "Brand-new (created 2026-12-14, MIT, 12 commits primary fetch 2026-12-28) structured catalogue of EE public-sector MCP servers/AI agents/open-data APIs: one JSON file per entry naming sources, stage and access terms, generated site + catalog.json/CSV/llms.txt, searchable register snapshots (8494 data-portal records, 260 AI use cases), method-and-limits + accessibility guides - iDee register pattern built by the state itself"
+   "why_cool": "Structured catalogue (created 2026-12-14, MIT, 12 commits, not archived, primary re-fetched 2026-12-29) of EE public-sector MCP servers/AI agents/open-data APIs: one JSON file per entry naming sources, stage and access terms, generated site + catalog.json/CSV/llms.txt + per-entry entry.json, searchable register snapshots (8494 data-portal records, 260 AI use cases), method-and-limits + accessibility guides - iDee register pattern, but explicitly an experimental hobby project in the State Shared Service Centre GitHub org, not an official state register or production service"
   },
   {
    "category": "AI-agent registry / distribution",
