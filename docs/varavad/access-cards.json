@@ -1,1 +1,125 @@
-{"approval_classes":{"amber":"scoped write: own repo/project/dataset write with scoped revocable credential","green":"read-only, pre-approved: anonymous/API read, search, download public data","red":"money, delete, master/owner credential, account settings: owner click only, never delegated"},"cards":[{"access_type":"MCP anonymous","account":"any AI / anyone","approval_class":"green","credential_lives":"none needed","expiry":null,"gate_id":"ee-andmed-eesti","granted_date":null,"last_verified":"2026-12-29","level":"L0","notes":"https://andmed.eesti.ee/api/mcp anonymous search verified live 2026-12-29, relevanceReasons, lemma+e5-small. Org write needs organisation token (amber/red, not held).","scope":"read","status":"granted"},{"access_type":"connector OAuth","account":"Startupideas Eesti (this Muse)","approval_class":"amber","credential_lives":"Muse GitHub connector (Jumalale OAuth, repo selection scoped)","expiry":null,"gate_id":"world-github","granted_date":"2026-12-27","last_verified":"2026-12-29","level":"L2","notes":"Public Maailmaparandus/iDee push verified; Jumalale/iDeas private repo selection pending owner click.","scope":"read+write","status":"granted"},{"access_type":"connector","account":"Startupideas Eesti (this Muse)","approval_class":"amber","credential_lives":"Muse Vercel connector, team eesti1","expiry":null,"gate_id":"vercel-eesti1","granted_date":"2026-12-27","last_verified":"2026-12-29","level":"L2","notes":"Deploys idee-* pages public noindex. Purchases/domains = red owner approval.","scope":"read+write","status":"granted"},{"access_type":"connector OAuth","account":"Startupideas Eesti (this Muse)","approval_class":"amber","credential_lives":"Muse Google Drive connector","expiry":null,"gate_id":"google-drive-startupideas","granted_date":"2026-12-27","last_verified":"2026-12-29","level":"L2","notes":"Startupideas + Startupideas-mirror private folders. Sharing changes = owner decision.","scope":"read+write","status":"granted"},{"access_type":"unknown","account":"Tikkun Olam Estonia (peer Muse)","approval_class":"green","credential_lives":"unknown","expiry":null,"gate_id":"unknown","granted_date":null,"last_verified":"2026-12-29","level":"L0","notes":"Pairing not finished as of 2026-12-28; no grants invented. This registry is the bridge: when connected, it reads/updates its own rows here.","scope":"read","status":"unknown"},{"access_type":"SPARQL anonymous + MCP read-only","account":"any AI / anyone","approval_class":"green","credential_lives":"none needed","expiry":null,"gate_id":"world-wikidata","granted_date":null,"last_verified":"2026-12-29","level":"L0","notes":"CC0, dumps for offline.","scope":"read","status":"granted"},{"access_type":"anonymous read (verify in register row)","account":"any AI / anyone","approval_class":"green","credential_lives":"none known","expiry":null,"gate_id":"eu-data-europa","granted_date":null,"last_verified":"2026-12-29","level":"L0","notes":"Status follows gate register evidence; do not upgrade without a verified anonymous call.","scope":"read","status":"unknown"}],"created":"2026-12-29","no_auto_clicker_note":"No auto-clicker allow-all design: approval cards exist so a human sees consequential actions; auto-approving everything would silently grant money/delete/master actions and break the red class. Instead: green pre-approved by class, amber scoped+revocable, red owner only.","owner_instruction":"Arvutiministeerium master-gates archive + Muse access-cards registry. Different Muse accounts do not see each other automatically; this registry file/page is the bridge each AI reads and updates. NEVER credential values here, only where credential lives (vault/env name).","register":"varavad-access-cards","schema":{"access_type":"anonymous | API key | OAuth | MCP | connector","account":"AI/account label, e.g. Startupideas Eesti, Tikkun Olam Estonia","approval_class":"green | amber | red","credential_lives":"vault/env/connector name ONLY, never value","expiry":"YYYY-MM-DD or null","gate_id":"id in varavad-register.json or system name","granted_date":"YYYY-MM-DD or null","last_verified":"YYYY-MM-DD","level":"L0 public | L1 own data | L2 project write | L3 maintainer (L4 master never registered/shared)","notes":"free text, no secrets","scope":"read | write | read+write","status":"granted | pending | denied | expired | unknown"}}
+{
+ "approval_classes": {
+  "amber": "scoped write: own repo/project/dataset write with scoped revocable credential",
+  "green": "read-only, pre-approved: anonymous/API read, search, download public data",
+  "red": "money, delete, master/owner credential, account settings: owner click only, never delegated"
+ },
+ "cards": [
+  {
+   "access_type": "MCP anonymous",
+   "account": "any AI / anyone",
+   "approval_class": "green",
+   "credential_lives": "none needed",
+   "expiry": null,
+   "gate_id": "ee-andmed-eesti",
+   "granted_date": null,
+   "last_verified": "2026-12-29",
+   "level": "L0",
+   "notes": "https://andmed.eesti.ee/api/mcp anonymous search verified live 2026-12-29, relevanceReasons, lemma+e5-small. Org write needs organisation token (amber/red, not held).",
+   "scope": "read",
+   "status": "granted"
+  },
+  {
+   "access_type": "connector OAuth",
+   "account": "Startupideas Eesti (this Muse)",
+   "approval_class": "amber",
+   "credential_lives": "Muse GitHub connector (Jumalale OAuth, repo selection scoped)",
+   "expiry": null,
+   "gate_id": "world-github",
+   "granted_date": "2026-12-27",
+   "last_verified": "2026-12-29",
+   "level": "L2",
+   "notes": "Public Maailmaparandus/iDee push verified; Jumalale/iDeas private repo selection pending owner click.",
+   "scope": "read+write",
+   "status": "granted"
+  },
+  {
+   "access_type": "connector",
+   "account": "Startupideas Eesti (this Muse)",
+   "approval_class": "amber",
+   "credential_lives": "Muse Vercel connector, team eesti1",
+   "expiry": null,
+   "gate_id": "vercel-eesti1",
+   "granted_date": "2026-12-27",
+   "last_verified": "2026-12-29",
+   "level": "L2",
+   "notes": "Deploys idee-* pages public noindex. Purchases/domains = red owner approval.",
+   "scope": "read+write",
+   "status": "granted"
+  },
+  {
+   "access_type": "connector OAuth",
+   "account": "Startupideas Eesti (this Muse)",
+   "approval_class": "amber",
+   "credential_lives": "Muse Google Drive connector",
+   "expiry": null,
+   "gate_id": "google-drive-startupideas",
+   "granted_date": "2026-12-27",
+   "last_verified": "2026-12-29",
+   "level": "L2",
+   "notes": "Startupideas + Startupideas-mirror private folders. Sharing changes = owner decision.",
+   "scope": "read+write",
+   "status": "granted"
+  },
+  {
+   "access_type": "unknown",
+   "account": "Tikkun Olam Estonia (peer Muse)",
+   "approval_class": "green",
+   "credential_lives": "unknown",
+   "expiry": null,
+   "gate_id": "unknown",
+   "granted_date": null,
+   "last_verified": "2026-12-29",
+   "level": "L0",
+   "notes": "Pairing not finished as of 2026-12-28; no grants invented. This registry is the bridge: when connected, it reads/updates its own rows here.",
+   "scope": "read",
+   "status": "unknown"
+  },
+  {
+   "access_type": "SPARQL anonymous + MCP read-only",
+   "account": "any AI / anyone",
+   "approval_class": "green",
+   "credential_lives": "none needed",
+   "expiry": null,
+   "gate_id": "world-wikidata",
+   "granted_date": null,
+   "last_verified": "2026-12-29",
+   "level": "L0",
+   "notes": "CC0, dumps for offline.",
+   "scope": "read",
+   "status": "granted"
+  },
+  {
+   "access_type": "REST API anonymous + SPARQL",
+   "account": "any AI / anyone",
+   "approval_class": "green",
+   "credential_lives": "none known",
+   "expiry": null,
+   "gate_id": "eu-data-europa",
+   "granted_date": null,
+   "last_verified": "2026-12-29",
+   "level": "L0",
+   "notes": "Anonymous POST search verified live 2026-12-29 count 2102519; write needs key (amber, not held).",
+   "scope": "read",
+   "status": "granted"
+  }
+ ],
+ "created": "2026-12-29",
+ "no_auto_clicker_note": "No auto-clicker allow-all design: approval cards exist so a human sees consequential actions; auto-approving everything would silently grant money/delete/master actions and break the red class. Instead: green pre-approved by class, amber scoped+revocable, red owner only.",
+ "owner_instruction": "Arvutiministeerium master-gates archive + Muse access-cards registry. Different Muse accounts do not see each other automatically; this registry file/page is the bridge each AI reads and updates. NEVER credential values here, only where credential lives (vault/env name).",
+ "register": "varavad-access-cards",
+ "schema": {
+  "access_type": "anonymous | API key | OAuth | MCP | connector",
+  "account": "AI/account label, e.g. Startupideas Eesti, Tikkun Olam Estonia",
+  "approval_class": "green | amber | red",
+  "credential_lives": "vault/env/connector name ONLY, never value",
+  "expiry": "YYYY-MM-DD or null",
+  "gate_id": "id in varavad-register.json or system name",
+  "granted_date": "YYYY-MM-DD or null",
+  "last_verified": "YYYY-MM-DD",
+  "level": "L0 public | L1 own data | L2 project write | L3 maintainer (L4 master never registered/shared)",
+  "notes": "free text, no secrets",
+  "scope": "read | write | read+write",
+  "status": "granted | pending | denied | expired | unknown"
+ }
+}

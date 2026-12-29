@@ -1,4 +1,4 @@
-VARAVATE KATALOOG - raw text, generated 2026-12-29 11:51 EET, version 1
+VARAVATE KATALOOG - raw text, generated 2026-12-29 11:56 EET, version 3
 35 gates: CA 1, CZ 1, DE 1, DK 1, EE 11, ES 1, EU 2, FI 1, FR 1, GLOBAL 6, IE 1, LV 1, NL 1, NO 1, PL 1, SE 1, SG 1, UK 1, US 1
 MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
 

@@ -94,10 +94,10 @@ access_section = f"""<section class="card" style="margin-top:10px"><h2>Arvutimin
 <div style="overflow-x:auto"><table border="1" cellspacing="0" cellpadding="5" style="border-collapse:collapse;font-size:.9em">
 <tr><th>Konto / AI</th><th>Värav</th><th>Tüüp</th><th>Ulatus</th><th>Tase</th><th>Olek</th><th>Klass</th><th>Volitus elab</th><th>Kontrollitud</th><th>Märkus</th></tr>
 {acc_rows}</table></div>
-<p>Masinloetav: <a href="access-cards.json">access-cards.json</a> (offline kaasas). Uus AI lisab oma read sinna, ei leiuta teiste omi.</p></section>"""
+<p>Masinloetav: <a href="access-cards.json">access-cards.json</a> (eraldi failina kaasas, üksiku HTML-i salvestamisel lae ka see alla). Uus AI lisab oma read sinna, ei leiuta teiste omi.</p></section>"""
 
 versions = " · ".join([f'<a href="vana-v{i}.html">v{i}</a>' for i in range(1, VERSION)] +
-                       [f"<b>v{VERSION} (praegune)</b>"]) if VERSION > 1 else f"<b>v{VERSION} (praegune, esimene)</b>"
+                       [f"<b>v{VERSION} (praegune)</b>"]) if VERSION > 1 else f'<b><a href="./">v{VERSION} (praegune, esimene)</a></b>'
 page = f'''<!DOCTYPE html><html lang="et"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
@@ -113,7 +113,7 @@ select,button{{font-size:1em;padding:6px 9px}}
 .grid{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
 @media(max-width:900px){{.grid{{grid-template-columns:1fr}}}}
 .card{{background:#fff;border:1px solid #d8d2c4;border-left:5px solid #0b6e4f;padding:9px 12px}}
-.card h2{{font-size:1.12em;margin:2px 0}} .card p{{margin:4px 0}} .card ul{{margin:4px 0;padding-left:18px}}
+.card a{{overflow-wrap:anywhere}} .card h2{{font-size:1.12em;margin:2px 0}} .card p{{margin:4px 0}} .card ul{{margin:4px 0;padding-left:18px}}
 .top{{display:flex;gap:8px;font-size:.82em;color:#555}} .cc{{font-weight:700;background:#0b6e4f;color:#fff;padding:0 6px}}
 .tag{{background:#e8f2ec;border:1px solid #b9d4c4;padding:0 6px;margin-right:4px;font-size:.85em}}
 body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
@@ -123,7 +123,6 @@ body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
 <div class="ver">Versioon {VERSION} · uuendusi {UPDATES} · genereeritud {now} EET · {len(gates)} väravat ({esc(", ".join(f"{k} {v}" for k,v in sorted(by_country.items())))}) · MCP {len(mcp)} · API/SPARQL {len(api)} · anonüümne lugemine {len(anon)} · offline eksport {len(offl)}</div>
 <nav><a href="register.txt">register.txt</a><a href="register.json">register.json</a><a href="feed.xml">RSS</a>
 <a href="https://idee-info-eesti1.vercel.app/">Info koondleht</a><a href="https://idee-uuringud-eesti1.vercel.app/">Süvauuringud</a><a href="https://idee-ligipaas-eesti1.vercel.app/">Ligipääsuteed</a></nav>
-<p>Meie oma kataloog ja frontend kõigist andmeväravatest: Eesti, Euroopa, naabrid ja maailm. Töötab ka <b>offline</b> — lae see üks HTML-fail alla ja ava ilma võrguta, andmed on faili sees. Uueneb kord nädalas: kas on uusi väravaid ja millised võõrad väravad meile sobiksid.</p>
 <div class="controls">
 <input type="search" id="q" placeholder="Otsi: riik, MCP, API, nimi..." aria-label="Otsing">
 <select id="country" aria-label="Riik"><option value="">Kõik riigid</option>{countries}</select>
@@ -133,7 +132,8 @@ body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
 <label><input type="checkbox" id="f-off"> offline eksport</label>
 <button id="big" aria-pressed="false">Suur tekst</button>
 <button id="fontminus" aria-label="Väiksem kiri">A-</button><button id="fontplus" aria-label="Suurem kiri">A+</button>
-<span id="count"></span></div></header>
+<span id="count"></span></div><p>Meie oma kataloog ja frontend kõigist andmeväravatest: Eesti, Euroopa, naabrid ja maailm. Töötab ka <b>offline</b> — lae see üks HTML-fail alla ja ava ilma võrguta, andmed on faili sees. Uueneb kord nädalas: kas on uusi väravaid ja millised võõrad väravad meile sobiksid.</p>
+</header>
 <section class="card" style="margin-bottom:10px"><h2>Kui palju väravaid üldse on</h2>
 <p>Käsitsi kõiki üles lugeda ei saa ega tohi proovida. Maailmas on kümneid tuhandeid katalooge, seega on see leht <b>kureeritud kiht</b>: väravad, mida me ise kontrollisime ja mis iDeele sobivad. Selle all on <b>korjatavad registrid</b>, kust masin saab tuhandeid kirjeid, ja peal <b>nädalane radar</b>, mis vaatab, kas uusi väravaid on tekkinud.</p>
 <ul>
@@ -152,7 +152,7 @@ body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
 <footer><p>Versioonid: {versions}</p>
 <p>Allikas: <code>data/varavad-register.json</code>, iga värav kontrollitud kuupäevaga, tõend iga kaardi all. Kontrollimata väited on ausalt märgitud. Offline: salvesta leht (Ctrl+S) või lae register.json alla.</p></footer>
 <script>
-var cards=[].slice.call(document.querySelectorAll('.card'));
+var cards=[].slice.call(document.querySelectorAll('#grid .card'));
 function fold(s){{return s.toLowerCase().replace(/[õö]/g,'o').replace(/ä/g,'a').replace(/ü/g,'u')}}
 function apply(){{
  var q=fold(document.getElementById('q').value.trim()),c=document.getElementById('country').value;
