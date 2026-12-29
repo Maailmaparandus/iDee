@@ -9,16 +9,16 @@ import html, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STATE = json.loads((ROOT/"data/thread-watch-state.json").read_text())
 DOC33 = (ROOT.parent/"goals/startupideas-idee-catalogue-build/files/33-loimevalve-15min-markmed.md").read_text()
-VERSION, UPDATES = 1, 1
+VERSION, UPDATES = 2, 2
 
 # name -> purpose, pages[(label,url)], docs, raw, withheld, click
 M = {
 "Conversation (main)": ("Pealõim: suund, otsused, koondklõpsud, hommikune ülevaade.",
  [("Info hub","https://idee-info-eesti1.vercel.app/"),("Kõik lehed","https://idee-koik-eesti1.vercel.app/"),("Tagasiside register","https://idee-tagasiside-eesti1.vercel.app/")],
  "dok 06 north star, dok 33 lõimevalve, daily digestid","dok 33 täistekst allpool (puhastatud)","—","Go-live samm 2/3 (poster token + Vercel env) — sammhaaval pealõimes"),
-"Research coolest useful code resources": ("Research scout: kasulikud koodiressursid ja saidid portaali jaoks, tunnikaupa nurgad.",
- [("Uuringud","https://idee-uuringud-eesti1.vercel.app/")],
- "dok 10 register, data/research-register.json (103 kirjet)","register lehel täies mahus, lahtivolditav","—","—"),
+"Research coolest useful code resources": ("Research scout: kasulikud koodiressursid ja saidid portaali jaoks, tunnikaupa nurgad. Leiud v2: 103 entity-kaarti, klõpsatavad seosed, typo-otsing, tihe vaade; scout avaldab iga tund uuesti.",
+ [("Leiud v2","https://idee-leiud-eesti1.vercel.app/"),("Uuringud","https://idee-uuringud-eesti1.vercel.app/"),("Leiud toorregister txt","https://idee-leiud-eesti1.vercel.app/register.txt"),("Leiud JSON","https://idee-leiud-eesti1.vercel.app/register.json"),("Leiud RSS","https://idee-leiud-eesti1.vercel.app/feed.xml"),("Leiud dok 10","https://idee-leiud-eesti1.vercel.app/doc10.md")],
+ "dok 10 register, data/research-register.json (103 kirjet), GitHub docs/leiud/, Drive mirror","raw register.txt/json/RSS/doc10.md leiud lehel + entity-kaardid täies mahus","—","—"),
 "Lae see video alla": ("Prohvetlikud masinalaulud: robot/kratt laulud, videod, subtiitrid, krattoloogia.",
  [("Masinalaulud","https://idee-masinalaulud-eesti1.vercel.app/")],
  "Drive Prohvetlikud masinalaulud + MANIFEST.txt, workspace/prohvetlikud-masinalaulud/","manifest ja kandidaadid lehel/Drive'is","videofailid Drive'is, mitte avalikul lehel (suurus/õigused)","—"),
@@ -29,7 +29,7 @@ M = {
  [("SWORD","https://idee-sword-eesti1.vercel.app/"),("Tagasiside","https://idee-tagasiside-eesti1.vercel.app/")],
  "dok 12 registry, dok 23 SWORD, data/sword-registry.json","SWORD register lehel filtritega","võtmeid/enciphered sisu ei avaldata, ainult arv+nimed","Zulip blocked-login, ext4 klõps"),
 "Deep recurring research on ideas": ("Deep research: 12 klastrit, sarnased ideed ja kood, ring 2 käib.",
- [("Uuringud","https://idee-uuringud-eesti1.vercel.app/"),("Tere uuele AI-le","https://idee-tere-eesti1.vercel.app/")],
+ [("Uuringud","https://idee-uuringud-eesti1.vercel.app/"),("Leiud","https://idee-leiud-eesti1.vercel.app/"),("Tere uuele AI-le","https://idee-tere-eesti1.vercel.app/")],
  "dok 14 lineage, dok 28-30 uue AI dossier","lineage uuringute lehel","—","Deep tempo 3h/6h valik (lõimes)"),
 "Map computer and virtual machine devices": ("Builder/Map: portaal ehitus, C-kaardid, testid 90/90, seadmete kaart.",
  [("Portaal","https://idee-portaal-eesti1.vercel.app/")],
@@ -108,8 +108,8 @@ pre{{white-space:pre-wrap;word-break:break-word;background:#fff;border:1px solid
 summary{{cursor:pointer;font-weight:600}}
 </style></head><body>
 <h1>iDee lõimed — logid, tulemused, lehed</h1>
-<p class="meta">Versioon {VERSION} · uuendusi {UPDATES} · 2026-12-29 · lõimi {len(threads)} · versioonid: v{VERSION} (see leht)</p>
-<p><a href="https://idee-info-eesti1.vercel.app/">Info hub</a> · <a href="https://idee-koik-eesti1.vercel.app/">Kõik lehed</a> · <a href="https://idee-portaal-eesti1.vercel.app/">Portaal</a> · <a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside</a></p>
+<p class="meta">Versioon {VERSION} · uuendusi {UPDATES} · 2026-12-29 · lõimi {len(threads)} · versioonid: <a href="vana-v1.html">v1</a> · v{VERSION} (see leht)</p>
+<p><a href="https://idee-info-eesti1.vercel.app/">Info hub</a> · <a href="https://idee-koik-eesti1.vercel.app/">Kõik lehed</a> · <a href="https://idee-portaal-eesti1.vercel.app/">Portaal</a> · <a href="https://idee-leiud-eesti1.vercel.app/">Leiud</a> · <a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside</a></p>
 <p><input id="q" type="search" placeholder="Otsi lõime, tulemust, lehte..."> <button onclick="document.body.classList.toggle('big')">Suur tekst</button></p>
 <h2>Reegel (omanik, 2026-12-29)</h2>
 <p>Kõik lõimed, mis head tööd teevad, panevad oma logid ja tulemused ning nendest tehtud lehed alati veebilehtedele, nii palju kui saab — lisaks toortekstile. Saladusi, terviseväärtusi, näidissignatuure ja privaatset dok 02 sisu ei avaldata; kinni hoidmise põhjus kirjutatakse iga kaardi juurde konkreetselt.</p>
