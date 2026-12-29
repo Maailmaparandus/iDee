@@ -1,0 +1,100 @@
+{
+ "@context": {
+  "dcat": "http://www.w3.org/ns/dcat#",
+  "dct": "http://purl.org/dc/terms/",
+  "foaf": "http://xmlns.com/foaf/0.1/",
+  "vcard": "http://www.w3.org/2006/vcard/ns#"
+ },
+ "@type": "dcat:Catalog",
+ "@id": "https://idee-varavad-eesti1.vercel.app/#catalog",
+ "dct:title": [
+  {
+   "@value": "Väravate kataloog (Arvutiministeerium)",
+   "@language": "et"
+  },
+  {
+   "@value": "Catalogue of data gates",
+   "@language": "en"
+  }
+ ],
+ "dct:description": [
+  {
+   "@value": "35 verified data gates (EE/EU/world): capabilities, API/MCP, licence, deep matrix, access cards. Draft DCAT-AP feed, not yet registered.",
+   "@language": "en"
+  }
+ ],
+ "dct:publisher": {
+  "@type": "foaf:Organization",
+  "foaf:name": "Startupideas / iDee (Arvutiministeerium)"
+ },
+ "dct:issued": "2026-12-29",
+ "dct:modified": "2026-12-29",
+ "dcat:dataset": [
+  {
+   "@type": "dcat:Dataset",
+   "@id": "https://idee-varavad-eesti1.vercel.app/#varavad-register",
+   "dct:identifier": "idee-varavad-register",
+   "dct:title": [
+    {
+     "@value": "Väravate register: 35 väravat süvamaatriksiga",
+     "@language": "et"
+    }
+   ],
+   "dct:description": [
+    {
+     "@value": "Machine register of 35 data gates with verified capabilities, modes, licences, history and passive fingerprint. Checked 2026-12-29.",
+     "@language": "en"
+    }
+   ],
+   "dcat:keyword": [
+    "data portals",
+    "MCP",
+    "API",
+    "open data",
+    "Estonia",
+    "catalogue"
+   ],
+   "dct:language": [
+    "http://publications.europa.eu/resource/authority/language/EST",
+    "http://publications.europa.eu/resource/authority/language/ENG"
+   ],
+   "dct:accrualPeriodicity": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+   "dcat:landingPage": "https://idee-varavad-eesti1.vercel.app/",
+   "dcat:distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "dct:title": "register.json",
+     "dcat:accessURL": "https://idee-varavad-eesti1.vercel.app/register.json",
+     "dcat:downloadURL": "https://idee-varavad-eesti1.vercel.app/register.json",
+     "dct:format": "http://publications.europa.eu/resource/authority/file-type/JSON"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dct:title": "register.txt",
+     "dcat:accessURL": "https://idee-varavad-eesti1.vercel.app/register.txt",
+     "dct:format": "http://publications.europa.eu/resource/authority/file-type/TXT"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "dct:title": "RSS feed",
+     "dcat:accessURL": "https://idee-varavad-eesti1.vercel.app/feed.xml",
+     "dct:format": "http://publications.europa.eu/resource/authority/file-type/RSS"
+    }
+   ],
+   "dcat:contactPoint": {
+    "@type": "vcard:Organization",
+    "vcard:fn": "Startupideas / iDee",
+    "vcard:hasURL": "https://idee-varavad-eesti1.vercel.app/"
+   }
+  }
+ ],
+ "dcat:service": [
+  {
+   "@type": "dcat:DataService",
+   "@id": "https://idee-varavad-eesti1.vercel.app/api/mcp",
+   "dct:title": "Väravate MCP (draft, read-only)",
+   "dcat:endpointURL": "https://idee-varavad-eesti1.vercel.app/api/mcp",
+   "dct:description": "Planned anonymous read-only MCP: search_gates, get_gate, list_access_cards. Not yet deployed."
+  }
+ ]
+}

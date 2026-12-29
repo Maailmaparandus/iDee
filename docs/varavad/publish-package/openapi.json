@@ -1,0 +1,202 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Väravate kataloog API (draft)",
+  "version": "0.1.0",
+  "description": "Read-only anonymous API over 35 verified data gates. DRAFT 2026-12-29, endpoints not yet deployed; static register.json is live today at https://idee-varavad-eesti1.vercel.app/register.json",
+  "contact": {
+   "name": "Startupideas / iDee",
+   "url": "https://idee-varavad-eesti1.vercel.app/"
+  },
+  "license": {
+   "name": "CC BY 4.0 (proposed, owner to confirm)"
+  }
+ },
+ "servers": [
+  {
+   "url": "https://idee-varavad-eesti1.vercel.app/api",
+   "description": "Planned Vercel function base"
+  }
+ ],
+ "paths": {
+  "/gates": {
+   "get": {
+    "operationId": "searchGates",
+    "summary": "Search/list gates",
+    "parameters": [
+     {
+      "name": "q",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      },
+      "description": "free text, diacritic-folded"
+     },
+     {
+      "name": "country",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      },
+      "example": "EE"
+     },
+     {
+      "name": "mode",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      },
+      "example": "MCP"
+     },
+     {
+      "name": "anonymous",
+      "in": "query",
+      "schema": {
+       "type": "boolean"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "gate list",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "count": {
+           "type": "integer"
+          },
+          "gates": {
+           "type": "array",
+           "items": {
+            "$ref": "#/components/schemas/Gate"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/gates/{id}": {
+   "get": {
+    "operationId": "getGate",
+    "summary": "One gate, full deep matrix",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string"
+      },
+      "example": "ee-andmed-eesti"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "gate",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Gate"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "unknown gate id"
+     }
+    }
+   }
+  },
+  "/access-cards": {
+   "get": {
+    "operationId": "listAccessCards",
+    "summary": "Access-card matrix (account x gate, no secret values)",
+    "responses": {
+     "200": {
+      "description": "cards",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "Gate": {
+    "type": "object",
+    "required": [
+     "id",
+     "name",
+     "country",
+     "url"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "country": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     },
+     "catalogue_what": {
+      "type": "string"
+     },
+     "api_url": {
+      "type": "string"
+     },
+     "licence": {
+      "type": "string"
+     },
+     "checked": {
+      "type": "string"
+     },
+     "operator": {
+      "type": "string"
+     },
+     "counts": {
+      "type": "string"
+     },
+     "machine": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "modes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "anonymous_read": {
+      "type": "boolean"
+     },
+     "auth_write": {
+      "type": "boolean"
+     },
+     "offline_export": {
+      "type": "boolean"
+     }
+    },
+    "additionalProperties": true
+   }
+  }
+ }
+}

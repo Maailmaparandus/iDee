@@ -178,7 +178,17 @@ input,select,button{{font:inherit;padding:6px 8px}}.grid{{display:grid;grid-temp
 <li><b>Otsingumootorid:</b> ainult üks rada paljudest, mitte ainuke lootus.</li>
 </ul>
 <p>Tulemus inimesele: postitad ühe korra iDeesse, idee pass rändab väravate kaudu Euroopasse ja maailma, iga värav toob oma publiku. Mis täna olemas ja mis ehitada, on iga lüli juures ausalt märgitud.</p>
-<h2>Versioonid</h2><p><a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · v3 leitavuse ahel + kriitiku parandused</p><p>v{VERSION} esimene kasutusleht: 35 väravat, saatmine, formaadid, salvestusprioriteet, testitud näited, snapshotid. Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
+<details><summary><b>Jalg ukse vahel: avaldamispakett valmis (mustand)</b></summary><h2>Jalg ukse vahel: avaldamispakett valmis, midagi ei ole avaldatud</h2>
+<p>Kas varakult avaldamine annab lihtsama jala ukse vahele kui ootamine? Jah, kolmel põhjusel, mis ajaga halvenevad: MCP registris on nimi püsiv ja ümber nimetada ei saa; ajalugu (snapshotid, kvaliteediskoor, harvest) ei saa tagantjärele teha; registrikirjed kopeeritakse teistesse kataloogidesse ja iga koopia on tagasilink. Reeglid lähevad rangemaks, mitte lõdvemaks (2026: org namespace nõuab Owner rolli, github.io tõend visati välja). Risk: MCP register on preview ja võib resetida, aga pakett on failidena meie käes ja uuesti avaldamine on üks käsk. Allikad kuupäevadega paketis.</p>
+<ul>
+<li><b>MCP server mustand:</b> ainult lugemine, anonüümne, tööriistad search_gates, get_gate, list_access_cards; majutus Vercel function /api/mcp; server.json kahe namespace valikuga (io.github.maailmaparandus/varavad või domeen ee.startupideas/varavad, soovitus domeen).</li>
+<li><b>DCAT-AP voog mustand:</b> kataloog + register andmestikuna + distributsioonid, genereeritud registrist; ATV registreerimise checklist paketis.</li>
+<li><b>OpenAPI mustand:</b> GET /gates, /gates/{id}, /access-cards; otsad veel deployimata, register.json elab täna.</li>
+<li><b>llms.txt + sitemap mustandid</b> mõlemale lehele; aus ootus: llms.txt on odav lisakiht agentidele, Google seda ei kasuta.</li>
+</ul>
+<p>Pakett: zip-tests/varavad/publish-package/ (README, server.json x2, dcat-ap-feed.jsonld, openapi.json, llms.txt, sitemap.xml, build_package.py). Omaniku klikid iga tee avaldamiseks on README lõpus eraldi loetletud. Midagi ei ole väljapoole avaldatud.</p>
+</details>
+<h2>Versioonid</h2><p><a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · <a href="vana-v3.html">v3</a> · v{VERSION} avaldamispaketi kokkuvõte (jalg ukse vahel)</p><p>v{VERSION} esimene kasutusleht: 35 väravat, saatmine, formaadid, salvestusprioriteet, testitud näited, snapshotid. Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
 <script>
 const q=document.getElementById('q'),fs=document.getElementById('fsend'),fv=document.getElementById('fsave'),ff=document.getElementById('ffmt');
 function fold(s){{return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')}}

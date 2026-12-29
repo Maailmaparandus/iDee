@@ -8,7 +8,7 @@ input,select,button{font:inherit;padding:6px 8px}.grid{display:grid;grid-templat
 .card{background:#fff;border:1px solid #d8d2c4;border-radius:8px;padding:10px 12px}p,li{margin:5px 0;max-width:65ch;overflow-wrap:anywhere}
 .big{font-size:19px;line-height:1.6}.big h3{font-size:20px}.big .meta{font-size:15px}</style></head><body>
 <header><h1>Väravate kasutus</h1>
-<p>Versioon 3 · uuendusi 1 · 2026-12-29 12:23 EET · <a href="https://idee-varavad-eesti1.vercel.app/">Väravate kataloog</a> · <a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a></p>
+<p>Versioon 4 · uuendusi 1 · 2026-12-29 12:26 EET · <a href="https://idee-varavad-eesti1.vercel.app/">Väravate kataloog</a> · <a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a></p>
 <p>Kataloog ütleb, mis väravad olemas on. See leht ütleb, kuidas inimene neid uksena kasutab: mis data kätte saab ja mis formaadis, kuhu saab ise data saata ja miks, ning mis data on ajatundlik ja tasub endale koopia salvestada enne kui kaob. Midagi päriselt ei saadetud, saatmine on ainult kirjeldatud.</p>
 <p><b>35 väravat · saatmine tõendatud 6 · elus testitud näiteid 11 · snapshotid 5</b></p>
 <div class="bar"><input id="q" type="search" placeholder="Otsi väravat, formaati, riiki" aria-label="Otsing">
@@ -362,7 +362,17 @@ input,select,button{font:inherit;padding:6px 8px}.grid{display:grid;grid-templat
 <li><b>Otsingumootorid:</b> ainult üks rada paljudest, mitte ainuke lootus.</li>
 </ul>
 <p>Tulemus inimesele: postitad ühe korra iDeesse, idee pass rändab väravate kaudu Euroopasse ja maailma, iga värav toob oma publiku. Mis täna olemas ja mis ehitada, on iga lüli juures ausalt märgitud.</p>
-<h2>Versioonid</h2><p><a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · v3 leitavuse ahel + kriitiku parandused</p><p>v3 esimene kasutusleht: 35 väravat, saatmine, formaadid, salvestusprioriteet, testitud näited, snapshotid. Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
+<details><summary><b>Jalg ukse vahel: avaldamispakett valmis (mustand)</b></summary><h2>Jalg ukse vahel: avaldamispakett valmis, midagi ei ole avaldatud</h2>
+<p>Kas varakult avaldamine annab lihtsama jala ukse vahele kui ootamine? Jah, kolmel põhjusel, mis ajaga halvenevad: MCP registris on nimi püsiv ja ümber nimetada ei saa; ajalugu (snapshotid, kvaliteediskoor, harvest) ei saa tagantjärele teha; registrikirjed kopeeritakse teistesse kataloogidesse ja iga koopia on tagasilink. Reeglid lähevad rangemaks, mitte lõdvemaks (2026: org namespace nõuab Owner rolli, github.io tõend visati välja). Risk: MCP register on preview ja võib resetida, aga pakett on failidena meie käes ja uuesti avaldamine on üks käsk. Allikad kuupäevadega paketis.</p>
+<ul>
+<li><b>MCP server mustand:</b> ainult lugemine, anonüümne, tööriistad search_gates, get_gate, list_access_cards; majutus Vercel function /api/mcp; server.json kahe namespace valikuga (io.github.maailmaparandus/varavad või domeen ee.startupideas/varavad, soovitus domeen).</li>
+<li><b>DCAT-AP voog mustand:</b> kataloog + register andmestikuna + distributsioonid, genereeritud registrist; ATV registreerimise checklist paketis.</li>
+<li><b>OpenAPI mustand:</b> GET /gates, /gates/<built-in function id>, /access-cards; otsad veel deployimata, register.json elab täna.</li>
+<li><b>llms.txt + sitemap mustandid</b> mõlemale lehele; aus ootus: llms.txt on odav lisakiht agentidele, Google seda ei kasuta.</li>
+</ul>
+<p>Pakett: zip-tests/varavad/publish-package/ (README, server.json x2, dcat-ap-feed.jsonld, openapi.json, llms.txt, sitemap.xml, build_package.py). Omaniku klikid iga tee avaldamiseks on README lõpus eraldi loetletud. Midagi ei ole väljapoole avaldatud.</p>
+</details>
+<h2>Versioonid</h2><p><a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · <a href="vana-v3.html">v3</a> · v4 avaldamispaketi kokkuvõte (jalg ukse vahel)</p><p>v4 esimene kasutusleht: 35 väravat, saatmine, formaadid, salvestusprioriteet, testitud näited, snapshotid. Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
 <script>
 const q=document.getElementById('q'),fs=document.getElementById('fsend'),fv=document.getElementById('fsave'),ff=document.getElementById('ffmt');
 function fold(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}

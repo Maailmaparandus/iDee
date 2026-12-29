@@ -1,0 +1,28 @@
+{
+ "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+ "description": "Search 35 verified data gates: capabilities, MCP/API, licence, access cards.",
+ "version": "0.1.0",
+ "repository": {
+  "url": "https://github.com/Maailmaparandus/iDee",
+  "source": "github"
+ },
+ "remotes": [
+  {
+   "type": "streamable-http",
+   "url": "https://idee-varavad-eesti1.vercel.app/api/mcp"
+  }
+ ],
+ "_meta": {
+  "io.modelcontextprotocol.registry/publisher-provided": {
+   "status": "DRAFT not published 2026-12-29",
+   "tools": [
+    "search_gates",
+    "get_gate",
+    "list_access_cards"
+   ],
+   "read_only": true,
+   "anonymous": true
+  }
+ },
+ "name": "ee.startupideas/varavad"
+}

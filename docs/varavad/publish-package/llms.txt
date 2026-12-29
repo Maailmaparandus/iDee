@@ -1,0 +1,21 @@
+# Väravate kataloog ja kasutus (Arvutiministeerium)
+
+> Catalogue of 35 verified data gates (Estonia, EU, neighbours, world) with deep matrix:
+> capabilities, API/MCP/SPARQL/RSS modes, licence, history, passive fingerprint, access cards.
+> Companion page explains how to use each gate, send data, and what to preserve.
+> Machine data beside every page. Checked 2026-12-29. Estonian first, English summaries.
+
+## Kataloog
+- [Väravate kataloog](https://idee-varavad-eesti1.vercel.app/): 35 gates, search and filters, deep matrix per gate
+- [register.json](https://idee-varavad-eesti1.vercel.app/register.json): full machine register
+- [register.txt](https://idee-varavad-eesti1.vercel.app/register.txt): raw text register
+- [RSS](https://idee-varavad-eesti1.vercel.app/feed.xml): gate feed
+- [access-cards.json](https://idee-varavad-eesti1.vercel.app/access-cards.json): account x gate access matrix, no secrets
+
+## Kasutus
+- [Väravate kasutus](https://idee-varavad-kasutus-eesti1.vercel.app/): how to use, send, preserve; publish-ourselves routes; discoverability chain
+- [kasutus register.json](https://idee-varavad-kasutus-eesti1.vercel.app/register.json): usage register
+- [kasutus RSS](https://idee-varavad-kasutus-eesti1.vercel.app/feed.xml): usage feed
+
+## Optional
+- Old versions vana-v1.html ... on both sites, labelled, kept as history.
