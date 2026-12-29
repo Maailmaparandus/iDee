@@ -1,0 +1,55 @@
+{
+ "schema_version": "1.0",
+ "record_id": "scan-example-ee-andmed-eesti-20261229",
+ "source_service": "iDee passive public check (v4 evidence)",
+ "source_operator": "Arvutiministeerium catalogue worker",
+ "scanned_at": "2026-12-29T00:00:00+02:00",
+ "target": {
+  "gate_id": "ee-andmed-eesti",
+  "domain": "andmed.eesti.ee",
+  "ip": null,
+  "description": "Example record built from existing v4 evidence; no new scan performed."
+ },
+ "authorisation": {
+  "basis": "passive-public",
+  "note": "HTTP headers, TLS certificate, DNS and robots/sitemap presence only; no port scan.",
+  "authorised_by": null,
+  "valid_until": null
+ },
+ "method_tier": 0,
+ "findings": {
+  "ports": [],
+  "services": [
+   "https"
+  ],
+  "os_hint": null,
+  "tls": {
+   "version": "TLSv1.3",
+   "issuer": "Google Trust Services",
+   "expiry": "Feb  9 11:26:41 2027 GMT",
+   "san_count": null
+  },
+  "http": {
+   "status": 200,
+   "server_header": "cloudflare",
+   "security_headers": [
+    "strict-transport-security",
+    "content-security-policy",
+    "x-frame-options",
+    "x-content-type-options",
+    "permissions-policy"
+   ]
+  },
+  "notes": "Example only."
+ },
+ "raw_file": {
+  "filename": "2026-12-29_ee-andmed-eesti_passive-public.example.json",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "bytes": null
+ },
+ "licence": {
+  "store": true,
+  "publish": true,
+  "terms": "Own passive observation, publishable."
+ }
+}

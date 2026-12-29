@@ -2,7 +2,7 @@
  "register": "varavad-register",
  "name": "Väravate kataloog",
  "created": "2026-12-29",
- "updates": 2,
+ "updates": 3,
  "owner_instruction": "2026-12-29: our own catalogue+frontend over all gates, online and offline, weekly update for new gates and which foreign gates fit; separate project, GitHubbed, expandable. Arvutiministeerium master archive + access cards.",
  "tiers": {
   "curated": "this register, each gate evidence-checked",
@@ -2381,5 +2381,5 @@
    }
   }
  ],
- "deep_matrix_note": "v4 2026-12-29: per-gate deep matrix (operator, allows, modes, counts, history, cross-registry, passive fingerprint). Unknown marked unknown, never invented. No port scans of third parties."
+ "deep_matrix_note": "v4 2026-12-29: per-gate deep matrix (operator, allows, modes, counts, history, cross-registry, passive fingerprint). Unknown marked unknown, never invented. No port scans of third parties. v5 2026-12-29: nerd show-more layers + highlighted fingerprint per gate from existing evidence; scan-ingest schema/inbox/validator ready before bigger scans; own-home self-scan kit. No third-party scanning."
 }

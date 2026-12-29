@@ -63,6 +63,32 @@ items = "".join(
 def esc(x): return html.escape(str(x if x is not None else ""))
 def yn(v):
     return {True: "jah", False: "ei"}.get(v, "kontrollimata")
+
+# v5: highlighted single fingerprint per gate, only from existing verified evidence
+_srv_counts = collections.Counter(g.get("fingerprint", {}).get("server_header") for g in gates)
+def highlight(g):
+    f = g.get("fingerprint", {}); srv = f.get("server_header", "")
+    sec = f.get("security_headers", [])
+    if srv and srv != "ei avaldata" and _srv_counts[srv] == 1:
+        return f"Serveripäis „{srv}“ — ainus selline kõigi {len(gates)} värava seas kataloogis."
+    if any("MCP" in m for m in g.get("machine", [])):
+        return f"MCP masinliides olemas ({', '.join(g['machine'])}) — AI saab otse küsida."
+    if len(sec) >= 6:
+        return f"{len(sec)} turvapäist näha — kataloogi tugevamaid päiseprofiile."
+    if f.get("tls_version") == "TLSv1.2":
+        return f"TLS ainult 1.2 (väljastaja {f.get('tls_issuer','')}) — enamik kataloogist on 1.3 peal."
+    if srv and srv != "ei avaldata":
+        return f"Serveripäis „{srv}“, TLS {f.get('tls_version','')} ({f.get('tls_issuer','')})."
+    if g.get("counts") and "kontrollimata" not in g["counts"]:
+        return f"Maht tõendiga: {g['counts']}."
+    if f.get("tls_issuer") and f.get("tls_issuer") != "teadmata":
+        return f"TLS {f.get('tls_version','')}, sertifikaadi väljastaja {f['tls_issuer']}, aegub {f.get('tls_expiry','')}."
+    return "Sõrmejälg osaliselt kontrollimata — ausalt märgitud, mitte välja mõeldud."
+# v5 raw ingest files beside page
+for _src, _dst in [(ROOT/"data/varavad-scan-inbox.schema.json", "scan-inbox-schema.json"),
+                   (ROOT/"data/scan-inbox/README.md", "scan-inbox-README.txt"),
+                   (ROOT/"data/scan-inbox/OWN-HOME-SELF-SCAN.md", "own-home-self-scan.txt")]:
+    if _src.exists(): shutil.copy(_src, OUT/_dst)
 cards = []
 for g in sorted(gates, key=lambda x: (x["country"] != "EE", x["country"], x["name"])):
     mach = " ".join(f'<span class="tag">{esc(m)}</span>' for m in g.get("machine", []))
@@ -76,6 +102,7 @@ for g in sorted(gates, key=lambda x: (x["country"] != "EE", x["country"], x["nam
 <h2><a href="{esc(g['url'])}" rel="noopener">{esc(g['name'])}</a></h2>
 <p>{esc(g.get('catalogue_what',''))}</p>
 <p class="tags">{mach}</p>
+{('<p class="hl"><b>Sõrmejälje pärl:</b> '+esc(highlight(g))+'</p>') if highlight(g) else ''}
 <ul>
 <li>Masinliides: {('<a href="'+esc(g['api_url'])+'" rel="noopener">'+esc(g['api_url'])+'</a>') if g.get('api_url') else 'eraldi API aadress kontrollimata'}</li>
 <li>Anonüümne lugemine: <b>{yn(g.get('anonymous_read'))}</b> · Kirjutamine kontoga: <b>{yn(g.get('auth_write'))}</b> · Offline eksport: <b>{yn(g.get('offline_export'))}</b></li>
@@ -92,6 +119,8 @@ for g in sorted(gates, key=lambda x: (x["country"] != "EE", x["country"], x["nam
 <li><b>Passiivne sõrmejälg</b> ({esc(g.get('fingerprint',{}).get('checked',''))}): HTTP {esc(g.get('fingerprint',{}).get('http_status',''))} · serveripäis {esc(g.get('fingerprint',{}).get('server_header',''))} · TLS {esc(g.get('fingerprint',{}).get('tls_version',''))}, väljastaja {esc(g.get('fingerprint',{}).get('tls_issuer',''))}, aegub {esc(g.get('fingerprint',{}).get('tls_expiry',''))} · DNS A kirjeid {esc(g.get('fingerprint',{}).get('dns_a_count',''))} · turvapäised {esc(', '.join(g.get('fingerprint',{}).get('security_headers',[])) or 'pole näha')} · robots.txt {esc(g.get('fingerprint',{}).get('robots_txt',''))} · sitemap {esc(g.get('fingerprint',{}).get('sitemap_xml',''))} · security.txt {esc(g.get('fingerprint',{}).get('wellknown_security_txt',''))} · olekuleht {esc(g.get('fingerprint',{}).get('status_page',''))} · avalik kood {esc(g.get('fingerprint',{}).get('public_code',''))}</li>
 </ul></details>
 <details><summary>Tõend</summary><p>{esc(g.get('evidence',''))}</p></details>
+<details><summary>Näita rohkem: nerd-kiht, kogu süvainfo just in case</summary>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:.82em">{esc(json.dumps(g, ensure_ascii=False, indent=1))}</pre></details>
 </article>''')
 countries = "".join(f'<option value="{esc(c)}">{esc(c)} ({n})</option>' for c, n in sorted(by_country.items()))
 
@@ -123,7 +152,19 @@ audit_sections = """<section class="card" style="margin-top:10px"><h2>Passiivne 
 <p>Süvaaudit, mille eest keegi võiks tulevikus maksta või mida sponsor toetaks: elusus ja vastamiskiirus, võimaluste maatriks (API/MCP/SPARQL/RSS/DCAT/bulk/offline), litsentsi selgus, muutuste valve (millal värav paremaks või halvemaks läks), ristregistrite kooskõla (data.europa.eu, dataportals, MCP register), passiivne sõrmejälg ja aruanne kuupäevadega tõenditega.</p>
 <p><b>Aus seis:</b> midagi ei ole veel müüdud ja ühtegi tasulist teenust ei ole loodud. See on kontseptsioon, mille alus on see kataloog.</p>
 <p><b>Omaniku visioon (kontrollimata):</b> linnapea.ee ja Euroopa kohalike institutsioonide ühendamine, hiljem maailmas — väravate kataloog ja audit oleks selle usalduskiht: iga kohalik institutsioon näeb, millised väravad on elus, mida need lubavad ja kes neid käitab.</p></section>"""
-_labels={1:'esimene kataloog',2:'sisult v1 koopia, õppetund',3:'otsingu parandus + ligipääsukaardid',4:'süvamaatriks + passiivne sõrmejälg + audititeenus'}
+
+ingest_sections = """<section class="card" style="margin-top:10px"><h2>Skanni-vastuvõtt on valmis enne suuri skanne</h2>
+<p>Suuremad ja professionaalsemad skannid tulevad hiljem teiste teenuste ja arvutite kaudu. Taristu on selleks <b>ette ehitatud</b>, et tulemused saaksid sisse tulla ja mahtuda: masinskeem, valideerija ja inbox-kaust on olemas, kuigi ühtegi võõrast skanni pole tehtud.</p>
+<ul>
+<li><b>Skeem:</b> <a href="scan-inbox-schema.json">scan-inbox-schema.json</a> — allikas, kuupäev, sihtvärav/domeen, <b>volituse alus kohustuslik</b> (oma süsteem / kirjalikult volitatud / avalik andmebaas / passiivne avalik), pordid/teenused/OS/TLS leiud, toorfaili viide SHA-256-ga, litsents salvestamiseks ja avaldamiseks.</li>
+<li><b>Valideerija:</b> <code>validate_scan_inbox.py</code> (testid 4/4: kehtiv näidis läbib, volituseta kirje kukub, saladusekujuline väärtus lükatakse tagasi, aste 2 nõuab oma/volitatud alust).</li>
+<li><b>Inbox:</b> <a href="scan-inbox-README.txt">scan-inbox-README.txt</a> — failinimi kuupäev_värav_allikas.json, sha256 manifest, kuidas teine teenus või arvuti tulemuse toimetab.</li>
+<li><b>Astmed jäävad:</b> 0 passiivne avalik, 1 viisakas põhi ainult avaldatud portidele, 2 aktiivne ainult oma või volitatud süsteemidel.</li>
+</ul></section>
+<section class="card" style="margin-top:10px"><h2>Oma kodu eneseskann</h2>
+<p>Omanik pakkus oma koduarvutit katseks. <b>Ruuteri tõttu</b> näeb väljast vaadates ainult ruuterit (NAT varjab arvuti), seest vaadates näeb arvuti oma teenuseid — mõlemad vaated on kasulikud ja lähevad kataloogi eraldi kirjetena, alusega <b>oma süsteem</b>.</p>
+<p>Komplekt: <a href="own-home-self-scan.txt">own-home-self-scan.txt</a> — Windows <code>Get-NetTCPConnection -State Listen</code>, Linux <code>ss -tulpn</code>, väljastvaade avalikest andmebaasidest omaniku enda aadressi kohta. Omanik käivitab ise; Muse omaniku IP-d ei skanni. Ruuteri tagant vähe infot saamine on hea uudis: NAT töötab. Väärtus on meetodi läbiproovimine oma süsteemil.</p></section>"""
+_labels={1:'esimene kataloog',2:'sisult v1 koopia, õppetund',3:'otsingu parandus + ligipääsukaardid',4:'süvamaatriks + passiivne sõrmejälg + audititeenus',5:'nerd-kihid + sõrmejälje pärl + skanni-vastuvõtt + koduskann'}
 versions = " · ".join([f'<a href="vana-v{i}.html">v{i} ({_labels.get(i,"")})</a>' for i in range(1, VERSION)] +
                        [f"<b>v{VERSION} (praegune, {_labels.get(VERSION,'')})</b>"]) if VERSION > 1 else f'<b><a href="./">v{VERSION} (praegune, esimene)</a></b>'
 page = f'''<!DOCTYPE html><html lang="et"><head><meta charset="utf-8">
@@ -145,6 +186,7 @@ select,button{{font-size:1em;padding:6px 9px}}
 .top{{display:flex;gap:8px;font-size:.82em;color:#555}} .cc{{font-weight:700;background:#0b6e4f;color:#fff;padding:0 6px}}
 .tag{{background:#e8f2ec;border:1px solid #b9d4c4;padding:0 6px;margin-right:4px;font-size:.85em}}
 body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
+.hl{{background:#fff8e6;border:1px solid #e3cf8f;padding:4px 8px}}
 .hidden{{display:none}} footer{{margin-top:14px;border-top:2px solid #d8d2c4;padding-top:8px;font-size:.9em}}
 </style></head><body>
 <header><h1>Väravate kataloog</h1>
@@ -160,7 +202,7 @@ body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
 <label><input type="checkbox" id="f-off"> offline eksport</label>
 <button id="big" aria-pressed="false">Suur tekst</button>
 <button id="fontminus" aria-label="Väiksem kiri">A-</button><button id="fontplus" aria-label="Suurem kiri">A+</button>
-<span id="count"></span></div><p>Meie oma kataloog ja frontend kõigist andmeväravatest: Eesti, Euroopa, naabrid ja maailm. Töötab ka <b>offline</b> — lae see üks HTML-fail alla ja ava ilma võrguta, andmed on faili sees. Uueneb kord nädalas: kas on uusi väravaid ja millised võõrad väravad meile sobiksid.</p>
+<span id="count"></span></div><p style="margin:2px 0">Eesti, Euroopa ja maailma andmeväravad, töötab ka <b>offline</b> ühe failina.</p>
 </header>
 <details class="card" style="margin-bottom:10px"><summary><b>Kui palju väravaid üldse on</b> (43 000+ kataloogi, 109 342 MCP serverit — ava täpsemalt)</summary>
 <p>Käsitsi kõiki üles lugeda ei saa ega tohi proovida. Maailmas on kümneid tuhandeid katalooge, seega on see leht <b>kureeritud kiht</b>: väravad, mida me ise kontrollisime ja mis iDeele sobivad. Selle all on <b>korjatavad registrid</b>, kust masin saab tuhandeid kirjeid, ja peal <b>nädalane radar</b>, mis vaatab, kas uusi väravaid on tekkinud.</p>
@@ -177,6 +219,7 @@ body.big{{font-size:19px;line-height:1.65;letter-spacing:.02em}}
 </main>
 <p id="empty" class="hidden">Ühtegi väravat ei leitud selle otsinguga. Proovi lühemat sõna või võta filtrid maha. Kui tead väravat, mida siin pole, on see järgmise nädala uuenduse kandidaat.</p>
 {audit_sections}
+{ingest_sections}
 {access_section}
 <footer><p>Versioonid: {versions}</p>
 <p>Allikas: <code>data/varavad-register.json</code>, iga värav kontrollitud kuupäevaga, tõend iga kaardi all. Kontrollimata väited on ausalt märgitud. Offline: salvesta leht (Ctrl+S) või lae register.json alla.</p></footer>

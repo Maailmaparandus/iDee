@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "varavad-scan-inbox.schema.json",
+  "title": "Väravate kataloog — external scan result inbox record",
+  "description": "One record per delivered scan result. Prepared 2026-12-29 before bigger scans arrive. No credential values ever; authorisation basis is mandatory.",
+  "type": "object",
+  "required": ["schema_version","record_id","source_service","scanned_at","target","authorisation","findings","raw_file","licence"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "record_id": {"type":"string","pattern":"^scan-[a-z0-9][a-z0-9-]{2,80}$"},
+    "source_service": {"type":"string","minLength":2,"description":"Service/computer/tool that produced the result, e.g. Shodan public data, Censys, owner LAN self-scan, named professional service."},
+    "source_operator": {"type":"string"},
+    "scanned_at": {"type":"string","format":"date-time"},
+    "delivered_at": {"type":"string","format":"date-time"},
+    "target": {
+      "type":"object","required":["domain"],
+      "properties":{
+        "gate_id":{"type":["string","null"],"description":"Gate id from varavad-register.json, or null if not yet in catalogue"},
+        "domain":{"type":"string","pattern":"^[a-z0-9.-]+\\.[a-z]{2,}$"},
+        "ip":{"type":["string","null"],"description":"Only if public or own system; never publish private LAN addresses of third parties"},
+        "description":{"type":"string"}
+      },"additionalProperties":false
+    },
+    "authorisation": {
+      "type":"object","required":["basis","note"],
+      "properties":{
+        "basis":{"enum":["own-system","written-authorised","public-database","passive-public"]},
+        "note":{"type":"string","minLength":8,"description":"Who authorised / which public database / passive method. Mandatory, no exceptions."},
+        "authorised_by":{"type":["string","null"]},
+        "valid_until":{"type":["string","null"],"format":"date"}
+      },"additionalProperties":false
+    },
+    "method_tier": {"enum":[0,1,2],"description":"0 passive public, 1 polite basic published ports, 2 active scan own/authorised only"},
+    "findings": {
+      "type":"object",
+      "properties":{
+        "ports":{"type":"array","items":{"type":"object","required":["port","protocol","state"],
+          "properties":{"port":{"type":"integer","minimum":1,"maximum":65535},
+            "protocol":{"enum":["tcp","udp"]},"state":{"enum":["open","closed","filtered","unknown"]},
+            "service":{"type":["string","null"]},"banner":{"type":["string","null"],"maxLength":500}},
+          "additionalProperties":false}},
+        "services":{"type":"array","items":{"type":"string"}},
+        "os_hint":{"type":["string","null"],"description":"Only what server/tool itself announced; mark guess as guess"},
+        "tls":{"type":"object","properties":{"version":{"type":["string","null"]},"issuer":{"type":["string","null"]},"expiry":{"type":["string","null"]},"san_count":{"type":["integer","null"]}},"additionalProperties":false},
+        "http":{"type":"object","properties":{"status":{"type":["integer","null"]},"server_header":{"type":["string","null"]},"security_headers":{"type":"array","items":{"type":"string"}}},"additionalProperties":false},
+        "notes":{"type":"string"}
+      },"additionalProperties":false
+    },
+    "raw_file": {
+      "type":"object","required":["filename","sha256"],
+      "properties":{"filename":{"type":"string","pattern":"^[A-Za-z0-9._-]+$"},
+        "sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "bytes":{"type":["integer","null"],"minimum":0}},
+      "additionalProperties":false
+    },
+    "licence": {
+      "type":"object","required":["store","publish"],
+      "properties":{"store":{"type":"boolean"},"publish":{"type":"boolean"},
+        "terms":{"type":"string","description":"Licence/terms under which result may be stored and published"}},
+      "additionalProperties":false
+    }
+  },
+  "additionalProperties": false
+}
