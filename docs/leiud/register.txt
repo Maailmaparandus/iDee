@@ -1,4 +1,4 @@
-iDee LEIUD - research register raw text, generated 2026-12-29 13:29 EET
+iDee LEIUD - research register raw text, generated 2026-12-29 14:28 EET
 109 entries: dead 1, inbox 22, parked 1, verified 85
 
 [RES-109] sTARTUp Day + sTARTUp Pitching (Tartu) | verified | score 64 | site | Estonia startup festival / pitching
@@ -307,14 +307,14 @@ iDee LEIUD - research register raw text, generated 2026-12-29 13:29 EET
   relations: RES-020 Sibling EE lists, counts differ by definition: 4,731 on-register here vs 1,500 Startup Estonia claim, RES-024 Built on Business Register + Tax Board public data; registry code is match key
   sources: 
 
-[RES-075] Goteo civic matchfunding (minimum/optimum, 40+40) | inbox | score 68 | site | monetisation / civic crowdfunding / matchfunding
+[RES-075] Goteo civic matchfunding (minimum/optimum, 40+40) | inbox | score 65 | site | monetisation / civic crowdfunding / matchfunding
   url: https://democratictech.fund/stories/goteo/
   why: Spanish non-profit civic crowdfunding since 2011: two 40-day rounds (all-or-nothing minimum, then optimum), collective returns under open licence required, contributions can be time/skills/materials not only money, and institutions matchfund crowd-selected projects (city/university adds to what community already funded).
   idee_use: Advances C10/C21/C03: steal minimum-vs-optimum budget + matchfunding call as an Art-iFact (institution pool, match ratio/cap, deadline) so a sponsor/city can amplify crowd intent without iDee holding money; in-kind needs beside EUR intent.
-  risk: COUNTER 2026-12-28: editorial selection before publication, open-licence/collective-return requirement, Spanish/tax context, ~EUR3,000 practical minimum in older FAQ, fee advertised-vs-terms conflict (4% vs 6%). Guard: steal mechanics (min/optimum, match pool, in-kind), link out only, verify primary terms before listing as a lane; never blocks C02.
-  licence/cost: Independent 2026 review: 6% commission on successful campaigns per Aug 2026 terms (homepage advertised 4%) + taxes/bank/PayPal; failed minimum = nothing charged. Primary Goteo page not fetched this run — fee conflict unresolved. | effort M | found 2026-12-28 by hourly scout
+  risk: COUNTER 2026-12-28: editorial selection before publication, open-licence/collective-return requirement, Spanish/tax context, ~EUR3,000 practical minimum in older FAQ, fee advertised-vs-terms conflict (4% vs 6%). Guard: steal mechanics (min/optimum, match pool, in-kind), link out only, verify primary terms before listing as a lane; never blocks C02. ADVANCE 2026-12-29 angle16: primary terms confirm 5% incl. matchfunding + CC BY-SA 3.0 content, but fee reports conflict (4/5/6/10%) and independent review could not re-confirm status Oct 2026 (bot check; live campaigns Aug 2026, latest operator figures Dec 2024: EUR21M+, 2022 funded, 84% reached minimum) - stays inbox, score 68->65. Matchfunding evidence: UOC/Scientific Data 487 campaigns ~75% reach goal, >90% with matchfunding, but institution collaboration is complex to manage. Editorial review before publication + contract/identity after funding + no delivery guarantee = amplification gate iDee must never copy at posting. Guard: steal min/optimum + match pool + in-kind mechanics for C10/C21, link out only, re-verify fee/aliveness before listing as a lane, never blocks C02.
+  licence/cost: Primary terms fetched 2026-12-29 (it.goteo.org/legal/terms, crawl 2026-08-05): 5% commission on total collected incl. matchfunding when minimum reached, bank/PayPal deducted too, no cost if minimum missed; platform content CC BY-SA 3.0, projects choose open licences. FEE CONFLICT unresolved: independent Dec 2026 review says Aug 2026 binding terms 6% (homepage advertised 4%), another 2026 listing cites 10% retention FAQ - do not quote a single fee until current primary FAQ/terms re-read live. | effort M | found 2026-12-28 by hourly scout
   relations: RES-073 Goteo matchfunding = institution amplifies crowd; fiscal host = custody/ledger — combine in C10 threshold moment
-  sources: https://democratictech.fund/stories/goteo/ https://crowdinform.com/en/crowdfunding-platforms/goteo https://pro.europeana.eu/index.php/post/goteo-and-the-case-for-match-funding
+  sources: https://democratictech.fund/stories/goteo/ https://crowdinform.com/en/crowdfunding-platforms/goteo https://pro.europeana.eu/index.php/post/goteo-and-the-case-for-match-funding https://it.goteo.org/legal/terms https://www.uoc.edu/en/news/2020/253-crowdfounding
 
 [RES-074] Liberapay (no-cut recurring donations) | verified | score 71 | site | monetisation / recurring donation / pledge-to-unclaimed
   url: https://liberapay.com/about/faq
