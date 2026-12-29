@@ -8,7 +8,7 @@ input,select,button{font:inherit;padding:6px 8px}.grid{display:grid;grid-templat
 .card{background:#fff;border:1px solid #d8d2c4;border-radius:8px;padding:10px 12px}p,li{margin:5px 0;max-width:65ch;overflow-wrap:anywhere}
 .big{font-size:19px;line-height:1.6}.big h3{font-size:20px}.big .meta{font-size:15px}</style></head><body>
 <header><h1>Väravate kasutus</h1>
-<p>Versioon 5 · uuendusi 1 · 2026-12-29 12:30 EET · <a href="https://idee-varavad-eesti1.vercel.app/">Väravate kataloog</a> · <a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a> · <a href="#hosting">Hostingu astmed</a></p>
+<p>Versioon 6 · uuendusi 1 · 2026-12-29 12:34 EET · <a href="https://idee-varavad-eesti1.vercel.app/">Väravate kataloog</a> · <a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a> · <a href="#hosting">Hostingu astmed</a> · <a href="https://idee-varavad-eesti1.vercel.app/api/mcp">MCP ots elus</a> · <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">sitemap</a></p>
 <p>Kataloog ütleb, mis väravad olemas on. See leht ütleb, kuidas inimene neid uksena kasutab: mis data kätte saab ja mis formaadis, kuhu saab ise data saata ja miks, ning mis data on ajatundlik ja tasub endale koopia salvestada enne kui kaob. Midagi päriselt ei saadetud, saatmine on ainult kirjeldatud.</p>
 <p><b>35 väravat · saatmine tõendatud 6 · elus testitud näiteid 11 · snapshotid 5</b></p>
 <div class="bar"><input id="q" type="search" placeholder="Otsi väravat, formaati, riiki" aria-label="Otsing">
@@ -416,14 +416,23 @@ input,select,button{font:inherit;padding:6px 8px}.grid{display:grid;grid-templat
 </ul>
 <h3>Meie tee ja kuukulu näited</h3>
 <ul>
-<li><b>Täna:</b> aste 0, 0 €/kuu. Lehed, register, RSS, MCP mustand paberil, jooksev server veel ehitada. Koormus on hinnanguliselt nii väike, et limiidid ei ole lähedal, mõõdetud analüütikat veel ei ole.</li>
+<li><b>Täna:</b> aste 0, 0 €/kuu. Lehed, register, RSS, MCP ots elus alates 2026-12-29 (/api/mcp, ainult lugemine), registrisse avaldamine järgmine samm. Koormus on hinnanguliselt nii väike, et limiidid ei ole lähedal, mõõdetud analüütikat veel ei ole.</li>
 <li><b>Esimene raha või sponsor:</b> aste 1, 20 $/kuu, või kohe aste 2 umbes 5 €/kuu, kui samal ajal on vaja alalist protsessi. Mõlemad korraga on ka mõistlik: Vercel ees, VPS taga.</li>
 <li><b>Audititeenus või kirjutav portaal:</b> aste 2 pluss varukoopiad (Hetzneri automaatne varukoopia on umbes 20% serveri hinnast, umbes 1 €/kuu) ja e-post eraldi (veebimajutus Start umbes 6,95 €/kuu aastamaksega). Kokku jämedalt 13–18 €/kuu käibemaksuta kogu taristu, domeeni hind lisaks.</li>
 <li><b>Asutuse leping SLA-ga:</b> aste 4, hind lepingu järgi.</li>
 </ul>
 <p><b>Oluline:</b> server.json, API kuju ja registri formaat jäävad igal astmel samaks. Aste vahetab ainult seda, kus kood jookseb, mitte seda, mida maailm näeb. Seepärast ei ole varakult odav aste lõks: MCP kirje registris ja API aadress jäävad samaks, kui ees on meie oma domeen; vercel.app alamdomeenil aadress masina vahetusega muutuks, seega oma domeen on selle lubaduse tingimus.</p>
 <p class="meta">Allikad, kontrollitud 2026-12-29, hinnad enne ostu uuesti kontrollida: Vercel Hobby/Pro piirid ja 20 $ Pro https://resilis.io/guides/vercel-pricing/ (kontrollitud 2026-12-25); GitHub Pages piirid https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits ; Hetzner VPS hinnad ja läbimüük https://cloudtally.eu/hetzner-cloud-prices (kontrollitud 2026-12-27) ja https://serverspotter.com/tool/hetzner-cloud ; Hetzner dedicated AX42 99 € https://vpsprovider.io/hetzner-vs-ovh (hinnad 2026-12-28); veebimajutus.ee paketid https://launchbox.lv/p/veebimajutus-ee (uuendatud 2026-12-25).</p>
-<h2>Versioonid</h2><p><a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · <a href="vana-v3.html">v3</a> · <a href="vana-v4.html">v4</a> avaldamispaketi kokkuvõte (jalg ukse vahel) · <a href="index.html">v5</a> hostingu astmekaart miinimumist maksimumini</p><p>Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
+<details open><summary><b>MCP ots elus, registrisse veel ei avalda — disainiarvustus</b></summary><h2>MCP ots elus, registrisse veel ei avalda</h2>
+<p>Omaniku otsus 2026-12-29: ots <code>https://idee-varavad-eesti1.vercel.app/api/mcp</code> on elus (ainult lugemine, anonüümne, tööriistad search_gates / get_gate / list_access_cards), llms.txt ja sitemap mõlemal lehel. Ametlikku MCP registrisse <b>veel ei avalda</b> — enne mõtleme nimed ja funktsioonid maksimaalselt ideaalseks, sest registrinimi on püsiv.</p>
+<ul>
+<li><b>Nimeruum:</b> soovitus <code>ee.startupideas/varavad</code> (domeenitõestus, püsivam kui GitHubi nimi); alternatiivid <code>ee.startupideas/data-gates</code> leitavuse jaoks ja <code>io.github.maailmaparandus/varavad</code>.</li>
+<li><b>Tööriistade nimed</b> inglise keeles verb_objekt jäävad: search_gates, get_gate, list_access_cards.</li>
+<li><b>Enne registrit lisada soovitus:</b> compare_gates ja audit_gate, siis on server tööriist, mitte ainult kataloog. Discoverability järgmises versioonis.</li>
+<li><b>Versioon:</b> 0.1.0 mustand elus; 1.0.0 alles registrisse minekul, kui komplekt otsustatud.</li>
+<li>Täielik arvustus valikute ja näidetega: publish-package/DESIGN-REVIEW.md GitHubis docs/varavad all.</li>
+</ul></details>
+<h2>Versioonid</h2><p><a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · <a href="vana-v3.html">v3</a> · <a href="vana-v4.html">v4</a> avaldamispaketi kokkuvõte (jalg ukse vahel) · <a href="vana-v5.html">v5</a> hostingu astmekaart · <a href="index.html">v6</a> MCP ots elus + llms.txt + sitemap</p><p>Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
 <script>
 const q=document.getElementById('q'),fs=document.getElementById('fsend'),fv=document.getElementById('fsave'),ff=document.getElementById('ffmt');
 function fold(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}

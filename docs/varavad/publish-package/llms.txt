@@ -17,5 +17,8 @@
 - [kasutus register.json](https://idee-varavad-kasutus-eesti1.vercel.app/register.json): usage register
 - [kasutus RSS](https://idee-varavad-kasutus-eesti1.vercel.app/feed.xml): usage feed
 
+## MCP (live 2026-12-29)
+- [MCP endpoint](https://idee-varavad-eesti1.vercel.app/api/mcp): read-only anonymous streamable-HTTP MCP, tools search_gates / get_gate / list_access_cards. POST JSON-RPC initialize, tools/list, tools/call. Registry publishing is the next step, not yet published.
+
 ## Optional
 - Old versions vana-v1.html ... on both sites, labelled, kept as history.
