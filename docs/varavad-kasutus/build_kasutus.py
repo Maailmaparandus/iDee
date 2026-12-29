@@ -100,7 +100,7 @@ snap=json.load(open(ROOT/"data/varavad-snapshots/manifest.json"))
 usage={"register":"varavad-kasutus","created":"2026-12-29","updates":3,"generated":now,
  "source":"data/varavad-register.json (35 väravat) + elus testid 2026-12-29",
  "rule":"midagi päriselt ei saadetud; saatmine ainult kirjeldatud. Salvestamine: ainult selge avatud litsents, väike näidis, päritolu+kuupäev; bulk kraapimist pole",
- "gates":rows,"snapshots":snap}
+ "gates":rows,"snapshots":snap,"hosting_tiers":{"checked":"2026-12-29","note":"hinnad enne ostu uuesti kontrollida","tiers":[{"tier":0,"name":"tasuta staatiline+funktsioonid Vercel Hobby/GitHub Pages","cost_eur_month":0,"limits":"100GB, 1M funktsioonikutset, mitteariline"},{"tier":1,"name":"Vercel Pro","cost_usd_month":20,"jump":"ariline kasutus"},{"tier":2,"name":"odav VPS Hetzner klass 2vCPU/4GB/20TB","cost_eur_month":"4-7","jump":"oma masin, alaline protsess, kirjutav DB"},{"tier":"side","name":"veebimajutus jagatud PHP/MySQL+e-post","cost_eur_month":"12-30","role":"domeen ja e-post, mitte API/MCP"},{"tier":3,"name":"dedicated AX42 klass 8 tuuma/64GB","cost_eur_month":99,"jump":"ainult moodetud kitsikus"},{"tier":4,"name":"HA/hallatud/enterprise SLA","cost_eur_month":"sadadest üles","jump":"lepingu noudel"}]}}
 (ROOT/"data/varavad-kasutus-register.json").write_text(json.dumps(usage,ensure_ascii=False,indent=1))
 shutil.copy(ROOT/"data/varavad-kasutus-register.json", OUT/"register.json")
 txt=[f"VARAVATE KASUTUS raw, generated {now} EET, gates {len(rows)}, send-capable verified {send_count}, tested {tested_count}"]
@@ -139,7 +139,7 @@ input,select,button{{font:inherit;padding:6px 8px}}.grid{{display:grid;grid-temp
 .card{{background:#fff;border:1px solid #d8d2c4;border-radius:8px;padding:10px 12px}}p,li{{margin:5px 0;max-width:65ch;overflow-wrap:anywhere}}
 .big{{font-size:19px;line-height:1.6}}.big h3{{font-size:20px}}.big .meta{{font-size:15px}}</style></head><body>
 <header><h1>Väravate kasutus</h1>
-<p>Versioon {VERSION} · uuendusi 1 · {now} EET · <a href="https://idee-varavad-eesti1.vercel.app/">Väravate kataloog</a> · <a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a></p>
+<p>Versioon {VERSION} · uuendusi 1 · {now} EET · <a href="https://idee-varavad-eesti1.vercel.app/">Väravate kataloog</a> · <a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a> · <a href="#hosting">Hostingu astmed</a></p>
 <p>Kataloog ütleb, mis väravad olemas on. See leht ütleb, kuidas inimene neid uksena kasutab: mis data kätte saab ja mis formaadis, kuhu saab ise data saata ja miks, ning mis data on ajatundlik ja tasub endale koopia salvestada enne kui kaob. Midagi päriselt ei saadetud, saatmine on ainult kirjeldatud.</p>
 <p><b>{len(rows)} väravat · saatmine tõendatud {send_count} · elus testitud näiteid {tested_count} · snapshotid {len(snap['snapshots'])}</b></p>
 <div class="bar"><input id="q" type="search" placeholder="Otsi väravat, formaati, riiki" aria-label="Otsing">
@@ -188,7 +188,58 @@ input,select,button{{font:inherit;padding:6px 8px}}.grid{{display:grid;grid-temp
 </ul>
 <p>Pakett: zip-tests/varavad/publish-package/ (README, server.json x2, dcat-ap-feed.jsonld, openapi.json, llms.txt, sitemap.xml, build_package.py). Omaniku klikid iga tee avaldamiseks on README lõpus eraldi loetletud. Midagi ei ole väljapoole avaldatud.</p>
 </details>
-<h2>Versioonid</h2><p><a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · <a href="vana-v3.html">v3</a> · v{VERSION} avaldamispaketi kokkuvõte (jalg ukse vahel)</p><p>v{VERSION} esimene kasutusleht: 35 väravat, saatmine, formaadid, salvestusprioriteet, testitud näited, snapshotid. Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
+<h2 id="hosting">Hostingu astmed: miinimumist maksimumini</h2>
+<p>Küsimus: kas meie serverid, API-d ja MCP vajavad kallist eriserverit või piisab tasuta, odavast VPS-ist, Verceli või GitHubi kontost või tavalisest veebimajutusest? Vastus: <b>praegu piisab tasuta astmest, kallis aste ei osta meile täna midagi juurde.</b> Aga astmed ja suured hüpped peavad olema kaardistatud, et iga hüpe tehakse õigel põhjusel, mitte hirmust või harjumusest. Hinnad kontrollitud 2026-12-29, iga hind on enne ostu uuesti kontrollida, hinnad liiguvad ja odavaimad plaanid müüakse läbi.</p>
+<div class="grid">
+<article class="card"><h3>Aste 0 — tasuta staatiline + funktsioonid: 0 €/kuu</h3>
+<p><b>Mis:</b> Vercel Hobby või GitHub Pages. Meie tänane kodu.</p>
+<p><b>Mis jookseb:</b> staatilised lehed, register JSON/RSS, otsing brauseris, üksikud API funktsioonid ja MCP ainult-lugemine funktsioonina, cron piiratud kujul.</p>
+<p><b>Piirid:</b> Vercel Hobby 100 GB liiklust ja 1 miljon funktsioonikutset kuus, 4 CPU-tundi; ainult isiklik ja mitteäriline kasutus, limiidi täitumisel funktsioon peatub kuu lõpuni. GitHub Pages: sait kuni 1 GB, pehme 100 GB liiklus, ainult staatiline, äriline SaaS ei ole lubatud.</p>
+<p><b>Meie koormus:</b> 35 värava register ja lehed on megabaidid, liiklus tuhandetes külastustes. Aste 0 katab meid varuga.</p>
+<p><b>Hüppe põhjus:</b> raha teenimine või sponsorlus, mis muudab kasutuse äriliseks; või limiit päriselt täis.</p></article>
+<article class="card"><h3>Aste 1 — Vercel Pro: 20 $/kuu</h3>
+<p><b>Mis:</b> sama platvorm, äriline kasutus lubatud, 20 $ kasutus krediiti sees, 1 TB liiklust.</p>
+<p><b>Mis jookseb:</b> kõik astme 0 asjad pluss pikemad funktsioonid, tiim, paremad logid. Andmebaas eraldi teenusena juurde, näiteks hallatud Postgres tasuta või odaval astmel.</p>
+<p><b>Piirid:</b> ikka funktsioonimudel: alalist protsessi, websocketi serverit ega rasket taustatööd ei ole; iga asi on päring ja vastus.</p>
+<p><b>Hüppe põhjus:</b> esimene maksev klient või sponsor; või funktsioonide limiidid hakkavad tööd segama. See on juriidiline hüpe, mitte tehniline.</p></article>
+<article class="card"><h3>Aste 2 — odav VPS: umbes 4–7 €/kuu</h3>
+<p><b>Mis:</b> Hetzneri klassi virtuaalserver, 2 vCPU, 4 GB RAM, 40 GB NVMe, 20 TB liiklust. Detsember 2026: vana CX22 umbes 4,5 €, uuem CX23 umbes 5,5 €, käibemaksuta; odavaim aste on korduvalt läbi müüdud ja hinnad tõusid 2026, seega hind ja saadavus enne ostu kontrollida.</p>
+<p><b>Mis jookseb:</b> kõik, mis ühel Linuxi masinal jookseb: API ja MCP alalise protsessina, Postgres andmebaas kirjutamisega, taustatöölised ja cron, websocketid, Zulip või muud teenused, skannide vastuvõtt ja töötlus. See on esimene aste, kus meil on oma masin.</p>
+<p><b>Piirid:</b> haldus on meie töö: uuendused, varukoopiad, turve, seire. Üks masin on üks rikepunkt. E-post oma serverist on deliverability mõttes halb idee, e-post jääb eraldi teenuseks.</p>
+<p><b>Hüppe põhjus:</b> alaline protsess, kirjutav andmebaas oma kontrolli all, taustatööd, websocketid või audititeenus, mis peab ise tööd tegema. See on suurim võimekuse hüpe ja kõige odavam.</p></article>
+<article class="card"><h3>Kõrvaltee — tavaline veebimajutus: umbes 12–30 €/kuu</h3>
+<p><b>Mis:</b> jagatud majutus nagu veebimajutus.ee Standard umbes 11,95 €/kuu aastamaksega, Pluss 17,95 €, Preemium 23,95 €, käibemaksuta, kontrollitud 2026-12.</p>
+<p><b>Mis jookseb:</b> PHP ja MySQL/MariaDB, WordPress, e-post oma domeeniga, cron piiratud kujul. Hea domeeni, e-posti ja lihtsa PHP lehe jaoks, Eesti tugi ja arve.</p>
+<p><b>Piirid:</b> alalist Node protsessi, oma MCP serverit, websocketi ega vaba taustatööd ei ole; ressursid on jagatud ja piiratud. Meie API ja MCP jaoks vale tööriist, e-posti ja domeeni jaoks õige.</p>
+<p><b>Roll meie kaardil:</b> mitte redeliaste, vaid kõrvalteenus: domeenid ja e-post sealt, rakendus mujalt.</p></article>
+<article class="card"><h3>Aste 3 — dedicated server: umbes 99 €/kuu</h3>
+<p><b>Mis:</b> oma füüsiline masin, Hetzner AX42 klass: 8 tuuma, 64 GB RAM, 2×512 GB NVMe, piiramatu liiklus 1 Gbit. Detsember 2026 hind 99 €/kuu pluss 49 € seadistus, käibemaksuta. Vanad umbes 45 € hinnad on aegunud, odav ots kadus 2026 lineupist.</p>
+<p><b>Mis jookseb:</b> kõik astme 2 asjad suurelt: mitu teenust, suured andmebaasid, rasked arvutused, skannid, kohalikud mudelid väiksemas mahus.</p>
+<p><b>Piirid:</b> ikka üks masin ja üks rikepunkt, haldus meie töö. Raha eest saab võimsust, mitte töökindlust.</p>
+<p><b>Hüppe põhjus:</b> VPS jääb päriselt kitsaks: RAM, CPU või ketas täis mõõdetud koormusega, mitte tundega. Enne seda on dedicated raha raiskamine.</p></article>
+<article class="card"><h3>Aste 4 — HA, hallatud ja enterprise: sadadest eurodest üles</h3>
+<p><b>Mis:</b> mitu masinat, koormusjaotus, hallatud andmebaas varukoopiate ja automaatse taastumisega, seire ja valve, SLA leping, nõuetele vastavuse paberid.</p>
+<p><b>Mis jookseb:</b> teenus, mille kohta lubame klientidele või asutustele töökindlust protsentides ja vastame katkestuse eest.</p>
+<p><b>Piirid:</b> hind ja keerukus; vale varakult tehtuna sööb arenduse aja ja raha.</p>
+<p><b>Hüppe põhjus:</b> maksev asutus või leping, mis nõuab SLA-d, andmete asukohta või auditit. See hüpe tehakse kliendi nõudel ja kliendi rahaga, mitte ette.</p></article>
+</div>
+<h3>Suured hüpped ühes reas</h3>
+<ul>
+<li><b>0 → 1:</b> juriidiline hüpe, äriline kasutus. 20 $/kuu.</li>
+<li><b>1 → 2:</b> võimekuse hüpe, oma masin: alaline protsess, kirjutav andmebaas, taustatööd. Umbes 4–7 €/kuu, odavam kui aste 1, aga haldus meie peal.</li>
+<li><b>2 → 3:</b> võimsuse hüpe, ainult mõõdetud kitsikuse korral. Umbes 99 €/kuu.</li>
+<li><b>3 → 4:</b> lubaduse hüpe, töökindlus ja paberid lepinguga. Sadadest eurodest üles.</li>
+</ul>
+<h3>Meie tee ja kuukulu näited</h3>
+<ul>
+<li><b>Täna:</b> aste 0, 0 €/kuu. Lehed, register, RSS, MCP mustand funktsioonina. Koormus on nii väike, et limiidid ei ole lähedalgi.</li>
+<li><b>Esimene raha või sponsor:</b> aste 1, 20 $/kuu, või kohe aste 2 umbes 5 €/kuu, kui samal ajal on vaja alalist protsessi. Mõlemad korraga on ka mõistlik: Vercel ees, VPS taga.</li>
+<li><b>Audititeenus või kirjutav portaal:</b> aste 2 pluss varukoopiad umbes 1 €/kuu ja e-post eraldi umbes 7–12 €/kuu. Kokku umbes 12–18 €/kuu kogu taristu.</li>
+<li><b>Asutuse leping SLA-ga:</b> aste 4, hind lepingu järgi.</li>
+</ul>
+<p><b>Oluline:</b> server.json, API kuju ja registri formaat jäävad igal astmel samaks. Aste vahetab ainult seda, kus kood jookseb, mitte seda, mida maailm näeb. Seepärast ei ole varakult odav aste lõks: MCP kirje registris ja API aadress jäävad samaks, taga vahetub masin.</p>
+<p class="meta">Allikad, kontrollitud 2026-12-29, hinnad enne ostu uuesti kontrollida: Vercel Hobby/Pro piirid ja 20 $ Pro https://resilis.io/guides/vercel-pricing/ (kontrollitud 2026-12-25); GitHub Pages piirid https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits ; Hetzner VPS hinnad ja läbimüük https://cloudtally.eu/hetzner-cloud-prices (kontrollitud 2026-12-27) ja https://serverspotter.com/tool/hetzner-cloud ; Hetzner dedicated AX42 99 € https://vpsprovider.io/hetzner-vs-ovh (hinnad 2026-12-28); veebimajutus.ee paketid https://launchbox.lv/p/veebimajutus-ee (uuendatud 2026-12-25).</p>
+<h2>Versioonid</h2><p><a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · <a href="vana-v3.html">v3</a> · <a href="vana-v4.html">v4</a> avaldamispaketi kokkuvõte (jalg ukse vahel) · v{VERSION} hostingu astmekaart miinimumist maksimumini</p><p>Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
 <script>
 const q=document.getElementById('q'),fs=document.getElementById('fsend'),fv=document.getElementById('fsave'),ff=document.getElementById('ffmt');
 function fold(s){{return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')}}

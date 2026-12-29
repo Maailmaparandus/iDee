@@ -1,4 +1,4 @@
-VARAVATE KASUTUS raw, generated 2026-12-29 12:21 EET, gates 35, send-capable verified 6, tested 11
+VARAVATE KASUTUS raw, generated 2026-12-29 12:29 EET, gates 35, send-capable verified 6, tested 11
 
 ee-andmed-eesti | EE | Eesti andmete teabevärav (andmed.eesti.ee)
  use: veebis sirvimine ja otsing: https://andmed.eesti.ee/; küsi AI kaudu (MCP): AI otsib andmestikke sinu eest, vastus koos põhjendusega; API päring: masin küsib JSON-i, näidis-URL kaardil; RSS tellimus: uued kirjed tulevad ise kohale; bulk allalaadimine: kogu andmestik failina, töötab offline
