@@ -1,0 +1,682 @@
+{
+ "generated": "2026-12-29",
+ "version": 1,
+ "gates": [
+  {
+   "id": "ee-andmed-eesti",
+   "name": "Eesti andmete teabevärav (andmed.eesti.ee)",
+   "country": "EE",
+   "url": "https://andmed.eesti.ee/",
+   "api": "https://andmed.eesti.ee/api/mcp",
+   "machine": [
+    "MCP",
+    "REST API",
+    "RSS"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "ee-ariregister-avaandmed",
+   "name": "e-Äriregistri avaandmed (RIK)",
+   "country": "EE",
+   "url": "https://avaandmed.ariregister.rik.ee/",
+   "api": "https://ariregister.rik.ee/est/api/autocomplete?q=Bolt&company=true",
+   "machine": [
+    "REST API",
+    "CSV download",
+    "JSON download",
+    "XML download"
+   ],
+   "anon": true,
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "ee-statistikaamet-andmebaas",
+   "name": "Statistikaameti statistika andmebaas",
+   "country": "EE",
+   "url": "https://andmed.stat.ee/api/v1/et/stat",
+   "api": "https://andmed.stat.ee/api/v1/et/stat",
+   "machine": [
+    "REST API",
+    "CSV download"
+   ],
+   "anon": true,
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "ee-geoportaal-maaruum",
+   "name": "Maa- ja Ruumiameti geoportaal",
+   "country": "EE",
+   "url": "https://geoportaal.maaamet.ee/",
+   "api": "https://kaart.maaamet.ee/wms/alus?service=WMS&request=GetCapabilities",
+   "machine": [
+    "WMS",
+    "WFS"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "ee-keskkonnaportaal",
+   "name": "Keskkonnaportaal (Keskkonnaagentuur)",
+   "country": "EE",
+   "url": "https://keskkonnaportaal.ee/avaandmed",
+   "api": "https://keskkonnaandmed.envir.ee/f_kliima_element",
+   "machine": [
+    "REST API",
+    "WMS",
+    "WFS",
+    "CSV download",
+    "DCAT"
+   ],
+   "anon": true,
+   "licence": "CC-BY 4.0 (osa levitusi)"
+  },
+  {
+   "id": "ee-tai-tervisestatistika",
+   "name": "TAI tervisestatistika andmebaas",
+   "country": "EE",
+   "url": "https://statistika.tai.ee/",
+   "api": "https://statistika.tai.ee/api/v1/et/Andmebaas",
+   "machine": [
+    "REST API",
+    "CSV download"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "ee-riigi-teataja",
+   "name": "Riigi Teataja",
+   "country": "EE",
+   "url": "https://www.riigiteataja.ee/",
+   "api": "https://www.riigiteataja.ee/avaandmed/ERT/",
+   "machine": [
+    "XML download"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "ee-koodivaramu",
+   "name": "e-riigi koodivaramu",
+   "country": "EE",
+   "url": "https://koodivaramu.eesti.ee/",
+   "api": "https://koodivaramu.eesti.ee/api/v4/projects?per_page=1",
+   "machine": [
+    "REST API",
+    "Git"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "ee-digar-digilab",
+   "name": "DIGAR ja Rahvusraamatukogu Digilab",
+   "country": "EE",
+   "url": "https://www.digar.ee/",
+   "api": "https://data.digar.ee/repox/OAIHandler?verb=Identify",
+   "machine": [
+    "OAI-PMH",
+    "XML download",
+    "CSV download"
+   ],
+   "anon": true,
+   "licence": "CC0 1.0 (Digilabi metaandmed)"
+  },
+  {
+   "id": "ee-tallinn-avaandmed",
+   "name": "Tallinna avaandmete API",
+   "country": "EE",
+   "url": "https://avaandmed.tallinn.ee/",
+   "api": "https://avaandmed.tallinn.ee/",
+   "machine": [
+    "REST API"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "ee-x-tee-kataloog",
+   "name": "X-tee teenuste kataloog",
+   "country": "EE",
+   "url": "https://x-tee.ee/",
+   "api": "https://www.x-tee.ee/catalogue/EE/wsdls/index.json",
+   "machine": [
+    "WSDL",
+    "OpenAPI"
+   ],
+   "anon": "unverified",
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "eu-data-europa",
+   "name": "data.europa.eu",
+   "country": "EU",
+   "url": "https://data.europa.eu/en",
+   "api": "https://data.europa.eu/api/hub/search/search",
+   "machine": [
+    "REST API",
+    "SPARQL",
+    "DCAT-AP",
+    "MCP (third-party)"
+   ],
+   "anon": true,
+   "licence": "unverified (per-dataset)"
+  },
+  {
+   "id": "fi-avoindata",
+   "name": "avoindata.fi (Suomi.fi Open Data)",
+   "country": "FI",
+   "url": "https://www.avoindata.fi/en",
+   "api": "https://avoindata.suomi.fi/data/api/3/action/package_search?rows=1",
+   "machine": [
+    "CKAN API"
+   ],
+   "anon": "unverified",
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "se-dataportal",
+   "name": "Sveriges dataportal (dataportal.se)",
+   "country": "SE",
+   "url": "https://www.dataportal.se/en",
+   "api": "https://admin.dataportal.se/store/search?type=solr&query=rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset&limit=1",
+   "machine": [
+    "REST API",
+    "SPARQL",
+    "DCAT-AP"
+   ],
+   "anon": true,
+   "licence": "unverified (per-dataset)"
+  },
+  {
+   "id": "lv-data-gov",
+   "name": "data.gov.lv",
+   "country": "LV",
+   "url": "https://data.gov.lv/eng",
+   "api": "https://data.gov.lv/dati/eng/api/3/action/package_search?rows=1",
+   "machine": [
+    "CKAN API"
+   ],
+   "anon": true,
+   "licence": "CC0-1.0 näidistes; per-dataset"
+  },
+  {
+   "id": "de-govdata",
+   "name": "GovData (govdata.de)",
+   "country": "DE",
+   "url": "https://www.govdata.de/",
+   "api": "https://www.govdata.de/ckan/api/3/action/package_search?rows=1",
+   "machine": [
+    "CKAN API",
+    "DCAT-AP"
+   ],
+   "anon": true,
+   "licence": "Datenlizenz Deutschland Zero 2.0 näidistes"
+  },
+  {
+   "id": "nl-data-overheid",
+   "name": "data.overheid.nl",
+   "country": "NL",
+   "url": "https://data.overheid.nl/en",
+   "api": "https://data.overheid.nl/data/api/3/action/package_search?rows=1",
+   "machine": [
+    "CKAN API"
+   ],
+   "anon": true,
+   "licence": "CC-BY 4.0 näidistes"
+  },
+  {
+   "id": "dk-opendata",
+   "name": "Open Data DK (opendata.dk)",
+   "country": "DK",
+   "url": "https://www.opendata.dk/",
+   "api": "https://admin.opendata.dk/api/3/action/package_search?rows=1",
+   "machine": [
+    "CKAN API"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "no-data-norge",
+   "name": "data.norge.no (Felles datakatalog)",
+   "country": "NO",
+   "url": "https://data.norge.no/en",
+   "api": "https://search.api.fellesdatakatalog.digdir.no/search/datasets",
+   "machine": [
+    "REST API",
+    "SPARQL",
+    "DCAT-AP",
+    "MCP (third-party)"
+   ],
+   "anon": true,
+   "licence": "unverified (per-dataset)"
+  },
+  {
+   "id": "pl-dane-gov",
+   "name": "Otwarte Dane (dane.gov.pl)",
+   "country": "PL",
+   "url": "https://dane.gov.pl/en",
+   "api": "https://api.dane.gov.pl/1.4/datasets?per_page=1",
+   "machine": [
+    "REST API"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "fr-data-gouv",
+   "name": "data.gouv.fr",
+   "country": "FR",
+   "url": "https://www.data.gouv.fr/",
+   "api": "https://www.data.gouv.fr/api/1/datasets/?page_size=1",
+   "machine": [
+    "REST API"
+   ],
+   "anon": true,
+   "licence": "lov2 näidises"
+  },
+  {
+   "id": "es-datos-gob",
+   "name": "datos.gob.es",
+   "country": "ES",
+   "url": "https://datos.gob.es/en",
+   "api": "https://datos.gob.es/apidata/catalog/dataset/title.json?_pageSize=1",
+   "machine": [
+    "REST API",
+    "DCAT-AP"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "ie-data-gov",
+   "name": "data.gov.ie",
+   "country": "IE",
+   "url": "https://data.gov.ie/",
+   "api": "https://data.gov.ie/api/3/action/package_search?rows=1",
+   "machine": [
+    "CKAN API"
+   ],
+   "anon": true,
+   "licence": "Segu näidistes: CC-BY-4.0 jt"
+  },
+  {
+   "id": "cz-data-gov",
+   "name": "Národní katalog otevřených dat (data.gov.cz)",
+   "country": "CZ",
+   "url": "https://data.gov.cz/english/",
+   "api": "https://data.gov.cz/sparql",
+   "machine": [
+    "SPARQL",
+    "DCAT-AP"
+   ],
+   "anon": "unverified",
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "uk-data-gov-uk",
+   "name": "data.gov.uk / National Data Library",
+   "country": "UK",
+   "url": "https://data.gov.uk/",
+   "api": "https://data.gov.uk/api/3/action/package_search?rows=1",
+   "machine": [
+    "CKAN API",
+    "REST API"
+   ],
+   "anon": true,
+   "licence": "Open Government Licence v3.0 saidile; iga andmekogu litsents eraldi kontrollida"
+  },
+  {
+   "id": "us-data-gov",
+   "name": "Data.gov / catalog.data.gov",
+   "country": "US",
+   "url": "https://data.gov/",
+   "api": "",
+   "machine": [
+    "REST API"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "ca-open-canada",
+   "name": "Open Government Canada",
+   "country": "CA",
+   "url": "https://open.canada.ca/en/open-data",
+   "api": "https://open.canada.ca/data/api/3/action/package_search?rows=1",
+   "machine": [
+    "CKAN API",
+    "REST API"
+   ],
+   "anon": true,
+   "licence": "Open Government Licence - Canada (esimese kirje license_title curl-vastuses)"
+  },
+  {
+   "id": "sg-data-gov-sg",
+   "name": "data.gov.sg",
+   "country": "SG",
+   "url": "https://data.gov.sg/",
+   "api": "https://api-production.data.gov.sg/v2/public/api/datasets?limit=1",
+   "machine": [
+    "REST API"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "world-world-bank",
+   "name": "World Bank Data",
+   "country": "GLOBAL",
+   "url": "https://data.worldbank.org/",
+   "api": "https://api.worldbank.org/v2/country/EE?format=json",
+   "machine": [
+    "REST API"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "eu-eurostat",
+   "name": "Eurostat",
+   "country": "EU",
+   "url": "https://ec.europa.eu/eurostat",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=en&geo=EE&time=2023",
+   "machine": [
+    "REST API",
+    "JSON-stat"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "world-openstreetmap-overpass",
+   "name": "OpenStreetMap / Overpass API",
+   "country": "GLOBAL",
+   "url": "https://overpass-api.de/",
+   "api": "https://overpass-api.de/api/interpreter",
+   "machine": [
+    "REST API",
+    "Overpass QL",
+    "XML API"
+   ],
+   "anon": true,
+   "licence": "ODbL (Overpass vastuse copyright ja OSM capabilities license link)"
+  },
+  {
+   "id": "world-wikidata",
+   "name": "Wikidata Query Service",
+   "country": "GLOBAL",
+   "url": "https://query.wikidata.org/",
+   "api": "https://query.wikidata.org/sparql",
+   "machine": [
+    "SPARQL",
+    "REST API",
+    "MCP",
+    "dumps"
+   ],
+   "anon": true,
+   "licence": "CC0 (Wikidata Data access leht otsingutulemuses)"
+  },
+  {
+   "id": "world-internet-archive",
+   "name": "Internet Archive",
+   "country": "GLOBAL",
+   "url": "https://archive.org/",
+   "api": "https://archive.org/advancedsearch.php?q=test&output=json&rows=1",
+   "machine": [
+    "REST API",
+    "advancedsearch JSON"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "world-github",
+   "name": "GitHub",
+   "country": "GLOBAL",
+   "url": "https://github.com/",
+   "api": "https://api.github.com/",
+   "machine": [
+    "REST API",
+    "MCP"
+   ],
+   "anon": true,
+   "licence": "kontrollimata"
+  },
+  {
+   "id": "world-hugging-face-datasets",
+   "name": "Hugging Face Datasets",
+   "country": "GLOBAL",
+   "url": "https://huggingface.co/",
+   "api": "https://huggingface.co/api/datasets?limit=1",
+   "machine": [
+    "REST API",
+    "MCP"
+   ],
+   "anon": true,
+   "licence": "iga andmekogu kaardil eraldi, cardData.license"
+  }
+ ],
+ "registries": [
+  {
+   "name": "OpenAlex",
+   "sector": "teadus",
+   "url": "https://openalex.org",
+   "mode": "veeb+API",
+   "api": "REST api.openalex.org",
+   "rss": "ei",
+   "anon": "jah, võti soovituslik"
+  },
+  {
+   "name": "ORCID",
+   "sector": "teadus",
+   "url": "https://orcid.org",
+   "mode": "veeb+API",
+   "api": "pub.orcid.org REST",
+   "rss": "ei",
+   "anon": "jah lugemine"
+  },
+  {
+   "name": "Crossref",
+   "sector": "teadus",
+   "url": "https://www.crossref.org",
+   "mode": "API",
+   "api": "api.crossref.org REST",
+   "rss": "jah (vood)",
+   "anon": "jah"
+  },
+  {
+   "name": "arXiv",
+   "sector": "teadus",
+   "url": "https://arxiv.org",
+   "mode": "veeb+API",
+   "api": "export.arxiv.org Atom",
+   "rss": "jah kategooriati",
+   "anon": "jah"
+  },
+  {
+   "name": "ETIS",
+   "sector": "teadus",
+   "url": "https://www.etis.ee",
+   "mode": "veeb",
+   "api": "avalik API piiratud",
+   "rss": "ei teada",
+   "anon": "jah sirvimine"
+  },
+  {
+   "name": "Europe PMC",
+   "sector": "tervis",
+   "url": "https://europepmc.org",
+   "mode": "veeb+API",
+   "api": "REST ebi.ac.uk",
+   "rss": "jah otsinguvoog",
+   "anon": "jah"
+  },
+  {
+   "name": "IAEA INIS",
+   "sector": "energia",
+   "url": "https://inis.iaea.org",
+   "mode": "veeb",
+   "api": "piiratud",
+   "rss": "ei",
+   "anon": "jah sirvimine"
+  },
+  {
+   "name": "IAEA PRIS",
+   "sector": "energia",
+   "url": "https://pris.iaea.org/PRIS/home.aspx",
+   "mode": "veeb",
+   "api": "ei avalikku",
+   "rss": "ei",
+   "anon": "jah"
+  },
+  {
+   "name": "ENTSO-E Transparency",
+   "sector": "energia",
+   "url": "https://transparency.entsoe.eu",
+   "mode": "veeb+API",
+   "api": "API võtmega",
+   "rss": "ei",
+   "anon": "veeb jah, API konto"
+  },
+  {
+   "name": "EUR-Lex",
+   "sector": "oigus",
+   "url": "https://eur-lex.europa.eu",
+   "mode": "veeb+API",
+   "api": "CELLAR/SPARQL",
+   "rss": "jah",
+   "anon": "jah"
+  },
+  {
+   "name": "Riigi Teataja",
+   "sector": "oigus",
+   "url": "https://www.riigiteataja.ee",
+   "mode": "veeb",
+   "api": "piiratud",
+   "rss": "jah",
+   "anon": "jah"
+  },
+  {
+   "name": "Espacenet",
+   "sector": "patendid",
+   "url": "https://worldwide.espacenet.com",
+   "mode": "veeb+API",
+   "api": "OPS API võtmega",
+   "rss": "ei",
+   "anon": "veeb jah"
+  },
+  {
+   "name": "WIPO PatentScope",
+   "sector": "patendid",
+   "url": "https://patentscope.wipo.int",
+   "mode": "veeb",
+   "api": "piiratud",
+   "rss": "jah otsing",
+   "anon": "jah"
+  },
+  {
+   "name": "OpenCorporates",
+   "sector": "ettevotted",
+   "url": "https://opencorporates.com",
+   "mode": "veeb+API",
+   "api": "API võtmega",
+   "rss": "ei",
+   "anon": "veeb jah"
+  },
+  {
+   "name": "GLEIF LEI",
+   "sector": "ettevotted",
+   "url": "https://www.gleif.org",
+   "mode": "API",
+   "api": "api.gleif.org REST",
+   "rss": "ei",
+   "anon": "jah"
+  },
+  {
+   "name": "GeoNames",
+   "sector": "geo",
+   "url": "https://www.geonames.org",
+   "mode": "veeb+API",
+   "api": "API kasutajanimega",
+   "rss": "ei",
+   "anon": "veeb jah"
+  },
+  {
+   "name": "OSM Nominatim",
+   "sector": "geo",
+   "url": "https://nominatim.openstreetmap.org",
+   "mode": "API",
+   "api": "REST",
+   "rss": "ei",
+   "anon": "jah piiranguga"
+  },
+  {
+   "name": "ClinicalTrials.gov",
+   "sector": "tervis",
+   "url": "https://clinicaltrials.gov",
+   "mode": "veeb+API",
+   "api": "REST v2",
+   "rss": "jah",
+   "anon": "jah"
+  },
+  {
+   "name": "npm registry",
+   "sector": "tarkvara",
+   "url": "https://www.npmjs.com",
+   "mode": "API",
+   "api": "registry.npmjs.org",
+   "rss": "jah",
+   "anon": "jah"
+  },
+  {
+   "name": "PyPI",
+   "sector": "tarkvara",
+   "url": "https://pypi.org",
+   "mode": "API",
+   "api": "pypi.org JSON API",
+   "rss": "jah",
+   "anon": "jah"
+  },
+  {
+   "name": "Docker Hub",
+   "sector": "tarkvara",
+   "url": "https://hub.docker.com",
+   "mode": "veeb+API",
+   "api": "hub.docker.com/v2",
+   "rss": "ei",
+   "anon": "jah lugemine"
+  },
+  {
+   "name": "Hugging Face",
+   "sector": "ai",
+   "url": "https://huggingface.co",
+   "mode": "veeb+API",
+   "api": "huggingface.co/api",
+   "rss": "ei",
+   "anon": "jah lugemine"
+  },
+  {
+   "name": "Wikidata",
+   "sector": "teadus",
+   "url": "https://www.wikidata.org",
+   "mode": "veeb+API+SPARQL",
+   "api": "wbsearchentities + SPARQL",
+   "rss": "jah",
+   "anon": "jah"
+  },
+  {
+   "name": "data.europa.eu",
+   "sector": "andmed",
+   "url": "https://data.europa.eu",
+   "mode": "veeb+API",
+   "api": "hub search API",
+   "rss": "jah",
+   "anon": "jah"
+  }
+ ]
+}

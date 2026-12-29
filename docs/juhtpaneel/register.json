@@ -152,6 +152,26 @@
    "checked": "2026-12-29"
   },
   {
+   "name": "Endpointide tester",
+   "url": "https://idee-tester-eesti1.vercel.app/",
+   "version": "v1",
+   "status": 200,
+   "purpose": "Käivita endpointid ise, aadressiread, andmebaasi loogika",
+   "github": "eeldatav koht Maailmaparandus/iDee docs/tester",
+   "drive": "Startupideas-mirror (enamikul)",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "Registrite register ja päevaleiud",
+   "url": "https://idee-registrid-eesti1.vercel.app/",
+   "version": "v2",
+   "status": 200,
+   "purpose": "24 maailma registrit, sektorivood RSS, professori kaart",
+   "github": "eeldatav koht Maailmaparandus/iDee docs/registrid",
+   "drive": "Startupideas-mirror (enamikul)",
+   "checked": "2026-12-29"
+  },
+  {
    "name": "Zip-tests",
    "url": "https://idee-zip-tests-eesti1.vercel.app/",
    "version": "-",
@@ -185,8 +205,1993 @@
   "namespace_draft": "ee.startupideas/varavad",
   "registry": "mitte avaldatud"
  },
- "endpoints": [],
- "endpoints_note": "registrifailis kirjeid veel 0 (2026-12-29); lehel käsitsi kirjas 1 elus MCP ots, register lisandub järgmises versioonis",
+ "endpoints": [
+  {
+   "id": "varavad",
+   "name": "Väravate kataloog",
+   "namespace_draft": "ee.startupideas/varavad",
+   "english_alias": "ee.startupideas/data-gates",
+   "status": "live",
+   "url": "https://idee-varavad-eesti1.vercel.app/",
+   "description": "35 väravat süvamaatriksiga",
+   "tools_draft": [
+    "search_gates",
+    "get_gate",
+    "list_access_cards"
+   ],
+   "demo": "https://idee-varavad-eesti1.vercel.app/api/mcp",
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 100,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/varavad",
+    "description": "35 väravat süvamaatriksiga",
+    "version": "1.0.0",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://idee-varavad-eesti1.vercel.app/api/mcp"
+     }
+    ]
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "varavad-kasutus",
+   "name": "Väravate kasutus",
+   "namespace_draft": "ee.startupideas/varavad-kasutus",
+   "english_alias": "ee.startupideas/gate-usage",
+   "status": "live",
+   "url": "https://idee-varavad-kasutus-eesti1.vercel.app/",
+   "description": "kasutus/saada/säilita/hosting",
+   "tools_draft": [
+    "gate_usage",
+    "send_routes",
+    "save_priority"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/varavad-kasutus",
+    "description": "kasutus/saada/säilita/hosting",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "aadressid",
+   "name": "Aadresside arhitektuur",
+   "namespace_draft": "ee.startupideas/aadressid",
+   "english_alias": "ee.startupideas/addresses",
+   "status": "live",
+   "url": "https://idee-aadressid-eesti1.vercel.app/",
+   "description": "namespace/domeenid/maakonnad",
+   "tools_draft": [
+    "check_name",
+    "list_domains",
+    "county_scheme"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/aadressid",
+    "description": "namespace/domeenid/maakonnad",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "uuringud",
+   "name": "Süvauuringud",
+   "namespace_draft": "ee.startupideas/uuringud",
+   "english_alias": "ee.startupideas/deep-research",
+   "status": "live",
+   "url": "https://idee-uuringud-eesti1.vercel.app/",
+   "description": "deep research lineage 18 jooksu",
+   "tools_draft": [
+    "search_runs",
+    "get_cluster",
+    "lineage"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/uuringud",
+    "description": "deep research lineage 18 jooksu",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "leiud",
+   "name": "Leiud / research register",
+   "namespace_draft": "ee.startupideas/leiud",
+   "english_alias": "ee.startupideas/research",
+   "status": "live",
+   "url": "https://idee-leiud-eesti1.vercel.app/",
+   "description": "109 research kirjet",
+   "tools_draft": [
+    "search_research",
+    "get_entry"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/leiud",
+    "description": "109 research kirjet",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "loimed",
+   "name": "Lõimed",
+   "namespace_draft": "ee.startupideas/loimed",
+   "english_alias": "ee.startupideas/threads",
+   "status": "live",
+   "url": "https://idee-loimed-eesti1.vercel.app/",
+   "description": "thread logid/tulemused",
+   "tools_draft": [
+    "list_threads",
+    "get_thread"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/loimed",
+    "description": "thread logid/tulemused",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "info",
+   "name": "Info koondleht",
+   "namespace_draft": "ee.startupideas/info",
+   "english_alias": "ee.startupideas/info-hub",
+   "status": "live",
+   "url": "https://idee-info-eesti1.vercel.app/",
+   "description": "kõik lehed + paremaks",
+   "tools_draft": [
+    "list_pages",
+    "paremaks_board"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/info",
+    "description": "kõik lehed + paremaks",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "tere",
+   "name": "Tere uus AI",
+   "namespace_draft": "ee.startupideas/tere",
+   "english_alias": "ee.startupideas/incoming-ai",
+   "status": "live",
+   "url": "https://idee-tere-eesti1.vercel.app/",
+   "description": "taustakiri Q1-Q50",
+   "tools_draft": [
+    "dossier",
+    "questions"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/tere",
+    "description": "taustakiri Q1-Q50",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "ligipaas",
+   "name": "Ligipääsuteed ja radarid",
+   "namespace_draft": "ee.startupideas/ligipaas",
+   "english_alias": "ee.startupideas/access-radars",
+   "status": "live",
+   "url": "https://idee-ligipaas-eesti1.vercel.app/",
+   "description": "11 radarit, ligipääsutasemed",
+   "tools_draft": [
+    "list_radars",
+    "access_levels"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/ligipaas",
+    "description": "11 radarit, ligipääsutasemed",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "tagasiside",
+   "name": "Tagasiside register",
+   "namespace_draft": "ee.startupideas/tagasiside",
+   "english_alias": "ee.startupideas/feedback",
+   "status": "live",
+   "url": "https://idee-tagasiside-eesti1.vercel.app/",
+   "description": "FB/BUG/DEV",
+   "tools_draft": [
+    "list_feedback",
+    "search_feedback"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/tagasiside",
+    "description": "FB/BUG/DEV",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "teostamata",
+   "name": "Teostamata aga tehtav",
+   "namespace_draft": "ee.startupideas/teostamata",
+   "english_alias": "ee.startupideas/unrealised",
+   "status": "live",
+   "url": "https://idee-teostamata-eesti1.vercel.app/",
+   "description": "40 unrealised ideed",
+   "tools_draft": [
+    "search_unrealised",
+    "get_idea"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/teostamata",
+    "description": "40 unrealised ideed",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "sword",
+   "name": "SWORD Explorer",
+   "namespace_draft": "ee.startupideas/sword",
+   "english_alias": "ee.startupideas/sword-modules",
+   "status": "live",
+   "url": "https://idee-sword-eesti1.vercel.app/",
+   "description": "2367 moodulit litsentsiklassidega",
+   "tools_draft": [
+    "search_modules",
+    "licence_class"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/sword",
+    "description": "2367 moodulit litsentsiklassidega",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "wanted-register",
+   "name": "FBI Most Wanted register (mitteametlik)",
+   "namespace_draft": "ee.kriminaalpolitsei/wanted-register",
+   "english_alias": "ee.startupideas/wanted-register",
+   "status": "draft",
+   "url": "https://idee-fbi-eesti1.vercel.app/",
+   "description": "57 kirjet, DCAT-AP/JSON/RSS/llms elus; MCP mustand search_wanted/get_entry/list_sources; mitteametlik, ametiasutust ei jäljendata; ATV/data.europa tõenäoliselt ei kvalifitseeru",
+   "tools_draft": [
+    "search_wanted",
+    "get_entry",
+    "list_sources"
+   ],
+   "demo": "https://idee-fbi-eesti1.vercel.app/register.json",
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/fbi",
+    "description": "57 kirjet register",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29",
+   "publish_ready": false
+  },
+  {
+   "id": "masinalaulud",
+   "name": "Masinalaulud",
+   "namespace_draft": "ee.startupideas/masinalaulud",
+   "english_alias": "ee.startupideas/machine-songs",
+   "status": "live",
+   "url": "https://idee-masinalaulud-eesti1.vercel.app/",
+   "description": "26 kaarti 4 kihiga",
+   "tools_draft": [
+    "list_songs",
+    "get_card"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/masinalaulud",
+    "description": "26 kaarti 4 kihiga",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "portaal",
+   "name": "iDee portaal",
+   "namespace_draft": "ee.startupideas/portaal",
+   "english_alias": "ee.startupideas/ideas-portal",
+   "status": "live",
+   "url": "https://idee-portaal-eesti1.vercel.app/",
+   "description": "ideede postitamine dry-run",
+   "tools_draft": [
+    "post_idea",
+    "search_ideas",
+    "get_passport"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/portaal",
+    "description": "ideede postitamine dry-run",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "kindad",
+   "name": "Kindad",
+   "namespace_draft": "ee.startupideas/kindad",
+   "english_alias": "ee.startupideas/kindad-links",
+   "status": "live",
+   "url": "https://idee-kindad.vercel.app/",
+   "description": "linkide kodu JSON",
+   "tools_draft": [
+    "list_links",
+    "export_json"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/kindad",
+    "description": "linkide kodu JSON",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "zip-tests",
+   "name": "Zip-tests",
+   "namespace_draft": "ee.startupideas/zip-tests",
+   "english_alias": "ee.startupideas/zip-tests",
+   "status": "live",
+   "url": "https://idee-zip-tests-eesti1.vercel.app/",
+   "description": "Kindad+Meigo vanad versioonid",
+   "tools_draft": [
+    "list_apps"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 89,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/zip-tests",
+    "description": "Kindad+Meigo vanad versioonid",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "varavad-mcp",
+   "name": "Väravate MCP ots",
+   "namespace_draft": "ee.startupideas/varavad-mcp",
+   "english_alias": "ee.startupideas/data-gates-mcp",
+   "status": "live",
+   "url": "https://idee-varavad-eesti1.vercel.app/api/mcp",
+   "description": "ainult-lugemine anonüümne MCP 0.1.0",
+   "tools_draft": [
+    "search_gates",
+    "get_gate",
+    "list_access_cards"
+   ],
+   "demo": "https://idee-varavad-eesti1.vercel.app/api/mcp",
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 100,
+   "publish_ready_draft": true,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/varavad-mcp",
+    "description": "ainult-lugemine anonüümne MCP 0.1.0",
+    "version": "1.0.0",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://idee-varavad-eesti1.vercel.app/api/mcp"
+     }
+    ]
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "ideas-api",
+   "name": "iDee ideede API",
+   "namespace_draft": "ee.startupideas/ideas-api",
+   "english_alias": "ee.startupideas/ideas",
+   "status": "draft",
+   "url": null,
+   "description": "POST /api/ideas dry-run, passport, family",
+   "tools_draft": [
+    "post_idea",
+    "search_ideas",
+    "get_passport",
+    "family"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/ideas-api",
+    "description": "POST /api/ideas dry-run, passport, family",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "research-mcp",
+   "name": "Research MCP",
+   "namespace_draft": "ee.startupideas/research-mcp",
+   "english_alias": "ee.startupideas/research-mcp",
+   "status": "draft",
+   "url": null,
+   "description": "109 kirjet masinotsing",
+   "tools_draft": [
+    "search_research",
+    "get_entry",
+    "similar"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/research-mcp",
+    "description": "109 kirjet masinotsing",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "unrealised-mcp",
+   "name": "Unrealised MCP",
+   "namespace_draft": "ee.startupideas/unrealised-mcp",
+   "english_alias": "ee.startupideas/unrealised-mcp",
+   "status": "draft",
+   "url": null,
+   "description": "40 ideed lanes",
+   "tools_draft": [
+    "search_unrealised",
+    "pilot_status"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/unrealised-mcp",
+    "description": "40 ideed lanes",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "sword-mcp",
+   "name": "SWORD MCP",
+   "namespace_draft": "ee.startupideas/sword-mcp",
+   "english_alias": "ee.startupideas/sword-mcp",
+   "status": "draft",
+   "url": null,
+   "description": "2367 moodulit",
+   "tools_draft": [
+    "search_modules",
+    "licence",
+    "manifest_diff"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/sword-mcp",
+    "description": "2367 moodulit",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "facts-mcp",
+   "name": "Facts/digest MCP",
+   "namespace_draft": "ee.startupideas/facts-mcp",
+   "english_alias": "ee.startupideas/facts",
+   "status": "draft",
+   "url": null,
+   "description": "17 fakti + digest",
+   "tools_draft": [
+    "latest_facts",
+    "search_facts"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/facts-mcp",
+    "description": "17 fakti + digest",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "access-cards-mcp",
+   "name": "Ligipääsukaardid MCP",
+   "namespace_draft": "ee.startupideas/access-cards-mcp",
+   "english_alias": "ee.startupideas/access-cards",
+   "status": "draft",
+   "url": null,
+   "description": "7 kaarti konto x värav",
+   "tools_draft": [
+    "list_access_cards",
+    "who_has_access"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/access-cards-mcp",
+    "description": "7 kaarti konto x värav",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "gate-audit",
+   "name": "Värava audit MCP",
+   "namespace_draft": "ee.startupideas/gate-audit",
+   "english_alias": "ee.startupideas/gate-audit",
+   "status": "draft",
+   "url": null,
+   "description": "compare+audit tööriistad enne registrit",
+   "tools_draft": [
+    "compare_gates",
+    "audit_gate",
+    "ip_dns_card"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/gate-audit",
+    "description": "compare+audit tööriistad enne registrit",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "ip-dns",
+   "name": "IP/DNS kaart MCP",
+   "namespace_draft": "ee.startupideas/ip-dns",
+   "english_alias": "ee.startupideas/ip-dns",
+   "status": "draft",
+   "url": null,
+   "description": "PTR/ASN/SAN/seotud domeenid 35 väraval",
+   "tools_draft": [
+    "ip_card",
+    "reverse_dns",
+    "related_domains",
+    "signals"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/ip-dns",
+    "description": "PTR/ASN/SAN/seotud domeenid 35 väraval",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "scan-inbox",
+   "name": "Skanni-vastuvõtt",
+   "namespace_draft": "ee.startupideas/scan-inbox",
+   "english_alias": "ee.startupideas/scan-inbox",
+   "status": "draft",
+   "url": null,
+   "description": "skeem+validaator 4/4",
+   "tools_draft": [
+    "submit_scan",
+    "validate_scan"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/scan-inbox",
+    "description": "skeem+validaator 4/4",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "dcat-feed",
+   "name": "DCAT-AP voog",
+   "namespace_draft": "ee.startupideas/dcat-feed",
+   "english_alias": "ee.startupideas/dcat-catalogue",
+   "status": "draft",
+   "url": null,
+   "description": "ATV/data.europa harvest mustand",
+   "tools_draft": [
+    "catalogue_dcat",
+    "datasets"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/dcat-feed",
+    "description": "ATV/data.europa harvest mustand",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "openapi-gates",
+   "name": "Gates OpenAPI",
+   "namespace_draft": "ee.startupideas/openapi-gates",
+   "english_alias": "ee.startupideas/gates-openapi",
+   "status": "draft",
+   "url": null,
+   "description": "OpenAPI 3.1 mustand",
+   "tools_draft": [
+    "GET /gates",
+    "GET /gates/{id}"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/openapi-gates",
+    "description": "OpenAPI 3.1 mustand",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "paremaks-mcp",
+   "name": "Paremaks MCP",
+   "namespace_draft": "ee.startupideas/paremaks-mcp",
+   "english_alias": "ee.startupideas/improvements",
+   "status": "draft",
+   "url": null,
+   "description": "18 kaarti",
+   "tools_draft": [
+    "list_improvements",
+    "add_candidate"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/paremaks-mcp",
+    "description": "18 kaarti",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "registry-audit",
+   "name": "Registri audit MCP",
+   "namespace_draft": "ee.startupideas/registry-audit",
+   "english_alias": "ee.startupideas/registry-audit",
+   "status": "draft",
+   "url": null,
+   "description": "docs/cards/registers audit",
+   "tools_draft": [
+    "audit_summary",
+    "drift"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/registry-audit",
+    "description": "docs/cards/registers audit",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "name-checker",
+   "name": "Nimekontrollija",
+   "namespace_draft": "ee.startupideas/name-checker",
+   "english_alias": "ee.startupideas/name-checker",
+   "status": "draft",
+   "url": null,
+   "description": "MCP registri nimede eluskontroll",
+   "tools_draft": [
+    "check_namespace",
+    "search_registry"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/name-checker",
+    "description": "MCP registri nimede eluskontroll",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "portal-lv",
+   "name": "Läti portaal",
+   "namespace_draft": "ee.startupideas/portal-lv",
+   "english_alias": "ee.startupideas/lv-portal",
+   "status": "planned",
+   "url": null,
+   "description": "riigiportaal skeemiga ee.startupideas/lv-portal",
+   "tools_draft": [
+    "search_ideas",
+    "gates",
+    "counties"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/portal-lv",
+    "description": "riigiportaal skeemiga ee.startupideas/lv-portal",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "portal-lt",
+   "name": "Leedu portaal",
+   "namespace_draft": "ee.startupideas/portal-lt",
+   "english_alias": "ee.startupideas/lt-portal",
+   "status": "planned",
+   "url": null,
+   "description": "riigiportaal skeemiga ee.startupideas/lt-portal",
+   "tools_draft": [
+    "search_ideas",
+    "gates",
+    "counties"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/portal-lt",
+    "description": "riigiportaal skeemiga ee.startupideas/lt-portal",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "portal-fi",
+   "name": "Soome portaal",
+   "namespace_draft": "ee.startupideas/portal-fi",
+   "english_alias": "ee.startupideas/fi-portal",
+   "status": "planned",
+   "url": null,
+   "description": "riigiportaal skeemiga ee.startupideas/fi-portal",
+   "tools_draft": [
+    "search_ideas",
+    "gates",
+    "counties"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/portal-fi",
+    "description": "riigiportaal skeemiga ee.startupideas/fi-portal",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "portal-se",
+   "name": "Rootsi portaal",
+   "namespace_draft": "ee.startupideas/portal-se",
+   "english_alias": "ee.startupideas/se-portal",
+   "status": "planned",
+   "url": null,
+   "description": "riigiportaal skeemiga ee.startupideas/se-portal",
+   "tools_draft": [
+    "search_ideas",
+    "gates",
+    "counties"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/portal-se",
+    "description": "riigiportaal skeemiga ee.startupideas/se-portal",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "portal-de",
+   "name": "Saksamaa portaal",
+   "namespace_draft": "ee.startupideas/portal-de",
+   "english_alias": "ee.startupideas/de-portal",
+   "status": "planned",
+   "url": null,
+   "description": "riigiportaal skeemiga ee.startupideas/de-portal",
+   "tools_draft": [
+    "search_ideas",
+    "gates",
+    "counties"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/portal-de",
+    "description": "riigiportaal skeemiga ee.startupideas/de-portal",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "portal-eu",
+   "name": "Euroopa portaal",
+   "namespace_draft": "ee.startupideas/portal-eu",
+   "english_alias": "ee.startupideas/eu-portal",
+   "status": "planned",
+   "url": null,
+   "description": "riigiportaal skeemiga ee.startupideas/eu-portal",
+   "tools_draft": [
+    "search_ideas",
+    "gates",
+    "counties"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/portal-eu",
+    "description": "riigiportaal skeemiga ee.startupideas/eu-portal",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-harjumaa",
+   "name": "Maakond: harjumaa",
+   "namespace_draft": "ee.startupideas/county-harjumaa",
+   "english_alias": "ee.startupideas/harjumaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/harjumaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-harjumaa",
+    "description": "linnapea skeem ee.linnapea/harjumaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-tartumaa",
+   "name": "Maakond: tartumaa",
+   "namespace_draft": "ee.startupideas/county-tartumaa",
+   "english_alias": "ee.startupideas/tartumaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/tartumaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-tartumaa",
+    "description": "linnapea skeem ee.linnapea/tartumaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-ida-virumaa",
+   "name": "Maakond: ida-virumaa",
+   "namespace_draft": "ee.startupideas/county-ida-virumaa",
+   "english_alias": "ee.startupideas/ida-virumaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/ida-virumaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-ida-virumaa",
+    "description": "linnapea skeem ee.linnapea/ida-virumaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-parnumaa",
+   "name": "Maakond: parnumaa",
+   "namespace_draft": "ee.startupideas/county-parnumaa",
+   "english_alias": "ee.startupideas/parnumaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/parnumaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-parnumaa",
+    "description": "linnapea skeem ee.linnapea/parnumaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-laane-virumaa",
+   "name": "Maakond: laane-virumaa",
+   "namespace_draft": "ee.startupideas/county-laane-virumaa",
+   "english_alias": "ee.startupideas/laane-virumaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/laane-virumaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-laane-virumaa",
+    "description": "linnapea skeem ee.linnapea/laane-virumaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-viljandimaa",
+   "name": "Maakond: viljandimaa",
+   "namespace_draft": "ee.startupideas/county-viljandimaa",
+   "english_alias": "ee.startupideas/viljandimaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/viljandimaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-viljandimaa",
+    "description": "linnapea skeem ee.linnapea/viljandimaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-raplamaa",
+   "name": "Maakond: raplamaa",
+   "namespace_draft": "ee.startupideas/county-raplamaa",
+   "english_alias": "ee.startupideas/raplamaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/raplamaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-raplamaa",
+    "description": "linnapea skeem ee.linnapea/raplamaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-vorumaa",
+   "name": "Maakond: vorumaa",
+   "namespace_draft": "ee.startupideas/county-vorumaa",
+   "english_alias": "ee.startupideas/vorumaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/vorumaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-vorumaa",
+    "description": "linnapea skeem ee.linnapea/vorumaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-saaremaa",
+   "name": "Maakond: saaremaa",
+   "namespace_draft": "ee.startupideas/county-saaremaa",
+   "english_alias": "ee.startupideas/saaremaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/saaremaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-saaremaa",
+    "description": "linnapea skeem ee.linnapea/saaremaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-jogevamaa",
+   "name": "Maakond: jogevamaa",
+   "namespace_draft": "ee.startupideas/county-jogevamaa",
+   "english_alias": "ee.startupideas/jogevamaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/jogevamaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-jogevamaa",
+    "description": "linnapea skeem ee.linnapea/jogevamaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-jarvamaa",
+   "name": "Maakond: jarvamaa",
+   "namespace_draft": "ee.startupideas/county-jarvamaa",
+   "english_alias": "ee.startupideas/jarvamaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/jarvamaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-jarvamaa",
+    "description": "linnapea skeem ee.linnapea/jarvamaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-valgamaa",
+   "name": "Maakond: valgamaa",
+   "namespace_draft": "ee.startupideas/county-valgamaa",
+   "english_alias": "ee.startupideas/valgamaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/valgamaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-valgamaa",
+    "description": "linnapea skeem ee.linnapea/valgamaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-polvamaa",
+   "name": "Maakond: polvamaa",
+   "namespace_draft": "ee.startupideas/county-polvamaa",
+   "english_alias": "ee.startupideas/polvamaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/polvamaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-polvamaa",
+    "description": "linnapea skeem ee.linnapea/polvamaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-laanemaa",
+   "name": "Maakond: laanemaa",
+   "namespace_draft": "ee.startupideas/county-laanemaa",
+   "english_alias": "ee.startupideas/laanemaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/laanemaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-laanemaa",
+    "description": "linnapea skeem ee.linnapea/laanemaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "county-hiiumaa",
+   "name": "Maakond: hiiumaa",
+   "namespace_draft": "ee.startupideas/county-hiiumaa",
+   "english_alias": "ee.startupideas/hiiumaa",
+   "status": "planned",
+   "url": null,
+   "description": "linnapea skeem ee.linnapea/hiiumaa",
+   "tools_draft": [
+    "local_ideas",
+    "local_gates",
+    "municipalities"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/county-hiiumaa",
+    "description": "linnapea skeem ee.linnapea/hiiumaa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "linnapea",
+   "name": "Linnapea.ee portaal",
+   "namespace_draft": "ee.startupideas/linnapea",
+   "english_alias": "ee.startupideas/mayor-portal",
+   "status": "planned",
+   "url": null,
+   "description": "kohalikud asutused Euroopa",
+   "tools_draft": [
+    "municipalities",
+    "local_ideas"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/linnapea",
+    "description": "kohalikud asutused Euroopa",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "arvutiministeerium",
+   "name": "Arvutiministeerium",
+   "namespace_draft": "ee.startupideas/arvutiministeerium",
+   "english_alias": "ee.startupideas/computer-ministry",
+   "status": "planned",
+   "url": null,
+   "description": "master arhiiv/audit teenus",
+   "tools_draft": [
+    "audit",
+    "gates",
+    "access_cards"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/arvutiministeerium",
+    "description": "master arhiiv/audit teenus",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "kriminaalpolitsei-osint",
+   "name": "Kriminaalpolitsei OSINT (mitteametlik)",
+   "namespace_draft": "ee.startupideas/kriminaalpolitsei-osint",
+   "english_alias": "ee.startupideas/osint-public",
+   "status": "planned",
+   "url": null,
+   "description": "avalikud allikad, mitteametlik märge",
+   "tools_draft": [
+    "public_sources",
+    "signals"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/kriminaalpolitsei-osint",
+    "description": "avalikud allikad, mitteametlik märge",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "partner-namespace",
+   "name": "Partnerite alamruum",
+   "namespace_draft": "ee.startupideas/partner-namespace",
+   "english_alias": "ee.startupideas/partner-apps",
+   "status": "planned",
+   "url": null,
+   "description": "partner saab ee.startupideas/<partner-app>",
+   "tools_draft": [
+    "reserve_name",
+    "partner_profile"
+   ],
+   "demo": null,
+   "licence_draft": "CC BY 4.0 (ettepanek, omanik kinnitab)",
+   "version_draft": "1.0.0 registrisse minekul; elus mustand 0.1.0",
+   "profile_completeness_pct": 78,
+   "publish_ready_draft": false,
+   "publish_checklist": [
+    "nimi valitud ja püsiv",
+    "tööriistad külmutatud 1.0",
+    "litsents kinnitatud",
+    "domeenitõestus (DNS TXT või /.well-known)",
+    "server.json valideeritud",
+    "ots vastab anonüümselt",
+    "veakujud + näited"
+   ],
+   "server_json_draft": {
+    "name": "ee.startupideas/partner-namespace",
+    "description": "partner saab ee.startupideas/<partner-app>",
+    "version": "1.0.0",
+    "remotes": []
+   },
+   "checked": "2026-12-29"
+  }
+ ],
+ "endpoints_note": "endpoints-register.json loetud",
  "chosen_namespaces": [
   {
    "namespace": "ee.startupideas/varavad",
