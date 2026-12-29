@@ -1,0 +1,130 @@
+#!/usr/bin/env python3
+"""idee-loimed: every thread's logs/results/pages on one findable page.
+Owner rule 2026-12-29: all threads doing good work put logs+results+pages
+on web pages as much as possible, in addition to raw text.
+Reads thread-watch-state.json (live status) + manual map below.
+Secret guard: build fails if star symbol or credential-looking value present."""
+import html, json, pathlib, re, sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+STATE = json.loads((ROOT/"data/thread-watch-state.json").read_text())
+DOC33 = (ROOT.parent/"goals/startupideas-idee-catalogue-build/files/33-loimevalve-15min-markmed.md").read_text()
+VERSION, UPDATES = 1, 1
+
+# name -> purpose, pages[(label,url)], docs, raw, withheld, click
+M = {
+"Conversation (main)": ("Pealõim: suund, otsused, koondklõpsud, hommikune ülevaade.",
+ [("Info hub","https://idee-info-eesti1.vercel.app/"),("Kõik lehed","https://idee-koik-eesti1.vercel.app/"),("Tagasiside register","https://idee-tagasiside-eesti1.vercel.app/")],
+ "dok 06 north star, dok 33 lõimevalve, daily digestid","dok 33 täistekst allpool (puhastatud)","—","Go-live samm 2/3 (poster token + Vercel env) — sammhaaval pealõimes"),
+"Research coolest useful code resources": ("Research scout: kasulikud koodiressursid ja saidid portaali jaoks, tunnikaupa nurgad.",
+ [("Uuringud","https://idee-uuringud-eesti1.vercel.app/")],
+ "dok 10 register, data/research-register.json (103 kirjet)","register lehel täies mahus, lahtivolditav","—","—"),
+"Lae see video alla": ("Prohvetlikud masinalaulud: robot/kratt laulud, videod, subtiitrid, krattoloogia.",
+ [("Masinalaulud","https://idee-masinalaulud-eesti1.vercel.app/")],
+ "Drive Prohvetlikud masinalaulud + MANIFEST.txt, workspace/prohvetlikud-masinalaulud/","manifest ja kandidaadid lehel/Drive'is","videofailid Drive'is, mitte avalikul lehel (suurus/õigused)","—"),
+"Linuxi küsimus ja Windowsi võimalused": ("Void Linux + Windows sama arvuti, AHK läbipaistev aken, kettad ja vahetusala.",
+ [("Ligipääs","https://idee-ligipaas-eesti1.vercel.app/")],
+ "dok 31 Void kaart, dok 38 ext4 register, AHK skriptid v1-v3","dok 31/38 kokkuvõte ligipääsu lehel","—","ext4 installeriklõps / autostart linnuke (lõimes)"),
+"Update document registry overview": ("Registry audit + SWORD kaart: dokumendid, kaardid, timerid, 2363 moodulit.",
+ [("SWORD","https://idee-sword-eesti1.vercel.app/"),("Tagasiside","https://idee-tagasiside-eesti1.vercel.app/")],
+ "dok 12 registry, dok 23 SWORD, data/sword-registry.json","SWORD register lehel filtritega","võtmeid/enciphered sisu ei avaldata, ainult arv+nimed","Zulip blocked-login, ext4 klõps"),
+"Deep recurring research on ideas": ("Deep research: 12 klastrit, sarnased ideed ja kood, ring 2 käib.",
+ [("Uuringud","https://idee-uuringud-eesti1.vercel.app/"),("Tere uuele AI-le","https://idee-tere-eesti1.vercel.app/")],
+ "dok 14 lineage, dok 28-30 uue AI dossier","lineage uuringute lehel","—","Deep tempo 3h/6h valik (lõimes)"),
+"Map computer and virtual machine devices": ("Builder/Map: portaal ehitus, C-kaardid, testid 90/90, seadmete kaart.",
+ [("Portaal","https://idee-portaal-eesti1.vercel.app/")],
+ "dok 03 where-is-what, dok 34-40 portaal, app/ + api/","testitulemused ja kaardid dok 12-s","—","—"),
+"Files-Worki ülevaatus ja tagasiside": ("Files-Work 1.0 ülevaatus ja v1.1 parandatud koopia omaniku arvutis.",
+ [],
+ "workspace/files-work-review/ + PC k\\MUSE\\ pakett (00-10, zipid)","ülevaatuse kokkuvõte sellel lehel","kettainventuurid ja isiklikud failinimed ei lähe avalikule lehele — ainult kokkuvõte; täispakett omaniku PC-s","Windows päriskatse"),
+"Ideas for unrealized technological projects": ("Teostamata, aga tehtavad ideed: register 39, piloodid.",
+ [("Teostamata","https://idee-teostamata-eesti1.vercel.app/")],
+ "dok 11 register, dok 26/27/32 piloodid","register lehel täies mahus","—","Piloodi valik (lõimes)"),
+"FBI tagaotsitavate nimekiri ja võrdlus": ("FBI Most Wanted + teised baasid, entity portaal, aususe reeglid.",
+ [("FBI","https://idee-fbi-eesti1.vercel.app/")],
+ "zip-tests/fbi/ generaator, GitHub docs/fbi/","57 kirje register lehel","—","—"),
+"Startup Ideas portaali ülevaade ja versioonid": ("Portaali versioonid, variandid A/B, konto/skinid/HTML rakendused, usaldusdisain.",
+ [("Portaal","https://idee-portaal-eesti1.vercel.app/")],
+ "dok 34-40, anti-näide v2 alles","versioonid portaali lehel","—","—"),
+"Kindad arendus": ("Kindad link-portaal: üks HTML fail + JSON, jagamine, pakk ukse taga.",
+ [("Kindad","https://idee-kindad.vercel.app/")],
+ "dok 21 plaan, zip-tests/kindad/","rakendus ise on leht","—","Päev-7 tagasiside ~03.01"),
+"Research APIs for ideas portal": ("API-d, nest, FTP inventuur ja ligipääsuteed.",
+ [("Ligipääs","https://idee-ligipaas-eesti1.vercel.app/")],
+ "dok 17 API/FTP, dok 24/25 ligipääsukaardid","ligipääsu lehel kokkuvõte","salvestatud loginite väärtused ei avaldata kunagi","Turvalise hoidla kaart (lõimes)"),
+"Kas Lenovo T490 sobib LuxPlayerile": ("T490 GPU piirid, Anime4K mpv test, Computer use puudumine.",
+ [("Tagasiside register","https://idee-tagasiside-eesti1.vercel.app/")],
+ "tagasiside register BUG/DEV kirjed","register lehel","—","—"),
+"Meigo Medical arendus": ("Meigo heaolu register: export parandus, explorer, nuppude reeglid.",
+ [("Meigo (zip-tests)","https://idee-zip-tests-eesti1.vercel.app/meigo/")],
+ "dok 18 cross-app pilot, dok 20 wishes","explorer lehel","terviseväärtused ei lähe avalikule lehele — ainult töö kokkuvõte","Export/import retest, Tikkun paar, 14 triali kinnitus"),
+"Investigate password-protected text documents": ("Dokumendid uuritud, puhtad versioonid, tokeni arhitektuur ja rotatsioon.",
+ [("Ligipääs","https://idee-ligipaas-eesti1.vercel.app/")],
+ "dok 05-FIXED ilma paroolideta, dok 09 rotatsioonilogi, dok 13 tokenid","puhas register ilma väärtusteta","krediidiväärtused ja dok 02 sisu ei avaldata kunagi — ainult struktuur","30.12 rotatsioon (timer seatud)"),
+"Investigate ideas in zip file": ("Vana zip: 10463 kirjet, projektid ja õppetunnid, testerite logi.",
+ [("Zip-tests","https://idee-zip-tests-eesti1.vercel.app/"),("Kõik lehed","https://idee-koik-eesti1.vercel.app/")],
+ "dok 03 zip analüüs, dok 16 potentsiaal","analüüs lehtedel","näidissignatuurid ei avaldata kunagi","—"),
+"Portal catalogue for user ideas": ("Algne portaali kataloog: north star, UID, usaldusredel, kategooriad K1-K8.",
+ [("Portaal","https://idee-portaal-eesti1.vercel.app/"),("Info hub","https://idee-info-eesti1.vercel.app/")],
+ "dok 01 brief, dok 06/07, seed register","seemned portaali lehel","—","—"),
+}
+
+threads = STATE["threads"]
+cards, missing = [], []
+for tid, t in threads.items():
+    name = t["name"]; m = M.get(name)
+    if not m:
+        m = ("(kaardistamata lõim — lisa build_loimed.py M tabelisse)", [], "—", "—", "—", "—")
+    purpose, pages, docs, raw, withheld, click = m
+    if not pages: missing.append(name)
+    links = " · ".join(f'<a href="{u}">{html.escape(l)}</a>' for l,u in pages) or "<b>oma leht puudub — see kaart on selle leht</b>"
+    cards.append(f"""<article class="card" data-s="{html.escape((name+' '+purpose+' '+t.get('note','')).lower())}">
+<h3>{html.escape(name)}</h3>
+<p class="meta">Seis: <b>{html.escape(t['status'])}</b> · viimane sõnum {html.escape(t.get('last_message',''))}</p>
+<p>{html.escape(purpose)}</p>
+<p><b>Viimane tulemus:</b> {html.escape(t.get('note',''))}</p>
+<p><b>Lehed:</b> {links}</p>
+<details><summary>Dokumendid, toortekst, kinni hoitud, omaniku klõps</summary>
+<p><b>Dokumendid/logid:</b> {html.escape(docs)}</p>
+<p><b>Toortekst:</b> {html.escape(raw)}</p>
+<p><b>Kinni hoitud:</b> {html.escape(withheld)}</p>
+<p><b>Omaniku klõps:</b> {html.escape(click)}</p>
+</details></article>""")
+
+# cleaned raw log: doc33 full, escaped
+raw33 = html.escape(DOC33)
+page = f"""<!DOCTYPE html><html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>iDee lõimed — logid, tulemused, lehed</title>
+<style>
+body{{font-family:system-ui,sans-serif;font-size:16.5px;line-height:1.55;letter-spacing:.01em;margin:0 auto;max-width:1500px;padding:10px 18px;color:#17202a;background:#f7f5ef}}
+body.big{{font-size:21px;line-height:1.65}}
+h1{{font-size:26px;margin:4px 0}} h2{{font-size:20px;margin:18px 0 6px}} h3{{font-size:17px;margin:0 0 4px}}
+.meta{{color:#555;font-size:14px;margin:2px 0}} a{{color:#0b5cad}}
+.grid{{display:grid;grid-template-columns:1fr 1fr;gap:12px}} @media(max-width:800px){{.grid{{grid-template-columns:1fr}}}}
+.card{{background:#fff;border:1px solid #d8d2c4;border-radius:10px;padding:12px 14px}}
+input{{font-size:17px;padding:8px;width:min(520px,90%)}} button{{font-size:16px;padding:8px 14px}}
+pre{{white-space:pre-wrap;word-break:break-word;background:#fff;border:1px solid #d8d2c4;padding:12px;font-size:13.5px;line-height:1.45}}
+summary{{cursor:pointer;font-weight:600}}
+</style></head><body>
+<h1>iDee lõimed — logid, tulemused, lehed</h1>
+<p class="meta">Versioon {VERSION} · uuendusi {UPDATES} · 2026-12-29 · lõimi {len(threads)} · versioonid: v{VERSION} (see leht)</p>
+<p><a href="https://idee-info-eesti1.vercel.app/">Info hub</a> · <a href="https://idee-koik-eesti1.vercel.app/">Kõik lehed</a> · <a href="https://idee-portaal-eesti1.vercel.app/">Portaal</a> · <a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside</a></p>
+<p><input id="q" type="search" placeholder="Otsi lõime, tulemust, lehte..."> <button onclick="document.body.classList.toggle('big')">Suur tekst</button></p>
+<h2>Reegel (omanik, 2026-12-29)</h2>
+<p>Kõik lõimed, mis head tööd teevad, panevad oma logid ja tulemused ning nendest tehtud lehed alati veebilehtedele, nii palju kui saab — lisaks toortekstile. Saladusi, terviseväärtusi, näidissignatuure ja privaatset dok 02 sisu ei avaldata; kinni hoidmise põhjus kirjutatakse iga kaardi juurde konkreetselt.</p>
+<p><b>Oma leht puudub:</b> {html.escape(', '.join(missing) or 'mitte ühelgi')} — nende kaart siin ongi nende leht, kuni fookuslõim oma lehe teeb.</p>
+<h2>Lõimed ({len(threads)})</h2>
+<div class="grid">{''.join(cards)}</div>
+<h2>Lõimevalve logi täistekst (dok 33, puhastatud)</h2>
+<details><summary>Ava kogu logi ({len(DOC33)} märki)</summary><pre>{raw33}</pre></details>
+<script>
+document.getElementById('q').addEventListener('input',e=>{{const q=e.target.value.toLowerCase();
+document.querySelectorAll('.card').forEach(c=>c.style.display=c.dataset.s.includes(q)?'':'none');}});
+</script></body></html>"""
+
+bad = re.findall(r'ghp_[A-Za-z0-9]{10,}|github_pat_[A-Za-z0-9_]{10,}|sk-[A-Za-z0-9]{20,}|[★☆✡]', page)
+print("threads", len(threads), "missing_page", missing, "guard_hits", len(bad), "bytes", len(page.encode()))
+if bad: sys.exit("GUARD FAIL")
+out = pathlib.Path(__file__).parent/"index.html"
+out.write_text(page); print("wrote", out)
