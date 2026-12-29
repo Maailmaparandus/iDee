@@ -4,15 +4,23 @@ import json, pathlib, html, datetime
 ROOT = pathlib.Path(__file__).parent
 BASES = ROOT.parent.parent / "data" / "bases"
 manifest = json.loads((BASES / "manifest.json").read_text())
-VERSION = 1
+VERSION = 2
 rows = ""
+summary = ""
 for b in manifest["bases"]:
-    rows += f"""<article class="card"><h3>{html.escape(b['base'])}</h3>
-<p><b>Kirjeid:</b> {b.get('records')} · <b>Suurus:</b> {b['bytes']:,} baiti · <b>Fail:</b> <code>{html.escape(b['file'])}</code></p>
+    name = b['base']
+    if 'catalogs' in b['file']: name += ' — kataloogid'
+    if 'software' in b['file']: name += ' — tarkvara'
+    summary += f"<tr><td>{html.escape(name)}</td><td>{b.get('records')}</td><td>{b['bytes']/1e6:.1f} MB</td><td>{manifest['generated']}</td></tr>"
+for b in manifest["bases"]:
+    bname = b['base'] + (' — kataloogid' if 'catalogs' in b['file'] else ' — tarkvara' if 'software' in b['file'] else '')
+    rows += f"""<article class="card"><h3>{html.escape(bname)}</h3>
+<p><b>Kirjeid:</b> {b.get('records')} · <b>Suurus:</b> {b['bytes']/1e6:.1f} MB · <b>Alla laetud:</b> {manifest['generated']} · <b>Fail:</b> <code>{html.escape(b['file'])}</code></p>
 <p><b>Allikas:</b> <a href="{html.escape(b['source'])}">{html.escape(b['source'])}</a></p>
 <p><b>Litsents:</b> {html.escape(b['licence'])}</p>
 <p><b>Uuendamine:</b> {html.escape(b['update'])}</p>
-<p class="small">SHA-256 {b['sha256'][:16]}…</p></article>"""
+<details><summary>SHA-256 täielik</summary><p class="small">{b['sha256']}</p></details>
+<p><a href="register.json">Manifest täis kontrollsummadega</a> · koopia Drive Startupideas-mirror zipis ja meie baasis</p></article>"""
 
 page = f"""<!DOCTYPE html><html lang="et"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -26,7 +34,7 @@ header{{border-bottom:2px solid #333;padding-bottom:6px}} nav a{{margin-right:12
 code{{background:#eee;padding:1px 4px}} .big{{font-size:19px;line-height:1.6}}
 </style></head><body>
 <header><h1>Baasid ja Order of Structure</h1>
-<p>Versioon {VERSION} · uuendusi 1 · {manifest['generated']} · kokku {manifest['total_bytes']:,} baiti</p>
+<p>Versioon {VERSION} · uuendusi 2 · {manifest['generated']} · kokku {manifest['total_bytes']:,} baiti</p>
 <nav><a href="https://idee-juhtpaneel-eesti1.vercel.app/">Juhtpaneel</a>
 <a href="https://idee-tester-eesti1.vercel.app/">Tester</a>
 <a href="https://idee-aadressid-eesti1.vercel.app/">Aadressid</a>
@@ -35,11 +43,17 @@ code{{background:#eee;padding:1px 4px}} .big{{font-size:19px;line-height:1.6}}
 <button onclick="document.body.classList.toggle('big')">Suur kiri</button></header>
 
 <h2>Miks baasid alla laaditud on</h2>
-<p>Kui registrite baasid on meie enda käes, teame iga API aadressi, saame neid ise uuendada,
+<p>Kui registrite baasid on meie enda käes, teame registrites olevaid API aadresse, saame neid ise uuendada,
 lisada oma seoseid ja saata edasi teistele. Register võib kaduda, muutuda või nullida —
 meie koopia jääb. Iga baasi juures on allikas, kuupäev, litsents ja kontrollsumma.</p>
 
-<h2>Allalaetud baasid</h2><div class="grid">{rows}</div>
+<h2>Allalaetud baasid</h2>
+<table border="1" cellpadding="4"><tr><th>Baas</th><th>Kirjeid</th><th>Suurus</th><th>Kuupäev</th></tr>{summary}</table>
+<p>Litsentsid: dataportals <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> ·
+APIs.guru definitsioonid CC0 · MCP avalik metaandmestik, preview, litsents kinnitamata ·
+data.europa.eu tingimused allika lehel · meie registrid CC BY 4.0 ettepanek, veel otsustamata.
+Meie registrite avalik koopia: <a href="https://github.com/Maailmaparandus/iDee/tree/main/docs/baasid">GitHub docs/baasid</a></p>
+<div class="grid">{rows}</div>
 
 <h2>Order of Structure — hierarhia</h2>
 <ol>
@@ -69,7 +83,8 @@ sellepärast on meie enda kataloog ja audit väärtus.</li>
 <li>Nimi on püsiv, ümber nimetada ei saa. Vali korraga õigesti, reserveeri varakult.</li>
 </ul>
 
-<h2>Versioonid</h2><p>v{VERSION} — esimene: baasid alla laetud, Order of Structure, nimeruumi reeglid.</p>
+<h2>Versioonid</h2><p>v2 — kriitiku parandused: kuupäevad, täis SHA, kokkuvõtte tabel, MB, litsentsilingid.
+<a href="vana-v1.html">v1</a> — esimene: baasid alla laetud, Order of Structure, nimeruumi reeglid.</p>
 </body></html>"""
 assert "★" not in page and "pentagram" not in page.lower()
 (ROOT / "index.html").write_text(page)
