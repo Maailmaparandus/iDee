@@ -1,0 +1,66 @@
+{
+ "generated": "2026-12-29",
+ "bases": [
+  {
+   "file": "mcp-registry-search-exports.json",
+   "bytes": 1061752,
+   "sha256": "275fed57b7e97458b914f0bb2b68895f700993271153c3530f507316f78e3cce",
+   "base": "MCP official registry",
+   "records": 1007,
+   "source": "https://registry.modelcontextprotocol.io/v0.1/servers",
+   "licence": "Public metadata, preview registry; aggregator docs expect downstream copies, infrequent sync",
+   "update": "updated_since incremental after first full sync"
+  },
+  {
+   "file": "dataportals-catalogs.jsonl.zst",
+   "bytes": 5165931,
+   "sha256": "dc495a39f5e6695007a91838aa76c25f07fb780f39a44ccaa5b80cb2267e1496",
+   "base": "dataportals-registry",
+   "records": 43601,
+   "source": "https://raw.githubusercontent.com/datenoio/dataportals-registry/main/data/datasets/catalogs.jsonl.zst",
+   "licence": "CC-BY-4.0 (registry citation)",
+   "update": "git pull / re-download export, releases versioned"
+  },
+  {
+   "file": "dataportals-software.jsonl",
+   "bytes": 1268762,
+   "sha256": "ee336ff6163ea5c322dc242f01911a9acac3e66352cd8e6d0c248cf605567791",
+   "base": "dataportals-registry",
+   "records": 790,
+   "source": "https://raw.githubusercontent.com/datenoio/dataportals-registry/main/data/datasets/software.jsonl",
+   "licence": "CC-BY-4.0 (registry citation)",
+   "update": "git pull / re-download export, releases versioned"
+  },
+  {
+   "file": "data-europa-catalogues.json",
+   "bytes": 1395690,
+   "sha256": "f93a4a133a384dcdc4497bdbc443ad47cd8c429df253594bae4b77047ef3e8cf",
+   "base": "data.europa.eu catalogues",
+   "records": 216,
+   "source": "https://data.europa.eu/api/hub/search/catalogues",
+   "licence": "EU portal metadata; reuse per data.europa.eu terms, attribute source",
+   "update": "re-fetch catalogue list + details"
+  },
+  {
+   "file": "apis-guru-list.json",
+   "bytes": 8855894,
+   "sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+   "base": "APIs.guru OpenAPI directory",
+   "records": 2529,
+   "source": "https://api.apis.guru/v2/list.json",
+   "licence": "API definitions CC0 per directory contributing docs",
+   "update": "re-download list.json"
+  },
+  {
+   "file": "own-registers-index.json",
+   "bytes": 11033,
+   "sha256": "5b7fd2ab917abb865c003debdc9d95b5a735d8cccd759cd3f9f128fea78b92f0",
+   "base": "Our own registers index",
+   "records": 71,
+   "source": "workspace/startupideas-idee/data/*.json",
+   "licence": "Ours; CC BY 4.0 proposed for public registers",
+   "update": "regenerate index each harvest"
+  }
+ ],
+ "total_bytes": 17759062
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Baasid ja Order of Structure</title>
+<style>
+body{font-family:system-ui,sans-serif;font-size:15.5px;line-height:1.5;letter-spacing:.01em;margin:0;padding:12px;max-width:none}
+header{border-bottom:2px solid #333;padding-bottom:6px} nav a{margin-right:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px} @media(max-width:800px){.grid{grid-template-columns:1fr}}
+.card{border:1px solid #999;border-radius:8px;padding:10px} .small{font-size:12px;color:#444}
+code{background:#eee;padding:1px 4px} .big{font-size:19px;line-height:1.6}
+</style></head><body>
+<header><h1>Baasid ja Order of Structure</h1>
+<p>Versioon 1 · uuendusi 1 · 2026-12-29 · kokku 17,759,062 baiti</p>
+<nav><a href="https://idee-juhtpaneel-eesti1.vercel.app/">Juhtpaneel</a>
+<a href="https://idee-tester-eesti1.vercel.app/">Tester</a>
+<a href="https://idee-aadressid-eesti1.vercel.app/">Aadressid</a>
+<a href="https://idee-varavad-eesti1.vercel.app/">Väravad</a>
+<a href="register.json">register.json</a><a href="feed.xml">RSS</a></nav>
+<button onclick="document.body.classList.toggle('big')">Suur kiri</button></header>
+
+<h2>Miks baasid alla laaditud on</h2>
+<p>Kui registrite baasid on meie enda käes, teame iga API aadressi, saame neid ise uuendada,
+lisada oma seoseid ja saata edasi teistele. Register võib kaduda, muutuda või nullida —
+meie koopia jääb. Iga baasi juures on allikas, kuupäev, litsents ja kontrollsumma.</p>
+
+<h2>Allalaetud baasid</h2><div class="grid"><article class="card"><h3>MCP official registry</h3>
+<p><b>Kirjeid:</b> 1007 · <b>Suurus:</b> 1,061,752 baiti · <b>Fail:</b> <code>mcp-registry-search-exports.json</code></p>
+<p><b>Allikas:</b> <a href="https://registry.modelcontextprotocol.io/v0.1/servers">https://registry.modelcontextprotocol.io/v0.1/servers</a></p>
+<p><b>Litsents:</b> Public metadata, preview registry; aggregator docs expect downstream copies, infrequent sync</p>
+<p><b>Uuendamine:</b> updated_since incremental after first full sync</p>
+<p class="small">SHA-256 275fed57b7e97458…</p></article><article class="card"><h3>dataportals-registry</h3>
+<p><b>Kirjeid:</b> 43601 · <b>Suurus:</b> 5,165,931 baiti · <b>Fail:</b> <code>dataportals-catalogs.jsonl.zst</code></p>
+<p><b>Allikas:</b> <a href="https://raw.githubusercontent.com/datenoio/dataportals-registry/main/data/datasets/catalogs.jsonl.zst">https://raw.githubusercontent.com/datenoio/dataportals-registry/main/data/datasets/catalogs.jsonl.zst</a></p>
+<p><b>Litsents:</b> CC-BY-4.0 (registry citation)</p>
+<p><b>Uuendamine:</b> git pull / re-download export, releases versioned</p>
+<p class="small">SHA-256 dc495a39f5e66950…</p></article><article class="card"><h3>dataportals-registry</h3>
+<p><b>Kirjeid:</b> 790 · <b>Suurus:</b> 1,268,762 baiti · <b>Fail:</b> <code>dataportals-software.jsonl</code></p>
+<p><b>Allikas:</b> <a href="https://raw.githubusercontent.com/datenoio/dataportals-registry/main/data/datasets/software.jsonl">https://raw.githubusercontent.com/datenoio/dataportals-registry/main/data/datasets/software.jsonl</a></p>
+<p><b>Litsents:</b> CC-BY-4.0 (registry citation)</p>
+<p><b>Uuendamine:</b> git pull / re-download export, releases versioned</p>
+<p class="small">SHA-256 ee336ff6163ea5c3…</p></article><article class="card"><h3>data.europa.eu catalogues</h3>
+<p><b>Kirjeid:</b> 216 · <b>Suurus:</b> 1,395,690 baiti · <b>Fail:</b> <code>data-europa-catalogues.json</code></p>
+<p><b>Allikas:</b> <a href="https://data.europa.eu/api/hub/search/catalogues">https://data.europa.eu/api/hub/search/catalogues</a></p>
+<p><b>Litsents:</b> EU portal metadata; reuse per data.europa.eu terms, attribute source</p>
+<p><b>Uuendamine:</b> re-fetch catalogue list + details</p>
+<p class="small">SHA-256 f93a4a133a384dcd…</p></article><article class="card"><h3>APIs.guru OpenAPI directory</h3>
+<p><b>Kirjeid:</b> 2529 · <b>Suurus:</b> 8,855,894 baiti · <b>Fail:</b> <code>apis-guru-list.json</code></p>
+<p><b>Allikas:</b> <a href="https://api.apis.guru/v2/list.json">https://api.apis.guru/v2/list.json</a></p>
+<p><b>Litsents:</b> API definitions CC0 per directory contributing docs</p>
+<p><b>Uuendamine:</b> re-download list.json</p>
+<p class="small">SHA-256 dfac835d2d1f13df…</p></article><article class="card"><h3>Our own registers index</h3>
+<p><b>Kirjeid:</b> 71 · <b>Suurus:</b> 11,033 baiti · <b>Fail:</b> <code>own-registers-index.json</code></p>
+<p><b>Allikas:</b> <a href="workspace/startupideas-idee/data/*.json">workspace/startupideas-idee/data/*.json</a></p>
+<p><b>Litsents:</b> Ours; CC BY 4.0 proposed for public registers</p>
+<p><b>Uuendamine:</b> regenerate index each harvest</p>
+<p class="small">SHA-256 5b7fd2ab917abb86…</p></article></div>
+
+<h2>Order of Structure — hierarhia</h2>
+<ol>
+<li><b>Domeenid</b> — startupideas.ee, linnapea.ee, arvutiministeerium.ee jt. Domeen on juur ja tõestus.</li>
+<li><b>Nimeruumid</b> — domeen tagurpidi: <code>ee.startupideas</code>. Nimeruum kuulub domeeni omanikule.</li>
+<li><b>Endpointid</b> — nimeruum + rakendus: <code>ee.startupideas/varavad</code>. Iga endpoint on üks tööriistakomplekt.</li>
+<li><b>Registrid</b> — andmed JSON-is, disainist sõltumatult. Sama register, mitu frontendi.</li>
+<li><b>Vood</b> — RSS, DCAT, llms.txt, sitemap. Vood kannavad uuendused teistele.</li>
+</ol>
+<h3>Uuendamise ja edasisaatmise voog</h3>
+<p>Harvester tõmbab baasid alla → manifest kontrollsummadega → meie register lisab seosed
+(IP/DNS, ligipääsukaardid, ajalugu) → frontendid ja endpointid teenivad sama JSON-i →
+RSS/DCAT/MCP saadavad edasi. Versioon igas kirjes; vana versioon jääb alles aliasena.</p>
+
+<h2>Nimeruumi reeglid näidetega</h2>
+<ul>
+<li><code>ee.startupideas/varavad</code> — tuleb domeenist <b>startupideas.ee</b> tagurpidi.
+Tõestus: DNS TXT kirje või fail <code>/.well-known/mcp-registry-auth</code> sellel domeenil.</li>
+<li><code>eu.startupideas/varavad</code> — nõuab domeeni <b>startupideas.eu</b> kontrolli.
+Ilma selle domeenita seda nime ei saa; eesliide ei ole vaba valik, see on domeen.</li>
+<li><code>io.github.maailmaparandus/varavad</code> — tuleb GitHubi organisatsioonist, tõestus GitHubi sisselogimisega.</li>
+<li><b>Mitu nime on lubatud:</b> sama endpoint võib avaldada mitu kirjet eri nimedega
+(brändinimi + inglise kirjeldav nimi), igaüks eraldi kirje. Vana nimi jääb aliasena tööle.</li>
+<li><b>Masinad kontrollivad tõestust, mitte kvaliteeti:</b> register kontrollib, et sa kontrollid
+domeeni või GitHubi kontot. Sisu kvaliteeti, kasulikkust ega tõde keegi ei hinda —
+sellepärast on meie enda kataloog ja audit väärtus.</li>
+<li>Nimi on püsiv, ümber nimetada ei saa. Vali korraga õigesti, reserveeri varakult.</li>
+</ul>
+
+<h2>Versioonid</h2><p>v1 — esimene: baasid alla laetud, Order of Structure, nimeruumi reeglid.</p>
+</body></html>
