@@ -2944,7 +2944,7 @@
   },
   {
    "category": "Art-iFact graph / collections / connect-not-like",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "M",
    "found_at": "2026-12-28",
    "found_by": "hourly scout",
@@ -2953,13 +2953,18 @@
      "at": "2026-12-28",
      "by": "hourly scout angle11",
      "note": "Keep: block/channel/connect model, no likes/ranking, API-as-CMS. Advance now: added inbox score_total 73 (use24+cool16+novel12+reuse12+alive8+evidence6-risk5); primary not fetched so NOT verified. Advance next: primary pricing/API terms + export test on a public channel. Risk+guard: account gate + niche scale; model only, never blocks C02."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16 backlog brake",
+     "note": "Keep: block/channel/connect model, no likes/ranking, member-funded. Advance now: inbox->verified score_total 73 unchanged (evidence/aliveness up: primary API v3 editorial 2026-05-29 + developers/explore rate limits + independent Dec 2026 pricing/export checks; usefulness down: free 200 hard cap, API search Premium-only, homogenisation counter). New steal: custom metadata ON the connection = typed state on iDee relations (C13/C04). Advance next: export-format test on a public channel + C13 relation schema with edge metadata; Are.na as C21 lane only with honest account/cap odds. Risk+guard: account gate + metered openness; model only, never canonical store, never blocks C02. No card (73<75)."
     }
    ],
    "id": "RES-071",
-   "idee_use": "Advances C13/C03: model Art-iFacts as blocks that live in many idea/user/category channels at once with connection history visible on the passport (where else this lives), and make connect-to-my-space the quiet social gesture beside C04 intent buttons; profile = index of own channels, follow a channel not only a person.",
+   "idee_use": "Advances C13/C03: model Art-iFacts as blocks that live in many idea/user/category channels at once with connection history visible on the passport (where else this lives), make connect-to-my-space the quiet social gesture beside C04 intent buttons, and steal connection-metadata: iDee relations carry typed state (would-use/would-help/claimed/stage) as data on the edge, exportable in C11 shape; profile = index of own channels, follow a channel not only a person. Never blocks C02 anonymous posting.",
    "kind": "site",
-   "last_verified": "2026-12-28",
-   "license_or_cost": "Free tier with usage limits + paid Premium removing limits (amounts not fetched); user-funded, no ads; API access token for writes, search endpoints Premium per independent API catalogue - primary pricing/terms not fetched this run, stays inbox",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Member-funded, no ads (primary editorial 2026-05-29 + independent Dec 2026 checks): free Guest capped at 200 blocks/connections total (hard cap, not trial), Premium USD7/mo or USD70/yr unlimited, Plus Plus USD150/yr from 2026-12-01 replacing Supporter (higher API limits/bulk ops); API v3 tiered rate limits primary: guest 30 reads/min unauthenticated, free 120/30 writes, Premium 300/60, Plus Plus 600/120; API search authenticated Premium-only; bulk scraping/harvesting prohibited, contact for bulk research. Channel download/export on all plans per independent checks (format undocumented - test before relying).",
    "name": "Are.na (blocks, channels, connecting)",
    "relations": [
     {
@@ -2969,19 +2974,28 @@
     {
      "id": "RES-016",
      "rel": "connection graph is list-first trail (block->channel->user), graph view only amplification"
+    },
+    {
+     "id": "RES-064",
+     "rel": "Are.na ships MCP server over its blocks/channels (API v3 2026) - same agent-surface pattern as C44 read-only iDee MCP, but metered by plan"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: account required to connect (anonymous C02 poster cannot), small art/design/research niche with slow growth by design, blocks deliberately plain = weak need/stage/outcome fields iDee passports need, free-tier limits push serious use to Premium, API dependence on a small company (export/portability claimed, untested by us). Guard: steal block/channel/connect model into C13 relations, never store canonical register there, anonymous posting unchanged.",
+   "risk_counter": "COUNTER 2026-12-29: account required to connect (anonymous C02 poster cannot) and free Guest hard-caps at 200 total, so free is a trial in effect; API search moved Premium-only and rate limits are plan-tiered (open API, metered by membership); homogenisation critique - designers researching from the same boards, connecting before reading, curation as performance; plain blocks lack need/stage/outcome fields; one small company's database (export exists on all plans but download format undocumented, bulk harvesting prohibited - portability must be tested, not assumed). Guard: steal block/channel/connection-metadata model into C13 relations, canonical register stays iDee's own exportable JSON, anonymous posting unchanged.",
    "score_1_5": 4,
    "score_total": 73,
-   "source_url": "https://vectree.io/c/arena",
+   "source_url": "https://www.are.na/editorial/on-our-api",
    "sources": [
     "https://vectree.io/c/arena",
-    "https://jentic.com/apis/are.na/are-na"
+    "https://jentic.com/apis/are.na/are-na",
+    "https://www.are.na/editorial/on-our-api",
+    "https://www.are.na/developers/explore",
+    "https://www.creativity.sh/notes/what-is-are-na",
+    "https://www.marqly.com/blog/export-arena-channels",
+    "https://deshittify.io/products/are-na"
    ],
-   "status": "inbox",
-   "url": "https://vectree.io/c/arena",
-   "why_cool": "Everything saved is a plain block (image/text/link/video/PDF) with source + adder + every channel it lives in; channels nest and point at blocks instead of owning them, connecting (not liking/reposting) is the core gesture, no like counts or engagement ranking, chronological feed, open/closed/private channels, public read/write API used as CMS backend for portfolios/exhibitions."
+   "status": "verified",
+   "url": "https://www.are.na/developers/explore",
+   "why_cool": "Everything saved is a plain block (image/text/link/video/PDF) with source + adder + every channel it lives in; channels nest and point at blocks instead of owning them, connecting (not liking/reposting) is the core gesture, no like counts or engagement ranking. Verified 2026-12-29: API v3 (2026-05-29, first major update in 10+ years) is OpenAPI-spec-first with TypeScript SDK, CLI and MCP server, and custom key/value metadata can now live on the block, the channel, or the CONNECTION between them - so a relation itself carries structured state (claimed/stage/need), not just a link. Member-funded ~15 years, no ads/algorithm."
   },
   {
    "category": "Art-iFact gallery / manifest / annotation",
