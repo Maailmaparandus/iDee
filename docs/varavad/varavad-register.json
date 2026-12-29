@@ -1,0 +1,810 @@
+{
+ "register": "varavad-register",
+ "name": "Väravate kataloog",
+ "created": "2026-12-29",
+ "updates": 1,
+ "owner_instruction": "2026-12-29: our own catalogue+frontend over all gates, online and offline, weekly update for new gates and which foreign gates fit; separate project, GitHubbed, expandable. Arvutiministeerium master archive + access cards.",
+ "tiers": {
+  "curated": "this register, each gate evidence-checked",
+  "harvested": "dataportals-registry >43000 catalogs Oct 2026 (geoportals 24752, research repos 8404, open data portals 5967 ~5700 active, indicator 3405, national-flagged 613); data.europa.eu 213 catalogues/36 countries/~1.73M datasets; MCP official registry 109342 servers 2026-12-28 growing ~800-1279/day, ~59% remote answer tool list",
+  "radar": "weekly cron idee-varavad-nadal diff/new-gate check"
+ },
+ "counts_note": "Estonia ATV 8517 records Oct 2026; RIHA 1373 systems/446 orgs, may merge into andmed.eesti.ee (bill, unverified in Riigi Teataja Oct). Do not hand-list 43k.",
+ "gates": [
+  {
+   "id": "ee-andmed-eesti",
+   "name": "Eesti andmete teabevärav (andmed.eesti.ee)",
+   "country": "EE",
+   "url": "https://andmed.eesti.ee/",
+   "catalogue_what": "Riigi avaandmete ja andmekirjelduste keskne kataloog ministeeriumide, ametite ja omavalitsuste andmestike kohta. 8 517 kirjet (okt 2026).",
+   "machine": [
+    "MCP",
+    "REST API",
+    "RSS"
+   ],
+   "api_url": "https://andmed.eesti.ee/api/mcp",
+   "anonymous_read": true,
+   "auth_write": true,
+   "licence": "unverified",
+   "languages": [
+    "et",
+    "en"
+   ],
+   "offline_export": true,
+   "checked": "2026-12-29",
+   "evidence": "Avaleht 200; /api/datasets 200 JSON; /api/rss/feed 200 RSS; MCP initialize vastas andmete-portaal 1.0.0, avalikud otsingutööriistad anonüümsed, organisatsiooni tööriistad OAuth. CL12: lemma-otsing toa->tuba + multilingual-e5-small, relevanceReasons, SEMANTIC_SEARCH_UNAVAILABLE fallback; anonüümne MCP otsing transport kinnitatud elusalt 2026-12-29 skooridega 0.936/0.899.",
+   "fit_for_idee": "iDee peamine Eesti värav: masinaga andmestike otsing, ideede sidumine olemasolevate andmetega."
+  },
+  {
+   "id": "ee-ariregister-avaandmed",
+   "name": "e-Äriregistri avaandmed (RIK)",
+   "country": "EE",
+   "url": "https://avaandmed.ariregister.rik.ee/",
+   "catalogue_what": "Äriregistri ettevõtjate, isikute, osanike, kasusaajate ja majandusaasta aruannete avaandmed.",
+   "machine": [
+    "REST API",
+    "CSV download",
+    "JSON download",
+    "XML download"
+   ],
+   "api_url": "https://ariregister.rik.ee/est/api/autocomplete?q=Bolt&company=true",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "CC BY 4.0",
+   "languages": [
+    "et",
+    "en"
+   ],
+   "offline_export": true,
+   "checked": "2026-12-29",
+   "evidence": "Avaleht 200; autocomplete API 200 JSON. Täis-API/XML vajab RIK lepingut, autocomplete ei vaja.",
+   "fit_for_idee": "Ideede sidumine päris Eesti ettevõtete ja registrikoodidega."
+  },
+  {
+   "id": "ee-statistikaamet-andmebaas",
+   "name": "Statistikaameti statistika andmebaas",
+   "country": "EE",
+   "url": "https://andmed.stat.ee/api/v1/et/stat",
+   "catalogue_what": "Eesti ametliku statistika tabelite kataloog majanduse, rahvastiku, tööturu kohta.",
+   "machine": [
+    "REST API",
+    "CSV download"
+   ],
+   "api_url": "https://andmed.stat.ee/api/v1/et/stat",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "CC BY-SA 4.0",
+   "languages": [
+    "et",
+    "en"
+   ],
+   "offline_export": true,
+   "checked": "2026-12-29",
+   "evidence": "API juur 200 JSON; juhend: GET kataloog, POST tabelipäringud, csv/xlsx/json/json-stat2/sdmx.",
+   "fit_for_idee": "Ametlikud arvud turu, rahvastiku, piirkondade kohta masinloetavalt."
+  },
+  {
+   "id": "ee-geoportaal-maaruum",
+   "name": "Maa- ja Ruumiameti geoportaal",
+   "country": "EE",
+   "url": "https://geoportaal.maaamet.ee/",
+   "catalogue_what": "Eesti ruumiandmete, aluskaartide, katastri, aadresside ja topograafia geoportaal.",
+   "machine": [
+    "WMS",
+    "WFS"
+   ],
+   "api_url": "https://kaart.maaamet.ee/wms/alus?service=WMS&request=GetCapabilities",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "et",
+    "en"
+   ],
+   "offline_export": true,
+   "checked": "2026-12-29",
+   "evidence": "Geoportaal 200, suunas maaruum.ee; WMS GetCapabilities 200 XML.",
+   "fit_for_idee": "Kohapõhiste ideede kaardistamine aluskaardi ja katastriandmetega."
+  },
+  {
+   "id": "ee-keskkonnaportaal",
+   "name": "Keskkonnaportaal (Keskkonnaagentuur)",
+   "country": "EE",
+   "url": "https://keskkonnaportaal.ee/avaandmed",
+   "catalogue_what": "Keskkonna- ja ilmaandmete avaandmete kataloog kirjelduste, levituste ja teenustega.",
+   "machine": [
+    "REST API",
+    "WMS",
+    "WFS",
+    "CSV download",
+    "DCAT"
+   ],
+   "api_url": "https://keskkonnaandmed.envir.ee/f_kliima_element",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "CC-BY 4.0 (osa levitusi)",
+   "languages": [
+    "et",
+    "en"
+   ],
+   "offline_export": true,
+   "checked": "2026-12-29",
+   "evidence": "/avaandmed 200; kliima API 200 JSON; EELIS WFS 200 XML; kataloog DCAT 3.0 / DCAT AP 2.1.0, CSV allalaadimine.",
+   "fit_for_idee": "Keskkonna- ja loodusideede ametlikud andmekihid ühest kataloogist."
+  },
+  {
+   "id": "ee-tai-tervisestatistika",
+   "name": "TAI tervisestatistika andmebaas",
+   "country": "EE",
+   "url": "https://statistika.tai.ee/",
+   "catalogue_what": "Eesti tervisestatistika tabelid sündide, surmade, haigestumise, ravi kohta.",
+   "machine": [
+    "REST API",
+    "CSV download"
+   ],
+   "api_url": "https://statistika.tai.ee/api/v1/et/Andmebaas",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "et",
+    "en"
+   ],
+   "offline_export": true,
+   "checked": "2026-12-29",
+   "evidence": "API juur 200 JSON; juhend: tasuta, API, px/xlsx/csv/json allalaadimine.",
+   "fit_for_idee": "Terviseideede taustaandmed koondtabelitest, ilma isikuandmeteta."
+  },
+  {
+   "id": "ee-riigi-teataja",
+   "name": "Riigi Teataja",
+   "country": "EE",
+   "url": "https://www.riigiteataja.ee/",
+   "catalogue_what": "Eesti ametlik väljaanne ja õigusaktide kataloog kehtivate tekstidega.",
+   "machine": [
+    "XML download"
+   ],
+   "api_url": "https://www.riigiteataja.ee/avaandmed/ERT/",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "et",
+    "en"
+   ],
+   "offline_export": true,
+   "checked": "2026-12-29",
+   "evidence": "Avaleht 200; /avaandmed/ERT/ 200, xml zip failid kontrollsummadega, uuendatud 27-Dec-2026.",
+   "fit_for_idee": "Ideede õigusliku aluse kontroll seaduste täistekstidega."
+  },
+  {
+   "id": "ee-koodivaramu",
+   "name": "e-riigi koodivaramu",
+   "country": "EE",
+   "url": "https://koodivaramu.eesti.ee/",
+   "catalogue_what": "Eesti e-riigi avaliku lähtekoodi GitLab-põhine koodivaramu.",
+   "machine": [
+    "REST API",
+    "Git"
+   ],
+   "api_url": "https://koodivaramu.eesti.ee/api/v4/projects?per_page=1",
+   "anonymous_read": true,
+   "auth_write": true,
+   "licence": "unverified",
+   "languages": [
+    "et",
+    "en"
+   ],
+   "offline_export": true,
+   "checked": "2026-12-29",
+   "evidence": "Avaleht suunas sisselogimisele; GitLab API /api/v4/projects 200 JSON anonüümselt. Kood kõigile avalik, esmane TARA ID-kaardiga.",
+   "fit_for_idee": "Riigi avatud koodi taaskasutus ja oma koodi avaldamise eeskuju."
+  },
+  {
+   "id": "ee-digar-digilab",
+   "name": "DIGAR ja Rahvusraamatukogu Digilab",
+   "country": "EE",
+   "url": "https://www.digar.ee/",
+   "catalogue_what": "Rahvusraamatukogu digiarhiiv, digiteeritud artiklid ja rahvusbibliograafia metaandmed.",
+   "machine": [
+    "OAI-PMH",
+    "XML download",
+    "CSV download"
+   ],
+   "api_url": "https://data.digar.ee/repox/OAIHandler?verb=Identify",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "CC0 1.0 (Digilabi metaandmed)",
+   "languages": [
+    "et",
+    "en"
+   ],
+   "offline_export": true,
+   "checked": "2026-12-29",
+   "evidence": "digar.ee 200; OAI-PMH Identify 200 XML; metaandmed CC0, EDM XML.",
+   "fit_for_idee": "Kultuuri- ja ajalooideede metaandmed masinloetavalt."
+  },
+  {
+   "id": "ee-tallinn-avaandmed",
+   "name": "Tallinna avaandmete API",
+   "country": "EE",
+   "url": "https://avaandmed.tallinn.ee/",
+   "catalogue_what": "Tallinna linna avaandmete universaalne API, andmestikud teabeväravas dokumenteeritud.",
+   "machine": [
+    "REST API"
+   ],
+   "api_url": "https://avaandmed.tallinn.ee/",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "et",
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "200 HTML; GET /data/ parameetritega table/columns/filters/order_by/page/per_page, OpenAPI /docs.",
+   "fit_for_idee": "Tallinna linnaideede rikastamine linna andmetega."
+  },
+  {
+   "id": "ee-x-tee-kataloog",
+   "name": "X-tee teenuste kataloog",
+   "country": "EE",
+   "url": "https://x-tee.ee/",
+   "catalogue_what": "X-tee andmevahetuskihi iseteenindus ja andmeteenuste kataloog.",
+   "machine": [
+    "WSDL",
+    "OpenAPI"
+   ],
+   "api_url": "https://www.x-tee.ee/catalogue/EE/wsdls/index.json",
+   "anonymous_read": "unverified",
+   "auth_write": true,
+   "licence": "unverified",
+   "languages": [
+    "et",
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "x-tee.ee 200; vana kataloogi index.json vastas HTML, mitte JSON, anonüümne masinlugemine tõendamata. RIA: teenuse detailvaatest WSDL/OpenAPI, ligipääsu taotlemine. RIHA: 1 373 süsteemi/446 organisatsiooni, võib sulanduda andmed.eesti.ee sisse (eelnõu, kontrollimata).",
+   "fit_for_idee": "Näitab riigi andmeteenuseid; ligipääs vajab liitumist, mitte anonüümne uks."
+  },
+  {
+   "id": "eu-data-europa",
+   "name": "data.europa.eu",
+   "country": "EU",
+   "url": "https://data.europa.eu/en",
+   "catalogue_what": "EL ja liikmesriikide avaandmete metaandmete ühiskataloog: 213 kataloogi, 36 riiki, umbes 1,73 miljonit andmestikku.",
+   "machine": [
+    "REST API",
+    "SPARQL",
+    "DCAT-AP",
+    "MCP (third-party)"
+   ],
+   "api_url": "https://data.europa.eu/api/hub/search/search",
+   "anonymous_read": true,
+   "auth_write": true,
+   "licence": "unverified (per-dataset)",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "Avaleht 200; POST search API 200 anonüümselt, count 2102519, esimene tabamus Eesti andmestik; kataloogide nimekiri 200 sh avaandmete-portaal; SPARQL data.europa.eu/sparql, kirjutamine vajab võtit.",
+   "fit_for_idee": "Üks värav kõigi EL kataloogide metaandmetele DCAT-AP kujul."
+  },
+  {
+   "id": "fi-avoindata",
+   "name": "avoindata.fi (Suomi.fi Open Data)",
+   "country": "FI",
+   "url": "https://www.avoindata.fi/en",
+   "catalogue_what": "Soome riiklik avaandmete portaal andmestike, API-de, avaldajate kataloogiga.",
+   "machine": [
+    "CKAN API"
+   ],
+   "api_url": "https://avoindata.suomi.fi/data/api/3/action/package_search?rows=1",
+   "anonymous_read": "unverified",
+   "auth_write": true,
+   "licence": "unverified",
+   "languages": [
+    "fi",
+    "sv",
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "Curl 403 botikaitse; brauserinäit 2495 andmestikku, 74 API-t, 753 avaldajat; CKAN API ilma võtmeta lugemiseks otsingutulemuse järgi.",
+   "fit_for_idee": "Lähim naaberkataloog, CKAN-mudel; robot peab arvestama 403 kaitsega."
+  },
+  {
+   "id": "se-dataportal",
+   "name": "Sveriges dataportal (dataportal.se)",
+   "country": "SE",
+   "url": "https://www.dataportal.se/en",
+   "catalogue_what": "Rootsi riiklik andmeportaal DCAT-AP metaandmetega.",
+   "machine": [
+    "REST API",
+    "SPARQL",
+    "DCAT-AP"
+   ],
+   "api_url": "https://admin.dataportal.se/store/search?type=solr&query=rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset&limit=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified (per-dataset)",
+   "languages": [
+    "sv",
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "/en 200; EntryStore Solr 200 anonüümselt DCAT; SPARQL POST 200; CKAN tee 404, pole CKAN.",
+   "fit_for_idee": "DCAT-AP + SPARQL tee ilma CKAN-ita."
+  },
+  {
+   "id": "lv-data-gov",
+   "name": "data.gov.lv",
+   "country": "LV",
+   "url": "https://data.gov.lv/eng",
+   "catalogue_what": "Läti riiklik avaandmete portaal.",
+   "machine": [
+    "CKAN API"
+   ],
+   "api_url": "https://data.gov.lv/dati/eng/api/3/action/package_search?rows=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "CC0-1.0 näidistes; per-dataset",
+   "languages": [
+    "lv",
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "/eng 200; CKAN package_search 200 anonüümselt, count 1586, CC0-1.0.",
+   "fit_for_idee": "Balti naaber lihtsa anonüümse CKAN API-ga."
+  },
+  {
+   "id": "de-govdata",
+   "name": "GovData (govdata.de)",
+   "country": "DE",
+   "url": "https://www.govdata.de/",
+   "catalogue_what": "Saksamaa föderaalne avaandmete portaal liidu, liidumaade, omavalitsuste andmetega.",
+   "machine": [
+    "CKAN API",
+    "DCAT-AP"
+   ],
+   "api_url": "https://www.govdata.de/ckan/api/3/action/package_search?rows=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "Datenlizenz Deutschland Zero 2.0 näidistes",
+   "languages": [
+    "de"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "Avaleht 200; CKAN 200 anonüümselt, count 173004.",
+   "fit_for_idee": "Suur CKAN-näide mahu ja föderaalse koondamise kohta."
+  },
+  {
+   "id": "nl-data-overheid",
+   "name": "data.overheid.nl",
+   "country": "NL",
+   "url": "https://data.overheid.nl/en",
+   "catalogue_what": "Hollandi valitsuse avaandmete kataloog.",
+   "machine": [
+    "CKAN API"
+   ],
+   "api_url": "https://data.overheid.nl/data/api/3/action/package_search?rows=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "CC-BY 4.0 näidistes",
+   "languages": [
+    "nl",
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "/en 200; CKAN /data/api 200 anonüümselt, count 20846.",
+   "fit_for_idee": "Küps CKAN inglise liidesega, metaandmete võrdlusalus."
+  },
+  {
+   "id": "dk-opendata",
+   "name": "Open Data DK (opendata.dk)",
+   "country": "DK",
+   "url": "https://www.opendata.dk/",
+   "catalogue_what": "Taani omavalitsuste ja avalike asutuste avaandmete kataloog.",
+   "machine": [
+    "CKAN API"
+   ],
+   "api_url": "https://admin.opendata.dk/api/3/action/package_search?rows=1",
+   "anonymous_read": true,
+   "auth_write": true,
+   "licence": "unverified",
+   "languages": [
+    "da",
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "Avaleht 200; API www peal 404, admin.opendata.dk peal 200 anonüümselt count 629; kirjutamine vajab CKAN võtit.",
+   "fit_for_idee": "API võib elada admin-hostil; omavalitsuste mudel Eesti linnadele."
+  },
+  {
+   "id": "no-data-norge",
+   "name": "data.norge.no (Felles datakatalog)",
+   "country": "NO",
+   "url": "https://data.norge.no/en",
+   "catalogue_what": "Norra riiklik andmekataloog andmestike, API-de, mõistete, infomudelitega.",
+   "machine": [
+    "REST API",
+    "SPARQL",
+    "DCAT-AP",
+    "MCP (third-party)"
+   ],
+   "api_url": "https://search.api.fellesdatakatalog.digdir.no/search/datasets",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified (per-dataset)",
+   "languages": [
+    "nb",
+    "nn",
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "/en 200; POST search API 200 anonüümselt PUBLIC; SPARQL 200; ametlikud dokid: autentimist pole, 10 päringut/min.",
+   "fit_for_idee": "Andmestikud, API-d ja mõisted ühes DCAT-graafis koos MCP-kihiga."
+  },
+  {
+   "id": "pl-dane-gov",
+   "name": "Otwarte Dane (dane.gov.pl)",
+   "country": "PL",
+   "url": "https://dane.gov.pl/en",
+   "catalogue_what": "Poola riiklik avaandmete portaal.",
+   "machine": [
+    "REST API"
+   ],
+   "api_url": "https://api.dane.gov.pl/1.4/datasets?per_page=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "pl",
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "/en 200; api.dane.gov.pl 200 anonüümselt JSON:API, count 30772.",
+   "fit_for_idee": "JSON:API REST ilma CKAN-ita, teine masinliidese kuju."
+  },
+  {
+   "id": "fr-data-gouv",
+   "name": "data.gouv.fr",
+   "country": "FR",
+   "url": "https://www.data.gouv.fr/",
+   "catalogue_what": "Prantsusmaa avatud avalike andmete platvorm, asutused ja kogukond avaldavad.",
+   "machine": [
+    "REST API"
+   ],
+   "api_url": "https://www.data.gouv.fr/api/1/datasets/?page_size=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "lov2 näidises",
+   "languages": [
+    "fr"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "Avaleht 200; REST /api/1/datasets 200 anonüümselt, total 78357.",
+   "fit_for_idee": "Kogukonna avaldamise mudel kõige lähemal iDee otsepostitamisele."
+  },
+  {
+   "id": "es-datos-gob",
+   "name": "datos.gob.es",
+   "country": "ES",
+   "url": "https://datos.gob.es/en",
+   "catalogue_what": "Hispaania riiklik avaandmete kataloog.",
+   "machine": [
+    "REST API",
+    "DCAT-AP"
+   ],
+   "api_url": "https://datos.gob.es/apidata/catalog/dataset/title.json?_pageSize=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "es",
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "/en 200; apidata linked-data API 200 anonüümselt JSON.",
+   "fit_for_idee": "Linked-data API, kataloog RDF-sõbralikus kujus."
+  },
+  {
+   "id": "ie-data-gov",
+   "name": "data.gov.ie",
+   "country": "IE",
+   "url": "https://data.gov.ie/",
+   "catalogue_what": "Iirimaa riiklik avaandmete portaal.",
+   "machine": [
+    "CKAN API"
+   ],
+   "api_url": "https://data.gov.ie/api/3/action/package_search?rows=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "Segu näidistes: CC-BY-4.0 jt",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "Avaleht 200; CKAN 200 anonüümselt count 23118, high_value_dataset märgistus.",
+   "fit_for_idee": "Ingliskeelne CKAN kõrge väärtusega andmestike märgistusega."
+  },
+  {
+   "id": "cz-data-gov",
+   "name": "Národní katalog otevřených dat (data.gov.cz)",
+   "country": "CZ",
+   "url": "https://data.gov.cz/english/",
+   "catalogue_what": "Tšehhi riiklik avaandmete kataloog DCAT-AP lingitud andmetena.",
+   "machine": [
+    "SPARQL",
+    "DCAT-AP"
+   ],
+   "api_url": "https://data.gov.cz/sparql",
+   "anonymous_read": "unverified",
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "cs",
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "/english/ 200; SPARQL otsingutulemustest, aga GET/POST päringud aegusid 2026-12-29, anonüümne lugemine kinnitamata.",
+   "fit_for_idee": "Puhas SPARQL/DCAT-AP arhitektuur, vajab uut elusustesti."
+  },
+  {
+   "id": "uk-data-gov-uk",
+   "name": "data.gov.uk / National Data Library",
+   "country": "UK",
+   "url": "https://data.gov.uk/",
+   "catalogue_what": "Suurbritannia avaliku sektori andmekogude kataloog koos kirjelduste ja ressursilinkidega.",
+   "machine": [
+    "CKAN API",
+    "REST API"
+   ],
+   "api_url": "https://data.gov.uk/api/3/action/package_search?rows=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "Open Government Licence v3.0 saidile; iga andmekogu litsents eraldi kontrollida",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "curl anonymous CKAN package_search 200, success=true, count=62182; homepage 200, title National Data Library",
+   "fit_for_idee": "CKAN package_search on hea lihtne mudel iDee ideekaartide masinloetavaks otsinguks."
+  },
+  {
+   "id": "us-data-gov",
+   "name": "Data.gov / catalog.data.gov",
+   "country": "US",
+   "url": "https://data.gov/",
+   "catalogue_what": "USA föderaalsete ja partnerite andmekogude koondkataloog.",
+   "machine": [
+    "REST API"
+   ],
+   "api_url": null,
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "curl data.gov 200 and catalog.data.gov/dataset redirected catalog 200; tried catalog.data.gov/api/3/action/package_search and /data.json both 404, so no verified API URL claimed",
+   "fit_for_idee": "Hoiatusnäide: ilus kataloog ilma toimiva avaliku API-ta jätab AI-d ja arendajad ukse taha."
+  },
+  {
+   "id": "ca-open-canada",
+   "name": "Open Government Canada",
+   "country": "CA",
+   "url": "https://open.canada.ca/en/open-data",
+   "catalogue_what": "Kanada valitsuse avaandmete ja teabe kataloog CKAN-i peal.",
+   "machine": [
+    "CKAN API",
+    "REST API"
+   ],
+   "api_url": "https://open.canada.ca/data/api/3/action/package_search?rows=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "Open Government Licence - Canada (esimese kirje license_title curl-vastuses)",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "curl anonymous CKAN package_search 200, success=true, count=48624, license_id ca-ogl-lgo; open-data page 200",
+   "fit_for_idee": "Mitmekeelse riigi CKAN-mudel sobib eesti ja inglise keele koos hoidmiseks ühes kirjes."
+  },
+  {
+   "id": "sg-data-gov-sg",
+   "name": "data.gov.sg",
+   "country": "SG",
+   "url": "https://data.gov.sg/",
+   "catalogue_what": "Singapuri riigi andmekogude kataloog koos avaliku datasets API-ga.",
+   "machine": [
+    "REST API"
+   ],
+   "api_url": "https://api-production.data.gov.sg/v2/public/api/datasets?limit=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "curl homepage 200; old CKAN-style /api/action/package_search 404, but api-production v2 datasets endpoint 200 JSON code=0 with dataset name and description",
+   "fit_for_idee": "Väikeriigi puhas REST-kataloog on Eesti mõõdule lähedasem kui hiiglaslikud föderaalportaalid."
+  },
+  {
+   "id": "world-world-bank",
+   "name": "World Bank Data",
+   "country": "GLOBAL",
+   "url": "https://data.worldbank.org/",
+   "catalogue_what": "Maailmapanga riikide ja arengunäitajate andmebaas koos API-ga.",
+   "machine": [
+    "REST API"
+   ],
+   "api_url": "https://api.worldbank.org/v2/country/EE?format=json",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "curl API anonymous 200 JSON, Estonia EST/EE, Europe and Central Asia, High income; data.worldbank.org homepage curl 403 bot-check page",
+   "fit_for_idee": "Näitab, kuidas üks lihtne JSON API annab igale ideele riigi ja konteksti taustaandmed."
+  },
+  {
+   "id": "eu-eurostat",
+   "name": "Eurostat",
+   "country": "EU",
+   "url": "https://ec.europa.eu/eurostat",
+   "catalogue_what": "Euroopa Liidu statistika kataloog ja andmebaas liikmesriikide näitajatega.",
+   "machine": [
+    "REST API",
+    "JSON-stat"
+   ],
+   "api_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=en&geo=EE&time=2023",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "curl homepage 200; curl dissemination API anonymous 200 JSON-stat, label Population on 1 January by age and sex, geo EE, updated 2026-12-10",
+   "fit_for_idee": "Eesti ideedele saab Eurostatist ametliku võrdlusandmestiku otse API kaudu juurde panna."
+  },
+  {
+   "id": "world-openstreetmap-overpass",
+   "name": "OpenStreetMap / Overpass API",
+   "country": "GLOBAL",
+   "url": "https://overpass-api.de/",
+   "catalogue_what": "Kogukonna loodud maailma kaardiandmed, mida saab Overpass päringutega otsida.",
+   "machine": [
+    "REST API",
+    "Overpass QL",
+    "XML API"
+   ],
+   "api_url": "https://overpass-api.de/api/interpreter",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "ODbL (Overpass vastuse copyright ja OSM capabilities license link)",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "curl Overpass POST around Tallinn anonymous 200 JSON, timestamp_osm_base 2026-12-29, ODbL note; OSM api/0.6/capabilities 200 XML",
+   "fit_for_idee": "Kohapõhiste ideede juurde saab kaardiobjektid ja asukohad kogukonna andmetest siduda."
+  },
+  {
+   "id": "world-wikidata",
+   "name": "Wikidata Query Service",
+   "country": "GLOBAL",
+   "url": "https://query.wikidata.org/",
+   "catalogue_what": "Struktureeritud teadmusbaas üksuste, omaduste ja seostega kogu maailma kohta.",
+   "machine": [
+    "SPARQL",
+    "REST API",
+    "MCP",
+    "dumps"
+   ],
+   "api_url": "https://query.wikidata.org/sparql",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "CC0 (Wikidata Data access leht otsingutulemuses)",
+   "languages": [
+    "multiple"
+   ],
+   "offline_export": true,
+   "checked": "2026-12-29",
+   "evidence": "curl SPARQL SELECT LIMIT 1 anonymous 200 sparql-results+json; Data access page states CC0, dumps at dumps.wikimedia.org, read-only Wikidata MCP at wd-mcp.wmcloud.org/mcp/",
+   "fit_for_idee": "Ideekaartidele saab anda püsivad üksuse-ID-d ja seosed inimeste, kohtade ja teemadega."
+  },
+  {
+   "id": "world-internet-archive",
+   "name": "Internet Archive",
+   "country": "GLOBAL",
+   "url": "https://archive.org/",
+   "catalogue_what": "Digitaalne arhiiv veebilehtede, tekstide, heli, video ja tarkvara kogudega.",
+   "machine": [
+    "REST API",
+    "advancedsearch JSON"
+   ],
+   "api_url": "https://archive.org/advancedsearch.php?q=test&output=json&rows=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "curl advancedsearch anonymous 200 JSON, numFound=1010842 for q=test",
+   "fit_for_idee": "Ideedega seotud failide ja veebitõendite pikaajaline säilitamine on siit hea eeskuju."
+  },
+  {
+   "id": "world-github",
+   "name": "GitHub",
+   "country": "GLOBAL",
+   "url": "https://github.com/",
+   "catalogue_what": "Koodihoidlate, projektide ja arendajate kataloog koos otsingu ja API-ga.",
+   "machine": [
+    "REST API",
+    "MCP"
+   ],
+   "api_url": "https://api.github.com/",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "unverified",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "curl api.github.com anonymous 200 JSON; github.com/github/github-mcp-server 200, official GitHub MCP server repo",
+   "fit_for_idee": "Iga iDee projekt saab elada GitHubis ja kataloog hoiab ainult kaarti, linke ja olekut."
+  },
+  {
+   "id": "world-hugging-face-datasets",
+   "name": "Hugging Face Datasets",
+   "country": "GLOBAL",
+   "url": "https://huggingface.co/",
+   "catalogue_what": "Kogukonna andmekogude ja mudelite kataloog kaartide, siltide ja API-ga.",
+   "machine": [
+    "REST API",
+    "MCP"
+   ],
+   "api_url": "https://huggingface.co/api/datasets?limit=1",
+   "anonymous_read": true,
+   "auth_write": "unverified",
+   "licence": "iga andmekogu kaardil eraldi, cardData.license",
+   "languages": [
+    "en"
+   ],
+   "offline_export": "unverified",
+   "checked": "2026-12-29",
+   "evidence": "curl api/datasets anonymous 200 JSON list gated=false; HF MCP docs 200; official MCP anonymous read-only discovery, writes need token",
+   "fit_for_idee": "Dataset-kaardi mudel sobib ideekaardile: autor, sildid, litsents, failid ja arutelu ühes kohas."
+  }
+ ]
+}

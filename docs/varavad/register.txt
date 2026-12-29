@@ -1,0 +1,283 @@
+VARAVATE KATALOOG - raw text, generated 2026-12-29 11:51 EET, version 1
+35 gates: CA 1, CZ 1, DE 1, DK 1, EE 11, ES 1, EU 2, FI 1, FR 1, GLOBAL 6, IE 1, LV 1, NL 1, NO 1, PL 1, SE 1, SG 1, UK 1, US 1
+MCP 6 | API/SPARQL 32 | anonymous read 32 | offline export 10
+
+[ca-open-canada] Open Government Canada (CA) https://open.canada.ca/en/open-data
+  what: Kanada valitsuse avaandmete ja teabe kataloog CKAN-i peal.
+  machine: CKAN API, REST API | api: https://open.canada.ca/data/api/3/action/package_search?rows=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: Open Government Licence - Canada (esimese kirje license_title curl-vastuses) | languages: en | checked: 2026-12-29
+  evidence: curl anonymous CKAN package_search 200, success=true, count=48624, license_id ca-ogl-lgo; open-data page 200
+  fit: Mitmekeelse riigi CKAN-mudel sobib eesti ja inglise keele koos hoidmiseks ühes kirjes.
+
+[cz-data-gov] Národní katalog otevřených dat (data.gov.cz) (CZ) https://data.gov.cz/english/
+  what: Tšehhi riiklik avaandmete kataloog DCAT-AP lingitud andmetena.
+  machine: SPARQL, DCAT-AP | api: https://data.gov.cz/sparql
+  anonymous_read: unverified | auth_write: unverified | offline_export: unverified
+  licence: unverified | languages: cs, en | checked: 2026-12-29
+  evidence: /english/ 200; SPARQL otsingutulemustest, aga GET/POST päringud aegusid 2026-12-29, anonüümne lugemine kinnitamata.
+  fit: Puhas SPARQL/DCAT-AP arhitektuur, vajab uut elusustesti.
+
+[de-govdata] GovData (govdata.de) (DE) https://www.govdata.de/
+  what: Saksamaa föderaalne avaandmete portaal liidu, liidumaade, omavalitsuste andmetega.
+  machine: CKAN API, DCAT-AP | api: https://www.govdata.de/ckan/api/3/action/package_search?rows=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: Datenlizenz Deutschland Zero 2.0 näidistes | languages: de | checked: 2026-12-29
+  evidence: Avaleht 200; CKAN 200 anonüümselt, count 173004.
+  fit: Suur CKAN-näide mahu ja föderaalse koondamise kohta.
+
+[dk-opendata] Open Data DK (opendata.dk) (DK) https://www.opendata.dk/
+  what: Taani omavalitsuste ja avalike asutuste avaandmete kataloog.
+  machine: CKAN API | api: https://admin.opendata.dk/api/3/action/package_search?rows=1
+  anonymous_read: True | auth_write: True | offline_export: unverified
+  licence: unverified | languages: da, en | checked: 2026-12-29
+  evidence: Avaleht 200; API www peal 404, admin.opendata.dk peal 200 anonüümselt count 629; kirjutamine vajab CKAN võtit.
+  fit: API võib elada admin-hostil; omavalitsuste mudel Eesti linnadele.
+
+[ee-digar-digilab] DIGAR ja Rahvusraamatukogu Digilab (EE) https://www.digar.ee/
+  what: Rahvusraamatukogu digiarhiiv, digiteeritud artiklid ja rahvusbibliograafia metaandmed.
+  machine: OAI-PMH, XML download, CSV download | api: https://data.digar.ee/repox/OAIHandler?verb=Identify
+  anonymous_read: True | auth_write: unverified | offline_export: True
+  licence: CC0 1.0 (Digilabi metaandmed) | languages: et, en | checked: 2026-12-29
+  evidence: digar.ee 200; OAI-PMH Identify 200 XML; metaandmed CC0, EDM XML.
+  fit: Kultuuri- ja ajalooideede metaandmed masinloetavalt.
+
+[ee-andmed-eesti] Eesti andmete teabevärav (andmed.eesti.ee) (EE) https://andmed.eesti.ee/
+  what: Riigi avaandmete ja andmekirjelduste keskne kataloog ministeeriumide, ametite ja omavalitsuste andmestike kohta. 8 517 kirjet (okt 2026).
+  machine: MCP, REST API, RSS | api: https://andmed.eesti.ee/api/mcp
+  anonymous_read: True | auth_write: True | offline_export: True
+  licence: unverified | languages: et, en | checked: 2026-12-29
+  evidence: Avaleht 200; /api/datasets 200 JSON; /api/rss/feed 200 RSS; MCP initialize vastas andmete-portaal 1.0.0, avalikud otsingutööriistad anonüümsed, organisatsiooni tööriistad OAuth. CL12: lemma-otsing toa->tuba + multilingual-e5-small, relevanceReasons, SEMANTIC_SEARCH_UNAVAILABLE fallback; anonüümne MCP otsing transport kinnitatud elusalt 2026-12-29 skooridega 0.936/0.899.
+  fit: iDee peamine Eesti värav: masinaga andmestike otsing, ideede sidumine olemasolevate andmetega.
+
+[ee-keskkonnaportaal] Keskkonnaportaal (Keskkonnaagentuur) (EE) https://keskkonnaportaal.ee/avaandmed
+  what: Keskkonna- ja ilmaandmete avaandmete kataloog kirjelduste, levituste ja teenustega.
+  machine: REST API, WMS, WFS, CSV download, DCAT | api: https://keskkonnaandmed.envir.ee/f_kliima_element
+  anonymous_read: True | auth_write: unverified | offline_export: True
+  licence: CC-BY 4.0 (osa levitusi) | languages: et, en | checked: 2026-12-29
+  evidence: /avaandmed 200; kliima API 200 JSON; EELIS WFS 200 XML; kataloog DCAT 3.0 / DCAT AP 2.1.0, CSV allalaadimine.
+  fit: Keskkonna- ja loodusideede ametlikud andmekihid ühest kataloogist.
+
+[ee-geoportaal-maaruum] Maa- ja Ruumiameti geoportaal (EE) https://geoportaal.maaamet.ee/
+  what: Eesti ruumiandmete, aluskaartide, katastri, aadresside ja topograafia geoportaal.
+  machine: WMS, WFS | api: https://kaart.maaamet.ee/wms/alus?service=WMS&request=GetCapabilities
+  anonymous_read: True | auth_write: unverified | offline_export: True
+  licence: unverified | languages: et, en | checked: 2026-12-29
+  evidence: Geoportaal 200, suunas maaruum.ee; WMS GetCapabilities 200 XML.
+  fit: Kohapõhiste ideede kaardistamine aluskaardi ja katastriandmetega.
+
+[ee-riigi-teataja] Riigi Teataja (EE) https://www.riigiteataja.ee/
+  what: Eesti ametlik väljaanne ja õigusaktide kataloog kehtivate tekstidega.
+  machine: XML download | api: https://www.riigiteataja.ee/avaandmed/ERT/
+  anonymous_read: True | auth_write: unverified | offline_export: True
+  licence: unverified | languages: et, en | checked: 2026-12-29
+  evidence: Avaleht 200; /avaandmed/ERT/ 200, xml zip failid kontrollsummadega, uuendatud 27-Dec-2026.
+  fit: Ideede õigusliku aluse kontroll seaduste täistekstidega.
+
+[ee-statistikaamet-andmebaas] Statistikaameti statistika andmebaas (EE) https://andmed.stat.ee/api/v1/et/stat
+  what: Eesti ametliku statistika tabelite kataloog majanduse, rahvastiku, tööturu kohta.
+  machine: REST API, CSV download | api: https://andmed.stat.ee/api/v1/et/stat
+  anonymous_read: True | auth_write: unverified | offline_export: True
+  licence: CC BY-SA 4.0 | languages: et, en | checked: 2026-12-29
+  evidence: API juur 200 JSON; juhend: GET kataloog, POST tabelipäringud, csv/xlsx/json/json-stat2/sdmx.
+  fit: Ametlikud arvud turu, rahvastiku, piirkondade kohta masinloetavalt.
+
+[ee-tai-tervisestatistika] TAI tervisestatistika andmebaas (EE) https://statistika.tai.ee/
+  what: Eesti tervisestatistika tabelid sündide, surmade, haigestumise, ravi kohta.
+  machine: REST API, CSV download | api: https://statistika.tai.ee/api/v1/et/Andmebaas
+  anonymous_read: True | auth_write: unverified | offline_export: True
+  licence: unverified | languages: et, en | checked: 2026-12-29
+  evidence: API juur 200 JSON; juhend: tasuta, API, px/xlsx/csv/json allalaadimine.
+  fit: Terviseideede taustaandmed koondtabelitest, ilma isikuandmeteta.
+
+[ee-tallinn-avaandmed] Tallinna avaandmete API (EE) https://avaandmed.tallinn.ee/
+  what: Tallinna linna avaandmete universaalne API, andmestikud teabeväravas dokumenteeritud.
+  machine: REST API | api: https://avaandmed.tallinn.ee/
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: unverified | languages: et, en | checked: 2026-12-29
+  evidence: 200 HTML; GET /data/ parameetritega table/columns/filters/order_by/page/per_page, OpenAPI /docs.
+  fit: Tallinna linnaideede rikastamine linna andmetega.
+
+[ee-x-tee-kataloog] X-tee teenuste kataloog (EE) https://x-tee.ee/
+  what: X-tee andmevahetuskihi iseteenindus ja andmeteenuste kataloog.
+  machine: WSDL, OpenAPI | api: https://www.x-tee.ee/catalogue/EE/wsdls/index.json
+  anonymous_read: unverified | auth_write: True | offline_export: unverified
+  licence: unverified | languages: et, en | checked: 2026-12-29
+  evidence: x-tee.ee 200; vana kataloogi index.json vastas HTML, mitte JSON, anonüümne masinlugemine tõendamata. RIA: teenuse detailvaatest WSDL/OpenAPI, ligipääsu taotlemine. RIHA: 1 373 süsteemi/446 organisatsiooni, võib sulanduda andmed.eesti.ee sisse (eelnõu, kontrollimata).
+  fit: Näitab riigi andmeteenuseid; ligipääs vajab liitumist, mitte anonüümne uks.
+
+[ee-koodivaramu] e-riigi koodivaramu (EE) https://koodivaramu.eesti.ee/
+  what: Eesti e-riigi avaliku lähtekoodi GitLab-põhine koodivaramu.
+  machine: REST API, Git | api: https://koodivaramu.eesti.ee/api/v4/projects?per_page=1
+  anonymous_read: True | auth_write: True | offline_export: True
+  licence: unverified | languages: et, en | checked: 2026-12-29
+  evidence: Avaleht suunas sisselogimisele; GitLab API /api/v4/projects 200 JSON anonüümselt. Kood kõigile avalik, esmane TARA ID-kaardiga.
+  fit: Riigi avatud koodi taaskasutus ja oma koodi avaldamise eeskuju.
+
+[ee-ariregister-avaandmed] e-Äriregistri avaandmed (RIK) (EE) https://avaandmed.ariregister.rik.ee/
+  what: Äriregistri ettevõtjate, isikute, osanike, kasusaajate ja majandusaasta aruannete avaandmed.
+  machine: REST API, CSV download, JSON download, XML download | api: https://ariregister.rik.ee/est/api/autocomplete?q=Bolt&company=true
+  anonymous_read: True | auth_write: unverified | offline_export: True
+  licence: CC BY 4.0 | languages: et, en | checked: 2026-12-29
+  evidence: Avaleht 200; autocomplete API 200 JSON. Täis-API/XML vajab RIK lepingut, autocomplete ei vaja.
+  fit: Ideede sidumine päris Eesti ettevõtete ja registrikoodidega.
+
+[es-datos-gob] datos.gob.es (ES) https://datos.gob.es/en
+  what: Hispaania riiklik avaandmete kataloog.
+  machine: REST API, DCAT-AP | api: https://datos.gob.es/apidata/catalog/dataset/title.json?_pageSize=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: unverified | languages: es, en | checked: 2026-12-29
+  evidence: /en 200; apidata linked-data API 200 anonüümselt JSON.
+  fit: Linked-data API, kataloog RDF-sõbralikus kujus.
+
+[eu-eurostat] Eurostat (EU) https://ec.europa.eu/eurostat
+  what: Euroopa Liidu statistika kataloog ja andmebaas liikmesriikide näitajatega.
+  machine: REST API, JSON-stat | api: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=en&geo=EE&time=2023
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: unverified | languages: en | checked: 2026-12-29
+  evidence: curl homepage 200; curl dissemination API anonymous 200 JSON-stat, label Population on 1 January by age and sex, geo EE, updated 2026-12-10
+  fit: Eesti ideedele saab Eurostatist ametliku võrdlusandmestiku otse API kaudu juurde panna.
+
+[eu-data-europa] data.europa.eu (EU) https://data.europa.eu/en
+  what: EL ja liikmesriikide avaandmete metaandmete ühiskataloog: 213 kataloogi, 36 riiki, umbes 1,73 miljonit andmestikku.
+  machine: REST API, SPARQL, DCAT-AP, MCP (third-party) | api: https://data.europa.eu/api/hub/search/search
+  anonymous_read: True | auth_write: True | offline_export: unverified
+  licence: unverified (per-dataset) | languages: en | checked: 2026-12-29
+  evidence: Avaleht 200; POST search API 200 anonüümselt, count 2102519, esimene tabamus Eesti andmestik; kataloogide nimekiri 200 sh avaandmete-portaal; SPARQL data.europa.eu/sparql, kirjutamine vajab võtit.
+  fit: Üks värav kõigi EL kataloogide metaandmetele DCAT-AP kujul.
+
+[fi-avoindata] avoindata.fi (Suomi.fi Open Data) (FI) https://www.avoindata.fi/en
+  what: Soome riiklik avaandmete portaal andmestike, API-de, avaldajate kataloogiga.
+  machine: CKAN API | api: https://avoindata.suomi.fi/data/api/3/action/package_search?rows=1
+  anonymous_read: unverified | auth_write: True | offline_export: unverified
+  licence: unverified | languages: fi, sv, en | checked: 2026-12-29
+  evidence: Curl 403 botikaitse; brauserinäit 2495 andmestikku, 74 API-t, 753 avaldajat; CKAN API ilma võtmeta lugemiseks otsingutulemuse järgi.
+  fit: Lähim naaberkataloog, CKAN-mudel; robot peab arvestama 403 kaitsega.
+
+[fr-data-gouv] data.gouv.fr (FR) https://www.data.gouv.fr/
+  what: Prantsusmaa avatud avalike andmete platvorm, asutused ja kogukond avaldavad.
+  machine: REST API | api: https://www.data.gouv.fr/api/1/datasets/?page_size=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: lov2 näidises | languages: fr | checked: 2026-12-29
+  evidence: Avaleht 200; REST /api/1/datasets 200 anonüümselt, total 78357.
+  fit: Kogukonna avaldamise mudel kõige lähemal iDee otsepostitamisele.
+
+[world-github] GitHub (GLOBAL) https://github.com/
+  what: Koodihoidlate, projektide ja arendajate kataloog koos otsingu ja API-ga.
+  machine: REST API, MCP | api: https://api.github.com/
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: unverified | languages: en | checked: 2026-12-29
+  evidence: curl api.github.com anonymous 200 JSON; github.com/github/github-mcp-server 200, official GitHub MCP server repo
+  fit: Iga iDee projekt saab elada GitHubis ja kataloog hoiab ainult kaarti, linke ja olekut.
+
+[world-hugging-face-datasets] Hugging Face Datasets (GLOBAL) https://huggingface.co/
+  what: Kogukonna andmekogude ja mudelite kataloog kaartide, siltide ja API-ga.
+  machine: REST API, MCP | api: https://huggingface.co/api/datasets?limit=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: iga andmekogu kaardil eraldi, cardData.license | languages: en | checked: 2026-12-29
+  evidence: curl api/datasets anonymous 200 JSON list gated=false; HF MCP docs 200; official MCP anonymous read-only discovery, writes need token
+  fit: Dataset-kaardi mudel sobib ideekaardile: autor, sildid, litsents, failid ja arutelu ühes kohas.
+
+[world-internet-archive] Internet Archive (GLOBAL) https://archive.org/
+  what: Digitaalne arhiiv veebilehtede, tekstide, heli, video ja tarkvara kogudega.
+  machine: REST API, advancedsearch JSON | api: https://archive.org/advancedsearch.php?q=test&output=json&rows=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: unverified | languages: en | checked: 2026-12-29
+  evidence: curl advancedsearch anonymous 200 JSON, numFound=1010842 for q=test
+  fit: Ideedega seotud failide ja veebitõendite pikaajaline säilitamine on siit hea eeskuju.
+
+[world-openstreetmap-overpass] OpenStreetMap / Overpass API (GLOBAL) https://overpass-api.de/
+  what: Kogukonna loodud maailma kaardiandmed, mida saab Overpass päringutega otsida.
+  machine: REST API, Overpass QL, XML API | api: https://overpass-api.de/api/interpreter
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: ODbL (Overpass vastuse copyright ja OSM capabilities license link) | languages: en | checked: 2026-12-29
+  evidence: curl Overpass POST around Tallinn anonymous 200 JSON, timestamp_osm_base 2026-12-29, ODbL note; OSM api/0.6/capabilities 200 XML
+  fit: Kohapõhiste ideede juurde saab kaardiobjektid ja asukohad kogukonna andmetest siduda.
+
+[world-wikidata] Wikidata Query Service (GLOBAL) https://query.wikidata.org/
+  what: Struktureeritud teadmusbaas üksuste, omaduste ja seostega kogu maailma kohta.
+  machine: SPARQL, REST API, MCP, dumps | api: https://query.wikidata.org/sparql
+  anonymous_read: True | auth_write: unverified | offline_export: True
+  licence: CC0 (Wikidata Data access leht otsingutulemuses) | languages: multiple | checked: 2026-12-29
+  evidence: curl SPARQL SELECT LIMIT 1 anonymous 200 sparql-results+json; Data access page states CC0, dumps at dumps.wikimedia.org, read-only Wikidata MCP at wd-mcp.wmcloud.org/mcp/
+  fit: Ideekaartidele saab anda püsivad üksuse-ID-d ja seosed inimeste, kohtade ja teemadega.
+
+[world-world-bank] World Bank Data (GLOBAL) https://data.worldbank.org/
+  what: Maailmapanga riikide ja arengunäitajate andmebaas koos API-ga.
+  machine: REST API | api: https://api.worldbank.org/v2/country/EE?format=json
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: unverified | languages: en | checked: 2026-12-29
+  evidence: curl API anonymous 200 JSON, Estonia EST/EE, Europe and Central Asia, High income; data.worldbank.org homepage curl 403 bot-check page
+  fit: Näitab, kuidas üks lihtne JSON API annab igale ideele riigi ja konteksti taustaandmed.
+
+[ie-data-gov] data.gov.ie (IE) https://data.gov.ie/
+  what: Iirimaa riiklik avaandmete portaal.
+  machine: CKAN API | api: https://data.gov.ie/api/3/action/package_search?rows=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: Segu näidistes: CC-BY-4.0 jt | languages: en | checked: 2026-12-29
+  evidence: Avaleht 200; CKAN 200 anonüümselt count 23118, high_value_dataset märgistus.
+  fit: Ingliskeelne CKAN kõrge väärtusega andmestike märgistusega.
+
+[lv-data-gov] data.gov.lv (LV) https://data.gov.lv/eng
+  what: Läti riiklik avaandmete portaal.
+  machine: CKAN API | api: https://data.gov.lv/dati/eng/api/3/action/package_search?rows=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: CC0-1.0 näidistes; per-dataset | languages: lv, en | checked: 2026-12-29
+  evidence: /eng 200; CKAN package_search 200 anonüümselt, count 1586, CC0-1.0.
+  fit: Balti naaber lihtsa anonüümse CKAN API-ga.
+
+[nl-data-overheid] data.overheid.nl (NL) https://data.overheid.nl/en
+  what: Hollandi valitsuse avaandmete kataloog.
+  machine: CKAN API | api: https://data.overheid.nl/data/api/3/action/package_search?rows=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: CC-BY 4.0 näidistes | languages: nl, en | checked: 2026-12-29
+  evidence: /en 200; CKAN /data/api 200 anonüümselt, count 20846.
+  fit: Küps CKAN inglise liidesega, metaandmete võrdlusalus.
+
+[no-data-norge] data.norge.no (Felles datakatalog) (NO) https://data.norge.no/en
+  what: Norra riiklik andmekataloog andmestike, API-de, mõistete, infomudelitega.
+  machine: REST API, SPARQL, DCAT-AP, MCP (third-party) | api: https://search.api.fellesdatakatalog.digdir.no/search/datasets
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: unverified (per-dataset) | languages: nb, nn, en | checked: 2026-12-29
+  evidence: /en 200; POST search API 200 anonüümselt PUBLIC; SPARQL 200; ametlikud dokid: autentimist pole, 10 päringut/min.
+  fit: Andmestikud, API-d ja mõisted ühes DCAT-graafis koos MCP-kihiga.
+
+[pl-dane-gov] Otwarte Dane (dane.gov.pl) (PL) https://dane.gov.pl/en
+  what: Poola riiklik avaandmete portaal.
+  machine: REST API | api: https://api.dane.gov.pl/1.4/datasets?per_page=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: unverified | languages: pl, en | checked: 2026-12-29
+  evidence: /en 200; api.dane.gov.pl 200 anonüümselt JSON:API, count 30772.
+  fit: JSON:API REST ilma CKAN-ita, teine masinliidese kuju.
+
+[se-dataportal] Sveriges dataportal (dataportal.se) (SE) https://www.dataportal.se/en
+  what: Rootsi riiklik andmeportaal DCAT-AP metaandmetega.
+  machine: REST API, SPARQL, DCAT-AP | api: https://admin.dataportal.se/store/search?type=solr&query=rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset&limit=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: unverified (per-dataset) | languages: sv, en | checked: 2026-12-29
+  evidence: /en 200; EntryStore Solr 200 anonüümselt DCAT; SPARQL POST 200; CKAN tee 404, pole CKAN.
+  fit: DCAT-AP + SPARQL tee ilma CKAN-ita.
+
+[sg-data-gov-sg] data.gov.sg (SG) https://data.gov.sg/
+  what: Singapuri riigi andmekogude kataloog koos avaliku datasets API-ga.
+  machine: REST API | api: https://api-production.data.gov.sg/v2/public/api/datasets?limit=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: unverified | languages: en | checked: 2026-12-29
+  evidence: curl homepage 200; old CKAN-style /api/action/package_search 404, but api-production v2 datasets endpoint 200 JSON code=0 with dataset name and description
+  fit: Väikeriigi puhas REST-kataloog on Eesti mõõdule lähedasem kui hiiglaslikud föderaalportaalid.
+
+[uk-data-gov-uk] data.gov.uk / National Data Library (UK) https://data.gov.uk/
+  what: Suurbritannia avaliku sektori andmekogude kataloog koos kirjelduste ja ressursilinkidega.
+  machine: CKAN API, REST API | api: https://data.gov.uk/api/3/action/package_search?rows=1
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: Open Government Licence v3.0 saidile; iga andmekogu litsents eraldi kontrollida | languages: en | checked: 2026-12-29
+  evidence: curl anonymous CKAN package_search 200, success=true, count=62182; homepage 200, title National Data Library
+  fit: CKAN package_search on hea lihtne mudel iDee ideekaartide masinloetavaks otsinguks.
+
+[us-data-gov] Data.gov / catalog.data.gov (US) https://data.gov/
+  what: USA föderaalsete ja partnerite andmekogude koondkataloog.
+  machine: REST API | api: -
+  anonymous_read: True | auth_write: unverified | offline_export: unverified
+  licence: unverified | languages: en | checked: 2026-12-29
+  evidence: curl data.gov 200 and catalog.data.gov/dataset redirected catalog 200; tried catalog.data.gov/api/3/action/package_search and /data.json both 404, so no verified API URL claimed
+  fit: Hoiatusnäide: ilus kataloog ilma toimiva avaliku API-ta jätab AI-d ja arendajad ukse taha.
