@@ -1,5 +1,5 @@
-iDee LEIUD - research register raw text, generated 2026-12-29 14:28 EET
-109 entries: dead 1, inbox 22, parked 1, verified 85
+iDee LEIUD - research register raw text, generated 2026-12-29 15:28 EET
+109 entries: dead 1, inbox 21, parked 1, verified 86
 
 [RES-109] sTARTUp Day + sTARTUp Pitching (Tartu) | verified | score 64 | site | Estonia startup festival / pitching
   url: https://www.startupday.ee/program/pitching
@@ -559,14 +559,14 @@ iDee LEIUD - research register raw text, generated 2026-12-29 14:28 EET
   relations: RES-030 AgentLaunch eligibility fields vs Verdy asks_for/time/quest flow; C21 needs both, neither auto-submits, RES-027 Verdy ranks Show HN first for open-source and writes submission text, but HN bars generated text - C21 must flag human-written lane, RES-047 xioanchin 1238-directory dataset volume vs Verdy ~150 curated ranked lanes; C21 caps at fitting shortlist
   sources: https://www.verdy.site/submit/open-source https://productwatch.io/products/verdy https://www.verdy.site/blog/verdy-vs-ahrefs
 
-[RES-047] Awesome Launch Platforms dataset (xioanchin/FutureStack) | inbox | score 71 | dataset | launch directory dataset / health checks
+[RES-047] Awesome Launch Platforms dataset (xioanchin/FutureStack) | verified | score 71 | dataset | launch directory dataset / health checks
   url: https://github.com/xioanchin/awesome-launch-platforms
-  why: MIT file-per-entry JSON dataset of 1,238 launch platforms/directories (907 startup + 212 AI + 84 niche + 30 offline) with schema/scripts and daily DNS/SSL/uptime health snapshot (2026-12-27: 1008 live, 200 WAF/check, 30 offline), generated lists sorted by status/DA-DR
+  why: MIT file-per-entry JSON dataset of 1,245 launch platforms/directories (snapshot 2026-12-28: 1,019 live, 195 WAF/check, 31 offline) with schema/scripts and daily DNS/SSL/uptime health snapshot, generated lists sorted by status/DA-DR
   idee_use: Advances C21 (never C02 door): candidate seed + freshness pattern for submit-everywhere router - import a capped shortlist into router entities only after adding RES-030 eligibility fields (subdomain/cost/queue/badge/account) and our own outcome check; copy file-per-entry + daily health snapshot + offline lane for iDee catalogue/register
-  risk: Volume is not curation: templated taglines ('X startup and software launch directory'), DA/DR-sorted SEO framing, maintainer's own FutureStack placed Tier 1 beside Product Hunt (disclosed, still self-placement), 200/1238 only WAF/check so live count is soft, no subdomain/queue/badge/outcome fields, second source is maintainer's own blog (no independent check yet - hence inbox). Counter-evidence: Browse Awesome audit shows awesome lists rot (6% gone/archived, 37.9% quiet) unless freshness rules run - this dataset's health job is the right guard, eligibility/outcome still ours to verify. Guard: cap C21 at 10-20 fitting lanes, checked_at + honest odds, never auto-submit, never blocks C02.
-  licence/cost: MIT verified 2026-12-28 on primary repo (created 2026-06-14, 74 commits, 0 releases, not archived); dataset free to fork, listed directories own fees/rules separate | effort S | found 2026-12-28 by hourly scout
+  risk: VERIFIED 2026-12-29 primary+licence+aliveness (92 commits, not archived, snapshot 2026-12-28 1245/1019 live/195 WAF-check/31 offline) + independent audits. Counter: volume is not curation - templated taglines, DA/DR-sorted SEO framing, maintainer FutureStack Tier 1 beside Product Hunt (disclosed self-placement), Product Hunt itself sits in WAF/check so live count is soft, no subdomain/queue/badge/outcome fields. Independent audit of 57 recommended directories (fetched twice 2026-07-31): lists copy stale entries with precise-looking unrechecked DA figures, directories give corroboration not link juice (mostly nofollow), value only if listing page is crawlable (7/46 robots.txt block GPTBot), submit 15-40 chosen lanes not 300. Guard: C21 caps at 10-20 fitting lanes with eligibility (subdomain/cost/queue/badge/account/AI-crawler policy) + own outcome check, checked_at + honest odds, never auto-submit, never blocks C02.
+  licence/cost: MIT verified 2026-12-29 on primary repo (created 2026-06-14, 92 commits, 0 releases, not archived); dataset free to fork, listed directories own fees/rules separate | effort S | found 2026-12-28 by hourly scout
   relations: RES-031 DirectorySurf thin taxonomy vs xioanchin health-checked volume; C21 needs neither whole, RES-030 AgentLaunch eligibility fields are what this dataset lacks for C21, RES-003 file-per-entry + freshness jobs, awesome-selfhosted pattern at directory scale
-  sources: https://github.com/xioanchin/awesome-launch-platforms https://www.usefuturestack.com/blog/product-launch-platforms https://browseawesome.com/blog/awesome-lists-audit/
+  sources: https://github.com/xioanchin/awesome-launch-platforms https://www.usefuturestack.com/blog/product-launch-platforms https://browseawesome.com/blog/awesome-lists-audit/ https://bigideasdb.com/startup-directories-2026 https://dev.to/saascity/2026-startup-directory-telemetry-why-only-65-of-1943-live-sites-pass-free-dofollow-dr-30-336i
 
 [RES-046] Awesome Indie Projects (AIP) | inbox | score 69 | code | catalogue deterministic moderation
   url: https://github.com/TPECKA180/awesome-indie-projects
