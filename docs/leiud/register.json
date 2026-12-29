@@ -42,12 +42,17 @@
      "at": "2026-12-27",
      "by": "deep CL12",
      "note": "Verified primary: Pagefind repo MIT 5650 stars/73 releases + docs ET stemming; MiniSearch MIT 6257 stars fuzzy lane added; Meilisearch typo docs primary. C20 two-lane contract in doc 04."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "deep CL12 rotation2",
+     "note": "Pagefind addCustomRecord primary docs: lane-A index built straight from catalogue JSON (url/content/language=et/meta/filters), no HTML crawl. ET test set 10 cases: exact-after-fold 5/10, fold-prefix 7/10, fuzzy 8/10; zero-result fallback 1 typo at len>=4 added to C20. State portal (andmete teabevärav) lemma+e5-small+relevanceReasons pattern stolen as spec."
     }
    ],
    "id": "RES-002",
    "idee_use": "C20 two-lane: Pagefind (MIT, ET stemming YES primary docs, chunked static mirror, NO typo tolerance) for full-text + MiniSearch (MIT, fuzzy/prefix/autosuggest) over small fields title/one-liner/needs/aliases for dyslexia-typo lane; Meilisearch (typo rules primary docs, ET tokenization unproven, server ops) only when catalogue size justifies; Typesense GPL-3.0. Zero-result never dead end: did-you-mean + synonyms + post-this-idea via C02. Search is amplification, never door.",
    "kind": "code",
-   "last_verified": "2026-12-27",
+   "last_verified": "2026-12-29",
    "license_or_cost": "Pagefind MIT, Meilisearch MIT core, Typesense GPL-3.0 (per comparison checked Dec 2026)",
    "name": "Meilisearch / Typesense / Pagefind (search trio)",
    "risk_counter": "CORRECTED CL12 2026-12-27: Pagefind has NO typo tolerance (some secondary sources wrongly claim it does) so Pagefind-alone fails dyslexia-typo test; ET stemming exists (added 1.5, primary docs table et stemming yes, UI untranslated). MiniSearch/Orama whole-index payload cap needed. Meilisearch split licence MIT/BUSL (secondary), indexing RAM hungry.",
@@ -309,12 +314,17 @@
      "at": "2026-12-27",
      "by": "hourly scout angle16",
      "note": "Keep: Apache-2.0, BM25+Levenshtein typo tolerance+facets in-browser, no server. Advance now: verified primary+licence+aliveness (not archived, 161 releases, 1095 commits)+independent, score_total 72 (use24+cool16+novel9+reuse12+alive6+evidence10-risk5), counter-angles documented (whole-index download vs Pagefind chunks, no ET stemmer, release stall v3.1.18 Dec 2025/main quiet Jul 2026, <2kb claim vs ~26kB gz). Advance next: no card (72<75, C20 exists); fold ET-typo head-to-head vs similarIdeas/Pagefind into C20 slice. Risk+guard: index payload grows with catalogue and ET stemming absent; shard+cap+Pagefind fallback, suggestion-only never a posting gate."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "deep CL12 rotation2",
+     "note": "Primary repo re-opened: 10641 stars/1095 commits/161 releases not archived, Apache 2.0 README; secondary latest release v3.1.18 2025-12-19 + 16 commits/12mo = alive-but-slow. Verdict watch, do not replace MiniSearch lane B."
     }
    ],
    "id": "RES-009",
    "idee_use": "Advances C02/C20 as candidate engine for duplicate/similar check inside the posting form and typo-tolerant catalogue search over the public register export, compared head-to-head against built similarIdeas() neighbours and Pagefind (C20) on ET typo queries before adopting; suggestion-only, never blocks posting",
    "kind": "code",
-   "last_verified": "2026-12-27",
+   "last_verified": "2026-12-29",
    "license_or_cost": "Apache-2.0 verified 2026-12-27 on primary repo README/LICENSE.md (GitHub API detects NOASSERTION, a detection quirk); library free, no server cost; Orama Cloud/hosted pricing unclear publicly, do not depend on it",
    "name": "Orama",
    "relations": [
@@ -3476,7 +3486,7 @@
   },
   {
    "category": "counter-angle failure / platform sunset / export charter",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "S",
    "found_at": "2026-12-28",
    "found_by": "hourly scout",
@@ -3485,13 +3495,18 @@
      "at": "2026-12-28",
      "by": "hourly scout angle15",
      "note": "Keep: export-first sunset + single-funder warning. Advance now: added inbox score_total 73 (use24+cool16+novel9+reuse15+alive6+evidence8-risk5), TechCrunch fetched + staff announcement mirror + independent sunset guide. Advance next: one-page iDee sunset/export charter linked from C02 posting page. Risk+guard: charter is trust, not revenue; keep core costs static-scale."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16 backlog brake",
+     "note": "Keep: export-first sunset charter. Advance now: inbox->verified, score_total 73 unchanged; primary staff announcement fetched (read-only 2024-10-01, full exports, code to majority funder, Aug 2024 $41,605 expenses vs $16,307 income, MAU 16,846), independent TechCrunch + Wikipedia (shutdown 2025-01-12, Wayback redirect). Advance next: one-page iDee sunset/export charter linked from C02 posting page, export routine tested while alive. Risk+guard: export built in panic weeks at Cohost - iDee export/archive/domain-redirect pre-funded and routine, never a gate on posting."
     }
    ],
    "id": "RES-083",
    "idee_use": "Advances C02/C11/C03 trust: steal the sunset charter as a public iDee promise from day one - if iDee ever closes: notice period, read-only phase, full JSON/file export for every poster (incl. anonymous receipt holders), public catalogue archived + domain redirect, deletion date stated; export exists before it is needed, never built in the panic weeks.",
    "kind": "outcome",
-   "last_verified": "2026-12-28",
-   "license_or_cost": "Free to read reporting/announcement mirror (own summary + links); Cohost code control passed to its funder, not open for reuse - lesson only",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Free to read reporting/staff announcement mirror (own summary + links); Cohost code NOT open - majority control transferred to majority funder per funding documents (staff primary), founders retained small stakes; lesson only, nothing to reuse",
    "name": "Cohost shutdown (export-first sunset, 2024-2025)",
    "relations": [
     {
@@ -3507,7 +3522,7 @@
      "rel": "single-file passport export is the per-poster half of the sunset charter"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: good ending, dead platform - export-first sunset does not fix unit economics (paid tier covered a fraction of costs, one funder = one point of failure, Stripe policy killed planned tipping revenue); archiving depended on volunteer Archive Team goodwill and public pages only, private data deleted. Guard: iDee costs stay near-static-hosting scale, no single funder/processor dependency for the core catalogue, export + archive snapshot routine (RES-069/079) runs while alive, not at shutdown.",
+   "risk_counter": "COUNTER 2026-12-29: good ending, dead platform - export-first sunset does not fix unit economics ($41.6k expenses vs $16.3k income Aug 2024 primary, one funder = one point of failure, Stripe policy killed planned tipping revenue); even Cohost built the real export only in the panic weeks (prior export was barebones GDPR-minimum, staff primary), archiving depended on Archive Team goodwill + secondary funder extension, public pages only, private data deleted, domain redirect paid out of pocket (max $100/yr). Guard: iDee export + archive snapshot routine (RES-069/079) runs while alive, never built at shutdown; costs near-static-hosting scale; pre-fund domain/redirect in charter; no single funder/processor dependency for core catalogue.",
    "score_1_5": 4,
    "score_total": 73,
    "source_url": "https://techcrunch.com/2024/09/12/cohost-the-x-rival-founded-with-an-anti-big-tech-manifesto-is-running-out-of-money-and-will-shut-down/",
@@ -3517,9 +3532,9 @@
     "https://en.wikipedia.org/wiki/Cohost",
     "https://favors.dev/blog/how-to-shut-down-a-product"
    ],
-   "status": "inbox",
+   "status": "verified",
    "url": "https://techcrunch.com/2024/09/12/cohost-the-x-rival-founded-with-an-anti-big-tech-manifesto-is-running-out-of-money-and-will-shut-down/",
-   "why_cool": "Beloved no-ads, chronological, no-trending community (30k MAU, 2,630 paying subscribers, $17k/mo deficit, needed +3,400 subs) shut down for lack of funding + burnout - and did the ending right: announced Sep 2024, read-only Oct 1, engineering shifted to data export, full exports for all users, servers kept up for Archive Team/Wayback archiving until Jan 12 2025, domain now redirects to Wayback (TechCrunch fetched 2026-12-28; staff announcement mirrored). Single anonymous funder + payment-processor policy killing its tipping product are the structural warnings."
+   "why_cool": "Beloved no-ads, chronological, no-trending community shut down for lack of funding + burnout - and did the ending right: announced 2024-09-09, read-only 2024-10-01, engineering shifted to full data export for all users, servers kept up for Archive Team/Wayback archiving, shut down 2025-01-12, domain redirects to Wayback (staff announcement primary, TechCrunch + Wikipedia independent). Primary Aug 2024 numbers: expenses $41,605/mo, income $16,307, MAU 16,846, 3,046 paying subscribers - paid tier covered a fraction. Single anonymous funder + Stripe policy killing tipping (eggbux) are the structural warnings."
   },
   {
    "category": "counter-angle failure / post-mortem database / cause taxonomy",
