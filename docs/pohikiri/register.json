@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "date": "2026-12-29",
+ "variants": [
+  "A lühike",
+  "B lai"
+ ],
+ "styles": 7,
+ "budget_lean_eur": "40-170",
+ "budget_comfortable_eur": "1150-2300",
+ "submitted": false
+}
