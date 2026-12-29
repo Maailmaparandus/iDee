@@ -1,5 +1,5 @@
-iDee LEIUD - research register raw text, generated 2026-12-29 09:27 EET
-109 entries: dead 1, inbox 26, parked 1, verified 81
+iDee LEIUD - research register raw text, generated 2026-12-29 10:28 EET
+109 entries: dead 1, inbox 25, parked 1, verified 82
 
 [RES-109] sTARTUp Day + sTARTUp Pitching (Tartu) | verified | score 64 | site | Estonia startup festival / pitching
   url: https://www.startupday.ee/program/pitching
@@ -82,14 +82,14 @@ iDee LEIUD - research register raw text, generated 2026-12-29 09:27 EET
   relations: RES-057 Staticman contributors themselves direct users to Cloudflare Workers alternatives - successor lane for form-to-static, RES-044 exit ramp if Vercel metering/Hobby rules bite share-card renders, RES-055 Astro team joined Cloudflare Jan 2026; Astro static output deploys here natively
   sources: https://developers.cloudflare.com/d1/platform/pricing https://www.malilion.com/en/articles/2026-12-01/cloudflare-free-plan-data https://kristianole.com/vercel-alternatives/ https://blog.chaosyn.com/en/posts/indie-developer-zero-and-low-cost-stack-2027/
 
-[RES-100] CollectionBuilder (Lib-Static static collection catalogue) | inbox | score 71 | code | static collection catalogue / Lib-Static
+[RES-100] CollectionBuilder (Lib-Static static collection catalogue) | verified | score 71 | code | static collection catalogue / Lib-Static
   url: https://collectionbuilder.github.io/about.html
   why: University of Idaho Lib-Static templates: spreadsheet of metadata + assets folder + config -> Jekyll static collection/exhibit site with browse, item pages, map, timeline, subject cloud, client search and downloadable data derivatives, no server/database to keep alive
   idee_use: Advances C03/C11/C13 pattern-first (never C02 door): steal spreadsheet/CSV-metadata -> generated static catalogue (item pages, browse, map/timeline/subject views, downloadable reusable data, Schema.org/OG markup) as the survival mirror of the iDee register export that any basic web server can host after backend death; posters never touch Jekyll/Git, C02 form remains the door
-  risk: COUNTER 2026-12-29: curator workflow, not a posting door - metadata spreadsheet + GitHub template copy + Jekyll build assumes a librarian, anonymous posters cannot use it; small-collection/GitHub Pages ceilings (1GB repo reported), Bootstrap/Lunr/DataTables bundle vs dyslexia-first page rule, map/timeline views can become pretty-but-useless (RES-016 lesson), grant-funded university maintenance (IMLS 2022-2025 ended, ongoing staff support claimed primary) so aliveness must be re-checked. Guard: pattern/mirror only, generated from C11 export, list-first accessible views, never blocks C02.
-  licence/cost: Free templates; code MIT and docs CC BY-SA 4.0 per template-fork snippet found 2026-12-29, primary licence file not fetched this run - verify before reuse; hosting any static server/GitHub Pages free tier limits apply | effort M | found 2026-12-29 by hourly scout
+  risk: COUNTER 2026-12-29: curator workflow, not a posting door - metadata spreadsheet + GitHub template + Jekyll assumes a librarian; non-technical scholars apprehensive re version control/Markdown/CLI (Code4Lib), metadata labour is the real cost (100 records laborious, extra space silently breaks views - student reflections 2024-2025), GH template small collections only (1GB), external objects = link rot. Aliveness primary-verified: blog bulletins through Sept 2026, CB-Essay/Built Ons May 2026, faceted Browse May 2025. Guard: pattern/survival-mirror only, generated from C11 export, list-first dyslexia views, never blocks C02.
+  licence/cost: Free templates; code MIT, documentation CC BY-SA 4.0 (template README, multiple forks confirm; objects/images keep own licences); hosting any static server/GitHub Pages free tier (1GB repo ceiling for GH template) | effort M | found 2026-12-29 by hourly scout
   relations: RES-003 Awesome Self-Hosted one-record-generated-views model, CollectionBuilder is the GLAM-proven static implementation of the same pattern, RES-099 Static generated catalogue (no server, survives anything) vs Datasette live query mirror (facets/SQL/API); iDee can have both from one export, RES-072 IIIF manifests for Art-iFacts could feed CollectionBuilder-style item pages; licence/aliveness owed on both
-  sources: https://collectionbuilder.github.io/about.html https://programminghistorian.org/en/lessons/digital-exhibition-collectionbuilder
+  sources: https://collectionbuilder.github.io/about.html https://programminghistorian.org/en/lessons/digital-exhibition-collectionbuilder https://collectionbuilder.github.io/blog/ https://journal.code4lib.org/articles/18641 https://collectionbuilder.github.io/2026-05-18-introducing-cb-essay/
 
 [RES-099] Datasette (SQLite to faceted website + JSON API) | verified | score 79 | code | data publishing / faceted catalogue + JSON API
   url: https://github.com/simonw/datasette

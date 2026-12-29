@@ -4218,7 +4218,7 @@
   },
   {
    "category": "static collection catalogue / Lib-Static",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "M",
    "found_at": "2026-12-29",
    "found_by": "hourly scout",
@@ -4227,13 +4227,18 @@
      "at": "2026-12-29",
      "by": "hourly scout angle5 rotation2",
      "note": "Keep: spreadsheet metadata -> static item/browse/map/timeline/data-download catalogue, no server. Advance now: added inbox score_total 71 (use24+cool16+novel12+reuse12+alive6+evidence6-risk5); primary about page fetched, MIT code claim only via template fork snippet + independent lesson, aliveness/release cadence not primary-verified, so NOT verified. Advance next: verify template repo licence/activity + ET metadata test on seed export. Risk+guard: Jekyll/GitHub workflow is curator gate, never poster door; steal generated-views pattern for C03/C11."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16 backlog brake",
+     "note": "Keep: spreadsheet metadata -> generated static catalogue, no server. Advance now: inbox->verified, score_total 71 unchanged; primary blog aliveness (Sept 2026 bulletin, May 2026 CB-Essay Built Ons), MIT/CC BY-SA licence confirmed, independent Programming Historian + Code4Lib (technical-barrier counter). Advance next: ET metadata test generating survival mirror from C11 seed export, compare vs Datasette RES-099. Risk+guard: metadata labour + Jekyll/Git curator gate; mirror only, C02 form stays door."
     }
    ],
    "id": "RES-100",
    "idee_use": "Advances C03/C11/C13 pattern-first (never C02 door): steal spreadsheet/CSV-metadata -> generated static catalogue (item pages, browse, map/timeline/subject views, downloadable reusable data, Schema.org/OG markup) as the survival mirror of the iDee register export that any basic web server can host after backend death; posters never touch Jekyll/Git, C02 form remains the door",
    "kind": "code",
-   "last_verified": null,
-   "license_or_cost": "Free templates; code MIT and docs CC BY-SA 4.0 per template-fork snippet found 2026-12-29, primary licence file not fetched this run - verify before reuse; hosting any static server/GitHub Pages free tier limits apply",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Free templates; code MIT, documentation CC BY-SA 4.0 (template README, multiple forks confirm; objects/images keep own licences); hosting any static server/GitHub Pages free tier (1GB repo ceiling for GH template)",
    "name": "CollectionBuilder (Lib-Static static collection catalogue)",
    "relations": [
     {
@@ -4249,15 +4254,18 @@
      "rel": "IIIF manifests for Art-iFacts could feed CollectionBuilder-style item pages; licence/aliveness owed on both"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-29: curator workflow, not a posting door - metadata spreadsheet + GitHub template copy + Jekyll build assumes a librarian, anonymous posters cannot use it; small-collection/GitHub Pages ceilings (1GB repo reported), Bootstrap/Lunr/DataTables bundle vs dyslexia-first page rule, map/timeline views can become pretty-but-useless (RES-016 lesson), grant-funded university maintenance (IMLS 2022-2025 ended, ongoing staff support claimed primary) so aliveness must be re-checked. Guard: pattern/mirror only, generated from C11 export, list-first accessible views, never blocks C02.",
+   "risk_counter": "COUNTER 2026-12-29: curator workflow, not a posting door - metadata spreadsheet + GitHub template + Jekyll assumes a librarian; non-technical scholars apprehensive re version control/Markdown/CLI (Code4Lib), metadata labour is the real cost (100 records laborious, extra space silently breaks views - student reflections 2024-2025), GH template small collections only (1GB), external objects = link rot. Aliveness primary-verified: blog bulletins through Sept 2026, CB-Essay/Built Ons May 2026, faceted Browse May 2025. Guard: pattern/survival-mirror only, generated from C11 export, list-first dyslexia views, never blocks C02.",
    "score_1_5": 4,
    "score_total": 71,
    "source_url": "https://collectionbuilder.github.io/about.html",
    "sources": [
     "https://collectionbuilder.github.io/about.html",
-    "https://programminghistorian.org/en/lessons/digital-exhibition-collectionbuilder"
+    "https://programminghistorian.org/en/lessons/digital-exhibition-collectionbuilder",
+    "https://collectionbuilder.github.io/blog/",
+    "https://journal.code4lib.org/articles/18641",
+    "https://collectionbuilder.github.io/2026-05-18-introducing-cb-essay/"
    ],
-   "status": "inbox",
+   "status": "verified",
    "url": "https://collectionbuilder.github.io/about.html",
    "why_cool": "University of Idaho Lib-Static templates: spreadsheet of metadata + assets folder + config -> Jekyll static collection/exhibit site with browse, item pages, map, timeline, subject cloud, client search and downloadable data derivatives, no server/database to keep alive"
   },
