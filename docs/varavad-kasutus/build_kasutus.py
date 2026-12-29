@@ -195,7 +195,7 @@ input,select,button{{font:inherit;padding:6px 8px}}.grid{{display:grid;grid-temp
 <p><b>Mis:</b> Vercel Hobby või GitHub Pages. Meie tänane kodu.</p>
 <p><b>Mis jookseb:</b> staatilised lehed, register JSON/RSS, otsing brauseris, üksikud API funktsioonid ja MCP ainult-lugemine funktsioonina, cron piiratud kujul.</p>
 <p><b>Piirid:</b> Vercel Hobby 100 GB liiklust ja 1 miljon funktsioonikutset kuus, 4 CPU-tundi; ainult isiklik ja mitteäriline kasutus, limiidi täitumisel funktsioon peatub kuu lõpuni. GitHub Pages: sait kuni 1 GB, pehme 100 GB liiklus, ainult staatiline, äriline SaaS ei ole lubatud.</p>
-<p><b>Meie koormus:</b> 35 värava register ja lehed on megabaidid, liiklus tuhandetes külastustes. Aste 0 katab meid varuga.</p>
+<p><b>Meie koormus:</b> 35 värava register ja lehed on megabaidid, liiklus hinnanguliselt väike, analüütikat ei ole mõõdetud. Aste 0 katab meid hinnanguliselt varuga.</p>
 <p><b>Hüppe põhjus:</b> raha teenimine või sponsorlus, mis muudab kasutuse äriliseks; või limiit päriselt täis.</p></article>
 <article class="card"><h3>Aste 1 — Vercel Pro: 20 $/kuu</h3>
 <p><b>Mis:</b> sama platvorm, äriline kasutus lubatud, 20 $ kasutus krediiti sees, 1 TB liiklust.</p>
@@ -232,18 +232,18 @@ input,select,button{{font:inherit;padding:6px 8px}}.grid{{display:grid;grid-temp
 </ul>
 <h3>Meie tee ja kuukulu näited</h3>
 <ul>
-<li><b>Täna:</b> aste 0, 0 €/kuu. Lehed, register, RSS, MCP mustand funktsioonina. Koormus on nii väike, et limiidid ei ole lähedalgi.</li>
+<li><b>Täna:</b> aste 0, 0 €/kuu. Lehed, register, RSS, MCP mustand paberil, jooksev server veel ehitada. Koormus on hinnanguliselt nii väike, et limiidid ei ole lähedal, mõõdetud analüütikat veel ei ole.</li>
 <li><b>Esimene raha või sponsor:</b> aste 1, 20 $/kuu, või kohe aste 2 umbes 5 €/kuu, kui samal ajal on vaja alalist protsessi. Mõlemad korraga on ka mõistlik: Vercel ees, VPS taga.</li>
-<li><b>Audititeenus või kirjutav portaal:</b> aste 2 pluss varukoopiad umbes 1 €/kuu ja e-post eraldi umbes 7–12 €/kuu. Kokku umbes 12–18 €/kuu kogu taristu.</li>
+<li><b>Audititeenus või kirjutav portaal:</b> aste 2 pluss varukoopiad (Hetzneri automaatne varukoopia on umbes 20% serveri hinnast, umbes 1 €/kuu) ja e-post eraldi (veebimajutus Start umbes 6,95 €/kuu aastamaksega). Kokku jämedalt 13–18 €/kuu käibemaksuta kogu taristu, domeeni hind lisaks.</li>
 <li><b>Asutuse leping SLA-ga:</b> aste 4, hind lepingu järgi.</li>
 </ul>
-<p><b>Oluline:</b> server.json, API kuju ja registri formaat jäävad igal astmel samaks. Aste vahetab ainult seda, kus kood jookseb, mitte seda, mida maailm näeb. Seepärast ei ole varakult odav aste lõks: MCP kirje registris ja API aadress jäävad samaks, taga vahetub masin.</p>
+<p><b>Oluline:</b> server.json, API kuju ja registri formaat jäävad igal astmel samaks. Aste vahetab ainult seda, kus kood jookseb, mitte seda, mida maailm näeb. Seepärast ei ole varakult odav aste lõks: MCP kirje registris ja API aadress jäävad samaks, kui ees on meie oma domeen; vercel.app alamdomeenil aadress masina vahetusega muutuks, seega oma domeen on selle lubaduse tingimus.</p>
 <p class="meta">Allikad, kontrollitud 2026-12-29, hinnad enne ostu uuesti kontrollida: Vercel Hobby/Pro piirid ja 20 $ Pro https://resilis.io/guides/vercel-pricing/ (kontrollitud 2026-12-25); GitHub Pages piirid https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits ; Hetzner VPS hinnad ja läbimüük https://cloudtally.eu/hetzner-cloud-prices (kontrollitud 2026-12-27) ja https://serverspotter.com/tool/hetzner-cloud ; Hetzner dedicated AX42 99 € https://vpsprovider.io/hetzner-vs-ovh (hinnad 2026-12-28); veebimajutus.ee paketid https://launchbox.lv/p/veebimajutus-ee (uuendatud 2026-12-25).</p>
-<h2>Versioonid</h2><p><a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · <a href="vana-v3.html">v3</a> · <a href="vana-v4.html">v4</a> avaldamispaketi kokkuvõte (jalg ukse vahel) · v{VERSION} hostingu astmekaart miinimumist maksimumini</p><p>Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
+<h2>Versioonid</h2><p><a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · <a href="vana-v3.html">v3</a> · <a href="vana-v4.html">v4</a> avaldamispaketi kokkuvõte (jalg ukse vahel) · <a href="index.html">v{VERSION}</a> hostingu astmekaart miinimumist maksimumini</p><p>Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
 <script>
 const q=document.getElementById('q'),fs=document.getElementById('fsend'),fv=document.getElementById('fsave'),ff=document.getElementById('ffmt');
 function fold(s){{return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')}}
-function run(){{let n=0;document.querySelectorAll('.card').forEach(c=>{{
+function run(){{let n=0;document.querySelectorAll('#grid .card').forEach(c=>{{
  const ok=(!q.value||fold(q.value).split(/\s+/).every(w=>fold(c.dataset.text).includes(w)))&&(!fs.value||c.dataset.send===fs.value)&&(!fv.value||c.dataset.save===fv.value)&&(!ff.value||c.dataset.formats.includes(ff.value));
  c.style.display=ok?'':'none';if(ok)n++}});
  document.getElementById('count').textContent=n+' väravat';document.getElementById('empty').hidden=n>0}}
