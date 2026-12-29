@@ -1421,14 +1421,29 @@
      "at": "2026-12-28",
      "by": "deep research CL09",
      "note": "Keep: dated pipeline + pitch mechanic. Advance now: inbox->verified primary Garage48 events, Ajujaht staleness flagged, Prototron 2026 secondary, score_total 70. Advance next: C21 ladder rows. Risk+guard: stale terms; checked-date on every row."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle8",
+     "note": "Keep: dated pipeline+pitch mechanic, score_total 70 unchanged. Advance now: EE next-step ladder completed - NULA RES-107 (no-entity ideekorje, feedback-for-all, partner deadline 24 Jan 2027) + sTARTUp Day RES-109 (6-axis readiness, TOP30 gate) relations added. Advance next: C21 rows each with gate/date/checked-date/odds. Risk+guard: every rung gated/dated, iDee page persists, no prize promises."
     }
    ],
    "id": "RES-037",
    "idee_use": "Advances C21/C04: next-event-to-test-this entity on idea passport (date, place, gate, checked-date, link), online Friday-pitch intent mechanic. Never a posting gate",
    "kind": "community",
-   "last_verified": "2026-12-28",
+   "last_verified": "2026-12-29",
    "license_or_cost": "Garage48 Empowering Women programme free for selected participants (primary, EU Just Transition co-funded); Ajujaht pool EUR150,000 claimed on stale primary page (winners to 2019) - current terms unverified; Prototron Spring 2026 EUR35,000 shared by 2 teams (secondary)",
    "name": "Garage48 / Ajujaht / Prototron pipeline",
+   "relations": [
+    {
+     "id": "RES-107",
+     "rel": "NULA ideekorje/feedback-for-all beside Garage48 weekend; social vs prototype lane"
+    },
+    {
+     "id": "RES-109",
+     "rel": "sTARTUp Pitching readiness axes + TOP30 gate as annual rung above hackathon"
+    }
+   ],
    "risk_counter": "Event/cohort gated and dated; ideas die after weekend (CL08 evidence); Ajujaht official page stale so current round/prize unverified. Guard: dated event entities with checked-date, iDee page persists after event, no prize promises",
    "score_1_5": 4,
    "score_total": 70,
@@ -4453,6 +4468,118 @@
    "status": "verified",
    "url": "https://codeberg.org/keyoxide/keyoxide-web",
    "why_cool": "Bidirectional-linking identity proofs with no central account: signed profile/OpenPGP key claims GitHub/domain/Fediverse/etc, each account points back, any client verifies locally; self-hostable AGPL web client, doip.js library Apache-2.0, donation-funded, no ads/tracking."
+  },
+  {
+   "category": "Estonia civic/social innovation pipeline",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-29",
+   "found_by": "hourly scout",
+   "id": "RES-107",
+   "idee_use": "Advances C02/C03/C21 now: steal feedback-for-all + non-selected-systematised as iDee round rules (every posted idea gets a response lane, never-selected still gets next-step), add NULA as dated C21 graduation lane for social ideas (no entity needed to join programme; start grant later needs MTÜ/SA + full incubation), and card IDEE-C55 tests a NULA-ready idea export + partner-eligibility check before 24 Jan 2027; never a posting gate",
+   "kind": "site",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Free to submit an idea to programme per primary (no entity needed); incubator partner grant EUR130,000 non-refundable, one EE MTÜ/SA registered >=1y, >=15% co-financing, >=70/100, deadline 24 Jan 2027; NULA start grant only MTÜ/SA that completed full incubation previous/pre-previous season, >=60/100, ET application via TMS (independent regulation summary 2026-12-21)",
+   "name": "KÜSK NULA social-innovation incubator + start grant (ideekorje)",
+   "relations": [
+    {
+     "id": "RES-062",
+     "rel": "Rahvaalgatus signature gate vs NULA no-entity ideekorje + feedback-for-all; both C21 civic lanes"
+    },
+    {
+     "id": "RES-037",
+     "rel": "Garage48/Ajujaht/Prototron event pipeline vs NULA 2-cycle incubator; dated next-step ladder"
+    },
+    {
+     "id": "RES-061",
+     "rel": "Citizen OS topic lifecycle could host a round; NULA supplies feedback-for-all rule"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-29: amplification is scarce and gated even here - one incubator partner wins EUR130k, start grant excludes companies/individuals (MTÜ/SA only, after incubation), 3 evaluators/100-point ranking until budget ends, KÜSK community fund spring 2026 got 155 applications seeking >EUR5M against EUR1M (independent) so odds are long; social-problem framing excludes hobby/business ideas. Guard: iDee door stays open to all, NULA is one dated lane with honest odds + checked-date, feedback-for-all is copied as OUR rule not promised from KÜSK, no application claimed without eligible MTÜ/SA partner.",
+   "score_1_5": 5,
+   "score_total": 82,
+   "source_url": "https://kysk.ee/hanked/nula-inkubaatori-rakenduspartneri-leidmise-konkurss/",
+   "sources": [
+    "https://kysk.ee/hanked/nula-inkubaatori-rakenduspartneri-leidmise-konkurss/",
+    "https://kysk.ee/otsime-nula-sotsiaalse-innovatsiooni-inkubaatori-labiviijat/",
+    "https://www.taxxa.ai/news/2026/12/21/estonia-adopts-combined-nula-start-up-and-incubator-grant-rules",
+    "https://ivek.ee/17-detsembril-avaneb-kogukondade-kriisivalmiduse-taotlusvoor/"
+   ],
+   "status": "verified",
+   "url": "https://kysk.ee/hanked/nula-inkubaatori-rakenduspartneri-leidmise-konkurss/",
+   "why_cool": "State-funded EE social-innovation pipeline whose 2027-2028 incubator partner MUST run nationwide idea gathering (ideekorje), publish ideas for finding collaborators, give substantive feedback+recommendations to ALL submitted ideas, systematise non-selected ideas with onward-support recommendations, and let people join WITHOUT a legal entity (primary KÜSK, call open 25 Dec 2026-24 Jan 2027, EUR130,000 to one partner, >=10 teams/cycle, >=5 full programme). Closest official EE precedent for iDee open door + feedback-for-all."
+  },
+  {
+   "category": "Estonia crowdfunding / money lane",
+   "confidence": "med",
+   "effort": "S",
+   "found_at": "2026-12-29",
+   "found_by": "hourly scout",
+   "id": "RES-108",
+   "idee_use": "Advances C10/C21 as EE money graduation lane: idea passport shows Hooandja-ready checklist (goal = minimum viable amount, reward promise, audience before launch, 8% fee in budget) with link-out only - iDee never holds money; campaign outcome (funded/failed/refunded) returns as milestone Art-iFact",
+   "kind": "site",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "8% of collected sum on successful campaign + EUR50 if published under 2 weeks (independent summary of public price list, checked 3 Nov 2026; older terms said 7% - primary price list still owed, stays inbox); platform decides whether to publish campaign",
+   "name": "Hooandja (Estonian reward crowdfunding)",
+   "relations": [
+    {
+     "id": "RES-073",
+     "rel": "Open Collective fiscal host vs Hooandja all-or-nothing reward campaign; who-holds/fee/gate labelling"
+    },
+    {
+     "id": "RES-075",
+     "rel": "Goteo minimum/optimum civic matchfunding vs Hooandja single goal"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-29: editorial publish decision + reward-delivery obligation, and crowdfunding usually fails without a pre-built audience - Mollick 48,526 Kickstarter projects: average failed project reached 10.3% of goal, only 3% of failures reached half; 9/10 GoFundMe-style campaigns miss goal (research summary). Guard: C21 shows honest odds + audience-first checklist, goal = minimum not dream, failed campaign stays visible as Art-iFact, never promise funding, primary terms/fee fetch owed before verified.",
+   "score_1_5": 3,
+   "score_total": 63,
+   "source_url": "https://quasa.io/et/media/hooandja-voi-kickstarter-eesti-looja-ei-saa-teist-otse-kaivitada",
+   "sources": [
+    "https://quasa.io/et/media/hooandja-voi-kickstarter-eesti-looja-ei-saa-teist-otse-kaivitada",
+    "https://et.wikipedia.org/wiki/Ühisrahastus",
+    "https://hooandja.ee/campaigns/pusimetsanduse-videoopik/view/supporters",
+    "https://socialants.org/why-crowdfunding-campaigns-fail/"
+   ],
+   "status": "inbox",
+   "url": "https://quasa.io/et/media/hooandja-voi-kickstarter-eesti-looja-ei-saa-teist-otse-kaivitada",
+   "why_cool": "Estonia's best-known reward crowdfunding platform since 2012 (1504+ projects, EUR5.3M+ by end-2021 per ET Wikipedia): EE-address creator can run a campaign where Kickstarter does not accept EE creators directly; all-or-nothing goal, money to creator only if main goal met, refund right if not (independent terms summary Nov 2026)."
+  },
+  {
+   "category": "Estonia startup festival / pitching",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-29",
+   "found_by": "hourly scout",
+   "id": "RES-109",
+   "idee_use": "Advances C21/C03: steal 6-axis readiness self-assessment (1-9, honest low scores welcome) as optional passport readiness statement beside stage, and list sTARTUp Pitching/demo as dated Tartu graduation lane with live-product/traction gate stated; never a posting gate",
+   "kind": "site",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Pitching application terms/fee not stated on primary page checked; festival tickets from EUR127 (primary statistics page); demo area vetted + paid ticket; prizes are investments/cash from partners, not guaranteed",
+   "name": "sTARTUp Day + sTARTUp Pitching (Tartu)",
+   "relations": [
+    {
+     "id": "RES-037",
+     "rel": "Garage48 weekend prototype vs sTARTUp Day annual pitching; readiness ladder"
+    },
+    {
+     "id": "RES-020",
+     "rel": "Startup Estonia database vs sTARTUp Day room; both graduate-to, neither door"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-29: 250 applied in 2026, TOP30 pitch, all 5 finalists deep-tech - jury/investor gate favours live product + traction + team + investment readiness, pre-idea/hobby/local excluded in practice; ticket+travel cost, annual date. Guard: readiness axes are self-stated statements never a score gate, C21 row carries gate+date+checked-date, iDee evergreen page persists after festival.",
+   "score_1_5": 3,
+   "score_total": 64,
+   "source_url": "https://www.startupday.ee/program/pitching",
+   "sources": [
+    "https://www.startupday.ee/program/pitching",
+    "https://www.startupday.ee/why-attend/startups",
+    "https://www.startupday.ee/about/statistics",
+    "https://megatek.ai/en/event/startup-pitching-2026/"
+   ],
+   "status": "verified",
+   "url": "https://www.startupday.ee/program/pitching",
+   "why_cool": "Tartu business festival: 3000 attendees, ~300 startups/600 attendees + 200+ investors in 2026, demo area vetted, pitching TOP30 via KTH Innovation Readiness Levels self-assessment 1-9 across customer/tech/business/IPR/team/funding; 2026 prizes up to EUR200k EstBAN syndicate + EUR200k deep-tech + EUR10k equity-free (primary). Applications open spring 2027, next festival 17-19 Aug 2027, tickets from EUR127."
   }
  ],
  "north_star": "Portal catalogue where everyone posts their idea directly from our site; trust first, safety/amplification earned later.",
