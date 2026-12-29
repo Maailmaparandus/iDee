@@ -1,0 +1,60 @@
+ENDPOINTIDE TEHAS v1 2026-12-29 12:52
+total 57 {'live': 18, 'draft': 14, 'planned': 25} publish_ready 18
+
+[live] ee.startupideas/varavad Väravate kataloog tools=search_gates,get_gate,list_access_cards url=https://idee-varavad-eesti1.vercel.app/
+[live] ee.startupideas/varavad-kasutus Väravate kasutus tools=gate_usage,send_routes,save_priority url=https://idee-varavad-kasutus-eesti1.vercel.app/
+[live] ee.startupideas/aadressid Aadresside arhitektuur tools=check_name,list_domains,county_scheme url=https://idee-aadressid-eesti1.vercel.app/
+[live] ee.startupideas/uuringud Süvauuringud tools=search_runs,get_cluster,lineage url=https://idee-uuringud-eesti1.vercel.app/
+[live] ee.startupideas/leiud Leiud / research register tools=search_research,get_entry url=https://idee-leiud-eesti1.vercel.app/
+[live] ee.startupideas/loimed Lõimed tools=list_threads,get_thread url=https://idee-loimed-eesti1.vercel.app/
+[live] ee.startupideas/info Info koondleht tools=list_pages,paremaks_board url=https://idee-info-eesti1.vercel.app/
+[live] ee.startupideas/tere Tere uus AI tools=dossier,questions url=https://idee-tere-eesti1.vercel.app/
+[live] ee.startupideas/ligipaas Ligipääsuteed ja radarid tools=list_radars,access_levels url=https://idee-ligipaas-eesti1.vercel.app/
+[live] ee.startupideas/tagasiside Tagasiside register tools=list_feedback,search_feedback url=https://idee-tagasiside-eesti1.vercel.app/
+[live] ee.startupideas/teostamata Teostamata aga tehtav tools=search_unrealised,get_idea url=https://idee-teostamata-eesti1.vercel.app/
+[live] ee.startupideas/sword SWORD Explorer tools=search_modules,licence_class url=https://idee-sword-eesti1.vercel.app/
+[live] ee.startupideas/fbi FBI Most Wanted tools=list_wanted,history url=https://idee-fbi-eesti1.vercel.app/
+[live] ee.startupideas/masinalaulud Masinalaulud tools=list_songs,get_card url=https://idee-masinalaulud-eesti1.vercel.app/
+[live] ee.startupideas/portaal iDee portaal tools=post_idea,search_ideas,get_passport url=https://idee-portaal-eesti1.vercel.app/
+[live] ee.startupideas/kindad Kindad tools=list_links,export_json url=https://idee-kindad.vercel.app/
+[live] ee.startupideas/zip-tests Zip-tests tools=list_apps url=https://idee-zip-tests-eesti1.vercel.app/
+[live] ee.startupideas/varavad-mcp Väravate MCP ots tools=search_gates,get_gate,list_access_cards url=https://idee-varavad-eesti1.vercel.app/api/mcp
+[draft] ee.startupideas/ideas-api iDee ideede API tools=post_idea,search_ideas,get_passport,family url=-
+[draft] ee.startupideas/research-mcp Research MCP tools=search_research,get_entry,similar url=-
+[draft] ee.startupideas/unrealised-mcp Unrealised MCP tools=search_unrealised,pilot_status url=-
+[draft] ee.startupideas/sword-mcp SWORD MCP tools=search_modules,licence,manifest_diff url=-
+[draft] ee.startupideas/facts-mcp Facts/digest MCP tools=latest_facts,search_facts url=-
+[draft] ee.startupideas/access-cards-mcp Ligipääsukaardid MCP tools=list_access_cards,who_has_access url=-
+[draft] ee.startupideas/gate-audit Värava audit MCP tools=compare_gates,audit_gate,ip_dns_card url=-
+[draft] ee.startupideas/ip-dns IP/DNS kaart MCP tools=ip_card,reverse_dns,related_domains,signals url=-
+[draft] ee.startupideas/scan-inbox Skanni-vastuvõtt tools=submit_scan,validate_scan url=-
+[draft] ee.startupideas/dcat-feed DCAT-AP voog tools=catalogue_dcat,datasets url=-
+[draft] ee.startupideas/openapi-gates Gates OpenAPI tools=GET /gates,GET /gates/{id} url=-
+[draft] ee.startupideas/paremaks-mcp Paremaks MCP tools=list_improvements,add_candidate url=-
+[draft] ee.startupideas/registry-audit Registri audit MCP tools=audit_summary,drift url=-
+[draft] ee.startupideas/name-checker Nimekontrollija tools=check_namespace,search_registry url=-
+[planned] ee.startupideas/portal-lv Läti portaal tools=search_ideas,gates,counties url=-
+[planned] ee.startupideas/portal-lt Leedu portaal tools=search_ideas,gates,counties url=-
+[planned] ee.startupideas/portal-fi Soome portaal tools=search_ideas,gates,counties url=-
+[planned] ee.startupideas/portal-se Rootsi portaal tools=search_ideas,gates,counties url=-
+[planned] ee.startupideas/portal-de Saksamaa portaal tools=search_ideas,gates,counties url=-
+[planned] ee.startupideas/portal-eu Euroopa portaal tools=search_ideas,gates,counties url=-
+[planned] ee.startupideas/county-harjumaa Maakond: harjumaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-tartumaa Maakond: tartumaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-ida-virumaa Maakond: ida-virumaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-parnumaa Maakond: parnumaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-laane-virumaa Maakond: laane-virumaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-viljandimaa Maakond: viljandimaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-raplamaa Maakond: raplamaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-vorumaa Maakond: vorumaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-saaremaa Maakond: saaremaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-jogevamaa Maakond: jogevamaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-jarvamaa Maakond: jarvamaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-valgamaa Maakond: valgamaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-polvamaa Maakond: polvamaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-laanemaa Maakond: laanemaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/county-hiiumaa Maakond: hiiumaa tools=local_ideas,local_gates,municipalities url=-
+[planned] ee.startupideas/linnapea Linnapea.ee portaal tools=municipalities,local_ideas url=-
+[planned] ee.startupideas/arvutiministeerium Arvutiministeerium tools=audit,gates,access_cards url=-
+[planned] ee.startupideas/kriminaalpolitsei-osint Kriminaalpolitsei OSINT (mitteametlik) tools=public_sources,signals url=-
+[planned] ee.startupideas/partner-namespace Partnerite alamruum tools=reserve_name,partner_profile url=-

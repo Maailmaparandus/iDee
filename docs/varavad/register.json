@@ -84,6 +84,36 @@
     "wellknown_security_txt": "olek 403",
     "status_page": "kontrollimata",
     "public_code": "avalik: koodivaramu.eesti.ee/andmete-teabevarav"
+   },
+   "ip_dns_card": {
+    "id": "ee-andmed-eesti",
+    "host": "andmed.eesti.ee",
+    "url": "https://andmed.eesti.ee/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "141.101.90.16",
+     "141.101.90.17"
+    ],
+    "aaaa": [
+     "2a06:98c1:3200::6",
+     "2a06:98c1:3200::7"
+    ],
+    "ptr": [],
+    "asn": "AS13335",
+    "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+    "country": null,
+    "tls_sans": [
+     "andmed.eesti.ee"
+    ],
+    "tls_issuer": "C = US, O = Google Trust Services, CN = WE1",
+    "tls_expiry": "Feb  9 11:26:41 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "jagatud CDN/pilv: CLOUDFLARENET - Cloudflare, Inc. — IP ei ole operaatori oma server"
+    ]
    }
   },
   {
@@ -158,6 +188,36 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "ee-ariregister-avaandmed",
+    "host": "avaandmed.ariregister.rik.ee",
+    "url": "https://avaandmed.ariregister.rik.ee/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "141.101.90.17",
+     "141.101.90.16"
+    ],
+    "aaaa": [
+     "2a06:98c1:3200::6",
+     "2a06:98c1:3200::7"
+    ],
+    "ptr": [],
+    "asn": "AS13335",
+    "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+    "country": null,
+    "tls_sans": [
+     "avaandmed.ariregister.rik.ee"
+    ],
+    "tls_issuer": "C = US, O = Google Trust Services, CN = WE1",
+    "tls_expiry": "Feb 17 18:06:03 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "jagatud CDN/pilv: CLOUDFLARENET - Cloudflare, Inc. — IP ei ole operaatori oma server"
+    ]
    }
   },
   {
@@ -227,6 +287,32 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "ee-statistikaamet-andmebaas",
+    "host": "andmed.stat.ee",
+    "url": "https://andmed.stat.ee/api/v1/et/stat",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "213.184.60.20"
+    ],
+    "aaaa": [],
+    "ptr": [],
+    "asn": "AS8240",
+    "as_org": "AS8240 Information System Authority",
+    "country": null,
+    "tls_sans": [
+     "andmed.stat.ee"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YE2",
+    "tls_expiry": "Mar 23 23:10:08 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -294,6 +380,40 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "ee-geoportaal-maaruum",
+    "host": "geoportaal.maaamet.ee",
+    "url": "https://geoportaal.maaamet.ee/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [
+     "bison.envir.ee"
+    ],
+    "a": [
+     "213.184.40.16"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "bison.envir.ee"
+    ],
+    "asn": "AS8240",
+    "as_org": "AS8240 Information System Authority",
+    "country": null,
+    "tls_sans": [
+     "*.maaamet.ee",
+     "maaamet.ee"
+    ],
+    "tls_issuer": "C = US, O = DigiCert Inc, OU = www.digicert.com, CN = RapidSSL TLS RSA CA G1",
+    "tls_expiry": "Feb 14 23:59:59 2027 GMT",
+    "related_domains": [
+     "maaamet.ee"
+    ],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil",
+     "CNAME: bison.envir.ee"
+    ]
    }
   },
   {
@@ -369,6 +489,37 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "ee-keskkonnaportaal",
+    "host": "keskkonnaportaal.ee",
+    "url": "https://keskkonnaportaal.ee/avaandmed",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "213.184.40.16"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "bison.envir.ee"
+    ],
+    "asn": "AS8240",
+    "as_org": "AS8240 Information System Authority",
+    "country": null,
+    "tls_sans": [
+     "keskkonnaportaal.ee",
+     "www.keskkonnaportaal.ee"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YR2",
+    "tls_expiry": "Mar 12 19:48:36 2027 GMT",
+    "related_domains": [
+     "www.keskkonnaportaal.ee"
+    ],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -438,6 +589,32 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "ee-tai-tervisestatistika",
+    "host": "statistika.tai.ee",
+    "url": "https://statistika.tai.ee/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "45.156.34.224"
+    ],
+    "aaaa": [],
+    "ptr": [],
+    "asn": "AS206844",
+    "as_org": "RIKS Riigi Info- ja Kommunikatsioonitehnoloogia Keskus",
+    "country": null,
+    "tls_sans": [
+     "statistika.tai.ee"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YE1",
+    "tls_expiry": "Feb  4 09:58:30 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -504,6 +681,40 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "ee-riigi-teataja",
+    "host": "www.riigiteataja.ee",
+    "url": "https://www.riigiteataja.ee/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [
+     "ert.gslb.rik.ee"
+    ],
+    "a": [
+     "141.101.90.16",
+     "141.101.90.17"
+    ],
+    "aaaa": [],
+    "ptr": [],
+    "asn": "AS13335",
+    "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+    "country": null,
+    "tls_sans": [
+     "*.riigiteataja.ee",
+     "riigiteataja.ee"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YE2",
+    "tls_expiry": "Mar 26 03:39:51 2027 GMT",
+    "related_domains": [
+     "riigiteataja.ee"
+    ],
+    "signals": [
+     "jagatud CDN/pilv: CLOUDFLARENET - Cloudflare, Inc. — IP ei ole operaatori oma server",
+     "AAAA (IPv6) kirjet ei leitud kontrollil",
+     "CNAME: ert.gslb.rik.ee"
+    ]
    }
   },
   {
@@ -580,6 +791,36 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "ise on avaliku koodi hoidla (GitLab)"
+   },
+   "ip_dns_card": {
+    "id": "ee-koodivaramu",
+    "host": "koodivaramu.eesti.ee",
+    "url": "https://koodivaramu.eesti.ee/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "141.101.90.16",
+     "141.101.90.17"
+    ],
+    "aaaa": [
+     "2a06:98c1:3200::6",
+     "2a06:98c1:3200::7"
+    ],
+    "ptr": [],
+    "asn": "AS13335",
+    "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+    "country": null,
+    "tls_sans": [
+     "koodivaramu.eesti.ee"
+    ],
+    "tls_issuer": "C = US, O = Google Trust Services, CN = WE1",
+    "tls_expiry": "Feb 27 21:24:19 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "jagatud CDN/pilv: CLOUDFLARENET - Cloudflare, Inc. — IP ei ole operaatori oma server"
+    ]
    }
   },
   {
@@ -648,6 +889,42 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "ee-digar-digilab",
+    "host": "www.digar.ee",
+    "url": "https://www.digar.ee/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [
+     "digar.ee"
+    ],
+    "a": [
+     "141.101.90.17",
+     "141.101.90.16"
+    ],
+    "aaaa": [
+     "2a06:98c1:3200::7",
+     "2a06:98c1:3200::6"
+    ],
+    "ptr": [],
+    "asn": "AS13335",
+    "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+    "country": null,
+    "tls_sans": [
+     "*.digar.ee",
+     "digar.ee"
+    ],
+    "tls_issuer": "C = US, O = Google Trust Services, CN = WE1",
+    "tls_expiry": "Mar 10 08:06:25 2027 GMT",
+    "related_domains": [
+     "digar.ee"
+    ],
+    "signals": [
+     "jagatud CDN/pilv: CLOUDFLARENET - Cloudflare, Inc. — IP ei ole operaatori oma server",
+     "CNAME: digar.ee"
+    ]
    }
   },
   {
@@ -712,6 +989,37 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "ee-tallinn-avaandmed",
+    "host": "avaandmed.tallinn.ee",
+    "url": "https://avaandmed.tallinn.ee/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "194.106.106.151"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "151-106-106-194.sta.estpak.ee"
+    ],
+    "asn": "AS3249",
+    "as_org": "ESTPAK Telia Eesti AS",
+    "country": null,
+    "tls_sans": [
+     "*.tallinn.ee",
+     "tallinn.ee"
+    ],
+    "tls_issuer": "C = GB, O = Sectigo Limited, CN = Sectigo Public Server Authentication CA DV R36",
+    "tls_expiry": "Apr 29 23:59:59 2027 GMT",
+    "related_domains": [
+     "tallinn.ee"
+    ],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -778,6 +1086,36 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "ee-x-tee-kataloog",
+    "host": "x-tee.ee",
+    "url": "https://x-tee.ee/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "141.101.90.16",
+     "141.101.90.17"
+    ],
+    "aaaa": [
+     "2a06:98c1:3200::6",
+     "2a06:98c1:3200::7"
+    ],
+    "ptr": [],
+    "asn": "AS13335",
+    "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+    "country": null,
+    "tls_sans": [
+     "x-tee.ee"
+    ],
+    "tls_issuer": "C = US, O = Google Trust Services, CN = WE1",
+    "tls_expiry": "Feb 14 09:23:43 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "jagatud CDN/pilv: CLOUDFLARENET - Cloudflare, Inc. — IP ei ole operaatori oma server"
+    ]
    }
   },
   {
@@ -856,6 +1194,42 @@
     "wellknown_security_txt": "olek 403",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "eu-data-europa",
+    "host": "data.europa.eu",
+    "url": "https://data.europa.eu/en",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "54.192.100.55",
+     "54.192.100.74",
+     "54.192.100.123",
+     "54.192.100.118"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "server-54-192-100-55.mci50.r.cloudfront.net",
+     "server-54-192-100-74.mci50.r.cloudfront.net"
+    ],
+    "asn": "AS16509",
+    "as_org": "AMAZON-02 - Amazon.com, Inc.",
+    "country": null,
+    "tls_sans": [
+     "data.europa.eu",
+     "www.data.europa.eu"
+    ],
+    "tls_issuer": "C = US, O = Amazon, CN = Amazon RSA 2048 M04",
+    "tls_expiry": "May  5 23:59:59 2027 GMT",
+    "related_domains": [
+     "www.data.europa.eu"
+    ],
+    "signals": [
+     "jagatud CDN/pilv: AMAZON-02 - Amazon.com, Inc. — IP ei ole operaatori oma server",
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -918,6 +1292,48 @@
     "wellknown_security_txt": "olek 403",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "fi-avoindata",
+    "host": "www.avoindata.fi",
+    "url": "https://www.avoindata.fi/en",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "34.241.156.105",
+     "54.73.121.246"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "ec2-34-241-156-105.eu-west-1.compute.amazonaws.com",
+     "ec2-54-73-121-246.eu-west-1.compute.amazonaws.com"
+    ],
+    "asn": "AS16509",
+    "as_org": "AMAZON-02 - Amazon.com, Inc.",
+    "country": null,
+    "tls_sans": [
+     "avoindata.fi",
+     "avoindata.suomi.fi",
+     "opendata.fi",
+     "www.avoindata.fi",
+     "www.opendata.fi",
+     "yhteentoimivuus.fi"
+    ],
+    "tls_issuer": "C = US, O = Amazon, CN = Amazon RSA 2048 S24",
+    "tls_expiry": "Jul  7 01:47:07 2027 GMT",
+    "related_domains": [
+     "avoindata.fi",
+     "avoindata.suomi.fi",
+     "opendata.fi",
+     "www.opendata.fi",
+     "yhteentoimivuus.fi"
+    ],
+    "signals": [
+     "jagatud CDN/pilv: AMAZON-02 - Amazon.com, Inc. — IP ei ole operaatori oma server",
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -990,6 +1406,47 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "se-dataportal",
+    "host": "www.dataportal.se",
+    "url": "https://www.dataportal.se/en",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "193.234.81.88"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "dataportal.test.digg.se"
+    ],
+    "asn": "AS197942",
+    "as_org": "FSK Forsakringskassan",
+    "country": null,
+    "tls_sans": [
+     "beta.dataportal.se",
+     "dataportal.digg.se",
+     "dataportal.se",
+     "dev.dataportal.se",
+     "sandbox.dataportal.se",
+     "www-sandbox.dataportal.se",
+     "www.dataportal.se"
+    ],
+    "tls_issuer": "C = FI, O = Telia Finland Oyj, CN = Telia Server CA v3",
+    "tls_expiry": "Feb 25 14:00:14 2027 GMT",
+    "related_domains": [
+     "beta.dataportal.se",
+     "dataportal.digg.se",
+     "dataportal.se",
+     "dev.dataportal.se",
+     "sandbox.dataportal.se",
+     "www-sandbox.dataportal.se"
+    ],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -1051,6 +1508,35 @@
     "wellknown_security_txt": "olek 403",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "lv-data-gov",
+    "host": "data.gov.lv",
+    "url": "https://data.gov.lv/eng",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "195.244.156.28"
+    ],
+    "aaaa": [],
+    "ptr": [],
+    "asn": "AS210213",
+    "as_org": "STATE-ICT-AS VAS \"Latvijas Valsts radio un televizijas centrs\"",
+    "country": null,
+    "tls_sans": [
+     "data.gov.lv",
+     "www.data.gov.lv"
+    ],
+    "tls_issuer": "C = GB, O = Sectigo Limited, CN = Sectigo Public Server Authentication CA DV R36",
+    "tls_expiry": "Jun 19 23:59:59 2027 GMT",
+    "related_domains": [
+     "www.data.gov.lv"
+    ],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -1119,6 +1605,37 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "de-govdata",
+    "host": "www.govdata.de",
+    "url": "https://www.govdata.de/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "167.235.64.74"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "www.govdata.de"
+    ],
+    "asn": "AS24940",
+    "as_org": "HETZNER-AS Hetzner Online GmbH",
+    "country": null,
+    "tls_sans": [
+     "*.govdata.de",
+     "govdata.de"
+    ],
+    "tls_issuer": "C = US, O = DigiCert Inc, OU = www.digicert.com, CN = RapidSSL TLS RSA CA G1",
+    "tls_expiry": "May 12 23:59:59 2027 GMT",
+    "related_domains": [
+     "govdata.de"
+    ],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -1186,6 +1703,36 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "nl-data-overheid",
+    "host": "data.overheid.nl",
+    "url": "https://data.overheid.nl/en",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [
+     "koop-prod.gslb.rijksapps.nl"
+    ],
+    "a": [
+     "147.181.37.221"
+    ],
+    "aaaa": [
+     "2a04:9a00:1003:4003:f816:3eff:febf:1d86"
+    ],
+    "ptr": [],
+    "asn": "AS202553",
+    "as_org": "ODCN-NL-AS Dienst Uitvoering Onderwijs",
+    "country": null,
+    "tls_sans": [
+     "data.overheid.nl"
+    ],
+    "tls_issuer": "C = RO, O = CERTSIGN SA, CN = certSIGN Web CA G2, organizationIdentifier = VATRO-18288250",
+    "tls_expiry": "Mar  3 09:35:57 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "CNAME: koop-prod.gslb.rijksapps.nl"
+    ]
    }
   },
   {
@@ -1252,6 +1799,37 @@
     "wellknown_security_txt": "olek 415",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "dk-opendata",
+    "host": "www.opendata.dk",
+    "url": "https://www.opendata.dk/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [
+     "frontend.opendatadenmark.prod.datopian.com"
+    ],
+    "a": [
+     "142.132.247.0"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "static.0.247.132.142.clients.your-server.de"
+    ],
+    "asn": "AS24940",
+    "as_org": "HETZNER-AS Hetzner Online GmbH",
+    "country": null,
+    "tls_sans": [
+     "www.opendata.dk"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YR2",
+    "tls_expiry": "Jan 29 19:57:53 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil",
+     "CNAME: frontend.opendatadenmark.prod.datopian.com"
+    ]
    }
   },
   {
@@ -1327,6 +1905,45 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "no-data-norge",
+    "host": "data.norge.no",
+    "url": "https://data.norge.no/en",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "35.186.247.86"
+    ],
+    "aaaa": [
+     "2600:1901:0:3e9b::"
+    ],
+    "ptr": [
+     "86.247.186.35.bc.googleusercontent.com"
+    ],
+    "asn": "AS396982",
+    "as_org": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+    "country": null,
+    "tls_sans": [
+     "data.norge.no",
+     "datafabrikken.norge.no",
+     "datalandsbyen.norge.no",
+     "datanorge.no",
+     "www.data.norge.no"
+    ],
+    "tls_issuer": "C = US, O = DigiCert Inc, OU = www.digicert.com, CN = GeoTrust TLS RSA CA G1",
+    "tls_expiry": "Feb 19 23:59:59 2027 GMT",
+    "related_domains": [
+     "datafabrikken.norge.no",
+     "datalandsbyen.norge.no",
+     "datanorge.no",
+     "www.data.norge.no"
+    ],
+    "signals": [
+     "jagatud CDN/pilv: GOOGLE-CLOUD-PLATFORM - Google LLC — IP ei ole operaatori oma server"
+    ]
    }
   },
   {
@@ -1393,6 +2010,35 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "pl-dane-gov",
+    "host": "dane.gov.pl",
+    "url": "https://dane.gov.pl/en",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "185.41.93.178"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "dane.gov.pl"
+    ],
+    "asn": "AS199953",
+    "as_org": "COI Centralny Osrodek Informatyki",
+    "country": null,
+    "tls_sans": [
+     "*.dane.gov.pl",
+     "dane.gov.pl"
+    ],
+    "tls_issuer": "C = PL, O = Asseco Data Systems S.A., CN = Certum DV TLS G2 R39 CA",
+    "tls_expiry": "May  8 09:32:52 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -1456,6 +2102,59 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "fr-data-gouv",
+    "host": "www.data.gouv.fr",
+    "url": "https://www.data.gouv.fr/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [
+     "rgs.infra.data.gouv.fr"
+    ],
+    "a": [
+     "37.59.183.73",
+     "37.59.183.92",
+     "37.59.183.91"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "www.data.gouv.fr",
+     "www.data.gouv.fr"
+    ],
+    "asn": "AS16276",
+    "as_org": "OVH OVH SAS",
+    "country": null,
+    "tls_sans": [
+     "*.data.gouv.fr",
+     "*.infra.data.gouv.fr",
+     "*.preprod.data.gouv.fr",
+     "data.gouv.fr",
+     "demo.ecologie.data.gouv.fr",
+     "dev.ecologie.data.gouv.fr",
+     "etalab-datasets.geo.data.gouv.fr",
+     "etalab-datasets.geo.preprod.data.gouv.fr",
+     "roles.dev.data.gouv.fr",
+     "sorry.annuaire-entreprises.data.gouv.fr"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YE2",
+    "tls_expiry": "Feb  1 14:16:21 2027 GMT",
+    "related_domains": [
+     "data.gouv.fr",
+     "demo.ecologie.data.gouv.fr",
+     "dev.ecologie.data.gouv.fr",
+     "etalab-datasets.geo.data.gouv.fr",
+     "etalab-datasets.geo.preprod.data.gouv.fr",
+     "infra.data.gouv.fr",
+     "preprod.data.gouv.fr",
+     "roles.dev.data.gouv.fr",
+     "sorry.annuaire-entreprises.data.gouv.fr"
+    ],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil",
+     "CNAME: rgs.infra.data.gouv.fr"
+    ]
    }
   },
   {
@@ -1525,6 +2224,39 @@
     "wellknown_security_txt": "olek 403",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "es-datos-gob",
+    "host": "datos.gob.es",
+    "url": "https://datos.gob.es/en",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "45.223.177.253",
+     "45.223.165.253"
+    ],
+    "aaaa": [
+     "2a02:e980:182::fd",
+     "2a02:e980:176::fd"
+    ],
+    "ptr": [],
+    "asn": "AS19551",
+    "as_org": "INCAPSULA - Incapsula Inc",
+    "country": null,
+    "tls_sans": [
+     "datos.gob.es",
+     "www.datos.gob.es"
+    ],
+    "tls_issuer": "C = GR, O = Hellenic Academic and Research Institutions CA, CN = GEANT TLS RSA 1",
+    "tls_expiry": "Mar  3 17:48:31 2027 GMT",
+    "related_domains": [
+     "www.datos.gob.es"
+    ],
+    "signals": [
+     "erilist signaali ei leitud"
+    ]
    }
   },
   {
@@ -1589,6 +2321,33 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "ie-data-gov",
+    "host": "data.gov.ie",
+    "url": "https://data.gov.ie/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "139.162.140.253"
+    ],
+    "aaaa": [],
+    "ptr": [],
+    "asn": "AS63949",
+    "as_org": "AKAMAI-LINODE-AP - Akamai Connected Cloud",
+    "country": null,
+    "tls_sans": [
+     "data.gov.ie"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YR2",
+    "tls_expiry": "Feb 16 12:20:46 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "jagatud CDN/pilv: AKAMAI-LINODE-AP - Akamai Connected Cloud — IP ei ole operaatori oma server",
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -1656,6 +2415,37 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "cz-data-gov",
+    "host": "data.gov.cz",
+    "url": "https://data.gov.cz/english/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [
+     "nkd-production-edbfbsbqg3gugnhs.a01.azurefd.net"
+    ],
+    "a": [
+     "150.171.110.195"
+    ],
+    "aaaa": [
+     "2603:1061:14:48::1"
+    ],
+    "ptr": [],
+    "asn": "AS8075",
+    "as_org": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+    "country": null,
+    "tls_sans": [
+     "data.gov.cz"
+    ],
+    "tls_issuer": "C = US, O = DigiCert Inc, OU = www.digicert.com, CN = GeoTrust TLS RSA CA G1",
+    "tls_expiry": "Feb 28 23:59:59 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "jagatud CDN/pilv: MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation — IP ei ole operaatori oma server",
+     "CNAME: nkd-production-edbfbsbqg3gugnhs.a01.azurefd.net"
+    ]
    }
   },
   {
@@ -1724,6 +2514,36 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "uk-data-gov-uk",
+    "host": "data.gov.uk",
+    "url": "https://data.gov.uk/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "151.101.0.144",
+     "151.101.64.144",
+     "151.101.128.144",
+     "151.101.192.144"
+    ],
+    "aaaa": [],
+    "ptr": [],
+    "asn": "AS54113",
+    "as_org": "FASTLY - Fastly, Inc.",
+    "country": null,
+    "tls_sans": [
+     "data.gov.uk"
+    ],
+    "tls_issuer": "C = BE, O = GlobalSign nv-sa, CN = GlobalSign Atlas R46 OV TLS CA 2026 Q4",
+    "tls_expiry": "Jun  8 09:51:11 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "jagatud CDN/pilv: FASTLY - Fastly, Inc. — IP ei ole operaatori oma server",
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -1788,6 +2608,47 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "us-data-gov",
+    "host": "data.gov",
+    "url": "https://data.gov/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "54.192.100.75",
+     "54.192.100.119",
+     "54.192.100.32",
+     "54.192.100.72"
+    ],
+    "aaaa": [
+     "2600:9000:210b:3600:1b:ad56:be80:93a1",
+     "2600:9000:210b:400:1b:ad56:be80:93a1",
+     "2600:9000:210b:e00:1b:ad56:be80:93a1",
+     "2600:9000:210b:ae00:1b:ad56:be80:93a1",
+     "2600:9000:210b:aa00:1b:ad56:be80:93a1",
+     "2600:9000:210b:ce00:1b:ad56:be80:93a1",
+     "2600:9000:210b:7c00:1b:ad56:be80:93a1",
+     "2600:9000:210b:ea00:1b:ad56:be80:93a1"
+    ],
+    "ptr": [
+     "server-54-192-100-75.mci50.r.cloudfront.net",
+     "server-54-192-100-119.mci50.r.cloudfront.net"
+    ],
+    "asn": "AS16509",
+    "as_org": "AMAZON-02 - Amazon.com, Inc.",
+    "country": null,
+    "tls_sans": [
+     "data.gov"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YR1",
+    "tls_expiry": "Jan 31 14:21:06 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "jagatud CDN/pilv: AMAZON-02 - Amazon.com, Inc. — IP ei ole operaatori oma server"
+    ]
    }
   },
   {
@@ -1855,6 +2716,41 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "ca-open-canada",
+    "host": "open.canada.ca",
+    "url": "https://open.canada.ca/en/open-data",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [
+     "open.canada.trafficmanager.net"
+    ],
+    "a": [
+     "52.138.27.246"
+    ],
+    "aaaa": [],
+    "ptr": [],
+    "asn": "AS8075",
+    "as_org": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+    "country": null,
+    "tls_sans": [
+     "*.open.canada.ca",
+     "*.ouvert.canada.ca",
+     "open.canada.ca",
+     "ouvert.canada.ca"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YR1",
+    "tls_expiry": "Mar  2 14:07:41 2027 GMT",
+    "related_domains": [
+     "ouvert.canada.ca"
+    ],
+    "signals": [
+     "jagatud CDN/pilv: MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation — IP ei ole operaatori oma server",
+     "AAAA (IPv6) kirjet ei leitud kontrollil",
+     "CNAME: open.canada.trafficmanager.net"
+    ]
    }
   },
   {
@@ -1918,6 +2814,37 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "sg-data-gov-sg",
+    "host": "data.gov.sg",
+    "url": "https://data.gov.sg/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "104.20.45.103",
+     "172.66.149.179"
+    ],
+    "aaaa": [
+     "2606:4700:10::ac42:95b3",
+     "2606:4700:10::6814:2d67"
+    ],
+    "ptr": [],
+    "asn": "AS13335",
+    "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+    "country": null,
+    "tls_sans": [
+     "*.data.gov.sg",
+     "data.gov.sg"
+    ],
+    "tls_issuer": "C = US, O = Google Trust Services, CN = WE1",
+    "tls_expiry": "Mar  9 10:08:19 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "jagatud CDN/pilv: CLOUDFLARENET - Cloudflare, Inc. — IP ei ole operaatori oma server"
+    ]
    }
   },
   {
@@ -1978,6 +2905,39 @@
     "wellknown_security_txt": "kontrollimata (server ei vastanud)",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "world-world-bank",
+    "host": "data.worldbank.org",
+    "url": "https://data.worldbank.org/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [
+     "data.worldbank.org.cdn.cloudflare.net"
+    ],
+    "a": [
+     "172.64.152.66",
+     "104.18.35.190"
+    ],
+    "aaaa": [
+     "2606:4700:4407::ac40:9842",
+     "2a06:98c1:310b::6812:23be"
+    ],
+    "ptr": [],
+    "asn": "AS13335",
+    "as_org": "CLOUDFLARENET - Cloudflare, Inc.",
+    "country": null,
+    "tls_sans": [
+     "data.worldbank.org"
+    ],
+    "tls_issuer": "C = US, O = Google Trust Services, CN = WE1",
+    "tls_expiry": "Feb 12 10:00:38 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "jagatud CDN/pilv: CLOUDFLARENET - Cloudflare, Inc. — IP ei ole operaatori oma server",
+     "CNAME: data.worldbank.org.cdn.cloudflare.net"
+    ]
    }
   },
   {
@@ -2045,6 +3005,37 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "eu-eurostat",
+    "host": "ec.europa.eu",
+    "url": "https://ec.europa.eu/eurostat",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "147.67.210.30",
+     "147.67.34.30"
+    ],
+    "aaaa": [
+     "2a01:7080:14:100::666:30",
+     "2a01:7080:24:100::666:30"
+    ],
+    "ptr": [],
+    "asn": "AS42848",
+    "as_org": "EC-AS European Commission",
+    "country": null,
+    "tls_sans": [
+     "*.ec.europa.eu",
+     "ec.europa.eu"
+    ],
+    "tls_issuer": "C = BE, O = GlobalSign nv-sa, CN = GlobalSign Atlas R46 OV TLS CA 2026 Q3",
+    "tls_expiry": "Feb 15 08:31:04 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "erilist signaali ei leitud"
+    ]
    }
   },
   {
@@ -2109,6 +3100,48 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "avalik (OSM/Overpass)"
+   },
+   "ip_dns_card": {
+    "id": "world-openstreetmap-overpass",
+    "host": "overpass-api.de",
+    "url": "https://overpass-api.de/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "162.55.144.139",
+     "65.109.112.52"
+    ],
+    "aaaa": [
+     "2a01:4f8:261:3c4f::2",
+     "2a01:4f9:3051:3e48::2"
+    ],
+    "ptr": [
+     "gall.openstreetmap.de",
+     "lambert.openstreetmap.de"
+    ],
+    "asn": "AS24940",
+    "as_org": "HETZNER-AS Hetzner Online GmbH",
+    "country": null,
+    "tls_sans": [
+     "gall.openstreetmap.de",
+     "lz4.overpass-api.de",
+     "overpass-api.de",
+     "www.overpass-api.de",
+     "z.overpass-api.de"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YE2",
+    "tls_expiry": "Feb 16 14:36:16 2027 GMT",
+    "related_domains": [
+     "gall.openstreetmap.de",
+     "lz4.overpass-api.de",
+     "www.overpass-api.de",
+     "z.overpass-api.de"
+    ],
+    "signals": [
+     "erilist signaali ei leitud"
+    ]
    }
   },
   {
@@ -2178,6 +3211,107 @@
     "wellknown_security_txt": "pole/404",
     "status_page": "kontrollimata",
     "public_code": "avalik (Wikimedia)"
+   },
+   "ip_dns_card": {
+    "id": "world-wikidata",
+    "host": "query.wikidata.org",
+    "url": "https://query.wikidata.org/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [
+     "dyna.wikimedia.org"
+    ],
+    "a": [
+     "208.80.153.224"
+    ],
+    "aaaa": [
+     "2620:0:860:ed1a::1"
+    ],
+    "ptr": [
+     "text-lb.codfw.wikimedia.org"
+    ],
+    "asn": "AS14907",
+    "as_org": "WIKIMEDIA - Wikimedia Foundation Inc.",
+    "country": null,
+    "tls_sans": [
+     "*.m.mediawiki.org",
+     "*.m.wikibooks.org",
+     "*.m.wikidata.org",
+     "*.m.wikimedia.org",
+     "*.m.wikinews.org",
+     "*.m.wikipedia.org",
+     "*.m.wikiquote.org",
+     "*.m.wikisource.org",
+     "*.m.wikiversity.org",
+     "*.m.wikivoyage.org",
+     "*.m.wiktionary.org",
+     "*.mediawiki.org",
+     "*.planet.wikimedia.org",
+     "*.wikibooks.org",
+     "*.wikidata.org",
+     "*.wikifunctions.org",
+     "*.wikimedia.org",
+     "*.wikimediafoundation.org",
+     "*.wikinews.org",
+     "*.wikipedia.org",
+     "*.wikiquote.org",
+     "*.wikisource.org",
+     "*.wikiversity.org",
+     "*.wikivoyage.org",
+     "*.wiktionary.org",
+     "*.wmfusercontent.org",
+     "mediawiki.org",
+     "w.wiki",
+     "wikibooks.org",
+     "wikidata.org",
+     "wikifunctions.org",
+     "wikimedia.org",
+     "wikimediafoundation.org",
+     "wikinews.org",
+     "wikipedia.org",
+     "wikiquote.org",
+     "wikisource.org",
+     "wikiversity.org",
+     "wikivoyage.org",
+     "wiktionary.org",
+     "wmfusercontent.org"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YE1",
+    "tls_expiry": "Mar  3 18:11:15 2027 GMT",
+    "related_domains": [
+     "m.mediawiki.org",
+     "m.wikibooks.org",
+     "m.wikidata.org",
+     "m.wikimedia.org",
+     "m.wikinews.org",
+     "m.wikipedia.org",
+     "m.wikiquote.org",
+     "m.wikisource.org",
+     "m.wikiversity.org",
+     "m.wikivoyage.org",
+     "m.wiktionary.org",
+     "mediawiki.org",
+     "planet.wikimedia.org",
+     "w.wiki",
+     "wikibooks.org",
+     "wikidata.org",
+     "wikifunctions.org",
+     "wikimedia.org",
+     "wikimediafoundation.org",
+     "wikinews.org",
+     "wikipedia.org",
+     "wikiquote.org",
+     "wikisource.org",
+     "wikiversity.org",
+     "wikivoyage.org",
+     "wiktionary.org",
+     "wmfusercontent.org"
+    ],
+    "signals": [
+     "41 SAN nime sertifikaadil — jagatud platvorm tõenäoline",
+     "CNAME: dyna.wikimedia.org"
+    ]
    }
   },
   {
@@ -2244,6 +3378,35 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "osaliselt avalik (kontrollimata)"
+   },
+   "ip_dns_card": {
+    "id": "world-internet-archive",
+    "host": "archive.org",
+    "url": "https://archive.org/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "207.241.224.2"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "www.archive.org"
+    ],
+    "asn": "AS7941",
+    "as_org": "INTERNET-ARCHIVE - Internet Archive",
+    "country": null,
+    "tls_sans": [
+     "*.archive.org",
+     "archive.org"
+    ],
+    "tls_issuer": "C = US, ST = Arizona, L = Scottsdale, O = \"GoDaddy.com, Inc.\", OU = http://certs.godaddy.com/repository/, CN = Go Daddy Secure Certificate Authority - G2",
+    "tls_expiry": "Feb  9 22:02:42 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -2312,6 +3475,37 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "platvorm ise on koodihoidla; enda kood suletud"
+   },
+   "ip_dns_card": {
+    "id": "world-github",
+    "host": "github.com",
+    "url": "https://github.com/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "140.82.112.4"
+    ],
+    "aaaa": [],
+    "ptr": [
+     "lb-140-82-112-4-iad.github.com"
+    ],
+    "asn": "AS36459",
+    "as_org": "GITHUB - GitHub, Inc.",
+    "country": null,
+    "tls_sans": [
+     "github.com",
+     "www.github.com"
+    ],
+    "tls_issuer": "C = US, O = Let's Encrypt, CN = YE2",
+    "tls_expiry": "Mar 27 23:42:09 2027 GMT",
+    "related_domains": [
+     "www.github.com"
+    ],
+    "signals": [
+     "AAAA (IPv6) kirjet ei leitud kontrollil"
+    ]
    }
   },
   {
@@ -2378,8 +3572,51 @@
     "wellknown_security_txt": "olemas",
     "status_page": "kontrollimata",
     "public_code": "kontrollimata"
+   },
+   "ip_dns_card": {
+    "id": "world-hugging-face-datasets",
+    "host": "huggingface.co",
+    "url": "https://huggingface.co/",
+    "checked": "2026-12-29",
+    "errors": [],
+    "sorm_note": "avalikku seost ei leitud / kontrollimata",
+    "cname": [],
+    "a": [
+     "54.192.100.21",
+     "54.192.100.16",
+     "54.192.100.91",
+     "54.192.100.31"
+    ],
+    "aaaa": [
+     "2600:9000:210b:600:17:b174:6d00:93a1",
+     "2600:9000:210b:0:17:b174:6d00:93a1",
+     "2600:9000:210b:5c00:17:b174:6d00:93a1",
+     "2600:9000:210b:1200:17:b174:6d00:93a1",
+     "2600:9000:210b:9400:17:b174:6d00:93a1",
+     "2600:9000:210b:3000:17:b174:6d00:93a1",
+     "2600:9000:210b:ae00:17:b174:6d00:93a1",
+     "2600:9000:210b:e000:17:b174:6d00:93a1"
+    ],
+    "ptr": [
+     "server-54-192-100-21.mci50.r.cloudfront.net",
+     "server-54-192-100-16.mci50.r.cloudfront.net"
+    ],
+    "asn": "AS16509",
+    "as_org": "AMAZON-02 - Amazon.com, Inc.",
+    "country": null,
+    "tls_sans": [
+     "*.huggingface.co",
+     "huggingface.co"
+    ],
+    "tls_issuer": "C = US, O = Amazon, CN = Amazon RSA 2048 M01",
+    "tls_expiry": "Feb 27 23:59:59 2027 GMT",
+    "related_domains": [],
+    "signals": [
+     "jagatud CDN/pilv: AMAZON-02 - Amazon.com, Inc. — IP ei ole operaatori oma server"
+    ]
    }
   }
  ],
- "deep_matrix_note": "v4 2026-12-29: per-gate deep matrix (operator, allows, modes, counts, history, cross-registry, passive fingerprint). Unknown marked unknown, never invented. No port scans of third parties. v5 2026-12-29: nerd show-more layers + highlighted fingerprint per gate from existing evidence; scan-ingest schema/inbox/validator ready before bigger scans; own-home self-scan kit. No third-party scanning."
+ "deep_matrix_note": "v4 2026-12-29: per-gate deep matrix (operator, allows, modes, counts, history, cross-registry, passive fingerprint). Unknown marked unknown, never invented. No port scans of third parties. v5 2026-12-29: nerd show-more layers + highlighted fingerprint per gate from existing evidence; scan-ingest schema/inbox/validator ready before bigger scans; own-home self-scan kit. No third-party scanning.",
+ "ip_dns_note": "Passive public IP/DNS card added 2026-12-29: A/AAAA via public DoH, PTR, ASN/RDAP, TLS SAN related domains, signals; SORM only public documented, no accusation."
 }

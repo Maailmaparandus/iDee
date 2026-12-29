@@ -2,7 +2,7 @@
  "register": "varavad-kasutus",
  "created": "2026-12-29",
  "updates": 3,
- "generated": "2026-12-29 12:34",
+ "generated": "2026-12-29 12:30",
  "source": "data/varavad-register.json (35 väravat) + elus testid 2026-12-29",
  "rule": "midagi päriselt ei saadetud; saatmine ainult kirjeldatud. Salvestamine: ainult selge avatud litsents, väike näidis, päritolu+kuupäev; bulk kraapimist pole",
  "gates": [
