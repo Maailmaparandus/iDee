@@ -15,7 +15,7 @@ def upload(name, data):
                          "xVercelDigest": sha, "requestBody": base64.b64encode(data).decode()})
     print("uploaded", name, len(data)); return {"file": name, "sha": sha, "size": len(data)}
 refs, cats = [], []
-for fname in ["index.html", "register.txt", "register.json", "feed.xml", "doc10.md"]:
+for fname in ["index.html", "vana-v1.html", "register.txt", "register.json", "feed.xml", "doc10.md"]:
     data = (SRC / fname).read_bytes()
     if len(data) > 95000:
         parts, stem = [], "_" + fname.replace(".", "_").replace("-", "_")

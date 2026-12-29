@@ -1,4 +1,4 @@
-iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
+iDee LEIUD - research register raw text, generated 2026-12-29 02:42 EET
 103 entries: dead 1, inbox 29, parked 1, verified 72
 
 [RES-103] Coolify (self-hosted PaaS, own VPS) | verified | score 66 | code | self-hosted PaaS / Vercel exit
@@ -7,6 +7,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C15/C18 long-term sovereignty lane: when iDee outgrows hosted free tiers, one small VPS runs portal + DB + user-HTML apps with Vercel-like deploys and no per-seat/meter rent; parked until VPS decision, never blocks C02.
   risk: COUNTER 2026-12-29: we become ops - wants fresh whole server (2 CPU/2GB/10GB min), dashboard is root-over-SSH high-value target, huge fast-moving releases with breaking changes (independent reviews), builds on small box can stall it, backups/SMTP/updates ours. Guard: parked sovereignty option, harden + separate build server if adopted, export-first, never blocks C02.
   licence/cost: Apache-2.0 verified primary 2026-12-29 (not archived, 739 releases, 68803 stars evidence only); self-hosted free no paywall, pay VPS only (~EUR5.49/mo class, independent); optional Cloud $5/mo dashboard. | effort L | found 2026-12-29 by hourly scout
+  relations: RES-101 hosted exit ramp (Cloudflare) vs sovereign exit (Coolify VPS) - same anti-lock-in ladder, different ops price
+  sources: https://github.com/coollabsio/coolify https://devshot.co/reviews/coolify-review https://blog.uptime.bet/coolify-self-hosted-paas-heroku-vercel-alternative-docker/
 
 [RES-102] Keystatic (Git-backed CMS, no DB) | verified | score 68 | code | git CMS / curator editing
   url: https://github.com/Thinkmill/keystatic
@@ -14,6 +16,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C11 curator lane only: friendly editing of seed/passport JSON files by trusted editors without a DB or raw-GitHub friction; explicitly NOT the public C02 door (GitHub write-access gate), parked until catalogue files hurt to edit.
   risk: COUNTER 2026-12-29: README still says experimental, 0.6 series, many open issues (independent Dec 2026); GitHub mode editors need GitHub account + repo write access via GitHub App - a gate iDee refuses at posting; needs Next/Astro/Remix + Node host for admin route, iDee is plain HTML today; rebuild-per-save latency. Guard: curator-only, pin version, files remain truth so leaving is free, never blocks C02.
   licence/cost: MIT verified primary 2026-12-29 (Thinkmill, not archived, 1173 commits, 2581 stars evidence only); core free no paid tier, optional Cloud free <=3 users/team, Pro from $10/mo (independent). | effort M | found 2026-12-29 by hourly scout
+  relations: RES-055 Astro is a first-class Keystatic host if migration ever happens, RES-100 CollectionBuilder spreadsheet-curator vs Keystatic form-curator over same static files
+  sources: https://github.com/Thinkmill/keystatic https://www.neugi.com/riset/artikel?slug=riset-647-keystatic https://outstatic.com/blog/keystatic-vs-outstatic
 
 [RES-101] Cloudflare Workers + D1 + R2 (static catalogue + anonymous post exit ramp) | verified | score 79 | tool | static hosting / serverless SQLite / object storage
   url: https://developers.cloudflare.com/d1/platform/pricing
@@ -21,6 +25,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C15/C18 as the named exit-ramp arm: mirror static catalogue + anonymous-post Worker writing to D1 with JSON export (C11) as truth, so Vercel metering/plan rules can never tax or gate posting; proposed card IDEE-C53.
   risk: COUNTER 2026-12-29: free D1 hard-fails past daily caps since 2026-09-01 until UTC midnight (primary changelog) - a viral day could refuse posts, the exact north-star failure; 10ms free CPU caps crypto/validation; R2 overage bills instead of blocking (surprise-bill lane, card required); D1 is SQLite-shaped but hosted-only, export/restore must be proven not assumed; another US platform dependency. Guard: C53 tests cap behaviour + export round-trip + spend alerts, static catalogue stays readable when writes cap, queue/retry receipt never silent refusal, Vercel lane stays until evidence picks.
   licence/cost: Proprietary hosted service, no licence to adopt; Workers Free 100k dynamic req/day + 10ms CPU, D1 free as above, R2 free 10GB/1M Class A/10M Class B then billed (no hard stop, price rises $0.015->$0.0185/GB-mo 2027); Workers Paid $5/mo/account. Verified primary D1 pricing page 2026-12-29 + 2 independent Dec 2026 cost checks. | effort M | found 2026-12-29 by hourly scout
+  relations: RES-057 Staticman contributors themselves direct users to Cloudflare Workers alternatives - successor lane for form-to-static, RES-044 exit ramp if Vercel metering/Hobby rules bite share-card renders, RES-055 Astro team joined Cloudflare Jan 2026; Astro static output deploys here natively
+  sources: https://developers.cloudflare.com/d1/platform/pricing https://www.malilion.com/en/articles/2026-12-01/cloudflare-free-plan-data https://kristianole.com/vercel-alternatives/ https://blog.chaosyn.com/en/posts/indie-developer-zero-and-low-cost-stack-2027/
 
 [RES-100] CollectionBuilder (Lib-Static static collection catalogue) | inbox | score 71 | code | static collection catalogue / Lib-Static
   url: https://collectionbuilder.github.io/about.html
@@ -28,6 +34,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C11/C13 pattern-first (never C02 door): steal spreadsheet/CSV-metadata -> generated static catalogue (item pages, browse, map/timeline/subject views, downloadable reusable data, Schema.org/OG markup) as the survival mirror of the iDee register export that any basic web server can host after backend death; posters never touch Jekyll/Git, C02 form remains the door
   risk: COUNTER 2026-12-29: curator workflow, not a posting door - metadata spreadsheet + GitHub template copy + Jekyll build assumes a librarian, anonymous posters cannot use it; small-collection/GitHub Pages ceilings (1GB repo reported), Bootstrap/Lunr/DataTables bundle vs dyslexia-first page rule, map/timeline views can become pretty-but-useless (RES-016 lesson), grant-funded university maintenance (IMLS 2022-2025 ended, ongoing staff support claimed primary) so aliveness must be re-checked. Guard: pattern/mirror only, generated from C11 export, list-first accessible views, never blocks C02.
   licence/cost: Free templates; code MIT and docs CC BY-SA 4.0 per template-fork snippet found 2026-12-29, primary licence file not fetched this run - verify before reuse; hosting any static server/GitHub Pages free tier limits apply | effort M | found 2026-12-29 by hourly scout
+  relations: RES-003 Awesome Self-Hosted one-record-generated-views model, CollectionBuilder is the GLAM-proven static implementation of the same pattern, RES-099 Static generated catalogue (no server, survives anything) vs Datasette live query mirror (facets/SQL/API); iDee can have both from one export, RES-072 IIIF manifests for Art-iFacts could feed CollectionBuilder-style item pages; licence/aliveness owed on both
+  sources: https://collectionbuilder.github.io/about.html https://programminghistorian.org/en/lessons/digital-exhibition-collectionbuilder
 
 [RES-099] Datasette (SQLite to faceted website + JSON API) | verified | score 79 | code | data publishing / faceted catalogue + JSON API
   url: https://github.com/simonw/datasette
@@ -35,6 +43,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C11/C03/C20 (never C02 door): publish the C11 register export as a SQLite-backed researcher/sponsor lane with faceted browse, FTS and a JSON API twin for every view, so agents and analysts can query the catalogue without iDee building a query API; posting stays on the C02 form, Datasette is a read-only mirror generated from the export
   risk: COUNTER 2026-12-29: read-only by default and no catalogue/organisations/upload form (independent comparison), so it cannot be the register or door; 1.0 has been in extended alpha with breaking changes while 0.65.x is stable - pin stable; core serves everything public with no sign-in, so only public export fields may enter the SQLite file (manage-token hashes/private contacts never); public SQL/query URLs are a scraping/DoS surface needing caps/cache; single-maintainer concentration (independent count: maintainer thousands of commits vs next contributor dozens) and Python server ops vs static+serverless iDee. Guard: generated read-only mirror from C11 export, public-fields whitelist test, pinned version, kill-switch = delete mirror, catalogue unaffected.
   licence/cost: Apache-2.0 verified primary repo 2026-12-29 (not archived, 4238 commits, 186 releases); free self-host Python 3.11+, own hosting/patching cost; stable 0.65.x line beside 1.0 alphas per independent Dec 2026 checks | effort S | found 2026-12-29 by hourly scout
+  relations: RES-053 Catalogue ladder: Baserow writable tables/form vs Datasette read-only publish/query mirror; iDee writes via C02, reads can fan out, RES-002 Pagefind/MiniSearch forgiving public search vs Datasette exact faceted/SQL researcher lane; different audiences, same export, RES-087 Litestream replicates the SQLite file Datasette would serve; restore drill C48 covers the mirror too
+  sources: https://github.com/simonw/datasette https://unsubbed.co/tools/datasette/ https://cgt.octabyte.io/alternatives/opendatasoft/
 
 [RES-098] Microlaunch (30-day launch campaign + roasts, microlaunch.net) | verified | score 63 | site | launch platform / feedback campaign
   url: https://microlaunch.net/premium
@@ -42,6 +52,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C04/C21: steal the month-long feedback window (idea gets roasts/intents over weeks, not launch-day judgement) and the per-directory status+URL receipt shape for C21 post-once router; iDee version free, feedback structured as intents/needs not just votes.
   risk: COUNTER 2026-12-29: paid-dominated (90% paid launches), free lane invisible (no date/slot), backlink/DR selling is the pitch, directory-blast upsell, small traffic (~30k monthly visitors own claim Aug 2026), roasts can be engagement theatre. Guard: iDee month window is for response/first-help (C26 measure), never paid visibility, directory receipts honest about expected visits (RES-021 decay).
   licence/cost: Commercial: free page-only lane (independent check), Launch Pro $39 / Plus $79 / Everywhere $149 one-time (primary 2026-12-29, struck-through anchors + discount codes). | effort S | found 2026-12-29 by hourly scout
+  relations: RES-021 30-day campaign answers Product Hunt 72h decay, but paid-dominated; iDee takes window, not paywall, RES-097 Month campaign vs DevHunt week cohort vs PH day - cohort length ladder, RES-030 Launch Everywhere 50-directory receipt vs AgentLaunch list; C21 router needs status+URL+honest odds
+  sources: https://microlaunch.net/premium https://saascity.io/directories/microlaunch https://trymy.app/blog/microlaunch-vs-tinylaunch
 
 [RES-097] DevHunt (open-source weekly launchpad for dev tools, MarsX-dev/devhunt) | verified | score 69 | code | launch platform / open-source directory code
   url: https://devhunt.org/blog/tools-developers-guide-launches-on-devhunt
@@ -49,6 +61,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C21: steal week-cohort (not day-spike) + permanent-page-always + paste-URL-draft + import-from-elsewhere for iDee amplification rounds; MIT code is a readable reference for cohort/vote/badge mechanics if a launch lane is ever built, not a fork-now decision.
   risk: COUNTER 2026-12-29: dev-tools-only gate, sign-in to submit/vote, free lane is page-only (free queue described as years-long by one Dec 2026 check), paid week buys dofollow+placement-on-equal-votes = amplification for sale, repo last commit 2026-10-03 (site alive, code quieter), Next/Supabase stack not iDee's. Guard: iDee cohort entry free and evergreen page first; paid boost if ever must be labelled and never rank-buying.
   licence/cost: Code MIT (independent GitHub API check); listing free with nofollow link, launch week $49 one-time (chosen week, dofollow, newsletter, X post) per primary Nov/Dec 2026. | effort M | found 2026-12-29 by hourly scout
+  relations: RES-021 Week cohort + permanent page vs Product Hunt day spike; both sell/gate amplification differently, RES-050 Peerlist weekly cohort fairness vs DevHunt paid chosen-week; iDee cohort should be free-entry, RES-098 DevHunt week vs Microlaunch 30-day campaign - cohort length ladder day/week/month
+  sources: https://devhunt.org/blog/tools-developers-guide-launches-on-devhunt https://osssoftware.org/tools/devhunt/ https://launchwhere.com/listing/dev-hunt
 
 [RES-096] BetaList Agent API (agent drafts, human claims, agent never pays/publishes) | verified | score 82 | site | agent intake / launch platform / claim-link pattern
   url: https://betalist.com/agent
@@ -56,6 +70,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C05/C12 directly: copy this exact shape for iDee agent intake - any AI/human helper drafts an idea with no account, returns a claim link, owner claims/edits/publishes free; idempotency + duplicate-as-connector 409 + warnings-not-refusals + next_action status make agent posting safe without gating the human door. Card IDEE-C51 proposed.
   risk: COUNTER 2026-12-29: BetaList itself is the anti-door - paid-only, own-custom-domain required (vercel.app/free subdomain rejected), editorial hand-edit, one feature day then decay, token in claim link is a bearer secret (leak = rewrite until claimed, 7-day expiry). Guard for iDee: claim flow must end in FREE publish (never pay-to-post), accept any URL/no URL, warnings never refusals, short token expiry + claim rotates token, agent drafts labelled as agent-drafted.
   licence/cost: Commercial, paid-only featuring (primary: agent never pays, founder picks plan; independent Dec 2026: Lite $39 ~14d / Standard $99 ~3d / Premium $299 ~1d, full refund if not selected, no free submission). Pattern/spec is the steal, not the service. | effort S | found 2026-12-29 by hourly scout
+  relations: RES-021 Product Hunt MCP drafts/submits after sign-in vs BetaList no-account draft + human claim; iDee takes BetaList shape, free publish, RES-066 llms.txt points agents to the Agent API - discovery + write-draft contract together, RES-051 Uneed queue-as-price vs BetaList pay-for-speed; both sell amplification, neither should sell the door
+  sources: https://betalist.com/agent https://saascity.io/directories/betalist https://www.launchsignal.ai/guides/product-hunt-alternatives
 
 [RES-095] Open Monitor (self-hosted search/page watcher with LLM judge) | verified | score 65 | code | scout automation / liveness / agent tooling
   url: https://github.com/Dhananjay-JSR/open-monitor
@@ -63,6 +79,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances scout/C49/C03 liveness lane later: goal-scored watching of seed project pages + register sources (changed/dead/graduated signals) feeding the advance-one queue instead of hourly manual re-checks; webhook shape fits agent radars. Advisory signals only, never gates C02.
   risk: COUNTER 2026-12-28: Show HN 1 point/0 comments, 3 stars, single author, ~6 weeks old; without an LLM every run fails judge_failed, judge false-negatives silently drop findings (each URL judged once = one bad score is permanent), SSRF guard reads hostname as written (DNS-rebinding gap admitted in README), free-tier hosts lose DB/scheduler. Guard: deterministic lychee/vitals first (RES-089/091), LLM judge only as second opinion with re-judge lane, never sole liveness evidence.
   licence/cost: MIT (primary fetched 2026-12-28); free self-host, bring own search (SearXNG free in compose / Tavily key) + LLM key (free OpenRouter models 20/min, 50/day caps per README) | effort M | found 2026-12-28 by hourly scout
+  relations: RES-089 lychee deterministic dead-link sweep first; Open Monitor adds semantic change judgement on top, RES-091 awesome-vitals repo-health flags vs Open Monitor page/search watching - complementary signals
+  sources: https://github.com/Dhananjay-JSR/open-monitor https://tool.ainews.cc/en/news/show-hn-open-monitor-self-hosted-web-monitoring-with-an-llm-judge
 
 [RES-094] Enshittification Index (one sourced dataset, five static views) | inbox | score 72 | site | register pattern / receipts / static projections
   url: https://enshittification.peng.ly/
@@ -70,6 +88,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C11/C09: steal receipts discipline for catalogue claims (source quote + Wayback copy + number-in-source check per entry) and one-dataset-many-projections (showcase/table/feed/export from same register JSON); per-change grade without fake total score is the honest ranking shape for C04. Never blocks C02 posting - receipts are an earned layer.
   risk: COUNTER 2026-12-28: primary not fetched (host from independent sources only), counts drift between reports (157 vs 162 services, 2468 vs 2469 receipts), curation is small-team manual labour that does not scale to open posting, quote copying has copyright limits, hall-of-shame framing invites disputes/defamation risk if iDee copies tone. Guard: steal checks/projections, neutral wording, receipts optional-but-labelled, verify primary+licence before any reuse.
   licence/cost: Code MIT + data CC BY 4.0 per independent Emerged read 2026-12-26 (primary site/repo not fetched this run, stays inbox); free, no ads/affiliate, cookie-free count only | effort S | found 2026-12-28 by hourly scout
+  relations: RES-069 Wayback copy per source is RES-069 APIs used as receipts insurance, RES-067 SWHID archives code, this archives claim sources - same permanence instinct, RES-085 One's Vibe census + this index: dated evidence over vibes for catalogue lanes
+  sources: https://www.emerged.app/p/enshittification-index https://www.techdeveloper.in/blog/rebuilding-the-enshittification-index-pattern-one-dataset-five-static-views-zero-backend https://www.tech-pulse.online/article/the-enshittification-index-one-site-is-keeping-score-of-big-techs-2469-broken-promises
 
 [RES-093] Offidia (single-HTML-file database workspace, cr545l) | verified | score 77 | code | portable user space / offline passport / single-file app
   url: https://github.com/cr545l/offidia
@@ -77,6 +97,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C11/C02/C03 portability: modern proof for the idea-passport export - one downloadable HTML holding an idea/project (or a whole userspace catalogue slice) as plain JSON + viewer/editor, re-importable and AI-editable offline; steal the inert-JSON-block + code-untouched invariant and database-view projections, not the 3.4MB Notion clone. Register stays canonical, file is a copy, never a posting gate.
   risk: COUNTER 2026-12-28: 16 days old, single author, AI-built (author directs/tests, does not write JS per independent profile) - feature surface far ahead of hardening; self-save only in Chromium (Firefox/Safari/mobile save-as dance), single-user, whole document in memory, JSON-in-HTML is less portable than Markdown for other tools (HN criticism), update check phones GitHub, plugins in file = executable payload if shared carelessly. Guard: steal pattern at passport scale (small, read+re-import first), strip private fields, never only copy, test save round-trip in 3 browsers before promising.
   licence/cost: MIT (primary repo licence field + LICENSE file, fetched 2026-12-28); free, no hosting/account needed; optional own Dropbox/Drive/OpenAI keys are user's | effort M | found 2026-12-28 by hourly scout
+  relations: RES-079 Offidia is the 2026 proof TiddlyWiki pioneered: inert JSON block + File System Access self-save vs tiddlers/helper save; both one-file app+data, RES-056 Workbox offline outbox syncs to a server; Offidia file needs no server at all - two offline lanes, RES-070 Neocities hosts user HTML; Offidia file is owned outright and survives host death (Glitch lesson)
+  sources: https://github.com/cr545l/offidia https://stringers.io/en/github/gh_cr545l__offidia.html https://www.singularitymoments.com/content/inside-offidia-a-self-modifying-html-quine-that-puts-notion-in-a-single-file/
 
 [RES-092] Community Notes bridging rank (twitter/communitynotes) | verified | score 78 | code | deliberation/bridging ranking
   url: https://github.com/twitter/communitynotes
@@ -84,6 +106,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C04 lane-3/UND-013: bridging rank for contested idea context notes + deliberation statements once rater history exists; publish ratings export; earn-in by rating impact, never identity gate. Never blocks C02.
   risk: COUNTER 2026-12-28: needs hundreds of raters with history or factor is noise; only ~12% notes reach helpful (UND-013 secondary); AI note writers now bulk supply (2026 arXiv) = labelled AI notes only. Guard: threshold-gated, majority counts never labelled consensus.
   licence/cost: Apache-2.0 free (primary README) | effort M | found 2026-12-28 by deep research CL04 rotation2
+  relations: UND-013 bridging evidence for agreement-not-winners
+  sources: https://github.com/twitter/communitynotes
 
 [RES-091] awesome-vitals (repo health checker for Markdown lists) | inbox | score 68 | code | register/list health automation
   url: https://github.com/Keremozdemirra/awesome-vitals
@@ -91,6 +115,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/register hygiene: weekly vitals sweep over research-register + seed repo URLs flags archived/renamed/unlicensed entries for scout advance-one queue; PR-mode pattern for future community catalogue submissions. Advisory only, never blocks C02.
   risk: COUNTER 2026-12-28: very young (created Sep 2026), single author, GitHub-API dependent (403 in its own sandbox example fell back to census data), renamed/abandoned heuristics can mislabel quiet-but-finished tools. Guard: advisory flags only, scout verifies before status change, lychee RES-089 covers plain URLs meanwhile.
   licence/cost: Licence not verified in this run (search extract showed no licence file info) - inbox until primary fetch confirms; do not copy code before that | effort S | found 2026-12-28 by hourly scout
+  relations: RES-089 lychee checks URLs alive; vitals checks repo archived/renamed/licensed - complementary, RES-031 awesome-list rot evidence this tool operationalises
+  sources: https://github.com/Keremozdemirra/awesome-vitals
 
 [RES-090] Awesome IndieWeb (pfefferle list) | verified | score 60 | list | own-domain identity/publishing building blocks map
   url: https://github.com/pfefferle/awesome-indieweb
@@ -98,6 +124,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C13/C47: checklist source for passport interoperability (h-card/microformats on project pages, IndieAuth as one optional identity upgrade beside Smart-ID, Micropub-shaped post-from-own-site lane later); directories section seeds C21 router lanes. Never a posting gate.
   risk: COUNTER 2026-12-28: thin maintenance (31 commits in 10 years, single maintainer) and blog-centric scope; several listed services are beta/hosted single points (Aperture beta, webmention.io hosted). Guard: use as map/checklist only, verify each adopted block separately (Webmention already RES-081), prefer specs over hosted services.
   licence/cost: CC0-1.0 verified primary 2026-12-28; free to copy structure/content with attribution courtesy; listed services have own costs | effort S | found 2026-12-28 by hourly scout
+  relations: RES-081 Webmention spec entry already verified separately, RES-070 Neocities own-page lane; IndieWeb blocks make own pages machine-readable
+  sources: https://github.com/pfefferle/awesome-indieweb https://lib.thatsmy.tools/research/awesome-indieweb
 
 [RES-089] lychee (fast async link checker, Rust) | verified | score 75 | code | catalogue liveness / link-rot checking
   url: https://github.com/lycheeverse/lychee-action
@@ -105,6 +133,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C21/C45 liveness lane and this register: scheduled lychee sweep over seed/register/export URLs writes last_checked + status class (alive/404/gone/bot-blocked/rate-limited) beside each passport, feeding graveyard lane (RES-085) without deleting ideas; never gates C02 posting.
   risk: COUNTER 2026-12-28: noisy by default - bot protection 403/999, login walls, example URLs and 429 rate limits produce false broken verdicts; GitHub links need token and still 503 intermittently (independent issue reports Dec 2026). Guard: accept 429, classify 403/5xx as unknown-not-dead, only repeated 404/410 moves lane, cache + low concurrency + exclusions with reasons, human/agent re-check before any public dead mark.
   licence/cost: Apache-2.0 OR MIT dual, verified primary 2026-12-28 (lychee-action repo licence files + README); free binary/action, cost is CI minutes + polite request load on listed sites | effort S | found 2026-12-28 by hourly scout
+  relations: RES-085 One's Vibe liveness census is the why; lychee is a cheap how for our own URLs, RES-003 Awesome Self-Hosted freshness jobs pattern, now with a named tool, RES-069 Wayback snapshot when lychee says gone; check-then-archive pair
+  sources: https://github.com/lycheeverse/lychee-action https://lychee.cli.rs/troubleshooting/rate-limits/ https://dev.to/linkbruno/how-to-check-links-with-lychee-in-github-actions-config-caching-and-the-false-positives-to-9bn https://lib.rs/crates/lychee
 
 [RES-088] tus (resumable upload protocol) | verified | score 68 | code | media Art-iFact / resumable upload protocol
   url: https://tus.io/
@@ -112,6 +142,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C13 media lane later: resumable photo/video/HTML-app Art-iFact uploads from phones on fragile networks (pause/resume, checksum, expiry extensions) into own storage, linked from the idea passport; text-first C02 posting never waits for it
   risk: COUNTER 2026-12-28: an upload endpoint is an abuse/cost surface (storage filling, malware/illegal content, hotlinking) needing quotas, type/size caps, scanning, expiry and takedown before it is a feature; core protocol is sequential per upload (parallel needs concatenation extension), object stores do not speak tus directly so a server sits in front (poor fit for pure serverless), small files pay HEAD+PATCH overhead vs one PUT. Guard: uploads are earned amplification after text posting, unreviewed lane + caps + kill-switch, passport link survives file removal, never blocks C02.
   licence/cost: MIT verified primary 2026-12-28 (tus.io: protocol + implementations MIT; tus-node-server MIT, Node >=20.19); free protocol/libraries, storage/bandwidth/scanning/quotas are ours | effort M | found 2026-12-28 by hourly scout
+  relations: RES-007 Supabase Storage resumable uploads are tus-shaped (secondary); own tus server only if storage lane is ours, RES-056 Workbox queues small POSTs offline; tus resumes large byte streams - different failure, both phone-first
+  sources: https://tus.io/ https://github.com/tus/tus-node-server/ https://system-design.knowledge-base.dev/standards/tus
 
 [RES-087] Litestream (SQLite WAL replication + point-in-time restore) | verified | score 76 | code | backup / disaster recovery for SQLite register
   url: https://github.com/benbjohnson/litestream
@@ -119,6 +151,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C18/C02 register survival: whichever SQLite lane wins the bake-off (PocketBase RES-001 / Terracotta RES-054 / next-directory RES-019), Litestream beside it streams WAL increments off-site so a dead VPS/disk loses ~seconds not the catalogue; proposed card IDEE-C48 proves restore before any reliance
   risk: COUNTER 2026-12-28: disaster recovery, not high availability and not multi-writer - service is down until restore+cutover, restore is whole-file not per-row, async replication can lose ~1s of writes on hard crash, append-only replica keeps deleted/withdrawn rows in historical increments until retention expires (align with withdrawal/GDPR promises), silent-wrong-path replica is a real trap (file:// relative path), 1s sync to object storage has request/rate costs, _litestream_lock table changes source schema. Guard: off-site replica, scheduled automated restore+integrity_check+row-count drill (untested backup = no backup), retention set deliberately, JSON export (C11) stays the portable truth, never blocks C02.
   licence/cost: Apache-2.0 verified primary 2026-12-28 (not archived, 47 releases, 877 commits); free single Go binary, object-storage/SFTP replica cost is ours (per-second sync = request-cost check) | effort S | found 2026-12-28 by hourly scout
+  relations: RES-001 PocketBase SQLite register + Litestream off-site WAL replica = single-file backend that survives its host, RES-054 Terracotta PHP/SQLite directory pattern + Litestream; shared hosting may not allow the daemon, VPS lane only, RES-007 Supabase managed Postgres backups vs own SQLite+Litestream; C18 evidence table gains a restore-drill row either way
+  sources: https://github.com/benbjohnson/litestream https://vibefix.work/en/explore/litestream-sqlite-replication-teardown-restore-test https://andrew.ooo/answers/litestream-vs-turso-vs-rqlite-sqlite-replication-2026/
 
 [RES-086] Automerge (local-first CRDT JSON) | verified | score 74 | code | local-first / CRDT userspace sync
   url: https://github.com/automerge/automerge
@@ -126,6 +160,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C26 userspace later, never the door: private idea drafts / own-space JSON that edits offline on phone+PC and merges with visible history, then posts through the normal server-authoritative C02 form; compare against Workbox outbox (RES-056) which stays the posting queue
   risk: COUNTER 2026-12-28: CRDTs converge but cannot enforce hard invariants - UID uniqueness, withdraw/moderation, pledge thresholds, authorization at write time and referential integrity still need a server authority (independent local-first critiques; ElectricSQL deleted bidirectional sync); automatic merge is not always the merge a human would choose, history/tombstone metadata grows with edits (v3 ~10x memory cut helps, does not erase), WASM packaging + thinner editor bindings than Yjs, access control/schema migration for stale devices remain open problems. Guard: drafts/userspace only, plain JSON export always, server register canonical, never blocks C02.
   licence/cost: MIT verified primary 2026-12-28 (not archived, 140 releases, 2002 commits; Rust core via WASM in JS); free library, sync/storage/auth are ours to run | effort M | found 2026-12-28 by hourly scout
+  relations: RES-056 Workbox outbox = server-authoritative posting queue (door); Automerge = mergeable private draft/userspace state (later); do not confuse the two, RES-079 TiddlyWiki single file carries a copy; Automerge document carries mergeable history between copies
+  sources: https://github.com/automerge/automerge https://juas.dev/blog/multiplayer-crdts-dec-2026-loro-1-20-yjs-13-6-automerge-3-5 https://blog.bako.co/ecosystem-analysis-yjs-automerge-loro https://mechcrate.dev/docs/corpus/architecture/local-first-sync-engines-crdts-in-practice/
 
 [RES-085] One's Vibe liveness census + Graveyard (onesvibe.app) | verified | score 86 | site | vibe gallery / liveness census
   url: https://onesvibe.app/blog/how-long-vibe-coded-apps-live
@@ -133,6 +169,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21/C03/C45: steal liveness-as-statement (last_checked, consecutive failures, tryable not just reachable, host/trial risk, graveyard-since, resurrection) + generated CC0-style mirror; iDee ideas never deleted when URL dies - lane changes to parked/graveyard with passport kept
   risk: Curated/reviewed inclusion (27% rejected at review, 84% of rejects not-tryable, own report) is a gate iDee refuses at posting; survival stats are correlations, lifetimes start at listing not launch, 5 months data only, domain renewals not yet due. Guard: liveness is a dated statement/lane, never a posting gate or deletion reason
   licence/cost: Free to read/submit (no account per AgentLaunch check 2026-11-23); GitHub mirror CC0-1.0 primary; site data reuse terms otherwise unverified - link out, do not scrape listings | effort S | found 2026-12-28 by deep research CL10
+  relations: RES-029 Scale contrast: One's Vibe 32k liveness-checked vs Vibe Coding Showcase ~90 thin gallery, RES-030 AgentLaunch lists One's Vibe free/no-account/nofollow-unless-badge; census is the outcome evidence C21 lanes need, RES-003 Awesome-selfhosted freshness jobs + One's Vibe graveyard = same anti-rot pattern
+  sources: 
 
 [RES-084] Failory Startup Cemetery (failure database by cause) | inbox | score 60 | site | counter-angle failure / post-mortem database / cause taxonomy
   url: https://www.failory.com/startups/web-app-failures
@@ -140,6 +178,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C13/C02: steal the cause-of-death taxonomy + closed/funding fields for iDee's inactive/dead project state (showcase inactive is reversible, never deletion) so a stopped idea becomes a searchable lesson with a stated cause, and posters can mark 'paused/stopped + why' in one tap instead of silently rotting.
   risk: COUNTER 2026-12-28: single-cause labels flatten multi-cause deaths (CB Insights 111 post-mortems: rarely one reason; ran-out-of-cash 38% is usually a symptom), entries skew famous/US/funded, some 'closed' entries are actually active (Digg/Dopplr marked Active on the same page), no Estonian/hobby-scale coverage. Guard: iDee allows multiple causes + free-text post-mortem + evidence level, cause is poster's own statement first, never an iDee verdict on a living project.
   licence/cost: Free to browse; content is Failory's (link + own summary only, no scraping/republishing); taxonomy words are generic, reuse as field labels only | effort S | found 2026-12-28 by hourly scout
+  relations: RES-082 Quirky is one Failory cemetery entry; HBR autopsy shows what one-cause labels hide, RES-003 Awesome Self-Hosted lists the living, Failory lists the dead; iDee catalogue needs both states
+  sources: https://www.failory.com/startups/web-app-failures https://www.failory.com/startups/software-hardware-failures https://www.cbinsights.com/reports/CB-Insights_Top-Reasons-Startups-Fail.pdf
 
 [RES-083] Cohost shutdown (export-first sunset, 2024-2025) | inbox | score 73 | outcome | counter-angle failure / platform sunset / export charter
   url: https://techcrunch.com/2024/09/12/cohost-the-x-rival-founded-with-an-anti-big-tech-manifesto-is-running-out-of-money-and-will-shut-down/
@@ -147,6 +187,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C11/C03 trust: steal the sunset charter as a public iDee promise from day one - if iDee ever closes: notice period, read-only phase, full JSON/file export for every poster (incl. anonymous receipt holders), public catalogue archived + domain redirect, deletion date stated; export exists before it is needed, never built in the panic weeks.
   risk: COUNTER 2026-12-28: good ending, dead platform - export-first sunset does not fix unit economics (paid tier covered a fraction of costs, one funder = one point of failure, Stripe policy killed planned tipping revenue); archiving depended on volunteer Archive Team goodwill and public pages only, private data deleted. Guard: iDee costs stay near-static-hosting scale, no single funder/processor dependency for the core catalogue, export + archive snapshot routine (RES-069/079) runs while alive, not at shutdown.
   licence/cost: Free to read reporting/announcement mirror (own summary + links); Cohost code control passed to its funder, not open for reuse - lesson only | effort S | found 2026-12-28 by hourly scout
+  relations: RES-070 Glitch + Cohost: beloved user spaces die; export/redirect/archive charter is the common guard, RES-069 Wayback was Cohost's afterlife; routine snapshot statements make that normal, not emergency, RES-079 single-file passport export is the per-poster half of the sunset charter
+  sources: https://techcrunch.com/2024/09/12/cohost-the-x-rival-founded-with-an-anti-big-tech-manifesto-is-running-out-of-money-and-will-shut-down/ https://lemmy.unryzer.eu/post/1211771 https://en.wikipedia.org/wiki/Cohost https://favors.dev/blog/how-to-shut-down-a-product
 
 [RES-082] Quirky post-mortem (crowdsourced invention, bankrupt 2015) | inbox | score 70 | outcome | counter-angle failure / idea platform / votes != demand
   url: https://hbr.org/2016/12/a-case-study-of-crowdsourcing-gone-wrong?ref=scopeofwork.net
@@ -154,6 +196,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C03/C04/C10: iDee keeps Quirky's open door but never its promise - posting/listing is guaranteed, building/money is not; intent signals on a passport must separate like / would-use / would-pay / would-help (C04/C10) instead of one vote score, and categories K1-K8 are shelves not product lines iDee must execute.
   risk: COUNTER 2026-12-28: Quirky died carrying manufacturing/inventory/retail costs iDee never takes on, so 'open ideas fail' is the wrong import - the transferable failures are vote-as-demand, expectation management and breadth-without-coherence; relaunched Quirky (2017, different owners/model per Failory) is a different entity, do not conflate. Guard: passport wording states listing != endorsement/building/funding, intent types kept separate, no single popularity score gates visibility.
   licence/cost: Free to read HBR/Harvard/Failory summaries (own summary + links only, no copying); no licence needed for the lesson, Quirky brand/IP not reusable | effort S | found 2026-12-28 by hourly scout
+  relations: RES-021 Product Hunt votes and Quirky votes both measure applause, not demand; C04 intent types are the fix, RES-084 Failory cemetery entry is the short version; HBR is the deep autopsy
+  sources: https://hbr.org/2016/12/a-case-study-of-crowdsourcing-gone-wrong?ref=scopeofwork.net https://digital.hbs.edu/platform-digit/submission/quirky-the-failure-of-invention-crowdsourcing/ https://www.failory.com/cemetery/quirky
 
 [RES-081] Webmention (link-notification protocol, IndieWeb/W3C) | verified | score 77 | tool | wildcard / responses without account / nest connector
   url: https://indieweb.org/webmention-spec
@@ -161,6 +205,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C04/C30 nest: idea passport advertises a webmention endpoint, so a blog/Neocities/TiddlyWiki/user-HTML page linking to an idea automatically becomes a visible response/intent statement on the passport (verified link, source URL, date) - connection without iDee account, Zulip or federation; proposed card IDEE-C47, never a gate.
   risk: COUNTER 2026-12-28: receiver must fetch arbitrary sender URLs = SSRF/DoS surface (spec itself: queue async, moderate before display, cap fetch time/size, encode/filter against XSS); anyone can link-spam, source content can change/vanish (410/update/delete handling needed), microformats parsing for author/text is extra work, almost no EE poster site sends webmentions today so lane may sit quiet. Guard: link-only statement first (no scraped body), private-IP/redirect/timeout/size caps like C05 intake, unreviewed lane + rate limit, re-verify periodically, quiet lane is fine - C04 intent buttons stay primary.
   licence/cost: Spec CC0 + Open Web Foundation Agreement 1.0 (primary); implementing receiver ourselves is free (one endpoint + fetch-verify), hosted webmention.io free per 2026 guide but not needed/depended on | effort S | found 2026-12-28 by hourly scout
+  relations: RES-080 webmention cheap link lane now vs Fedify federation later; same nest idea, 10x less ops, RES-070 Neocities/user-HTML pages linking to a passport become responses via webmention, RES-041 same arbitrary-URL fetch danger as C05 paste intake; share SSRF caps
+  sources: https://indieweb.org/webmention-spec https://indieweb.org/Webmention-developer https://smallwebguides.com/webmentions-eleventy/ https://blog.i0.pm/posts/wiring-the-blog-into-the-indieweb/
 
 [RES-080] Fedify (ActivityPub federation framework, TypeScript) | verified | score 73 | code | wildcard / federation / followable catalogue
   url: https://fedify.dev/
@@ -168,6 +214,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C04/C03 later, parked until C02 live: one followable iDee actor (and later per-category actors) so Mastodon/fediverse users follow new ideas and replies/likes return as C04 intent statements, instead of iDee building its own social graph; catalogue/passport stays canonical, federation is distribution/amplification only.
   risk: COUNTER 2026-12-28: federation is an inbox, and inboxes get spam/abuse/SSRF/signature attacks (2026 guide: signing/origin/safe-fetch is where security bugs live, Mastodon behaviour churns - quote consent, collections, RFC 9421 fallback, actor-id identity switch); keys/queue/fan-out/moderation are permanent ops, fediverse audience skews technical and EE idea posters are not there yet, delete/withdraw does not reliably propagate to other servers. Guard: read-mostly one-actor lane after C02+C12 scopes, manual follow approval, replies land in unreviewed lane, never promise withdrawal erases federated copies, never blocks posting.
   licence/cost: MIT verified 2026-12-28 (primary repo listing in search + independent SocialDocs); free self-host, own server/queue/KV + moderation ops cost, no per-user fee | effort L | found 2026-12-28 by hourly scout
+  relations: RES-081 Fedify/ActivityPub follow+reply graph vs Webmention link-notification; webmention is the cheap first lane, federation later, RES-064 MCP registry = agents discover iDee, ActivityPub = people follow iDee; both distribution over C11 export, neither is the door
+  sources: https://fedify.dev/ https://socialdocs.org/docs/ecosystem/fedify/ https://socialdocs.org/blog/complete-guide-activitypub-development-2026/
 
 [RES-079] TiddlyWiki (single-file self-saving HTML wiki) | inbox | score 74 | code | wildcard / portable user space / offline passport
   url: https://hostedsoftware.org/tools/tiddlywiki/
@@ -175,6 +223,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C11/C03 portability: steal the self-carrying file as an idea-passport export shape (one downloadable HTML that shows the idea, its history/relations and a re-post/import link offline, Kindad-style) and as a userspace seed a poster can keep on USB/email/Git; iDee register stays canonical, file is a copy that survives iDee/host death, never a posting gate.
   risk: COUNTER 2026-12-28: saving is the friction - a browser page cannot simply write itself back (needs File System Access API/helper/extension/Node server/WebDAV; mobile/iOS save-as dance), no permissions or concurrent editing, whole wiki loads into memory (10k+ tiddlers slow), tiddler/filter/macro learning curve and dated UI, single file can contain executable scripts + private data if shared carelessly. Guard: export/viewer copy first (read + re-import), never the only copy, strip tokens/private fields, dyslexia-first skin is ours not TiddlyWiki default. ADVANCE 2026-12-28 angle3: Offidia RES-093 shows save friction is solvable in Chromium (grant once, write-back per edit) but Firefox/Safari/mobile still save-as - passport export must degrade to download-copy everywhere, self-save is progressive enhancement.
   licence/cost: BSD-3-Clause per independent Dec 2026 checks of the primary repo (primary licence file not fetched this run, stays inbox); free, no hosting needed for single-file use; plugins/media/user content keep own rights | effort M | found 2026-12-28 by hourly scout
+  relations: RES-070 TiddlyWiki file you own outright vs Neocities page on someone else's host; Glitch shutdown shows why the file lane matters, RES-067 SWHID archives code bytes, TiddlyWiki-style file carries a human-readable passport; both survive host death, RES-093 Offidia (Dec 2026, MIT) proves the modern version: inert JSON block + Chromium File System Access self-save, code byte-identical; TiddlyWiki save friction counter now has a named fix lane, Chromium-only
+  sources: https://hostedsoftware.org/tools/tiddlywiki/ https://grasppy.com/radar/repo/TiddlyWiki/TiddlyWiki5/ https://dont-have-money.vercel.app/tool/tiddlywiki
 
 [RES-078] Cloudflare Turnstile (hosted invisible bot check) | inbox | score 65 | tool | anti-spam light / hosted fallback
   url: https://www.ty1er.com/cloudflare-turnstile-stop-spam-bots/
@@ -182,6 +232,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C35 only as emergency/comparator lane if ALTCHA/Cap self-hosted cost layer fails under real spam: swap-in siteverify shape is same family, decision recorded with privacy note; default stays self-hosted, Turnstile failure/false-positive routes to unreviewed lane, never sole gate at door.
   risk: COUNTER 2026-12-28: third-party script + opaque classifier can false-positive VPN/Android/screen-reader/privacy-browser users (competitor source, discount but direction matches ALTCHA/Cap pitch); widget alone protects nothing without server siteverify; solver services/human spam pass; free-plan terms can change. Guard: honeypot+rate-limit first, self-hosted default, fail-to-unreviewed lane, privacy disclosure, primary terms fetch before any adoption; never blocks C02.
   licence/cost: Free plan per independent sources 2026-12-28 (primary Cloudflare page NOT fetched this run, so inbox); Enterprise removes branding; cost is visitor data to Cloudflare (IP/browser signals) + vendor dependence, DPA/privacy-policy disclosure owed. | effort S | found 2026-12-28 by hourly scout
+  relations: RES-042 hosted zero-ops vs ALTCHA self-hosted library; C35 comparator/emergency only, RES-077 Cap deterministic self-hosted claim is pitched against Turnstile-style classifier rejection
+  sources: https://www.ty1er.com/cloudflare-turnstile-stop-spam-bots/ https://dev-nj.com/en/column/contact-form-spam-protection-recaptcha-gdpr https://friendlycaptcha.com/insights/cloudflare-turnstile/
 
 [RES-077] Cap (self-hosted PoW + instrumentation CAPTCHA) | verified | score 72 | code | anti-spam light
   url: https://trycap.dev/about
@@ -189,6 +241,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C35 as the comparator arm against ALTCHA (RES-042): same anonymous POST /api/ideas cost-not-identity test, Cap wins only if adaptive difficulty + dashboard beat ALTCHA library simplicity on slow phone/ET/no-JS-fail-to-unreviewed-lane; never a gate, honeypot+rate-limit+unreviewed lane stay.
   risk: COUNTER 2026-12-28: instrumentation is browser-signal checking - closer to fingerprinting than pure PoW, may fail privacy browsers/old phones despite deterministic-path claim; standalone mode adds Docker+Valkey ops iDee serverless does not have (library mode untested on Vercel); young (2025) single-maintainer-led, checkbox is visible friction ALTCHA invisible mode avoids; PoW still cost-not-wall vs human/botnet/AI-browser. Guard: C35 head-to-head only, kill-switch, fail routes to unreviewed lane decision, never blocks C02 go-live.
   licence/cost: Apache-2.0 verified primary 2026-12-28, free no paid tier; own hosting cost (capd Docker + Valkey/Redis, ~$5 VPS class per independent) or capjs-core in own backend; widget WASM must be self-hosted, not jsDelivr, to keep no-third-party claim. | effort M | found 2026-12-28 by hourly scout
+  relations: RES-042 Cap server+dashboard+instrumentation vs ALTCHA MIT library in own backend; C35 picks by slow-phone/ops test, not stars, RES-018 cost layer before toxicity signal; neither auto-deletes
+  sources: https://trycap.dev/about https://www.exploreai.directory/open-source-alternatives/capjs https://devopspack.com/cap-self-hosted-proof-of-work-captcha-recaptcha-alternative/
 
 [RES-076] unicorns.ee / EFS Intelligence startup database | verified | score 87 | site | Estonia ecosystem/registry
   url: https://www.unicorns.ee/method
@@ -196,6 +250,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21/C03/C13: claim/add router target for company-stage ideas + steal method discipline (source+period+type per figure, coverage, closed-stay-marked, correction-at-source). Editor-reviewed 4-criteria inclusion is the gate iDee refuses for ideas
   risk: Companies only, editor gate excludes pre-company/hobby/local/service ideas; inclusion not eligibility; hand-entered funding/revenue stale at 2026-07-17; personal-adjacent owner/tax-debt fields. Guard: router link + method steal only, iDee door stays open before company exists
   licence/cost: Free to read (primary pages); data reuse/API terms unverified - link out, do not mirror owners/tax fields | effort S | found 2026-12-28 by deep research CL09
+  relations: RES-020 Sibling EE lists, counts differ by definition: 4,731 on-register here vs 1,500 Startup Estonia claim, RES-024 Built on Business Register + Tax Board public data; registry code is match key
+  sources: 
 
 [RES-075] Goteo civic matchfunding (minimum/optimum, 40+40) | inbox | score 68 | site | monetisation / civic crowdfunding / matchfunding
   url: https://democratictech.fund/stories/goteo/
@@ -203,6 +259,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C10/C21/C03: steal minimum-vs-optimum budget + matchfunding call as an Art-iFact (institution pool, match ratio/cap, deadline) so a sponsor/city can amplify crowd intent without iDee holding money; in-kind needs beside EUR intent.
   risk: COUNTER 2026-12-28: editorial selection before publication, open-licence/collective-return requirement, Spanish/tax context, ~EUR3,000 practical minimum in older FAQ, fee advertised-vs-terms conflict (4% vs 6%). Guard: steal mechanics (min/optimum, match pool, in-kind), link out only, verify primary terms before listing as a lane; never blocks C02.
   licence/cost: Independent 2026 review: 6% commission on successful campaigns per Aug 2026 terms (homepage advertised 4%) + taxes/bank/PayPal; failed minimum = nothing charged. Primary Goteo page not fetched this run — fee conflict unresolved. | effort M | found 2026-12-28 by hourly scout
+  relations: RES-073 Goteo matchfunding = institution amplifies crowd; fiscal host = custody/ledger — combine in C10 threshold moment
+  sources: https://democratictech.fund/stories/goteo/ https://crowdinform.com/en/crowdfunding-platforms/goteo https://pro.europeana.eu/index.php/post/goteo-and-the-case-for-match-funding
 
 [RES-074] Liberapay (no-cut recurring donations) | inbox | score 71 | site | monetisation / recurring donation / pledge-to-unclaimed
   url: https://liberapay.com/about/faq
@@ -210,6 +268,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C10/C03: cheapest sponsor lane to link from an idea passport, and its pledge-to-unclaimed-account mechanic is a model for iDee intent toward creators not yet on iDee — claim by proving control, never by iDee holding money.
   risk: COUNTER 2026-12-28: donations only — no contract/reward/tiers, one-time gifts not properly supported, recipient needs Stripe/PayPal + own tax handling, chargebacks fall on recipient, no discovery. Guard: present as pure-support lane beside reward/fiscal-host lanes, wording never promises deliverables; never blocks C02.
   licence/cost: 0% platform cut; processor fees only (primary FAQ: last-year average 3% Stripe, 5.1% PayPal). Open project/non-profit; code licence not fetched this run. | effort S | found 2026-12-28 by hourly scout
+  relations: RES-073 Liberapay = no custody, no cut, no rewards; Open Collective = host custody + ledger + 10% — offer both, creator picks
+  sources: https://liberapay.com/about/faq https://europeanpurpose.com/tool/liberapay
 
 [RES-073] Open Collective / Open Source Collective fiscal hosting | inbox | score 72 | site | monetisation / fiscal host / transparent ledger
   url: https://oscollective.org/projects/
@@ -217,6 +277,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C10/C21: when pledge-intent threshold is met, link out to a fiscal host of this shape (host holds money, public ledger) — iDee never escrow/custody; steal transparent-ledger + expense-approval fields for the money Art-iFact.
   risk: COUNTER 2026-12-28: host is a gatekeeper (eligibility = open-source ecosystem for OSC, agreements need host sign-off, expense approval workflow, USD denomination for OSC) and 10%+processor is real rent on small sums; public ledger exposes amounts some sponsors/creators won't want. Guard: link-out option only beside Liberapay/Hooandja lanes, pledge-intent stays free/anonymous, never blocks C02, iDee holds no money.
   licence/cost: Service, not self-host licence checked this run; OSC 10% incoming + processor fees (primary). Platform plans/host fees vary by host (independent guide: typically 4-10%) — re-verify per host before recommending. | effort M | found 2026-12-28 by hourly scout
+  relations: RES-026 OpenVC = investor discovery; Open Collective = sponsor money actually held by host with public ledger — different lanes in C21/C10
+  sources: https://oscollective.org/projects/ https://github.com/lxcardoza993/awesome-oss-sponsorship/blob/HEAD/docs/open-collective.md
 
 [RES-072] IIIF Presentation manifests + Mirador/Universal Viewer | inbox | score 69 | tool | Art-iFact gallery / manifest / annotation
   url: https://training.iiif.io/intro-to-iiif/UNIVERSAL_VIEWER_AND_MIRADOR.html
@@ -224,6 +286,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C13/C03 later: generate a IIIF Presentation manifest per idea passport with image/document Art-iFacts so galleries, schools and other catalogues can embed/compare iDee artifacts in Mirador/UV without iDee building a viewer; rights field per artifact, annotation lane for evidence marks.
   risk: COUNTER 2026-12-28: GLAM-heavy standard (canvas/range/annotation vocabulary) is overkill for a text-first idea card and viewer bundles are heavy for phone/dyslexia-first pages; manifests go stale if generated copies diverge from register; image CORS/rights mistakes expose or break artifacts. Guard: generated-from-export only (C11 pattern), list/table passport stays primary, manifest is an extra lane for media-rich Art-iFacts, never blocks C02.
   licence/cost: Universal Viewer open source (IIIF training page); Mirador/spec licence not fetched this run; cost is generating manifests + CORS image hosting, no per-object fee known - stays inbox until licence checked | effort M | found 2026-12-28 by hourly scout
+  relations: RES-071 IIIF collection/manifest vs Are.na channel/block; both nestable collections, IIIF adds rights+canvas order, RES-067 SWHID cites code bytes; IIIF manifest cites media object+order+rights - pair in ids/passport
+  sources: https://training.iiif.io/intro-to-iiif/UNIVERSAL_VIEWER_AND_MIRADOR.html https://digitalhumanities.fas.harvard.edu/news/hacking-mirador/
 
 [RES-071] Are.na (blocks, channels, connecting) | inbox | score 73 | site | Art-iFact graph / collections / connect-not-like
   url: https://vectree.io/c/arena
@@ -231,6 +295,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C13/C03: model Art-iFacts as blocks that live in many idea/user/category channels at once with connection history visible on the passport (where else this lives), and make connect-to-my-space the quiet social gesture beside C04 intent buttons; profile = index of own channels, follow a channel not only a person.
   risk: COUNTER 2026-12-28: account required to connect (anonymous C02 poster cannot), small art/design/research niche with slow growth by design, blocks deliberately plain = weak need/stage/outcome fields iDee passports need, free-tier limits push serious use to Premium, API dependence on a small company (export/portability claimed, untested by us). Guard: steal block/channel/connect model into C13 relations, never store canonical register there, anonymous posting unchanged.
   licence/cost: Free tier with usage limits + paid Premium removing limits (amounts not fetched); user-funded, no ads; API access token for writes, search endpoints Premium per independent API catalogue - primary pricing/terms not fetched this run, stays inbox | effort M | found 2026-12-28 by hourly scout
+  relations: RES-070 Are.na block-in-many-channels vs Neocities own page; iDee wants both units, RES-016 connection graph is list-first trail (block->channel->user), graph view only amplification
+  sources: https://vectree.io/c/arena https://jentic.com/apis/are.na/are-na
 
 [RES-070] Neocities (user HTML sites + discovery gallery) | inbox | score 74 | site | user space / own skin / HTML app hosting
   url: https://kompozy.io/reviews/neocities
@@ -238,6 +304,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C02 userspace direction (doc 39 skins + user HTML): steal gallery/tag-ring/follow discovery over user pages and list Neocities in C21 as a free home lane for a poster's own 1-page HTML app, linked from the idea passport; iDee keeps the catalogue record, user keeps their page, posting never depends on it.
   risk: COUNTER 2026-12-28: hand-coding required (no builder) excludes exactly the non-technical posters C02 serves; discovery confined to its own small network, drives no external traffic; static only (no backend/DB), free file-type caps, custom domain paid; free-form user HTML = MySpace lesson (counter-angle: interface customisation breaks contrast/legibility/consistency, UX Magazine) so iDee user pages need viewer-choice skin + contrast floor, never forced creator design. Guard: pattern + outbound lane only, iDee passport/grid canonical, export always. GLITCH COUNTER 2026-12-28 (primary blog): Glitch ended project hosting+profiles 2025-07-08 (cost of millions of apps + abuse), dashboard downloads only through end 2025, subdomain redirects had to be set by 2025-12-31 and are promised only at least through end 2026 - a beloved user-HTML host can die and its URLs expire. Guard for iDee user pages/apps: passport + export file (RES-079 shape) + own-domain/redirect plan from day one, host is a lane never the home, shutdown/export drill in C21 lane fields.
   licence/cost: Free 1GB storage/200GB bandwidth, subdomain+SSL, file types restricted; Supporter $5/mo (50GB, custom domain, WebDAV, multiple sites); backend open source Ruby FreeBSD-licensed per independent review - primary site/licence not fetched this run, stays inbox | effort S | found 2026-12-28 by hourly scout
+  relations: RES-071 Neocities user-owned page vs Are.na block/channel graph; both user space, opposite unit (page vs block), RES-040 free-form skin needs AccessibleWeb-style viewer controls + contrast floor; creator skin never forced on viewer, RES-079 Glitch death lesson: Neocities-style hosted page needs TiddlyWiki-style own-file export beside it
+  sources: https://kompozy.io/reviews/neocities https://listicler.com/tools/neocities https://blog.glitch.com/post/changes-are-coming-to-glitch
 
 [RES-069] Wayback Machine APIs (CDX / Availability / Save Page Now) | verified | score 72 | tool | web archive / snapshot Art-iFacts
   url: https://archive.org/help/wayback_api.php
@@ -245,6 +313,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C09/C11/C03/C02: snapshot statement on idea passport (demo/evidence URL + capture timestamp + CDX digest) read via Availability/CDX first; opt-in Save Page Now only with poster consent and own IA keys later, if_not_archived_within to avoid repeat captures - never blocks posting, own export canonical
   risk: VERIFIED counter 2026-12-28: primary docs are stale (IA help page updated 2013-09-24, SPN2 docs are a 2023-01-22 draft) so limits may have tightened - independent Dec 2026 sources report heavy 429 protections since Sep 2026 catching real people, CDX authorization exclusions for some domains (guardian/nbcnews, ArchiveTeam Dec 2026), domain owners can exclude captures making them inaccessible, Availability 'closest' can be weeks off; Oct 2024 DDoS/breach took Wayback down ~a week (primary IA blog: stored data safe, services restored read-only first) - one nonprofit, never sole copy. Guard: CDX from/to+collapse=digest for anything citable, polite rate + backoff on 429 (stop, never hammer), snapshot is evidence-link not truth, own export + SWHID (RES-067) pair, JS-heavy demos may snapshot badly. LINK-ROT EVIDENCE 2026-12-28 (angle15): Pew 38% of 2013 pages inaccessible a decade later; Dec 2026 retest 1,632 links: 19% gone, 6 in 10 dead links no clean 404, 84% had a Wayback snapshot within a year.
   licence/cost: Free reads verified 2026-12-28 (primary IA help: Availability JSON + CDX complex querying, no key in docs); SPN2 capture free but authenticated (primary SPN2 draft 2023-01-22: S3 keys preferred, 12 captures/min authenticated vs 4/min anonymous, max 10 captures/day per URL); captured content keeps original rights - link, do not republish | effort S | found 2026-12-28 by hourly scout
+  relations: RES-067 SWH archives code bytes; Wayback archives rendered pages/demos - pair for code+demo survival, RES-083 Cohost afterlife = Wayback redirect; link-rot numbers say snapshot-at-posting beats snapshot-at-shutdown
+  sources: https://www.bigiron.cc/guides/wayback-machine-apis-cdx-save-page-now-and-availability https://archive.org/download/spn-2-public-api-page-docs-2023-01-22/SPN2%20public%20API%20page%20docs.pdf https://wiki.archiveteam.org/index.php?title=Wayback_Machine&curid=5828&oldid=68044 https://savenest.app/blog/link-rot-study https://runarov.cz/teletnik/en/2026/12/26/the-hole-looks-the-same/ https://archive.org/help/wayback_api.php https://help.archive.org/help/developer-resources/ https://www.ukvpn.org/geoblocked/archives/ https://blog.archive.org/2024/10/18/
 
 [RES-068] ROR (Research Organization Registry) | verified | score 66 | dataset | organisation identifiers / open data API
   url: https://ror.readme.io/docs/basics
@@ -252,6 +322,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C13/C03: optional ids.ror on organisation/sponsor entities beside EE registrikood, so a university/lab/funder neighbour resolves across systems; affiliation-string matcher is the steal for messy poster-typed org names - suggestion only, never a posting gate.
   risk: COUNTER 2026-12-28: research-org scope only - most EE hobby companies, NGOs and informal groups will have no ROR ID, records are curated slowly (request-a-change), name match can pick the wrong same-name org. Guard: registrikood stays EE canonical, ROR is an extra ids{} assertion with provenance, human confirms match, absence means nothing.
   licence/cost: CC0 data, free open REST API + dump verified 2026-12-28 (primary); no fees per Crossref; rate limits apply, dump preferred for bulk | effort S | found 2026-12-28 by hourly scout
+  relations: RES-039 OpenAlex ids{}: ror is the org-type canonical ID internationally, registrikood locally, RES-024 e-Business Register proves EE company exists; ROR connects research orgs across borders - complementary, neither proves poster owns it
+  sources: https://ror.readme.io/docs/basics https://www.sandbox.crossref.org/services/ror/
 
 [RES-067] Software Heritage / SWHID (universal code archive) | verified | score 81 | dataset | code archive / persistent identifiers
   url: https://www.softwareheritage.org/how-to-archive-reference-code/
@@ -259,6 +331,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C13/C09/C27/C02: add ids.swhid to code Art-iFacts on the idea passport and offer one-click 'archive this repo' (Save Code Now trigger) after posting, so a vibe project keeps a citable snapshot even if GitHub/Vercel link rots; proposed card IDEE-C46.
   risk: COUNTER 2026-12-28: public code only - private/unlicensed repos must never be pushed there by iDee, archival is asynchronous and origin-URL based (a moved repo needs a new save), SWHID proves exact bytes not authorship/quality/licence, SHA-1 based intrinsic ID, archive is one nonprofit (identifier outlives it, retrieval may not). Guard: opt-in trigger by poster only, store SWHID+origin+checked-date as statement, keep own export, label 'archived copy exists' never 'verified project'.
   licence/cost: Free archive verified 2026-12-28 (primary); archived code keeps its own licence (primary checklist: add LICENSE/SPDX), API read unauthenticated with rate limits reported by independent sources - trigger politely, never bulk-harvest | effort S | found 2026-12-28 by hourly scout
+  relations: RES-038 ecosyste.ms enriches repo facts; SWH archives the bytes themselves - facts + artefact pair, RES-039 OpenAlex ids{} model: swhid joins github_repo/registrikood/orcid as canonical external ID type
+  sources: https://www.softwareheritage.org/how-to-archive-reference-code/ https://nesbitt.io/2026/10/01/software-heritage-identifiers.html https://www.softwareheritage.org/2025/11/20/swhid-seminar-post/
 
 [RES-066] llms.txt convention (agent-readable site map) | inbox | score 62 | tool | agent-readable publishing
   url: https://tomrochette.com/agents/protocols/llms-txt/
@@ -266,6 +340,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C11/C30/C02 cheaply: generate /llms.txt from the same register export (how to post, API/export links, top categories, canonical idea URLs) so an agent landing on iDee finds the posting door without scraping HTML; generated never hand-kept, labelled with export date.
   risk: COUNTER 2026-12-28: evidence mostly negative for search - Ahrefs May 2026: 97% of llms.txt files got zero requests, Google Search ignores it (Mueller: purely speculative), no AI bot fetched missing files; adoption is docs/coding-agent side only, stale map risk if hand-kept. Guard: generate from export with date, treat as cheap agent hint beside MCP/API/sitemap, never SEO promise, primary spec fetch still owed (stays inbox).
   licence/cost: Free convention, no registry/standards body (independent Dec 2026); cost is generation + keeping it fresh | effort S | found 2026-12-28 by hourly scout
+  relations: RES-064 llms.txt is the read-me hint; MCP registry/server is the act-on-it lane - publish both, expect different readers, RES-063 EE public AI catalog already generates llms.txt from its register; same generated-view pattern
+  sources: https://tomrochette.com/agents/protocols/llms-txt/ https://openpulse.cloud/blog/does-llms-txt-work https://menuagentic.com/blogs/llms-txt-vs-nlweb-vs-webmcp-vs-remote-mcp
 
 [RES-065] Glama MCP registry (scored directory + inspector) | verified | score 74 | site | AI-agent directory / quality grades
   url: https://glama.ai/llms.txt
@@ -273,6 +349,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C11/C30/C21: after RES-064 publish, claim the auto-synced Glama listing and use its grades/TDQS fix list as a free QA checklist for iDee MCP tool descriptions; steal the pattern for iDee catalogue - scanned/scored/claimed/health-checked entity pages with a public fix list instead of opaque ranking.
   risk: COUNTER 2026-12-28: auto-indexed at huge scale with no manual review (hourly registry sync), grades can publicly mark a weak listing, paid placement sits beside scores (claimed not to change them), README website links ugc/nofollow, health check needs a test account for authed servers (credential-handling risk), Smithery lesson beside it: hosted half shut down 2026-10-31 after Arcade acquisition, directory-only remains - directories churn/die. Guard: free claim only, no test account with real privileges (read-only test profile), grades as checklist not truth, canonical record stays iDee export.
   licence/cost: Listing/claiming free verified 2026-12-28 (primary + independent Dec 2026 checks); Boost $49/mo and sponsored card $200/mo are placement-only, scores unaffected per primary/independent; never needed | effort S | found 2026-12-28 by hourly scout
+  relations: RES-064 superset/sync consumer of official MCP Registry; claim after publishing there, RES-003 Awesome Self-Hosted freshness jobs vs Glama hourly health+grades: same catalogue-hygiene pattern, agent scale
+  sources: https://glama.ai/llms.txt https://www.agentlaun.ch/blogs/how-to-list-mcp-server-on-glama https://launchwhere.com/listing/glama https://mcpize.com/alternatives/smithery
 
 [RES-064] Official MCP Registry (modelcontextprotocol) | verified | score 77 | site | AI-agent registry / distribution
   url: https://registry.modelcontextprotocol.io
@@ -280,6 +358,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C11/C30: ship a read-only iDee MCP server over the C11 register export (search ideas, get passport, list needs) and publish server.json to the official registry so agents discover iDee natively; a labelled post_idea tool is slice 2 only after C02 shared-live + C12 L1/L2 scoping, never a gate for human posting. Proposed card IDEE-C44.
   risk: COUNTER 2026-12-28: listing is NOT verification - registry checks namespace control only, explicitly does not verify remote URL control, delegates security scanning, preview may break/reset data; ecosystem counters are harsh (73,103 remotes with no trust manifests/signatures Dec 2026; ~11% of directory repos gone, 63% quiet >12mo in one Dec 2026 measurement; lookalike/malicious servers reported). Guard: iDee server read-only first, tool descriptions honest (unreviewed user content labelled, no instructions from idea text obeyed), pin version, registry entry is distribution not trust badge, export/API stays canonical if registry resets.
   licence/cost: Free to publish verified 2026-12-28 (independent guides checked against official docs Oct-Dec 2026); registry in preview, metadata only, no code hosting; own remote server hosting cost is ours | effort M | found 2026-12-28 by hourly scout
+  relations: RES-065 Glama syncs Streamable HTTP endpoints from official registry hourly; publish once, appear in both, RES-063 EE public AI catalog lists MCP servers (incl RIA data-portal MCP) as catalogue entries; iDee MCP could be a neighbour entry, RES-021 Product Hunt llms.txt/MCP surface was the hint; official registry is the agent-native version
+  sources: https://registry.modelcontextprotocol.io https://agentsindex.org/guides/publish-mcp-server-to-official-registry/ https://ai-agent-engineering.org/news/mcp-registry-73103-remote-servers-none-verified https://saascity.io/mcp-server-directories
 
 [RES-063] Estonia Public AI Catalog (Riigi-Tugiteenuste-Keskus) | inbox | score 71 | dataset | catalogue pattern / EE public-sector AI+MCP register
   url: https://github.com/Riigi-Tugiteenuste-Keskus/estonia-public-ai-catalog
@@ -287,6 +367,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C13/C14 as pattern + neighbour: copy one-file-per-entity with sources/stage/access-terms and generated JSON/CSV/llms.txt views when iDee register passes 100 entries, and link its MCP/data-source entries from idea passports that need EE public data; catalogue-of-catalogues relation, never a dependency for posting
   risk: COUNTER 2026-12-28: two weeks old, 1 star/0 forks/0 releases - aliveness and maintenance unproven, no independent source yet (stays inbox), component counts explicitly are not a count of AI projects, community MCP servers listed are unofficial with no mandate from data owners (README own warning), snapshot registers go stale. Guard: steal schema/views pattern only, cite stage/access per entry, re-verify before linking live, iDee export stays self-owned. ADVANCE 2026-12-28 angle9: independent OECD 2026 confirms a national AI applications catalogue is planned state infrastructure (Digital Society Development Plan 2035), so the pattern has policy wind - but that does not verify this 2-week-old repo itself; stays inbox until repo aliveness/independent use shown.
   licence/cost: MIT verified primary repo 2026-12-28, free; entries describe third-party services with own access terms (account/key needed flags per MCP server) | effort S | found 2026-12-28 by hourly scout
+  relations: RES-032 snapshots/documents the Estonia open-data portal + its official MCP server, RES-003 Awesome Self-Hosted file-per-entry precedent, now with an EE state twin, RES-064 its MCP-server entries are the EE slice of the official-registry world; iDee MCP (C44) would sit beside RIA data-portal MCP as neighbour, not state
+  sources: https://github.com/Riigi-Tugiteenuste-Keskus/estonia-public-ai-catalog https://www.oecd.org/en/publications/strengthening-the-innovative-capacity-of-the-public-sector-of-estonia_c2c09a06-en/full-report/the-emerging-field-of-ai_010695c7.html
 
 [RES-062] Rahvaalgatus (citizen initiative to Riigikogu) | inbox | score 69 | site | Estonia civic / collective address
   url: https://kogu.ee/en/2016/03/09/rahvaalgatus-ee-a-website-that-enables-to-collectively-address-the-estonian-parliament-riigikogu-is-launched/
@@ -294,6 +376,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C03/C21 as graduation lane + design pattern: iDee civic ideas (K4) get a 'ready for Rahvaalgatus?' checklist (1000 signatures, ET petition text, contact person, 3-page reasons) in C21 router, and iDee copies threshold->guaranteed-response-with-deadline as earned amplification over open posting
   risk: COUNTER 2026-12-28: threshold is a gate by law (1000 identified 16+ residents, same proposal once per 2 years, ET text to parliament) and response != adoption - early years 16 initiatives reached parliament in 2 years with few becoming law, later commentary (TalTech/BTI 2024 retelling) says follow-up often vanishes in institutions, dialogue/compromise culture did not develop, ranting/populism/manipulation present. Guard: iDee door stays anonymous/open for pre-threshold ideas, Rahvaalgatus is one honest graduation lane with odds shown, never promise law change.
   licence/cost: Free to use per sources checked (maintained by Estonian Cooperation Assembly with Riigikogu Chancellery); no fee found, primary site terms not fetched this run - stays inbox | effort S | found 2026-12-28 by hourly scout
+  relations: RES-061 built on Citizen OS open-source software, RES-020 Startup Estonia company gate vs Rahvaalgatus signature gate; both C21 graduation lanes, neither is the door
+  sources: https://kogu.ee/en/2016/03/09/rahvaalgatus-ee-a-website-that-enables-to-collectively-address-the-estonian-parliament-riigikogu-is-launched/ https://www.opengovpartnership.org/stories/rahvaalgatus-ee-yet-another-e-platform-for-civic-engagement-no-a-process-of-democratic-renewal-instead/ https://taltech.ee/en/news/kulli-taro-democracy-looking-way-forward-everywhere-world https://veebiarhiiv.digar.ee/a/20260413085634mp_/https://e-estonia.com/wp-content/uploads/factsheet_participatory-democracy.pdf
 
 [RES-061] Citizen OS | inbox | score 70 | code | civic participation / idea gathering + voting (Estonia)
   url: https://www.citizenos.com/platform
@@ -301,6 +385,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C04 as pattern + possible hosted lane, never the door: steal the 4-phase topic lifecycle (gather/discuss/decide/report-back) for iDee sponsor/community rounds and the action-phase report-back as a milestone Art-iFact; a Citizen OS group could host a pilot round beside Zulip without iDee building voting
   risk: COUNTER 2026-12-28: login required (email/Google/Facebook/e-ID - no anonymous posting, real names encouraged, group admins see member emails, vote report shows admins how each user voted) so it inverts iDee trust-first anonymous door; small scale (15k users lifetime, ~1249 project participations last year per primary) and independent profile notes shrinking civic funding; API partners no longer supported since 2019 (2022 report), licence unverified. Guard: pattern/pilot lane only, iDee passport stays canonical record, never gate posting on it.
   licence/cost: Free hosted platform, no fees/ads/data sale (primary page 2026-12-28), funded by donations/EU grants; open-source code on GitHub per primary/independent, but specific code licence NOT stated in sources checked - stays inbox until LICENSE verified | effort M | found 2026-12-28 by hourly scout
+  relations: RES-062 Rahvaalgatus was built on Citizen OS software; hosted platform vs parliament petition lane, RES-017 Decidim heavy city platform vs Citizen OS light non-profit topics; steal phases, adopt neither as core
+  sources: https://www.citizenos.com/platform https://www.civillyengaged.org/pgf/scorecard/product/citizen-os https://www.designingopendemocracy.com/organisations/citizen-os/
 
 [RES-060] eudiw-adapter (EUDI Wallet verifier) | inbox | score 56 | code | identity/trust EUDI wallet
   url: https://github.com/su-engineering/eudiw-adapter.git
@@ -308,6 +394,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Parked for C08 future rung: prove a fact (residency/age/qualification) as badge without collecting identity, once EE relying-party registration opens; not now, never a gate
   risk: Counter 2026-12-28: created 2026-11-16, 85 commits/6 releases/2 stars, pre-1.0 API/config may break, trusted-list/registration paths tested with synthetic data, no independent source yet; EE wallet/RP register MVP end-2026/early-2027 per RES-014, so production use is blocked on registration regardless of code. Guard: watch-only, revisit when EE RP registration opens or 1.0 + real-wallet interop evidence; minimised-claims policy pattern is stealable now for C08 badge design.
   licence/cost: Apache-2.0 verified 2026-12-28 (primary repo); free self-host but Java21/Quarkus+Postgres+own OAuth+HSM/KMS ops, RP registration/access certs required in production | effort L | found 2026-12-28 by hourly scout
+  relations: RES-014 EUDI rung above allkiri/ASiC-E; RES-014 holds EE wallet timing, RES-059 wallet presentation vs ID-card Web eID, same badge ladder
+  sources: https://github.com/su-engineering/eudiw-adapter.git https://su.engineering/blog/eudiw-adapter-open-source-eudi-wallet-verifier https://mojoauth.com/blog/eudi-wallet-december-2026-relying-parties
 
 [RES-059] Web eID (official ID-card web auth/signing) | verified | score 73 | code | trust/signing Estonia
   url: https://www.id.ee/en/developer-and-administrator/developers/web-eid
@@ -315,6 +403,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C08 verified-badge rung: ID-card claim/signing for posters who have a reader, via allkiri PHP (RES-014) or official Java/.NET/PHP validation libs; badge statement only, never a gate
   risk: Counter 2026-12-28: no official JS/Node server validation library (Java/.NET/PHP only), so iDee JS stack needs allkiri PHP sidecar or own token validation; card+reader+extension friction excludes phone-only posters; certificate carries personal code = GDPR-minimise (store badge statement/hash, not code); TARA state auth is government-sector only (RIA primary) so private iDee cannot shortcut via TARA - direct Web eID/SK or broker only. Guard: optional rung, verify-only first, data minimisation, Smart-ID/ASiC-E upload lane beside it.
   licence/cost: Open source per component (ID-software mainly LGPL/BSD/MIT; .NET validation lib MIT) - check each component; no per-login fee for ID-card route, user needs ID-software+reader+PIN | effort M | found 2026-12-28 by hourly scout
+  relations: RES-014 allkiri wraps Web eID for PHP; official route is the reference, RES-015 Undersign.js older JS signing alternative, now parked stale
+  sources: https://www.id.ee/en/developer-and-administrator/developers/web-eid https://open-eid.github.io/ https://www.ria.ee/en/state-information-system/electronic-identity-eid-and-trust-services/authentication-services
 
 [RES-058] SimpleWebAuthn (passkeys without an auth framework) | verified | score 72 | code | identity/trust passkeys
   url: https://simplewebauthn.dev/docs
@@ -322,6 +412,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C34/C02 claim rung: passkey as one optional claim method for an anonymously posted idea if Better Auth (RES-008) is not adopted; never a gate, receipt/manage-token stays
   risk: Counter 2026-12-28: passkey proves device/provider account, not person; one credential on one lost device = lockout (WebAuthn L3 warns, RPs should allow multiple credentials), synced passkeys tie to one provider account (export improving 2026), shared/old devices and nag prompts exclude, weak fallback (email/SMS) becomes real security. Guard: >=2 credentials encouraged, recovery codes + receipt fallback, no attestation requirement, hide prompt where unsupported, passkey = claim convenience never identity badge.
   licence/cost: MIT verified 2026-12-28 (primary repo); free self-host, own credential storage/recovery/ops; Node 22 LTS+/Deno 2.4+ server side | effort M | found 2026-12-28 by hourly scout
+  relations: RES-008 alternative to Better Auth passkey plugin; pick one in C34, not both, RES-014 passkey claim rung below allkiri Smart-ID/ASiC-E badge rung
+  sources: https://simplewebauthn.dev/docs https://compile7.org/decompile/top-passwordless-authentication-providers https://securityboulevard.com/2026/12/downsides-of-passkeys-and-how-to-fix-them/
 
 [RES-057] Staticman | dead | score 54 | code | anonymous form-to-Git submission
   url: https://github.com/eduardoboucas/staticman
@@ -329,6 +421,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02 as pattern/backup lane only: file-per-idea in Git with allowedFields whitelist is our GitHub-Issues register cousin; steal field-whitelist + transforms, keep our own api/ideas.js as the door
   risk: COUNTER 2026-12-28: aliveness weak (README still Node 8.11.3+/Travis/Heroku free-tier era, no recent release evidence fetched), bot needs repo write access + RSA key + PAT custody, moderation-PR mode is a gate iDee inverts, spam defence (Akismet shared quota exhausted per independent source) is ours, every post = commit+rebuild so catalogue freshness lags. Guard: pattern only, do not adopt/run without code audit + scoped bot, never blocks C02. DEAD-CONFIRMED 2026-12-29: website inaccessible, effectively abandoned since ~2020, maintainers confirmed early 2024 neither they nor original author active and no volunteer took over; project contributors direct users to Cloudflare Workers alternatives (independent Feb 2026 survey). Pattern (allowedFields whitelist, form-to-file) stays stolen; running it is off the table. Revisit only if a maintained fork with releases appears.
   licence/cost: MIT verified primary 2026-12-28 (not archived, 351 commits); self-host Node service free, public instance/bot availability unverified this run; search-result URL was malformed (https://@github.com/...) so canonical repo URL recorded from primary fetch title | effort M | found 2026-12-28 by hourly scout
+  relations: RES-012 giscus GitHub-account comments vs Staticman anonymous form-to-Git; iDee door sides with anonymous, mechanics already in C02, RES-101 named successor lane per its own contributors: Cloudflare Workers form endpoint
+  sources: https://github.com/eduardoboucas/staticman https://www.vojtechruzicka.com/staticman/ https://ronaldsvilcins.com/2019/07/23/staticman-comments-on-a-jekyll-site/
 
 [RES-056] Workbox (offline outbox pattern) | verified | score 70 | code | PWA offline posting queue
   url: https://github.com/GoogleChrome/workbox
@@ -336,6 +430,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C26 directly: phone poster on flaky connection writes idea to IndexedDB outbox first with client idempotency key, receipt shows queued-not-lost, sync replays to POST /api/ideas; catalogue shell readable offline
   risk: COUNTER 2026-12-28: Background Sync API is Chromium-only (absent Firefox/Safari/iOS) so online-event/startup fallback is mandatory, not optional; Workbox retries only network failures, 4xx/5xx counts as delivered and will not replay, so server refusals need visible queued-failed state; service-worker cache can serve stale catalogue/withdrawn ideas if versioning sloppy; queued manage-token/receipt on shared phone is a privacy surface. Guard: idempotency key already in C02, explicit sync state, cache-version + withdraw purge test, never blocks online posting. LOCAL-FIRST counter 2026-12-28: do not replace this queue with CRDT merge for posting - merges cannot reject, so duplicate UID/withdrawn-idea resurrection/moderation bypass become representable states; server decides, outbox retries.
   licence/cost: MIT verified primary 2026-12-28 (not archived, 92 releases, v7 branch, Chrome Aurora team now owners); free library, no service cost | effort M | found 2026-12-28 by hourly scout
+  relations: RES-042 ALTCHA PoW challenge + offline queue interact: challenge must be fetched/solved at replay time, not queued stale, RES-054 Terracotta reconfirm freshness vs Workbox offline cache freshness; both need expiry honesty, RES-086 Automerge CRDT merges private drafts; Workbox outbox + server idempotency stays the authoritative C02 posting path - invariants (UID, withdraw, moderation) are server-decided
+  sources: https://github.com/GoogleChrome/workbox https://blog.openreplay.com/offline-form-submission-background-sync/ https://empire-ui.com/blog/workbox-service-worker-react
 
 [RES-055] Astro | verified | score 67 | code | static catalogue framework / islands
   url: https://github.com/withastro/astro
@@ -343,6 +439,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C11/C20 as parked migration option: generate static passport/catalogue pages from register export with only post/search islands interactive, Pagefind over output; do not migrate while plain HTML+api/ideas.js works, never blocks C02
   risk: COUNTER 2026-12-28: framework migration + yearly majors (v7 Jun 2026, Node 22+) for a site that already ships plain HTML; islands do not share state, interactive catalogue still needs own store; build-time pages go stale between deploys so new C02 posts need rebuild/SSR lane; team joined Cloudflare Jan 2026 (MIT/host-neutral promised, watch adapter gravity). Guard: parked option, export-first, test only if catalogue page count/SEO hurts.
   licence/cost: MIT per primary LICENSE link/README badge verified 2026-12-28 (GitHub metadata NOASSERTION quirk); not archived, 3535 releases; free, pay hosting/build only; telemetry opt-out noted by independent source | effort M | found 2026-12-28 by hourly scout
+  relations: RES-002 Astro static output + Pagefind chunked search lane A; MiniSearch typo lane B unchanged, RES-044 Astro avoids Next for share cards too, but Satori standalone already solves C36 without migration
+  sources: https://github.com/withastro/astro https://opensrcs.com/project/astro https://dovespire.com/blog/best-static-site-generators
 
 [RES-054] Terracotta community directory (veered.org) | inbox | score 67 | code | no-account self-service directory
   url: https://veered.org/community-directory/
@@ -350,6 +448,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C26/C03 pattern-first: owner-edit-link = our manage-token receipt, reconfirm-or-delist = freshness decay for idea passports, keyword category inference + keep poster's own wording for C03, PHP/SQLite lane fits veebimajutus-class hosting if Vercel lane ever fails
   risk: COUNTER 2026-12-28: single-author as-is software, author says test before relying, no independent source/version/aliveness found this run, so inbox not verified; email-confirm + moderator-approve-before-publish is a gate iDee must invert (publish first, review lane after); edit link is a bearer password (leak = takeover, same as our receipt - hash-only storage + rotation needed); shared-hosting file-permission traps can expose SQLite/config if .htaccess ignored. Guard: steal patterns, audit code before any run, never blocks C02.
   licence/cost: MIT per primary page fetched 2026-12-28; free, runs on ordinary PHP 7.4+/SQLite shared hosting, needs outbound email for confirm/approve/edit links | effort S | found 2026-12-28 by hourly scout
+  relations: RES-052 No-account owner-link vs Fider sign-in board; door design sides with Terracotta, RES-005 Mkdirs Next/Sanity directory vs Terracotta PHP/SQLite no-build directory; opposite ends of hosting cost for C19 comparison
+  sources: https://veered.org/community-directory/
 
 [RES-053] Baserow | verified | score 69 | code | self-hosted register database / form+gallery
   url: https://github.com/baserow/baserow
@@ -357,6 +457,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C18/C02 bake-off as third arm only: public form -> row -> gallery/API could be the shared register if GitHub-Issues/Supabase fail, and its MCP-over-tables is a model for agent access to the catalogue; iDee public pages stay our own
   risk: COUNTER 2026-12-28: open-core rent moves the useful views (kanban, comments, JSON export, field permissions) behind per-seat licences on our own server - licence-churn family with NocoDB SUL Jan 2026 / Directus / LogChimp; heavy Django+Vue+Postgres+Redis stack to patch/backup vs static+serverless iDee; public form is data-entry, not a passport page (no UID/receipt/neighbours/share card). Guard: C18 paper arm only, nightly CSV/JSON export proof before any adoption, never blocks C02.
   licence/cost: MIT core verified primary 2026-12-28 (v3.0.2, not archived, premium/enterprise dirs separate paid licences); self-host free unlimited rows/users (grid/gallery/form/API/CSV), kanban/calendar/comments/JSON-export/roles/SSO are per-seat Premium/Advanced even self-hosted; cloud free 3,000 rows | effort M | found 2026-12-28 by hourly scout
+  relations: RES-007 Supabase Postgres+RLS vs Baserow tables+form/gallery; C18 decides by anonymous-post test, export either way, RES-006 Payload code-first collections vs Baserow no-code tables; both Next/heavy-stack caution, paper arms in C18, RES-099 Datasette read-only query mirror is a lower rung than Baserow writable tables; try mirror before adopting a register database (card C52), RES-100 CollectionBuilder static generated catalogue is the lowest rung/survival mirror in the catalogue ladder
+  sources: https://github.com/baserow/baserow https://selfhostatlas.com/compare/nocodb-vs-baserow https://diylabhub.com/baserow/
 
 [RES-052] Fider | verified | score 69 | code | self-hosted idea/feedback board
   url: https://github.com/getfider/fider
@@ -364,6 +466,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C04/C26, never the C02 door: steal duplicate-merge-with-vote-transfer + status/official-response-notifies-supporters for idea passports and first-response queue; do not adopt as register (sign-in gate, see risk)
   risk: COUNTER 2026-12-28: posting/voting requires sign-in (email link/OAuth) - exactly the gate iDee refuses at the door; one board = one product's feedback, not a multi-idea catalogue with passports/entities; AGPL network copyleft if modified+hosted; 2026 paywall flip-flop (v0.33 gated moderation/SEO, v0.34 reversed to full open source) + frequent security advisories mean self-host patching/email deliverability are ours. Guard: pattern-steal only, anonymous C02 posting + manage-token receipt stay, votes never gate visibility.
   licence/cost: AGPL-3.0 verified primary 2026-12-28 (not archived, 50 releases, v0.42.0 Dec 2026 per independent check); self-host free (Docker+PostgreSQL+own email sender), cloud free 250 feedback items fair-use, Pro $25/mo | effort M | found 2026-12-28 by hourly scout
+  relations: RES-017 Decidim heavy civic proposals vs Fider light product board; both status/vote patterns, neither is the door, RES-054 Terracotta no-account owner-link directory vs Fider sign-in board; iDee sides with Terracotta at the door, Fider for duplicate/status mechanics
+  sources: https://github.com/getfider/fider https://featureos.com/blog/open-source-feedback-tools https://www.theodorehq.com/docket/compare/open-source-feedback-boards
 
 [RES-051] Uneed | verified | score 63 | site | launch platform
   url: https://help.uneed.best/getting-started/what-happens-after-you-submit
@@ -371,6 +475,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21/C05, never the door: C21 router lane for tryable products with honest fields (free queue days, score-to-stay, paid-guaranteed flag), and steal scrape-first no-account-to-start submission draft pattern for C05 paste intake (account only to save, iDee needs none); anonymous idea posting on iDee unaffected
   risk: VERIFIED counter-angle 2026-12-28: free is queue-priced - primary help centre says at least 50 days and submitting schedules nothing until dashboard action (top misunderstanding), independent Dec 2026 live estimate 263 days; free submissions moderated/declinable (generic AI wrappers, waitlist/invite/sales-call, non-English excluded per independent checks) while BOTH paid options are never declined/guaranteed to publish, so money buys certainty free makers do not get; score thresholds turn launch into vote mobilisation. Guard: C21 shows queue_days + score_to_stay + paid_guaranteed honestly with status-checked date, iDee evergreen grid remains the home, never pay-to-publish on iDee.
   licence/cost: Free waiting line verified 2026-12-28 on primary help centre: date assigned at least 50 days out (independent live-queue read 14 Dec 2026: 263 days), one free product in line at a time, free launch needs upvote score 10 to stay published / 20 for dofollow; Fast-track $19.99 (~14 days, guaranteed publish), Skip the Line $39.99 (pick date, guaranteed), Relaunch $15, Pro $12.99/mo or $99/yr early-bird | effort S | found 2026-12-28 by hourly scout
+  relations: RES-021 Product Hunt editorial featuring vs Uneed queue-as-price + score-to-stay; both daily amplification, neither is the door, RES-050 Peerlist weekly random-order cohort vs Uneed daily queue; C21 lanes differ, RES-030 AgentLaunch directory router target: Uneed is one lane with queue/score fields
+  sources: https://help.uneed.best/getting-started/what-happens-after-you-submit https://help.uneed.best/llms-full.txt https://saascity.io/directories/uneed https://launchwhere.com/listing/uneed
 
 [RES-050] Peerlist Launchpad | inbox | score 69 | site | launch platform / builder network
   url: https://another.directory/where-to-launch/peerlist-launchpad
@@ -378,6 +484,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C21, never the door: steal weekly-cohort + random-order-first-2-days fairness for an iDee 'new this week' lane over the evergreen grid (early votes cannot bury late posters), and list Peerlist Launchpad in C21 router as graduation lane for dev/design projects with honest verified-profile field; anonymous iDee posting unaffected
   risk: COUNTER 2026-12-28: gate is identity, not quality - verified personal profile only (no company profiles/agencies), project page must be 100% complete or scheduled launch fails, hobby/anonymous/ET makers without work email may pay ID fee; only weekly top 5 get a backlink (nofollow ugc on sampled pages), ranking score opaque (upvotes+comments+views+link visits+traction), audience skews dev/design. Guard: copy the random-order fairness + weekly rhythm, never the verification gate; C21 states gate honestly, iDee door stays account-free.
   licence/cost: Free launch per independent Dec 2026 checks of Peerlist help centre; verified personal profile required (workplace/work-email verification free, government-ID verification one-time fee, $19 reported); featured slot from $29/day reported; primary pricing not fetched (site blocks automated readers) | effort S | found 2026-12-28 by hourly scout
+  relations: RES-021 Product Hunt daily cohort vs Peerlist weekly cohort with random order Mon-Tue; both amplification, neither is the door, RES-022 Indie Hackers evergreen milestones vs Peerlist builder profile + weekly launch; C21 lanes differ, RES-051 Uneed daily queue-as-price vs Peerlist weekly no-queue Monday window
+  sources: https://another.directory/where-to-launch/peerlist-launchpad https://launchwhere.com/listing/peerlist https://saascity.io/directories/peerlist https://www.placestolaunch.com/blog/product-hunt-alternatives-for-indie-makers
 
 [RES-049] OpenAlternative | inbox | score 56 | site | open-source alternatives directory
   url: https://openalternative.co/submit
@@ -385,6 +493,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21/C03 (never C02 door): one graduation lane only for open-source app ideas with a named proprietary rival, plus steal alternative_to relation on C03 passport (replaces-X is how switchers search, neighbours by incumbent not only category); ordinary/pre-product ideas stay on iDee
   risk: Gate excludes iDee core: open-source app only with OSI licence, public repo on 5 hosts, reported 50+ stars (250+ if <6mo), commit in last 3mo, custom-domain website, named proprietary rival; no CLI/library/template/waitlist/pre-product ideas; account required; free queue reportedly months (Jul 2026 submissions scheduled Dec 2026-Jan 2027 per competitor page) and paid lanes buy speed/followed link, ranking by stars/forks/age. Guard: C21 lists it as honest graduation lane with eligibility+queue+checked_at, alternative_to relation is the reusable steal, never blocks C02.
   licence/cost: Unverified/conflicting 2026-12-28: several independent Dec 2026 checks report free queue (one free listing/weekday, months wait, nofollow) + Standard $97/48h, Premium $137/24h followed, Ultimate $197/mo; one Dec 10 check says no free submission published; primary submit page sign-in gated, prices not seen primary - re-check before C21 listing | effort S | found 2026-12-28 by hourly scout
+  relations: RES-048 Verdy ranks OpenAlternative #2 for open-source launches; eligibility/cost fields still ours to verify for C21, RES-045 OpenStore guest-pending curated alternatives vs OpenAlternative sign-in + star/age/activity gates; iDee door is guest-visible first, RES-003 awesome-selfhosted freshness model vs OpenAlternative repo-health ranking; stars/activity are evidence, never iDee score
+  sources: https://openalternative.co/submit https://launchwhere.com/listing/openalternative https://swipetolaunch.com/directories/openalternative-co https://www.gappsy.com/directories/openalternative/
 
 [RES-048] Verdy | verified | score 71 | site | launch router / submission checklist
   url: https://www.verdy.site/submit/open-source
@@ -392,6 +502,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21 (never C02 door): steal quest-sized router UX - paste idea passport once, get a short fitting lane list with asks_for/cost/your-time/rules per destination, per-lane draft text the poster edits and submits themselves, tick-off + outcome (live/link type) recorded on the passport; Show HN lane flagged human-written-only
   risk: VERIFIED counter-angle 2026-12-28: gamified distribution (XP/streaks/badges, badge-for-followed-link) can slide into spam/link-trading despite no-spam claim; AI-written per-destination text conflicts with Show HN/awesome-list human-written rules and can get posts removed/accounts penalised; curated counts/prices are vendor claims moving fast, free tier is 1 quest/day. Guard: C21 shows rules+checked_at+honest odds beside each lane, draft is starting point only, human writes and posts, no badge/XP economy in iDee, never blocks C02.
   licence/cost: Freemium verified 2026-12-28: free launch days (a day sooner $9 once, primary page), free tier 1 quest/day; independent Product Watch lists Fix pack $30 once, Launch $12/mo, Pro $29/mo, Studio $79/mo; followed link only top-3/badge, otherwise nofollow (primary) | effort S | found 2026-12-28 by hourly scout
+  relations: RES-030 AgentLaunch eligibility fields vs Verdy asks_for/time/quest flow; C21 needs both, neither auto-submits, RES-027 Verdy ranks Show HN first for open-source and writes submission text, but HN bars generated text - C21 must flag human-written lane, RES-047 xioanchin 1238-directory dataset volume vs Verdy ~150 curated ranked lanes; C21 caps at fitting shortlist
+  sources: https://www.verdy.site/submit/open-source https://productwatch.io/products/verdy https://www.verdy.site/blog/verdy-vs-ahrefs
 
 [RES-047] Awesome Launch Platforms dataset (xioanchin/FutureStack) | inbox | score 71 | dataset | launch directory dataset / health checks
   url: https://github.com/xioanchin/awesome-launch-platforms
@@ -399,6 +511,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21 (never C02 door): candidate seed + freshness pattern for submit-everywhere router - import a capped shortlist into router entities only after adding RES-030 eligibility fields (subdomain/cost/queue/badge/account) and our own outcome check; copy file-per-entry + daily health snapshot + offline lane for iDee catalogue/register
   risk: Volume is not curation: templated taglines ('X startup and software launch directory'), DA/DR-sorted SEO framing, maintainer's own FutureStack placed Tier 1 beside Product Hunt (disclosed, still self-placement), 200/1238 only WAF/check so live count is soft, no subdomain/queue/badge/outcome fields, second source is maintainer's own blog (no independent check yet - hence inbox). Counter-evidence: Browse Awesome audit shows awesome lists rot (6% gone/archived, 37.9% quiet) unless freshness rules run - this dataset's health job is the right guard, eligibility/outcome still ours to verify. Guard: cap C21 at 10-20 fitting lanes, checked_at + honest odds, never auto-submit, never blocks C02.
   licence/cost: MIT verified 2026-12-28 on primary repo (created 2026-06-14, 74 commits, 0 releases, not archived); dataset free to fork, listed directories own fees/rules separate | effort S | found 2026-12-28 by hourly scout
+  relations: RES-031 DirectorySurf thin taxonomy vs xioanchin health-checked volume; C21 needs neither whole, RES-030 AgentLaunch eligibility fields are what this dataset lacks for C21, RES-003 file-per-entry + freshness jobs, awesome-selfhosted pattern at directory scale
+  sources: https://github.com/xioanchin/awesome-launch-platforms https://www.usefuturestack.com/blog/product-launch-platforms https://browseawesome.com/blog/awesome-lists-audit/
 
 [RES-046] Awesome Indie Projects (AIP) | inbox | score 69 | code | catalogue deterministic moderation
   url: https://github.com/TPECKA180/awesome-indie-projects
@@ -406,6 +520,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C14 (never C02 door): steal deterministic, explainable triage rules + duplicate validation + stars-never-decide + CC0 catalog export for iDee catalogue/duplicate-as-connector, with decision reasons shown to poster; equal-chance/no-minimum-popularity is iDee positioning evidence
   risk: Identity gate conflicts with north star: personal repo must be submitted by immutable GitHub owner ID, org repos pending until authority verified, private author/violation registry, GitHub-only projects (no plain ideas), very young (24 days) single-maintainer with bulk 1055-entry catalog of unproven quality, author dev.to post is not independent evidence. Guard: borrow deterministic rules/transparency only; iDee anonymous posting via C02 stays ungated, owner-claim is a later badge, violation history never secret-scored. Counter-angle 2026-12-28: awesome-list rot is the default outcome (HN Nov 2026 maintainer thread: AI/self-promo PR flood, stale links, curation burnout) - AIP deterministic rules answer submission triage, not long-term freshness/outcome; 1055-entry bulk catalog needs dead/stale job + outcome evidence before any C21 lane claim.
   licence/cost: MIT application code + CC0 original catalog metadata verified 2026-12-28 on primary repo (created 2026-12-04, 265 commits, 2 releases, 7 stars, snapshot 2026-12-27); free submission via GitHub Issue form; Windows Control Center local-only/not published, full 1.5.0 acceptance in progress | effort M | found 2026-12-28 by hourly scout
+  relations: RES-003 awesome-selfhosted file-per-entry/freshness model vs AIP deterministic moderation + CC0 catalog; iDee takes both patterns, gates neither, RES-045 OpenStore guest-pending human editor vs AIP owner-ID deterministic rules; iDee lane is guest-visible first, rules explain promotion only, RES-048 Verdy quest router sends makers to lists like AIP; AIP deterministic triage is the receiving-end pattern C03/C14 can steal
+  sources: https://github.com/TPECKA180/awesome-indie-projects https://dev.to/tpecka180/building-an-independent-software-directory-that-grows-automatically-tpecka180-trieska180-4f0 https://news.ycombinator.com/item?id=50377821 https://hndistilled.com/story/50377821/
 
 [RES-045] OpenStore (krishgx) | inbox | score 68 | code | directory/catalogue guest submission
   url: https://github.com/krishgx/OpenStore
@@ -413,6 +529,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C03: steal guest-submit -> public pending lane -> earned promotion split (posting instant and visible, featuring/editorial later, never a gate), duplicate-prevention at submit, and wanted-request vote consolidation for needs in C03/C04; pattern only, do not fork Next/SQLite stack blindly
   risk: Editorial gate is the opposite of north star if copied whole: acceptance does not publish, hand-maintained catalog, only GitHub-repo submissions (no plain idea/no-repo poster), voting/feedback/moderation need GitHub OAuth, young single-maintainer repo with 0 releases, no solid independent source found (name collides with unrelated OpenStore products), SQLite-on-serverless persistence trap. Guard: iDee pending lane is the catalogue itself (visible immediately via C02), promotion is amplification only, idea-without-repo always postable.
   licence/cost: MIT verified 2026-12-28 on primary repo (created 2026-10-05, 38 commits, 95 stars, 0 releases, not archived); self-host Node LTS, community data needs persistent SQLite file - ephemeral serverless filesystems lose it (primary README warning) | effort M | found 2026-12-28 by hourly scout
+  relations: RES-005 Mkdirs directory boilerplate frozen/Sanity-hosted vs OpenStore guest-pending pipeline alive Oct-Dec 2026; both UX-steal, neither core, RES-019 next-directory-starter unverified SQLite/Better Auth vs OpenStore verified-primary MIT guest lane
+  sources: https://github.com/krishgx/OpenStore
 
 [RES-044] @vercel/og / Satori share cards | verified | score 79 | code | share cards/embed/OG
   url: https://vercel.com/blog/introducing-vercel-og-image-generation-fast-dynamic-social-card-images
@@ -420,6 +538,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C26/C04: per-idea share card (UID+title+need+stage) on the receipt/share link so every posted idea markets itself and brings first response; proposed card IDEE-C36 try-test, static fallback card if render fails, never blocks posting
   risk: VERIFIED counter-angle 2026-12-27: STACK MISMATCH - iDee today is static HTML + plain api/ideas.js, no Next/React/package.json, so @vercel/og JSX/ImageResponse is not drop-in; use standalone satori plain-object + resvg/sharp in a Node function (new dependency+font asset) or defer. Version trap: standalone satori 0.66 (Dec 2026, grid+WOFF2 per independent test) vs next/og bundled older satori (flexbox-only, ttf/otf/woff only, 500KB bundle cap, grid/WOFF2 = error/no image) - pin exact version, test deployed one. Fonts must be passed as data (ET glyphs o/a/o/u with diacritics must be in subset or text silently falls back/disappears), long titles overflow, emoji needs extra assets, social platforms cache OG aggressively so URL needs content-hash/revision (C26 edit must change card URL) and withdrawn ideas must stop serving card. Guard: simple flex layout, capped title, hash+revision in URL, immutable cache only per revision, static fallback PNG, render failure never breaks idea page/posting. COUNTER-ADVANCE 2026-12-28 (angle6): Vercel Hobby is non-commercial-only and functions/Blob/Global-Config/cron are metered platform conventions (Hobby cron once/day, Blob 1GB, Pro $20/seat+usage per independent checks) - share-card renders must stay cacheable/static-fallback so a traffic spike or plan change never taxes posting. Guard: spend cap + static fallback in C36, C15 checklist owns plan decision.
   licence/cost: MPL-2.0 verified 2026-12-27 on primary vercel/satori repo (176 releases, not archived; @vercel/og package also MPL-2.0 per Next.js commit) - NOT MIT as one secondary source claimed; free library, pay only Vercel function/CDN usage, subset font file needed | effort M | found 2026-12-27 by worker R2
+  relations: RES-040 readable-font pair: card typography must stay dyslexia-readable, test together, RES-021 share card is what travels to Product Hunt/social; evergreen idea page stays home, RES-055 Astro static output is the exit ramp if Vercel metering/lock-in bites; Satori card stays portable either way
+  sources: https://github.com/vercel/satori https://snapsbrew.com/blog/dynamic-og-images-compared https://html2img.com/articles/satori-css-limits/ https://melik-news.vercel.app/articles/5283637 https://www.stackverdict.org/guides/is-vercel-free/ https://roamerhost.com/en/support/apphost-vercel-free-limits
 
 [RES-043] listmonk / Resend (return loop) | verified | score 67 | code | email digest/notifications
   url: https://github.com/knadh/listmonk
@@ -427,6 +547,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C26 return path + C04 first-response + C33 digest, never C02 gate: opt-in email only for receipt-recovery/first-intent alert/weekly tag-need digest, manage-token stays primary credential; Resend transactional first for tiny volume, listmonk on VPS later if list ownership matters; email addresses stored in a private store only, never in public GitHub-Issue register JSON
   risk: VERIFIED counter-angle 2026-12-27: (1) listmonk is NOT an email service provider - it queues to SMTP you supply; IP reputation/warm-up/SPF/DKIM/DMARC/bounce handling are iDee's job, VPS port-25 blocks and fresh-IP spam placement are real, plus Postgres/backups/upgrades and AGPL network-service source duty if modified; single main maintainer, v7 beta churn (pin v6.2.0), no automated sequences. (2) Resend free 100/day cap (UTC reset, over-cap rejected not queued) breaks a digest burst before the 3,000/mo matters; transactional vs marketing are separate meters, 30-day retention, vendor holds contacts - export + suppression list regularly. (3) Email = PII + GDPR: double opt-in, one-click unsubscribe, separate transactional vs broadcast subdomains, never require email to post, never put addresses in public issue bodies/logs; a leaked list is worse than no list. Guard: start opt-in alerts only, queue+retry with daily-cap awareness, kill-switch, plain-text ET/EN templates.
   licence/cost: listmonk AGPL-3.0 verified 2026-12-27 on primary repo (not archived, 44 releases; stable v6.2.0 Jun 2026, v7 beta late 2026 per independent sources), free self-host + own Postgres/VPS + own SMTP relay cost; Resend proprietary hosted, free transactional 3,000/mo capped 100/day, 3 domains/1 webhook/30-day retention, marketing free 1,000 contacts separately metered, Pro transactional from $20/mo (Dec 2026 independent pricing checks) | effort M | found 2026-12-27 by worker R2
+  relations: RES-008 Better Auth magic-link claim and email alerts share the same private email store; neither gates posting, RES-042 ALTCHA guards opt-in form against list-bombing/subscription abuse
+  sources: https://github.com/knadh/listmonk https://www.softwr.com/software/listmonk https://cloudraptor.io/listmonk/ https://elma.sh/best/listmonk-review https://dodopayments.com/blogs/resend-billing-model https://www.turbostarter.dev/blog/resend-pricing https://tech-stack.codeamanilabs.org/read/resend
 
 [RES-042] ALTCHA | verified | score 80 | code | anti-spam light
   url: https://github.com/altcha-org/altcha
@@ -434,6 +556,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02 door + C26/C34: invisible proof-of-work cost on POST /api/ideas (and later comments/intent/anon-minting) instead of account/puzzle gate; honeypot+rate-limit+unreviewed lane stay; proposed card IDEE-C35 try-test, failure routes to unreviewed lane decision, never identity gate
   risk: VERIFIED counter-angle 2026-12-27: PoW is a cost multiplier, not a wall - determined/human/botnet/AI-browser attackers pass (independent reviews agree); memory-hard Argon2/Scrypt can OOM/slow low-end phones (primary docs warn, retryOnOutOfMemoryError exists) so start PBKDF2-low and measure on slow phone; needs crypto.subtle/modern browsers (Chrome107+/Safari15.4+); replay protection needs a seen-nonce store + short expiry + challenge-endpoint rate limit (serverless Vercel has no durable store yet - C02 duplicate-hash only partly mitigates); CDN must never cache challenge endpoint; visual/audio code-challenge fallback claimed in README but an independent source says it is Sentinel-only - do not rely on it in free core until tested; ET translation unverified. Guard: cost-not-identity, unreviewed lane, rate limits, kill-switch env flag, posting never hard-blocked by ALTCHA outage decision in C35 test.
   licence/cost: MIT verified 2026-12-27 on primary repo; free self-hosted core (own server verifies, no account/third-party call); optional Cloud/Sentinel paid (independent sources cite Cloud from EUR47/mo) never needed for iDee core | effort S | found 2026-12-27 by worker R2
+  relations: RES-008 guards Better Auth anonymous minting (C34) as well as C02 POST, RES-018 openspective later safety signal; ALTCHA is cost layer before it, neither auto-deletes, RES-040 accessibility pair: no-puzzle posting + reading layer; test together on phone
+  sources: https://github.com/altcha-org/altcha https://hysenlabs.com/projects/altcha-org-altcha https://pavels.dev/blog/recaptcha-alternative-altcha https://dev.to/ianqqu/a-self-hosted-google-recaptcha-alternative-we-ship-it-276h https://altcha.org/docs/sentinel/v2/features/proof-of-work/
 
 [RES-041] Firecrawl / Crawl4AI (agent intake) | verified | score 71 | code | agent intake import
   url: https://github.com/unclecode/crawl4ai
@@ -441,6 +565,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances IDEE-C05 agent intake feeding C02 door: paste a project URL -> draft listing (title/one-liner/tags/links/screenshot) with extracted-vs-inferred marked, human confirms before posting; local plain-fetch/Readability/OG-meta first, Firecrawl-or-Crawl4AI cloud free tier only as JS-heavy fallback, never auto-post, never a gate on typing the idea directly
   risk: VERIFIED counter-angle 2026-12-27: (1) SSRF is the core risk - Crawl4AI Docker API had repeated 2026 advisories (SSRF via crawl/md/llm + webhook + URL-userinfo TLS fetch, CVEs incl. CVE-2026-56266/CVE-2026-112363, patched through v0.9.6 security release 2026-11-20, v0.9.7 2026-12-24); any iDee endpoint fetching a user-pasted URL inherits this class - guard: never expose crawler publicly, our own allowlist/private-IP+redirect re-validation, timeout/size/content-type caps, no cookies/credentials, token auth, pin patched version. (2) Firecrawl self-host != cloud: AGPL-3.0 server, anti-bot Fire-engine/screenshots/actions cloud-only per independent sources, self-host stack is multi-service Docker; JSON extraction multiplies credits 5x and credits expire monthly. (3) Stack mismatch: iDee is static HTML + serverless JS, no Python/Docker/VPS yet, so self-hosting either browser crawler is effort L; cloud API try-test is M but adds signup/credit/ToS dependency and sends pasted URLs to a third party (disclose in UI). (4) Extraction hallucinates/infers fields and can copy third-party text - draft-only, extracted-vs-inferred labels, human confirms, store summary+link not full copy, respect robots/ToS. Cheaper first slice: plain fetch + OG/meta + Readability-style extraction covers most project pages at zero credit cost.
   licence/cost: Firecrawl server AGPL-3.0 verified 2026-12-27 on primary repo (SDKs MIT per independent sources), cloud free 1,000 credits/mo, scrape/crawl 1 credit/page + JSON format +4 credits/page (=5/draft, ~200 structured drafts/mo free), paid from $19/mo reported; Crawl4AI Apache-2.0 verified on primary repo, library/Docker self-host free (own browser/proxies/hosting), cloud free 1,000 credits/mo, paid from $10/mo reported | effort M | found 2026-12-27 by worker R2
+  relations: RES-042 ALTCHA + rate-limit guard the paste-URL intake endpoint against abuse/credit burn, RES-005 Mkdirs AI-autofill submission UX is the front-end pattern this extractor feeds, RES-030 extracted draft is also the submit-everywhere router (C21) source record
+  sources: https://github.com/firecrawl/firecrawl https://github.com/unclecode/crawl4ai https://www.homoselectus.com/blog/firecrawl-alternatives https://exabase.io/comparison/crawl4ai-review https://www.sentinelone.com/vulnerability-database/cve-2026-112363/ https://raw.githubusercontent.com/unclecode/crawl4ai/v0.9.6/CHANGELOG.md https://webscraping.cc/blog/firecrawl-vs-jina/
 
 [RES-040] AccessibleWeb Widget | verified | score 72 | code | accessibility/dyslexia/voice
   url: https://github.com/ifrederico/accessible-web-widget
@@ -448,6 +574,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C03/C20 reading layer: self-hosted pinned script on portal/catalogue/research-shelf for font-size/line-height/letter-spacing/contrast/reading-guide/TTS preference controls, complementing native semantic HTML + existing readable-spacing toggle; extract native controls later; never a compliance claim, never blocks posting
   risk: VERIFIED counter-angle 2026-12-27: overlays cannot fix structural HTML/ARIA/keyboard faults and independent evidence/FTC $1M accessiBe order (Jan 2025) reject compliance claims - this widget honestly disclaims, but iDee must never market it as WCAG/EAA compliance; specialty dyslexia fonts show no reliable speed/accuracy benefit in controlled studies/meta-analysis, spacing/size/contrast/reader choice are what help, so default portal typography matters more than the font tile; small project (28 stars, created 2025-07-07, 217 commits/27 releases, not archived) = bus-factor, pin+self-host script+fonts, TTS browser voices may send text to speech service unless ttsLocalVoicesOnly; Estonian among 54 languages UNCONFIRMED (Latvian confirmed in changelog, ET not found) - test data-acc-lang=et before claiming ET; floating button can cover mobile posting CTA - test position/hide on phone. Guard: native-first a11y, widget as preference complement only, kill-switch/remove = one script tag. SKIN COUNTER 2026-12-28 (angle11): customisation levels matter - fill-in-blank and visual (colour/background) customisation aid ownership, interface customisation (MySpace CSS/layout) breaks contrast, legibility and cross-page consistency (UX Magazine, fetched); iDee skin rule therefore tokens/presets + viewer choice + contrast floor, free HTML only inside sandboxed user-app lane.
   licence/cost: MIT verified 2026-12-27 on primary repo (fonts SIL OFL, loaded from accessibleweb.pages.dev by default, self-hostable); free, no paid tier claimed; pin version (README example 1.8.2), never @latest in production | effort S | found 2026-12-27 by worker R2
+  relations: RES-042 accessibility pair: ALTCHA no-puzzle posting + reading preferences, test together on phone, RES-044 share-card typography must stay readable; widget does not fix card text, RES-070 viewer-choice guard for Neocities-style free-form user skins: native contrast/spacing controls + creator-skin/own-skin choice, contrast floor
+  sources: https://github.com/ifrederico/accessible-web-widget/ https://socket.dev/npm/package/accessible-web-widget/overview/1.8.0 https://wordpress.org/plugins/handrail-widget/ https://dev.to/asafamos/why-accessibility-overlay-widgets-dont-actually-work-and-the-ftc-just-fined-one-1m-51l0 https://accessibilitypartners.ca/the-best-10-dyslexia-friendly-fonts-your-website-needs/
 
 [RES-039] OpenAlex entity model | verified | score - | dataset | entity register precedent
   url: https://help.openalex.org/data/
@@ -455,6 +583,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: C13: 4 entity kinds native/vocabulary/component/user-created, ids{} + one canonical external ID per type (EE registrikood for orgs), dehydrated stub id+name, curatable native judgement
   risk: CORRECTION CL02: merged redirect is best-effort NOT permanence promise (primary help.openalex.org/data); iDee promise = alias stub + export + receipt, never auto-merge by name
   licence/cost: Model steal only; data/API terms not relied on (secondary: CC0 data, API key/billing changed Feb 2026 - unverified primary, do not depend) | effort S | found 2026-12-27 by worker C
+  relations: 
+  sources: 
 
 [RES-038] ecosyste.ms | verified | score - | dataset | enrichment API precedent
   url: https://ecosyste.ms/api
@@ -462,6 +592,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Enrich code Art-iFacts (licence/activity/stars) via API with source+checked-date statement; store link+facts, do not bulk-republish dataset without CC BY-SA compliance; dedupe key = host+owner+repo
   risk: VERIFIED CL02: share-alike trap + AGPL code avoid; freshness varies; we curate, they aggregate
   licence/cost: API data CC BY-SA 4.0 (attribution+share-alike if republished), code AGPL-3.0; 5000 req/hr/IP, polite pool with mailto (primary repo/docs) | effort S | found 2026-12-27 by worker C
+  relations: 
+  sources: 
 
 [RES-037] Garage48 / Ajujaht / Prototron pipeline | verified | score 70 | community | Estonia hackathon/competition
   url: https://www.garage48.org/blog/garage48-cyber-security-hackathon-unified-participants-from-14-countries
@@ -469,6 +601,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21/C04: next-event-to-test-this entity on idea passport (date, place, gate, checked-date, link), online Friday-pitch intent mechanic. Never a posting gate
   risk: Event/cohort gated and dated; ideas die after weekend (CL08 evidence); Ajujaht official page stale so current round/prize unverified. Guard: dated event entities with checked-date, iDee page persists after event, no prize promises
   licence/cost: Garage48 Empowering Women programme free for selected participants (primary, EU Just Transition co-funded); Ajujaht pool EUR150,000 claimed on stale primary page (winners to 2019) - current terms unverified; Prototron Spring 2026 EUR35,000 shared by 2 teams (secondary) | effort S | found 2026-12-27 by worker B
+  relations: 
+  sources: 
 
 [RES-036] Dealroom vs Crunchbase | verified | score 61 | site | paid startup database
   url: https://scienceofapps.com/blog/dealroom-vs-crunchbase/
@@ -476,6 +610,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21/C03: free-profile router targets + entity schema reference; iDee free open idea-stage map is the counter-position. Never the door, never paywalled data dependence
   risk: Paywall + stale/modelled data: estimates sit in same layout as filed facts (secondary analysis), coverage tracks who self-reports, failed companies under-report. Guard: link out only, never scrape, steal schema not data, show definition+date beside any count
   licence/cost: Dealroom: no free plan, 3-day trial, 3-seat minimum annual; secondary Dec 2026 totals conflict (EUR9,000 vs EUR12,600/yr for 3 seats) - exact price unverified, order-of-magnitude only. Crunchbase free limited, Pro reported $49/mo annual (secondary, read 2026-11-17) | effort S | found 2026-12-27 by worker B
+  relations: 
+  sources: 
 
 [RES-035] Public APIs list | inbox | score - | dataset | free APIs directory
   url: https://repodepot.quetzals.ai/repo/public-apis/public-apis
@@ -483,6 +619,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Steal API shelf schema auth/https/cors/free_tier; suggest per idea tag
   risk: APIs die/change; health-check in scout
   licence/cost: Free list; APIs vary | effort S | found 2026-12-27 by worker B
+  relations: 
+  sources: 
 
 [RES-034] Awesome Public Datasets | inbox | score - | dataset | awesome-list
   url: https://github.com/awesomedata/awesome-public-datasets
@@ -490,6 +628,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Free-data shelf by topic, EE/EU subset first
   risk: Quality varies, huge; curate small
   licence/cost: Free list; datasets vary | effort S | found 2026-12-27 by worker B
+  relations: 
+  sources: 
 
 [RES-033] data.europa.eu API | verified | score 61 | dataset | EU open data API
   url: https://data.europa.eu/en/about/sparql
@@ -497,6 +637,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C13/C21: dataset-neighbour suggestions for ideas (search hub API by idea keywords, link dataset Art-iFact with licence+checked-date) and DCAT-AP as the federation schema reference if iDee catalogue ever exposes datasets; link out, never mirror.
   risk: COUNTER 2026-12-28: federated metadata quality varies (duplicate/translated titles, stale distributions, licence fields inconsistent), SPARQL is heavyweight for a small portal, hub API shape can change without versioning promise. Guard: hub-search REST only, cache results with checked-date, per-dataset licence check, suggestion lane never a gate; public-API rot counter this run: 1 in 18 public-apis links broken (Dec 2026 audit) - health-check any API iDee depends on.
   licence/cost: Search/SPARQL read free, no key (independent Aug 2026 + primary); restricted registry/store endpoints need JWT service account - not needed; each dataset keeps its own licence, check per dataset before reuse | effort M | found 2026-12-27 by worker B
+  relations: RES-032 EE open data portal is the national source; data.europa.eu federates it EU-wide - search EE first, EU for neighbours
+  sources: https://data.europa.eu/en/about/sparql https://bytetools.bytevancer.com/public-apis/government/eu-open-data-api https://dlthub.com/context/pipeline/data-europa-to-duckdb
 
 [RES-032] Estonia Open Data Portal API | verified | score 72 | dataset | Estonia open data API
   url: https://andmed.eesti.ee/api/datasets
@@ -504,6 +646,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C03/C14: 'datasets that power this idea' suggestions on the idea passport by keyless catalogue search (title/licence/freshness shown, link out, never mirror), and later publish iDee catalogue metadata there as a dataset entity; suggestion-only, never blocks posting
   risk: VERIFIED counter 2026-12-28: catalogue is not the data - rows point to publisher distributions that rot/move (accessUrlBroken flag exists for a reason), access mixes PUBLIC and RESTRICTED rows in the same list, counts disagree by date/method (5718 Aug vs 8494 Dec primary total - treat as volatile claim, cite date), personal-data datasets carry GDPR duty on the reuser (legal notice in API docs), strict query validation 400s unknown fields. Guard: link + licence + status_checked_date per suggestion, filter access=PUBLIC, fetch distribution before claiming availability, never mirror people data.
   licence/cost: Free keyless public read verified 2026-12-28 (primary API + independent Dec 2026 check); licence is per-dataset/publisher, not portal-wide; organisation write/API-key routes need portal registration (key valid 1 year, up to 64 keys per docs) - not needed for read lane | effort M | found 2026-12-27 by worker B
+  relations: RES-063 Estonia Public AI Catalog snapshots this portal (8494-record dataset register) and documents its MCP server, RES-024 e-Business Register is one publisher dataset family reachable via this catalogue; badge lane stays link-only, RES-033 data.europa.eu is the EU-level catalogue above this national one
+  sources: https://andmed.eesti.ee/api/datasets https://kratt.taivo.ai/sources/open-data https://freeapilist.dev/api/andmed-eesti-ee/ https://github.com/Riigi-Tugiteenuste-Keskus/estonia-public-ai-catalog
 
 [RES-031] Awesome Launch Platforms | verified | score 56 | site | awesome-list
   url: https://github.com/DirectorySurf/awesome-launch-platforms
@@ -511,6 +655,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21 (never C02 door): seed taxonomy only for router lanes (general/indie/tech/AI/niche/tools), then enrich each lane ourselves with RES-030 fields (subdomain/cost/queue/badge/checked_at/outcome); iDee itself fits its scope (launch platform) for a later PR once live, ordinary ideas do not
   risk: VERIFIED counter-angle 2026-12-28: thin and stale-prone - single README, no structured data/health checks/eligibility fields, last push Oct 2026 per independent check, scope is launch platforms/directories only not ordinary products; Browse Awesome audit 2026-12-21 of 51,377 repos in 218 awesome lists found 1.4% gone + 4.6% archived + 37.9% quiet >1y, and lists get what their rules check (awesome-selfhosted freshness jobs: 0.2% gone/archived, 1.7% quiet). Guard: taxonomy seed only, every C21 lane re-checked with checked_at + outcome, freshness job on our own register, never blocks C02.
   licence/cost: MIT verified 2026-12-28 on primary repo (created 2025-06-01, 25 commits, 0 releases, not archived); free to read/fork, listed platforms have own costs/rules | effort S | found 2026-12-27 by worker B
+  relations: RES-030 AgentLaunch adds subdomain/cost/queue/badge fields this taxonomy lacks, RES-047 xioanchin health-checked JSON dataset (1238) vs DirectorySurf thin README (~37): C21 takes fields+freshness, not volume, RES-003 awesome-selfhosted freshness-job model is the anti-rot guard for any list iDee keeps
+  sources: https://github.com/DirectorySurf/awesome-launch-platforms https://zeroraised.com/blog/free-startup-directories https://browseawesome.com/blog/awesome-lists-audit/
 
 [RES-030] AgentLaunch 50 vibe directories | verified | score 68 | site | meta-directory/checklist
   url: https://www.agentlaun.ch/blogs/where-to-submit-vibe-coded-app
@@ -518,6 +664,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21 (never C02 door): seed honest submit-everywhere router fields from its 50-directory check - accepts_subdomain/cost/queue/link_type/account/badge/checked_at - then outcome-check each lane ourselves (live? followed? visitors? dead?) and show honest odds; iDee accepts free subdomains and anonymous ideas, the gap only 5/50 fill
   risk: VERIFIED counter-angle 2026-12-28: guide is marketing for a paid bulk-submission agent, data already >1 month old at check (rules checked 22-23 Nov 2026, queues/prices move weekly), DR/traffic are third-party estimates, and independent outcome data is sobering - one 608-directory experiment submitted 153, got 50 live after 5 weeks, only 22 followed links, 188 free routes demanded a homepage badge; bulk/badge link-building can read as spam and acceptance/traffic are not guaranteed. Guard: C21 router shows checked_at + honest odds + outcome evidence, recommends 10-20 fitting lanes not 300, never auto-submits, never blocks C02 posting.
   licence/cost: Guide free to read verified 2026-12-28; no licence/API/export terms for its data - link out, re-check each directory ourselves; AgentLaunch tool itself is a paid self-host submission agent (independent review cites $149 one-time licence + directory fees separate), never needed for C21 router data | effort S | found 2026-12-27 by worker B
+  relations: RES-029 Vibe Coding Showcase is one free batch lane in this checklist; outcome still unchecked, RES-021 Product Hunt is the save-for-custom-domain lane (new accounts wait a week); iDee evergreen grid is the no-wait home, RES-031 Awesome Launch Platforms is the open-list seed taxonomy; AgentLaunch adds cost/queue/subdomain fields C21 needs
+  sources: https://www.agentlaun.ch/blogs/where-to-submit-vibe-coded-app https://medium.com/@annayasno1991/i-checked-608-startup-directories-for-one-product-here-is-what-actually-happened-59e5168d3f8e https://www.aiwizard.ai/agentlaunch https://saaslister.co/blog/directory-submission
 
 [RES-029] Vibe Coding Showcase | verified | score 62 | site | vibe gallery
   url: https://vibecodingshowcase.com/
@@ -525,6 +673,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C03/C21, never the door: steal built_with tool/framework facets + featured-as-earned-amplification for C03 catalogue (every idea still listed via C02 anonymous posting), and list Vibe Coding Showcase in C21 router as a free batch-submission lane with small/thin-traffic honest-odds fields; seed inspiration only with attribution, never scrape its listings
   risk: VERIFIED counter-angle 2026-12-28: small and apparently stagnant - primary crawl 2026-12-22 still shows exactly 90 projects/7 featured vs 79 submissions reported Jul 2025, so growth is ~11 in ~17 months; curation opaque (handpicked featured, criteria unpublished), no visible dates/status/freshness per project, thin descriptions (tools+frameworks only, no need/stage/outcome), single-creator newsletter origin, independent check rates it small/thinner, harder to read from outside, low-priority batch listing; name collides with many other vibe showcases/galleries (dedupe by domain). Guard: iDee catalogue stays open+permanent+dated with need/stage/intent fields, featured is earned amplification over the evergreen grid, C21 lists it honestly as low-priority, never blocks C02.
   licence/cost: Free verified 2026-12-28: open form submission, no listing fee found on primary site or independent mid-2026 directory check; no licence/API/export terms found - link out only, do not copy listings/data | effort S | found 2026-12-27 by worker B
+  relations: RES-030 AgentLaunch 50-directory checklist is the C21 router source; Vibe Coding Showcase is one free batch lane inside it, outcome still unchecked, RES-021 Product Hunt daily cohort/editorial featuring vs Showcase handpicked featured over static gallery; both earned amplification, neither is the door, RES-022 Indie Hackers milestone/evidence depth vs Showcase thin tool+framework cards; iDee needs both built_with facets and milestone Art-iFacts
+  sources: https://vibecodingshowcase.com/ https://saascity.io/blog/best-directories-vibe-coded-apps-2026 https://thisiskp.com/essays/officialvibecodingshowcase/
 
 [RES-028] Wellfound | verified | score 62 | site | hiring/matching
   url: https://wellfound.com/about-us
@@ -532,6 +682,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C04/C28/C21, never the door: steal honest-offer fields for collaborator/need posts (pay range or explicit 0 EUR hobby, equity/share or explicit none, hours, expiry date, owner response-time shown) and pending-intent expiry so stale needs die visibly; list Wellfound in C21 router as graduation lane only when an idea becomes a funded company hiring, with account/compensation-required fields; anonymous idea posting on iDee via C02 unaffected
   risk: VERIFIED counter-angle 2026-12-28: gate excludes iDee core - built for funded startups hiring (seed-Series C, tech/product/design/sales skew), account+profile wall both sides, free post only if compensation disclosed (0 EUR hobby/co-founder asks pushed to paid promotion or appear as equity-only noise candidates complain about); listings unverified per terms (some salaries are platform estimates), ghost/stale postings and unanswered applications common (pending expires ~2 weeks), fake-job/fake-interview scams targeting seekers reported 2026, support complaints, 27k/10M/100k-hires are self-reported. Guard: iDee need/intent posts stay anonymous-first with explicit 0/none allowed and expiry+response-time honesty, never import profiles/listings, warn on off-platform/payment asks, Wellfound only as C21 graduation lane.
   licence/cost: Free verified 2026-12-28: candidates free, companies unlimited job posts/applicants + built-in ATS $0 (primary), BUT free posting requires salary and/or equity shown or promotion may be required (help-centre via independent Dec 2026 checks); paid Job Ads from $200/ad, Reach AI sourcing $135-$199/seat/mo, Autopilot $500/mo/role + 10% placement (independent Dec 2026, re-check before any spend) | effort S | found 2026-12-27 by worker B
+  relations: RES-026 OpenVC investor cold-outreach vs Wellfound candidate marketplace; both graduation lanes in C21, neither is the door, both need honest-odds fields, RES-022 Indie Hackers milestone transparency vs Wellfound compensation transparency; evidence/offer stated upfront, iDee keeps $0/stalled visible, RES-020 Startup Estonia EE-company gate vs Wellfound funded-startup hiring gate; iDee serves pre-company idea stage both exclude
+  sources: https://wellfound.com/about-us https://interviewersignal.com/blog/how-much-does-it-cost-to-post-a-job-on-wellfound https://www.moneycrashers.com/wellfound-review/ https://shouldiuse.io/r/angel-2
 
 [RES-027] Show HN | verified | score 70 | site | community/launch
   url: https://news.ycombinator.com/showhn.html
@@ -539,6 +691,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21/C03, never the door: list Show HN in C21 router as graduation lane only for personally-made, tryable-now prototypes (show_hn_thread + status_checked_date fields), and steal its tryable standard for C03 badge tier Idea->Prototype->Tryable (stranger can try in a minute, ideally no signup); anonymous pre-product idea posting on iDee via C02 unaffected
   risk: VERIFIED counter-angle 2026-12-28: old 'free, no approval' claim is stale - primary notice restricts Show HN for accounts without history since at least Mar 2026 (flood of vibe one-offs; guidelines now bar quickly-generated one-offs, landing/waitlist/fundraiser/blog/list, others' work, vote solicitation, generated text); typical outcome is quiet (independent counts: median 2 points/0 comments; Sep-Nov 2026 ~34% reached 3+ points, <3% 50+, audience technical/US-skewed, attention != customers). Guard: iDee door stays anonymous/evergreen/welcoming, Show HN is one honest graduation lane in C21 with odds+eligibility+status_checked_date, never auto-post or solicit votes, never import HN data beyond keyless read APIs with courtesy limits.
   licence/cost: Free verified 2026-12-28: no listing fee; HN account required and, since at least Mar 2026, accounts without community history are temporarily restricted from Show HN (primary notice live 2026-12-28, threshold deliberately unpublished); public read APIs keyless (Firebase/Algolia, read-only, no write API) | effort S | found 2026-12-27 by worker B
+  relations: RES-021 Product Hunt daily cohort/editorial featuring vs Show HN tryable-now thread/new-account restriction; both winner-take-most amplification, neither is the door, RES-030 C21 router target: Show HN for tryable prototypes beside vibe directories; eligibility fields differ (personal work, non-trivial, no waitlist/landing), RES-031 Awesome Launch Platforms list is where Show HN sits in the wider launch-platform map for C21
+  sources: https://news.ycombinator.com/showhn.html https://news.ycombinator.com/showlim https://toolsdebut.com/blog/show-hn-rules/ https://demandrecipes.com/blog/is-a-show-hn-launch-worth-it
 
 [RES-026] OpenVC | verified | score 65 | site | investor database
   url: https://www.openvc.app/
@@ -546,6 +700,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21/C03/C10, never the door: steal investor-entity schema (type, stage, check size, sector, geo, contact preference, reply/response evidence, status-checked date) for sponsor/investor entities matched to idea passports, and list OpenVC in C21 router as a graduation lane only for company-stage raises with honest fields (account, 1 pitch/day free, English-only); anonymous pre-company posting on iDee unaffected, never scrape or mirror investor emails
   risk: VERIFIED counter-angle 2026-12-28: cold outreach is still cold - a list gives names not meetings, mass outreach converts poorly and targeting/reply depend on traction+deck (independent Dec 2026 reviews); data quality uneven in long tail (stale/vague entries, test profile found, own pages inconsistent 16,000+ vs 20,000+ investors), reply claims (99.6%) are vendor's unaudited, investors verified from public sources with no KYC/AML so founders must vet before sharing sensitive material, English-only, account+deck gate excludes idea-stage/hobby iDee core, Intro Finder scans Gmail/LinkedIn (privacy cost). Guard: iDee sponsor entities are opt-in/public with evidence level + freshness date, contact preference respected, no email scraping/mirroring, OpenVC is outbound graduation link in C21 only, never a posting gate.
   licence/cost: Free verified 2026-12-28 on primary pricing page: $0 free forever, 1 investor pitch/day, 4 filters, basic AI deck review; Premium $99/mo or $299/yr (300 pitches/mo, 10 filters, Intro Finder), Ultra $299/mo or $899/yr (1,000/mo), no trial, team-shared; no equity/success fee per primary+independent Dec 2026 | effort S | found 2026-12-27 by worker B
+  relations: RES-020 Startup Estonia EE-company graduation lane vs OpenVC global investor outreach; both C21 targets, neither is the door, RES-036 Dealroom/Crunchbase paid ecosystem databases vs OpenVC free investor list; iDee open idea-stage map is counter-position, RES-030 C21 router: OpenVC for company-stage raises beside vibe directories; eligibility/cost fields required, RES-073 scout angle12: investor lane (OpenVC) vs sponsor lanes RES-073/074/075 — C21 must label which money, who holds it, fee, gate
+  sources: https://www.openvc.app/upgrade https://reportdoor.com/review/openvc https://www.swanbase.co/en/blog/openvc-review-pricing-guide/ https://angelspartners.com/reviews/openvc/
 
 [RES-025] EIS Innovation Grant | verified | score 69 | site | Estonia grants
   url: https://eis.ee/en/services/innovatsion-grant/
@@ -553,6 +709,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21/C03, never the door: smallest ET funding Art-iFact in the C21 router / C03 passport (amount, 20% own share, who-can-apply, quote-before-contract warning, status-checked date) for ideas that already became an EE-registered SME; anonymous pre-company posting on iDee unaffected, no eligibility promise
   risk: VERIFIED counter-angle 2026-12-27: gate excludes iDee core hobby/pre-company posters - EE-registered SME only, TAIE focus + Estonia-2035 fit, eligible-provider list, quote needed and contract must not be signed before applying (independent checklist), ET-only application, status/budget can flip (start-up grant sibling already closed). Guard: show as graduation lane with plain who-can-apply + own-share maths + status_checked_date, re-verify before ever showing 'open', never blocks C02.
   licence/cost: Free to apply via E-toetus, application only in Estonian; grant max EUR7,500 at up to 80% eligible costs, 20% self-financing; applicant must be SME in Estonian Business Register, TAIE focus area, de minimis <=EUR300k/3y | effort S | found 2026-12-27 by worker B
+  relations: RES-023 EU Funding portal is later/bigger graduation lane; EIS innovation grant is smaller ET first step, RES-020 Startup Estonia profile lane sibling; both EE-company gated, neither is the door
+  sources: https://eis.ee/en/services/innovatsion-grant/ https://www.eestistartup.ee/guides/startup-grants-and-support-programs-in-estonia https://stacc.ee/which-enterprise-estonia-grant-is-right-for-your-idea/
 
 [RES-024] Estonian e-Business Register open data | verified | score 70 | dataset | Estonia registry/trust
   url: https://avaandmed.ariregister.rik.ee/en/downloading-open-data
@@ -560,6 +718,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C21/C03 as optional trust upgrade, never the door: poster may add 8-digit registry code, iDee checks existence/status in daily basic file (or links out) and shows 'registered company, status checked <date>' badge statement; anonymous/pre-company posting unaffected, no personal-data fields stored or shown
   risk: VERIFIED counter-angle 2026-12-28: publication is not permission - GDPR still binds reuser for any personal data (board/shareholder names), personal ID numbers removed since Nov 2024, beneficial-owner data withdrawn from open data / restricted to legitimate-interest access (sources differ 2025 vs 2026 dates, re-check before any use), basic file holds only currently-registered entities (no dissolution history, ~7% no structured seat), daily refresh means same-day changes lag, registry presence proves a company exists not that poster owns it or idea is good. Guard: store only registry code + name/status/status_checked_date claimed by poster, link to register, label 'claimed, not ownership-verified' until signed claim (C08), never mirror people/owners/financials, attribution shown.
   licence/cost: Free open data CC BY 4.0 (attribution, accept licence/terms before download); portal viewing free since 2022-10-01; XML API is contractual (free with contract, limits reported 50,000 responses/day, 1 simultaneous query) - bulk daily file avoids API contract for badge check | effort M | found 2026-12-27 by worker B
+  relations: RES-020 Registry code/status is likely proof for Startup Estonia EE-registered criterion; optional badge, link only, RES-025 EIS SME eligibility presupposes Business Register entry; badge precedes grant lane, never gates posting, RES-032 Estonia Open Data Portal is the general catalogue sibling; this is the company-register dataset
+  sources: https://avaandmed.ariregister.rik.ee/en/downloading-open-data https://abiinfo.rik.ee/en/node/298 https://data.co/datasets/estonia-company-register https://www.infobelpro.com/en/blog/estonia-company-lookup-guide
 
 [RES-023] EU Funding & Tenders Portal | verified | score 74 | site | EU grants
   url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/
@@ -567,6 +727,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C21/C03, never the door: funding/deadline Art-iFact entities (programme, topic id, deadline, who-can-apply in plain ET/EN, smallest next step, status-checked date) matched by idea tags/stage on the C03 passport and listed in C21 router as graduation lane for company-stage ideas; anonymous pre-company posting on iDee unaffected, no eligibility promise
   risk: VERIFIED counter-angle 2026-12-27: gate excludes most iDee core - EIC Accelerator wants single SME/startup (or founder intending to establish one), breakthrough/deep-tech, TRL 6+ for grant, non-bankable risk; Horizon collaborative calls want multi-country consortia; independent analysis: ~14% Horizon Europe proposals funded 2021-2025, ~5% main EIC calls 2024, grants often 70% of costs, months of waiting, PIC/SME proof/cap-table paperwork weeks of founder time, portal forms long with limited reuse (EIC Board overhaul call). Guard: iDee shows honest odds + effort + eligibility checklist + deadline freshness, never implies an idea qualifies, starts with smaller ET/EIS lanes (RES-025) for hobby/pre-company, funding lane is earned amplification not a gate.
   licence/cost: Free verified 2026-12-27: browsing/searching calls free, EU Login + Participant Identification Code (PIC) to apply; EU-owned portal content CC BY 4.0 per Commission legal notice (credit + indicate changes, unless otherwise indicated); public search API undocumented for third parties (unofficial wrappers exist) - link out, do not crawl | effort M | found 2026-12-27 by worker B
+  relations: RES-025 EIS Innovation Grant is the smaller ET first step; EU portal is the later graduation lane for company-stage ideas, RES-020 Startup Estonia EE-company gate vs EU SME/consortium gate; both graduation lanes in C21, neither is the door, RES-033 data.europa.eu API sibling for machine-readable EU data; portal search API undocumented, prefer link-out + CC BY credit
+  sources: https://ec.europa.eu/info/funding-tenders/opportunities/portal/ https://www.ffg.at/en/node/204310 https://advisory.eib.org/future-finance-programme/eic-accelerator https://www.femaleswitch.com/eu-funding-grants-startups/tpost/m087utsdc1-the-eu-funding-labyrinth-a-critical-anal https://skillmd.com/skills/donmangudata-ops/eu-funding-calls https://www.emdesk.com/horizon-2020-horizon-europe-basics-guide/eu-funding-tenders-portal-api-guide
 
 [RES-022] Indie Hackers Products | verified | score 71 | site | community/directory
   url: https://www.indiehackers.com/products
@@ -574,6 +736,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C03/C21, never the door: steal milestone Art-iFacts on the idea passport (first tester/customer/grant, each timestamped with evidence level self-reported vs verified) and Build Board daily-update vote as earned amplification over the evergreen grid; list Indie Hackers in C21 router as graduation target for launched products with a story/numbers, honest fields account-required/verified-first-sort/nofollow; anonymous pre-revenue idea posting on iDee unaffected
   risk: VERIFIED counter-angle 2026-12-27: survivorship/selection bias is structural - revenue is opt-in and Stripe-verified products sort first by default, so visible numbers overstate the median (independent Dec 2026: >83k products listed, category medians far below feed highlights; failures/shutdowns/never-listed rarely appear, winners stop posting); account required and full directory gated behind signup (primary fetch 2026-12-27 shows top-5 + signup wall, crawl Oct 2026), audience is other founders not customers, bare page without participation sits quietly, nofollow link, spun out from Stripe 2023 (platform/ownership churn possible). Guard: iDee milestones show evidence level + date + freshness decay and keep $0/stalled/dead entries visible (median honesty), never sort catalogue by revenue, never import their data, C21 states account/verified-first honestly.
   licence/cost: Free verified 2026-12-27: free account (email/Google) required to add product, no editorial approval/queue reported, no listing fee; one Dec 2026 independent check reports free account allows 2 products (single source, re-check before C21); optional Stripe connection shows verified trailing-30-day revenue, website link nofollow | effort S | found 2026-12-27 by worker B
+  relations: RES-021 Product Hunt daily launch cohort vs Indie Hackers evergreen product page + milestone log; both amplification, neither is the door, RES-030 C21 router target: Indie Hackers for launched products with numbers/story, beside vibe directories, RES-020 Startup Estonia EE-company gate vs Indie Hackers global founder community; different graduation lanes in C21
+  sources: https://www.indiehackers.com/products https://indiemakershub.com/submit-to/indie-hackers/ https://launchto.win/directories/indie-hackers https://marketplace.stripe.com/apps/indie-hackers https://youstartups.com/indie-hacker
 
 [RES-021] Product Hunt | verified | score 68 | site | launch platform
   url: https://www.producthunt.com/llms.txt
@@ -581,6 +745,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C21/C03, never the door: steal daily-cohort + badge + maker/hunter roles as an amplification layer over iDee's evergreen grid (idea stays findable after its day), and list Product Hunt in C21 router as a graduation target only for live tryable products, with honest odds/featuring fields; anonymous idea posting on iDee unaffected
   risk: VERIFIED counter-angle 2026-12-27: featuring is an opaque editorial gate, not open posting - independent counts put 2026 homepage featuring at ~3% of launches (estimates vary 3-6%), directories/lists/templates/waitlist-only are never featured (so iDee itself and pre-product ideas do not qualify), ranking is weighted points not raw upvotes with unpublished weights, Product Hunt itself acknowledges vote-selling and AI comments exist and discounts untrusted votes invisibly, relaunch waits ~6 months, Pacific-time day disadvantages EE makers. Guard: iDee door stays account-free and evergreen, cohort/badge is earned amplification with transparent rules, never import PH votes/API data commercially without permission, C21 shows featuring odds + eligibility honestly. DECAY counter 2026-12-28: launch-day traffic is borrowed and falls 80-90% within 3 days (30+ #1-of-day maker, Apr 2026; Plausible 2020: 1,000+ day-1 visitors, <20/day within days, retold Oct 2026); directory blast is a trickle (160 submissions, 89 live, 171 visits/~3,300 in 2 months, Sep 2026). Guard: iDee passport/grid is the permanent home, launch lanes in C21 carry expected-decay honesty, success = first response/return (C26) not spike.
   licence/cost: Free launch verified 2026-12-27 (personal account + verified email, new accounts wait ~1 week); ads separate (~$55 CPM display, $250 min per primary llms.txt); API v2 read-only by default and must NOT be used for commercial purposes without contacting Product Hunt, attribution requested | effort S | found 2026-12-27 by worker B
+  relations: RES-027 Show HN tryable-now thread with new-account restriction (verified RES-027 2026-12-28) vs Product Hunt editorial featuring; both winner-take-most amplification, neither is the door, RES-030 C21 router: Product Hunt is one graduation target among vibe directories, eligibility/odds fields required, RES-031 Awesome Launch Platforms list is where PH sits in the wider launch-platform map for C21, RES-050 Peerlist weekly random-order cohort as fairer amplification than PH daily spike, RES-051 Uneed queue-as-price daily board; decay applies there too, RES-096 BetaList no-account agent draft + claim link (RES-096, 82) vs PH sign-in MCP; iDee agent intake takes claim shape, free publish - card C51, RES-097 DevHunt week cohort + permanent free page vs PH day spike, RES-098 Microlaunch 30-day campaign vs PH 72h decay; cohort-length ladder day/week/month for C03
+  sources: https://www.producthunt.com/llms.txt https://api.producthunt.com/v2/docs https://www.uneed.best/alternatives/product-hunt-questions https://maxradius.com/blog/product-hunt-launch-guide https://swapfire.co/guides/after-launch-day
 
 [RES-020] Startup Estonia ecosystem database | verified | score 74 | site | Estonia ecosystem/registry
   url: https://startupestonia.ee/being-part-of-our-ecosystem-for-startups/
@@ -588,6 +754,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C21 as graduate-to layer, never the door: when an iDee idea becomes an EE-registered tech company, passport shows 'ready for Startup Estonia?' checklist (registered, <10y, scalable/repeatable, global) + honest submit link in C21 router; support_orgs/next-step fields modelled from its angel/accelerator/grant lanes; eligibility badge is an upgrade statement, anonymous/pre-company posting unaffected
   risk: VERIFIED counter-angle 2026-12-27: gate is exactly iDee's gap - primary criteria require technology-based business registered in Estonia, company <=10 years, scalable/unlimited-growth, innovative repeatable model, fast global growth, so pre-company, hobby, local, service, older-company and non-EE ideas are excluded by design; account required to submit, public views filter on verified EE startups (independent check), profile lives in third-party Dealroom (previous Dealum migration shows platform churn, export/portability unproven), review process not stated publicly, page content partly stale (2023 angel figures, updated Aug 2026). Guard: iDee stays the open door + permanent record, Startup Estonia is one outbound graduation target in C21 with status_checked_date, never scrape/mirror profiles, never imply inclusion = endorsement or funding eligibility.
   licence/cost: Free listing verified 2026-12-27 (primary page states no fee; independent directory check 23 Dec 2026: free, account required, Dealroom-powered); accelerators/grants linked from it have own fees/self-financing, not listing cost | effort S | found 2026-12-27 by worker B
+  relations: RES-030 C21 router target: Startup Estonia is the EE graduate-to directory beside vibe directories; eligibility fields differ, RES-024 e-Business Register code is the likely proof for EE-registered criterion; optional badge, link only, RES-025 EIS grants lane linked from Startup Estonia benefits; separate eligibility/status check, RES-036 Dealroom powers Startup Estonia profiles; paid ecosystem DB vs iDee open idea-stage map
+  sources: https://startupestonia.ee/being-part-of-our-ecosystem-for-startups/ https://launchranked.com/directories/startup-estonia https://www.unicorns.ee/method
 
 [RES-019] next-directory-starter | inbox | score 64 | code | directory starter
   url: https://github.com/eas4ai/next-directory-starter
@@ -595,6 +763,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C19/C03 comparison only: steal staged agent-import (stage-only keys, publish needs human) + Markdown-negotiation/OG pattern for catalogue entities; account+review gate means never the C02 door, compare vs Mkdirs/Payload in C19
   risk: COUNTER 2026-12-28: created 2026-10-09, 653 commits but 4 stars/0 forks - one-author velocity, no independent user found, stays inbox; account holders only submit, reviewer approves before publish (gate iDee inverts); Next.js stack iDee does not run; billing/paid-placement machinery is bloat for trust-first catalogue. Guard: idea-mine for agent-import staging + backup/restore proof, no adoption without C19 throwaway evidence.
   licence/cost: MIT verified primary 2026-12-28; free self-host single Docker/SQLite host, Resend needed for account email, optional Stripe/Paddle billing | effort M | found 2026-12-27 by worker A
+  relations: RES-005 Mkdirs frozen Aug 2026 vs next-directory-starter active Oct-Dec 2026; C19 compares both, adopts neither blind, RES-054 Next/SQLite account+review directory vs Terracotta PHP/SQLite no-account directory; same SQLite, opposite door
+  sources: https://github.com/eas4ai/next-directory-starter
 
 [RES-018] openspective (Perspective-API-compatible toxicity scorer) | inbox | score 55 | code | AI moderation
   url: https://github.com/aryan-tah/openspective
@@ -602,6 +772,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C04 later safety signal only: score EN posts/comments to sort human review queue (never auto-delete/hide, never gate posting); ET posts stay unscored and unpenalised until an ET model is proven; honeypot/PoW/rate-limit/unreviewed lane remain the actual anti-spam layers.
   risk: COUNTER 2026-12-28: 6-week-old v0.1.0 single-author project, no independent user found (stays inbox); no Estonian, non-TOXICITY attributes EN-only; Detoxify flags swearing/humour/self-deprecation as toxic regardless of intent, scores differ from Perspective (r=0.85-0.91 claimed) so thresholds need own-sample calibration; Perspective itself says not for fully automated moderation, human in loop. Guard: review-sort signal only, ET unscored-not-suspect, appeal/right-of-reply, never blocks C02.
   licence/cost: Apache-2.0 code+models verified primary PyPI 2026-12-28; free self-host, ~2.5GB RAM container, v0.1.0 2026-11-16; own ops/patching cost. | effort M | found 2026-12-27 by worker A
+  relations: RES-042 ALTCHA/Cap cost layer first, openspective review-sort signal later; neither auto-deletes, RES-077 Cap/ALTCHA stop volume, openspective sorts what got through
+  sources: https://pypi.org/project/openspective/ https://support.perspectiveapi.com/s/about-the-api-faqs https://lastcall.dev/entries/google-perspective-api-shutdown
 
 [RES-017] Decidim | verified | score - | code | proposals/voting/governance
   url: https://github.com/decidim/decidim
@@ -609,6 +781,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Borrow process for sponsor rounds/community picks; possible civic instance
   risk: Heavy Rails, gate-y; steal concepts not core
   licence/cost: AGPL-3.0 free | effort L | found 2026-12-27 by worker A
+  relations: 
+  sources: 
 
 [RES-016] Cytoscape.js / Sigma.js | verified | score - | code | graph/entity explorer
   url: https://www.sigmajs.org/compare/feature-comparison/
@@ -616,6 +790,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: C13 family-tree/graph view ONLY as amplification over list truth: Cytoscape fork-test for per-idea neighbourhood (compound nodes, JSON, thousands ceiling); sigma watch until >5k nodes/WebGL2 justified; accessible list/table always primary (no FOSS renderer ARIA, secondary)
   risk: VERIFIED CL02 2026-12-28: pretty graph != useful + a11y gap; guard list-first, graph lazy-loaded, never only way to navigate
   licence/cost: MIT both (Cytoscape primary js.cytoscape.org; sigma primary comparison checked 2026-12-15); Cytoscape 139kB, sigma 98kB+graphology 13kB gz | effort M | found 2026-12-27 by worker A
+  relations: 
+  sources: 
 
 [RES-015] Undersign.js | parked | score 41 | code | trust/signing Estonia/EU
   url: https://github.com/moll/js-undersign
@@ -623,6 +799,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Parked: JS-native ASiC-E creation was the appeal for C08, but stale beta; allkiri (RES-014) verify-only + Web eID (RES-059) are the live lanes
   risk: VERIFIED counter 2026-12-28: beta/request-for-comments, API breakage expected pre-v1, npm 0.1.337 published ~3 years ago, package updated 2023-11-10; README evidences creating signatures/containers, not verifying received ones (the C08 need); trusted lists manual, timestamping paid/proxy limits. Guard: parked, revisit only on a fresh release + verify-path evidence; do not build C08 on it.
   licence/cost: 'Lesser GNU Affero General Public License' per README (nonstandard name, check LICENSE file before any use); free, timestamp/OCSP services may cost | effort L | found 2026-12-27 by worker A
+  relations: RES-014 superseded for C08 by allkiri verify-only, RES-059 official Web eID route beside it
+  sources: https://npm.io/package/undersign
 
 [RES-014] allkiri (Estonian eID PHP, ASiC-E create+validate) | verified | score - | code | trust/signing Estonia
   url: https://github.com/vaheks/allkiri
@@ -630,6 +808,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Verified badge: sign idea claim/pledge as ASiC-E Art-iFact; never a gate
   risk: Young: created 2026-09-11, 177 commits, 2 stars, 0 releases/14 tags (primary repo) — single-maintainer risk; PHP 8.3+ only (VM has no PHP, veebimajutus does); Thales card + Safari ID/Mobile-ID untested per README. Guard: verify-only first, SiVa second opinion, badge = statement so validator is replaceable
   licence/cost: MIT (primary repo 2026-12-28). Check received documents: nothing needed, no SK contract. ID-card sign-in: HTTPS only. Mobile-ID/Smart-ID sign-in or signing: SK contract per means + registered server; signing also SK timestamping (README Going live table) | effort L | found 2026-12-27 by worker A
+  relations: 
+  sources: https://github.com/vaheks/allkiri https://ria.ee/en/state-information-system/electronic-identity-eid-and-trust-services/digital-signature-services https://www.ria.ee/en/state-information-system/electronic-identity-eid-and-trust-services/eudi-wallet
 
 [RES-013] Formbricks | verified | score - | code | forms/surveys
   url: https://github.com/formbricks/formbricks
@@ -637,6 +817,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Pattern only: link-survey/iframe embed + webhook-out for would-you-use/build micro-surveys later. Do NOT self-host (Postgres+SpiceDB+Valkey+RustFS+Hub+Cube stack); C05 paste-draft + C02 form cover intake now.
   risk: VERIFIED CL12 2026-12-27 primary repo: 13459 stars/7164 commits/319 releases alive, but heavy open-core suite; AGPL if modified+hosted; EE locked in same Docker image.
   licence/cost: AGPLv3 core + proprietary Enterprise (apps/web/modules/ee) primary README; cloud free tier secondary | effort M | found 2026-12-27 by worker A
+  relations: 
+  sources: https://github.com/formbricks/formbricks
 
 [RES-012] giscus | verified | score - | code | discussion embed
   url: https://github.com/giscus/giscus
@@ -644,6 +826,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Developer lane discussion today via Maailmaparandus/iDee Discussions, idea number = Discussion
   risk: Needs GitHub account; developer lane only, not only lane
   licence/cost: MIT free | effort S | found 2026-12-27 by worker A
+  relations: 
+  sources: 
 
 [RES-011] Remark42 | verified | score - | code | discussion/comments
   url: https://github.com/umputun/remark42
@@ -651,6 +835,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Per-idea discussion without GitHub account; anonymous -> claim later
   risk: Anonymous spam; limits+queue, Zulip stays deep layer
   licence/cost: MIT free self-host | effort S | found 2026-12-27 by worker A
+  relations: 
+  sources: 
 
 [RES-010] pgvector | verified | score 71 | code | AI / semantic search
   url: https://github.com/pgvector/pgvector
@@ -658,6 +844,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C18/C14/C02 later, not now: if the shared register lands in Supabase/Postgres (C18), store one embedding per idea for semantic duplicate/neighbour suggestions and sponsor matching inside the same RLS-guarded DB, compared against built similarIdeas() explainable neighbours and Orama/Pagefind (C20) on ET typo/paraphrase queries before adopting; suggestion-only, never blocks or gates posting, no embedding pipeline before C02 go-live
   risk: VERIFIED counter-angle 2026-12-27: pgvector is only storage/search - the embedding model is the dependency (cost per post/query, ET/EN paraphrase quality unproven for iDee, model/version must be stored per vector and a model change means re-embedding everything or inconsistent scores); at iDee scale (hundreds-thousands of ideas) exact seq-scan search needs no HNSW index at all, and HNSW builds are memory-hungry on the production DB (independent sources: 10+ GB RAM at millions of vectors, maintenance_work_mem exhaustion warning in README), filtered ANN search can return fewer rows than LIMIT (iterative scans default-on in 1.0 help, still bounded by max_scan_tuples), plain vector indexes cap at 2,000 dims (halfvec to 4,000), scaling is vertical-only and vectors bloat the same backups/replicas as the register (vector(1536) ~6KB/row). Guard: start exact/no-index, small-dimension multilingual model tested on ET seed ideas first, model+version column, embeddings in a private/derived table never the public export, similarIdeas() stays the explainable fallback.
   licence/cost: PostgreSQL License verified 2026-12-27 (primary LICENSE file; GitHub detects NOASSERTION, independent Dec 2026 sources confirm PostgreSQL License, no paid tier); extension free, embedding model/API or local-model compute is the real cost, hosted Postgres compute/storage separate | effort M | found 2026-12-27 by worker A
+  relations: RES-007 pgvector preinstalled in Supabase Postgres; only relevant if C18 picks Supabase, RES-009 Orama client-side full-text now vs pgvector server-side semantic later; C20 head-to-head, RES-002 search trio Pagefind/Meilisearch/Typesense: keyword/faceted lane vs semantic lane
+  sources: https://github.com/pgvector/pgvector https://databaseradar.com/databases/pgvector/ https://www.paradedb.com/learn/postgresql/pgvector-limitations https://supabase.com/blog/vector-buckets
 
 [RES-009] Orama | verified | score 72 | code | search / AI helper
   url: https://github.com/oramasearch/orama
@@ -665,6 +853,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C20 as candidate engine for duplicate/similar check inside the posting form and typo-tolerant catalogue search over the public register export, compared head-to-head against built similarIdeas() neighbours and Pagefind (C20) on ET typo queries before adopting; suggestion-only, never blocks posting
   risk: VERIFIED counter-angle 2026-12-27: in-memory monolith - browser downloads the WHOLE index before searching (independent Nov 2026: ~26kB gz runtime despite <2kb core claim, index ~3-8MB at scale, payload cliff ~500KB-1MB), so it loses to Pagefind chunked index as catalogue grows; NO Estonian stemmer among 31 listed (Finnish yes, ET no - English analyzer default), so ET morphology unproven; release stall: latest v3.1.18 Dec 2025, main quiet since Jul 2026 per independent check, company focus shifting to OramaCore/cloud - budget owning maintenance, pin version; vector/hybrid needs embeddings we do not have yet (plugin = TensorFlow.js weight or paid API). Guard: shard by category/language, cap index payload with Pagefind fallback, ET typo test before any adoption, export stays plain JSON.
   licence/cost: Apache-2.0 verified 2026-12-27 on primary repo README/LICENSE.md (GitHub API detects NOASSERTION, a detection quirk); library free, no server cost; Orama Cloud/hosted pricing unclear publicly, do not depend on it | effort S | found 2026-12-27 by worker A
+  relations: RES-002 search trio Pagefind/Meilisearch/Typesense: Pagefind chunked static vs Orama whole-index in-memory; C20 head-to-head, RES-010 pgvector server-side semantic duplicate detection later vs Orama client-side full-text now
+  sources: https://github.com/oramasearch/orama https://docs.orama.com/docs/orama-js/text-analysis/stemming https://www.devinthemtn.com/posts/static-site-report/ https://sarthakmishra.com/library/blog/astro-search-comparison https://tomrochette.com/agents/retrieval/orama/
 
 [RES-008] Better Auth | verified | score 85 | code | auth / identity ladder
   url: https://github.com/better-auth/better-auth
@@ -672,6 +862,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C02/C26 identity ladder: lazy anonymous session only at first contribution (never page-load), claim later via magic link/GitHub/passkey, Smart-ID badge as later statement; proposed card IDEE-C34 try-test, never a gate at door
   risk: VERIFIED counter-angle 2026-12-27: anonymous->real creates a NEW user row; onLinkAccount must transactionally re-key all idea/entity rows or they orphan, guest deleted by default, no merge/transaction provided, cross-device email verify may miss link; fast-moving (1.7 account-schema migration reversed in 1.7.3, frequent breaking/security releases, own ops). Guard: own entity_id + external IDs, pin exact version, transactional onLinkAccount + orphan test, lazy anon minting + ALTCHA/rate-limit, auth replaceable, C02 manage-token receipt stays independent fallback.
   licence/cost: MIT verified 2026-12-27 (primary repo); free self-host in own DB, optional paid infrastructure dashboard; own security updates/ops, no per-user fee | effort M | found 2026-12-27 by worker A
+  relations: RES-007 alternative/complement: Supabase Auth vs own-DB Better Auth in C18/C34, RES-042 ALTCHA guards anonymous minting abuse, RES-014 allkiri Smart-ID badge above Better Auth ladder
+  sources: https://github.com/better-auth/better-auth https://better-auth.com/docs/plugins/anonymous https://dev.to/pawsinside/anonymous-first-auth-with-better-auth-postgres-56ck https://github.com/better-auth/better-auth/blob/main/docs/content/blogs/1-7-account-schema.mdx https://www.devcurator.com/compare/better-auth-vs-clerk/
 
 [RES-007] Supabase | verified | score 85 | code | hosted Postgres platform
   url: https://github.com/supabase/supabase
@@ -679,6 +871,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances IDEE-C18 bake-off and C02: shared register candidate — anonymous insert + public read via RLS, claim identity later, Art-iFact files, realtime, FTS+pgvector; schema in Git, nightly JSON export. Test vs GitHub-Issues register already in C02 cycle 2.
   risk: VERIFIED counter-angle 2026-12-27: free projects pause after ~7 days low activity (warning email ~1wk before, restore window 1yr) and free has no automatic backups — a quiet iDee door could go dark; RLS is non-negotiable: anon/publishable key is public by design, tables without RLS or USING(true) on non-public tables, or service_role key in client, expose everything (independent Dec 2026 audits). Guard: public catalogue table intentionally public-read only, private fields in separate RLS-locked tables/views, insert WITH CHECK constraints, service key server-only, keep-alive activity + nightly export to Git/Drive, Pro/self-host (Docker, min 4GB RAM) exit path. Never gate C02 posting on Supabase choice.
   licence/cost: Apache-2.0 main repo verified 2026-12-27 (components own OSS licences); hosted Free $0: 2 active projects, 500MB DB, 50k MAU, 1GB storage, pauses after ~1 week low activity, no auto backups; Pro from $25/mo never pauses (primary docs + independent Dec 2026 checks) | effort S | found 2026-12-27 by worker A
+  relations: RES-004 hosted DB comparison incl Supabase, RES-010 pgvector inside Supabase Postgres, RES-001 alternative register backend PocketBase
+  sources: https://github.com/supabase/supabase https://supabase.com/docs/guides/platform/free-project-pausing https://startupcredits.fyi/blog/is-supabase-free/ https://releasescan.com/blog/supabase-rls-mistakes https://databaseradar.com/databases/supabase/
 
 [RES-006] Payload CMS | verified | score 73 | code | headless CMS / register backend
   url: https://github.com/payloadcms/payload
@@ -686,6 +880,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances C18/C13 as paper third arm only: code-first Idea/Entity/Art-iFact/Tag/Claim collections with field-level access functions, versions/drafts, localization and admin for moderation lanes — compare schema/access model against Supabase RLS (RES-007) and GitHub-Issues C02 register before any Next.js migration; anonymous create must be proven with draft/private fields hidden, never a gate, never blocks C02 go-live
   risk: VERIFIED counter-angle 2026-12-27: stack mismatch is main cost — iDee is static HTML + serverless JS with no Next/React, Payload 3.x installs inside a Next.js app so adoption = framework migration + own DB/hosting/patching (Cloud closed to new projects); fast velocity with breaking changes inside 3.x minors and a heavy 2026 security-advisory run (independent sources: 38 advisories/12mo to Nov 2026, pre-3.90 exposed) means pin + changelog + migrate:status discipline, never push:true in prod (dev-marker blocks migrations, field rename = drop-and-add without hand migration); no realtime/offline/browser-direct DB, API keys/rate-limit/idempotency are ours, MCP plugin historically exposed collections by default — audit every collection/tool. Figma-owned since Jun 2025, MIT unchanged so far. Guard: schema-in-Git + Postgres/JSON export, anonymous-access test as anon (drafts/private fields), C18 paper comparison first, adopt only if Next chosen for other reasons.
   licence/cost: MIT verified 2026-12-27 on primary repo (not archived, 607 releases); free self-host, no seat/doc/API caps reported; own Node/Next hosting + Postgres/SQLite/Mongo + patching/ops cost; Payload Cloud closed to new projects, Enterprise by quote (independent Dec 2026) | effort M | found 2026-12-27 by worker A
+  relations: RES-007 alternative register backend: Payload access functions in own Next server vs Supabase RLS/PostgREST in C18, RES-005 Mkdirs directory UX could sit on Payload collections; both Next-coupled, RES-001 alternative register backend PocketBase single-file vs Payload Next app
+  sources: https://github.com/payloadcms/payload https://devshot.co/reviews/payload-cms-review https://bejamas.com/stack/cms/payload https://www.buildwithmatija.com/blog/payload-cms-in-production-honest-answers https://socialanimal.dev/blog/directus-vs-payload-vs-supabase-cms-backend-decision-framework-2026/
 
 [RES-005] Mkdirs | verified | score 70 | code | directory starter
   url: https://github.com/MkThingsHQ/mkdirs
@@ -693,6 +889,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Advances IDEE-C19 (throwaway prototype) and C02 UX: fork to steal submission/catalogue/AI-autofill patterns, replace signed-in gating with anonymous-first; not core adoption.
   risk: VERIFIED 2026-12-27: primary repo public, Apache-2.0, created 2026-08-09, 5 commits, 0 releases, not archived; independent sources report no commits since Aug 2026 publication, Next.js 14.2 + beta Auth.js, content in hosted Sanity. Frozen snapshot, signed-in submission model conflicts north star: steal UX/patterns for C19/C02, do not adopt as core, we own upgrades.
   licence/cost: Apache-2.0 verified on primary repo 2026-12-27 (name/logo trademarks excluded); Sanity/Stripe/Resend/AI costs separate | effort M | found 2026-12-27 by worker A
+  relations: RES-019 alternative directory starter, RES-006 alternative register backend
+  sources: https://github.com/MkThingsHQ/mkdirs https://dirstarter.com/compare/mkdirs https://www.ithub.directory/cms-website-builders/mkdirs
 
 [RES-004] Supabase vs Neon vs Turso (free database options) | verified | score - | tool | hosted database
   url: https://dddd.zone/guides/free-databases
@@ -700,6 +898,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: If GitHub-Issues register feels too hacky, Neon/Turso are cheapest shared register; Supabase if we want auth+files bundled. Decide by C02 test, not by brochure. Worker A/B: Supabase hosted is fastest north-star shared register candidate; test vs GitHub-Issues C02.
   risk: Free-tier traps differ: pause vs scale-to-zero vs hard block. Export nightly to Drive/Git whatever we pick.
   licence/cost: Free tiers as above, checked 2026-12-06/20 in sources; re-verify before signup | effort M | found 2026-12-27 by main agent seed
+  relations: 
+  sources: 
 
 [RES-003] Awesome Self-Hosted (meta-directory model) | verified | score - | site | meta-directory / data model precedent
   url: https://awesome.ecosyste.ms/projects/github.com%2Fawesome-selfhosted%2Fawesome-selfhosted
@@ -707,6 +907,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Copy the pattern, not the content: one entity = one structured record, generated views, freshness jobs. This is iDee catalogue + this research register in miniature.
   risk: Their quality bar (4+ months old, maintained) would gate new ideas; for iDee use it for amplification lanes only, never posting.
   licence/cost: List CC-BY-SA-3.0 per source; model is free to imitate | effort M | found 2026-12-27 by main agent seed
+  relations: RES-089 lychee named 2026-12-28 as concrete freshness-job tool for register/seeds (card IDEE-C49); awesome-vitals RES-091 for repo archived/renamed flags
+  sources: 
 
 [RES-002] Meilisearch / Typesense / Pagefind (search trio) | verified | score - | code | search
   url: https://xerj.tech/compare/pagefind-alternatives-2026
@@ -714,6 +916,8 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: C20 two-lane: Pagefind (MIT, ET stemming YES primary docs, chunked static mirror, NO typo tolerance) for full-text + MiniSearch (MIT, fuzzy/prefix/autosuggest) over small fields title/one-liner/needs/aliases for dyslexia-typo lane; Meilisearch (typo rules primary docs, ET tokenization unproven, server ops) only when catalogue size justifies; Typesense GPL-3.0. Zero-result never dead end: did-you-mean + synonyms + post-this-idea via C02. Search is amplification, never door.
   risk: CORRECTED CL12 2026-12-27: Pagefind has NO typo tolerance (some secondary sources wrongly claim it does) so Pagefind-alone fails dyslexia-typo test; ET stemming exists (added 1.5, primary docs table et stemming yes, UI untranslated). MiniSearch/Orama whole-index payload cap needed. Meilisearch split licence MIT/BUSL (secondary), indexing RAM hungry.
   licence/cost: Pagefind MIT, Meilisearch MIT core, Typesense GPL-3.0 (per comparison checked Dec 2026) | effort S | found 2026-12-27 by main agent seed
+  relations: 
+  sources: https://pagefind.app/docs/multilingual/ https://github.com/Pagefind/pagefind https://github.com/lucaong/minisearch https://meilisearch.dev/docs/capabilities/full_text_search/relevancy/typo_tolerance_settings
 
 [RES-001] PocketBase | verified | score - | code | backend/database
   url: https://github.com/pocketbase/pocketbase
@@ -721,3 +925,5 @@ iDee LEIUD - research register raw text, generated 2026-12-29 02:38 EET
   idee_use: Fastest own register backend on a small VPS later; prototype entity/artifact collections in an afternoon. Compare vs GitHub-Issues register (C02).
   risk: CONFIRMED counter-angle 2026-12-27: GitHub repo archived 2026-10-26, last GitHub release v0.40.6, no maintained GitHub mirror; project alive at maintainer site (quoted in sources: https://ganigeorgiev.com/pocketbase), v0.42.3 reported Nov 2026, still MIT + pre-1.0. Guard: pin/fetch from new home only, checksum, keep JSON export; prototype/node not sole register until C02 bake-off (C18).
   licence/cost: MIT, free self-host (verified in search result 2026-12-27) | effort S | found 2026-12-27 by main agent seed
+  relations: 
+  sources: https://github.com/pocketbase/pocketbase https://news.sulat.com/2026/11/29/pocketbase-github-move/ https://www.solosoft.dev/post/pocketbase-left-github-measured-migration/
