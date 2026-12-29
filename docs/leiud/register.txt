@@ -1,5 +1,5 @@
-iDee LEIUD - research register raw text, generated 2026-12-29 16:28 EET
-109 entries: dead 1, inbox 20, parked 1, verified 87
+iDee LEIUD - research register raw text, generated 2026-12-29 17:28 EET
+109 entries: dead 1, inbox 19, parked 1, verified 88
 
 [RES-109] sTARTUp Day + sTARTUp Pitching (Tartu) | verified | score 64 | site | Estonia startup festival / pitching
   url: https://www.startupday.ee/program/pitching
@@ -334,14 +334,14 @@ iDee LEIUD - research register raw text, generated 2026-12-29 16:28 EET
   relations: RES-026 OpenVC = investor discovery; Open Collective = sponsor money actually held by host with public ledger — different lanes in C21/C10, RES-083 OCF host dissolution 2024 = Cohost lesson in money lane: platform/host sunset + exit terms stated before money moves
   sources: https://oscollective.org/projects/ https://github.com/lxcardoza993/awesome-oss-sponsorship/blob/HEAD/docs/open-collective.md https://www.opensourceeurope.org/docs/getting-started/how-to-apply/ https://www.oceurope.org/faq https://en.wikipedia.org/wiki/Open_Collective https://goodkeep.org/blog/open-collective-foundation-alternatives
 
-[RES-072] IIIF Presentation manifests + Mirador/Universal Viewer | inbox | score 69 | tool | Art-iFact gallery / manifest / annotation
+[RES-072] IIIF Presentation manifests + Mirador/Universal Viewer | verified | score 73 | tool | Art-iFact gallery / manifest / annotation
   url: https://training.iiif.io/intro-to-iiif/UNIVERSAL_VIEWER_AND_MIRADOR.html
   why: Museum/library standard: one JSON manifest per object (label/summary/metadata/rights/canvases in order) opens in any IIIF viewer; Mirador (Stanford/Harvard, ~2 dozen contributors) adds annotation + side-by-side comparison of objects from different institutions, Universal Viewer open source via npm; collections nest like channels.
   idee_use: Advances C13/C03 later: generate a IIIF Presentation manifest per idea passport with image/document Art-iFacts so galleries, schools and other catalogues can embed/compare iDee artifacts in Mirador/UV without iDee building a viewer; rights field per artifact, annotation lane for evidence marks.
-  risk: COUNTER 2026-12-28: GLAM-heavy standard (canvas/range/annotation vocabulary) is overkill for a text-first idea card and viewer bundles are heavy for phone/dyslexia-first pages; manifests go stale if generated copies diverge from register; image CORS/rights mistakes expose or break artifacts. Guard: generated-from-export only (C11 pattern), list/table passport stays primary, manifest is an extra lane for media-rich Art-iFacts, never blocks C02.
-  licence/cost: Universal Viewer open source (IIIF training page); Mirador/spec licence not fetched this run; cost is generating manifests + CORS image hosting, no per-object fee known - stays inbox until licence checked | effort M | found 2026-12-28 by hourly scout
+  risk: VERIFIED counter 2026-12-29: GLAM-heavy standard (canvas/range/annotation vocabulary, language maps, rights-vocabulary constraint) is overkill for a text-first idea card; community survey: technical nature/steep learning curve + time are top adoption barriers, smaller institutions find setup/reuse complex; IIIF deliberately carries no semantics about subject (labels only) so passport data must stay canonical in iDee; viewer bundles heavy for phone/dyslexia-first pages, Mirador 4 needs MUI 9 (pin version, CDN latest may cross majors), manifests go stale if generated copies diverge, image CORS/rights mistakes expose or break artifacts. Guard: generated-from-export only (C11 pattern), list/table passport stays primary, manifest is an extra lane for media-rich Art-iFacts, never blocks C02.
+  licence/cost: Mirador Apache-2.0 verified primary 2026-12-29 (ProjectMirador org: mirador Apache-2.0, updated 2026-12-18, not archived; v4.3.0 reported Oct 2026 independent); IIIF Presentation 3.0 spec free to implement (rights field = one CC/RightsStatements.org URI, requiredStatement = attribution viewer must display); cost is generating manifests + CORS image hosting, no per-object fee | effort M | found 2026-12-28 by hourly scout
   relations: RES-071 IIIF collection/manifest vs Are.na channel/block; both nestable collections, IIIF adds rights+canvas order, RES-067 SWHID cites code bytes; IIIF manifest cites media object+order+rights - pair in ids/passport
-  sources: https://training.iiif.io/intro-to-iiif/UNIVERSAL_VIEWER_AND_MIRADOR.html https://digitalhumanities.fas.harvard.edu/news/hacking-mirador/
+  sources: https://training.iiif.io/intro-to-iiif/UNIVERSAL_VIEWER_AND_MIRADOR.html https://digitalhumanities.fas.harvard.edu/news/hacking-mirador/ https://github.com/ProjectMirador https://hysenlabs.com/projects/projectmirador-mirador https://julsraemy.ch/prezi/iiif-la-surveyreport.html
 
 [RES-071] Are.na (blocks, channels, connecting) | verified | score 73 | site | Art-iFact graph / collections / connect-not-like
   url: https://www.are.na/developers/explore

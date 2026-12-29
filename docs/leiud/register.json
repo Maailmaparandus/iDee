@@ -3028,7 +3028,7 @@
   },
   {
    "category": "Art-iFact gallery / manifest / annotation",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "M",
    "found_at": "2026-12-28",
    "found_by": "hourly scout",
@@ -3037,13 +3037,18 @@
      "at": "2026-12-28",
      "by": "hourly scout angle11",
      "note": "Keep: manifest-per-artifact + any-viewer + compare/annotate. Advance now: added inbox score_total 69 (use18+cool16+novel12+reuse12+alive8+evidence8-risk5); licence not fetched so NOT verified. Advance next: Mirador/spec licence + one seed manifest opened in a viewer. Risk+guard: heavy GLAM vocabulary; generated lane only, never blocks C02."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16",
+     "note": "Keep: manifest-per-artifact + any-viewer compare/annotate + rights/requiredStatement split. Advance now: inbox->verified score_total 69->73 (use18+cool16+novel12+reuse12+alive10+evidence10-risk5); primary ProjectMirador Apache-2.0 updated 2026-12-18 + independent licence/aliveness + survey counter (complexity/learning curve). Advance next: one seed manifest generated from C11 export opened in Mirador, only when a media-rich Art-iFact exists. Risk+guard: GLAM vocabulary/no semantics/heavy viewer; generated lane only, passport canonical, never blocks C02."
     }
    ],
    "id": "RES-072",
    "idee_use": "Advances C13/C03 later: generate a IIIF Presentation manifest per idea passport with image/document Art-iFacts so galleries, schools and other catalogues can embed/compare iDee artifacts in Mirador/UV without iDee building a viewer; rights field per artifact, annotation lane for evidence marks.",
    "kind": "tool",
-   "last_verified": "2026-12-28",
-   "license_or_cost": "Universal Viewer open source (IIIF training page); Mirador/spec licence not fetched this run; cost is generating manifests + CORS image hosting, no per-object fee known - stays inbox until licence checked",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Mirador Apache-2.0 verified primary 2026-12-29 (ProjectMirador org: mirador Apache-2.0, updated 2026-12-18, not archived; v4.3.0 reported Oct 2026 independent); IIIF Presentation 3.0 spec free to implement (rights field = one CC/RightsStatements.org URI, requiredStatement = attribution viewer must display); cost is generating manifests + CORS image hosting, no per-object fee",
    "name": "IIIF Presentation manifests + Mirador/Universal Viewer",
    "relations": [
     {
@@ -3055,15 +3060,18 @@
      "rel": "SWHID cites code bytes; IIIF manifest cites media object+order+rights - pair in ids/passport"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: GLAM-heavy standard (canvas/range/annotation vocabulary) is overkill for a text-first idea card and viewer bundles are heavy for phone/dyslexia-first pages; manifests go stale if generated copies diverge from register; image CORS/rights mistakes expose or break artifacts. Guard: generated-from-export only (C11 pattern), list/table passport stays primary, manifest is an extra lane for media-rich Art-iFacts, never blocks C02.",
+   "risk_counter": "VERIFIED counter 2026-12-29: GLAM-heavy standard (canvas/range/annotation vocabulary, language maps, rights-vocabulary constraint) is overkill for a text-first idea card; community survey: technical nature/steep learning curve + time are top adoption barriers, smaller institutions find setup/reuse complex; IIIF deliberately carries no semantics about subject (labels only) so passport data must stay canonical in iDee; viewer bundles heavy for phone/dyslexia-first pages, Mirador 4 needs MUI 9 (pin version, CDN latest may cross majors), manifests go stale if generated copies diverge, image CORS/rights mistakes expose or break artifacts. Guard: generated-from-export only (C11 pattern), list/table passport stays primary, manifest is an extra lane for media-rich Art-iFacts, never blocks C02.",
    "score_1_5": 4,
-   "score_total": 69,
+   "score_total": 73,
    "source_url": "https://training.iiif.io/intro-to-iiif/UNIVERSAL_VIEWER_AND_MIRADOR.html",
    "sources": [
     "https://training.iiif.io/intro-to-iiif/UNIVERSAL_VIEWER_AND_MIRADOR.html",
-    "https://digitalhumanities.fas.harvard.edu/news/hacking-mirador/"
+    "https://digitalhumanities.fas.harvard.edu/news/hacking-mirador/",
+    "https://github.com/ProjectMirador",
+    "https://hysenlabs.com/projects/projectmirador-mirador",
+    "https://julsraemy.ch/prezi/iiif-la-surveyreport.html"
    ],
-   "status": "inbox",
+   "status": "verified",
    "url": "https://training.iiif.io/intro-to-iiif/UNIVERSAL_VIEWER_AND_MIRADOR.html",
    "why_cool": "Museum/library standard: one JSON manifest per object (label/summary/metadata/rights/canvases in order) opens in any IIIF viewer; Mirador (Stanford/Harvard, ~2 dozen contributors) adds annotation + side-by-side comparison of objects from different institutions, Universal Viewer open source via npm; collections nest like channels."
   },
