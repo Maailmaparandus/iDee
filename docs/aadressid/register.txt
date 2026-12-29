@@ -3,7 +3,7 @@ linnapea.ee | Linnapea.ee – Koosloome ja Vastutuse Portaal | 200 | omanik teat
 jumalale.ee | Piibel — 33 tõlget | 200 | omanik teatas
 kriminaalpolitsei.ee | Kriminaal!Politsei! | 200 | omanik teatas
 arvutiministeerium.ee | Arvutiministeerium | 200 | omanik teatas
-idee.ee | idee.ee | 200 | kontrollitud, omand teadmata
+idee.ee | idee.ee | 200 | elus kontrollitud, omand teadmata
 patt.ee |  | HTTPS ei vastanud täna | omanik teatas
 sihtasutus.ee |  | HTTPS ei vastanud täna | omanik teatas
 MCP vabad 2026-12-29: ee.startupideas/*, io.github.maailmaparandus/*

@@ -16,7 +16,7 @@ domains=[
  ("jumalale.ee","Piibel — 33 tõlget","200","omanik teatas"),
  ("kriminaalpolitsei.ee","Kriminaal!Politsei!","200","omanik teatas"),
  ("arvutiministeerium.ee","Arvutiministeerium","200","omanik teatas"),
- ("idee.ee","idee.ee","200","kontrollitud, omand teadmata"),
+ ("idee.ee","idee.ee","200","elus kontrollitud, omand teadmata"),
  ("patt.ee","","HTTPS ei vastanud täna","omanik teatas"),
  ("sihtasutus.ee","","HTTPS ei vastanud täna","omanik teatas"),
 ]
@@ -39,24 +39,24 @@ versions=" · ".join([f'<a href="vana-v{i}.html">v{i}</a>' for i in range(1,VERS
 page=f"""<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Aadresside arhitektuur — domeenid ja namespace</title>
 <style>body{{font-family:system-ui,sans-serif;font-size:15.5px;line-height:1.5;letter-spacing:.01em;margin:0;padding:10px 14px;max-width:none}}
-h1{{font-size:22px;margin:2px 0}}h2{{font-size:18px;margin:14px 0 4px}}p,li{{max-width:72ch}}
+h1{{font-size:22px;margin:2px 0}}h2{{font-size:18px;margin:14px 0 4px}}p,li{{max-width:65ch}}
 .cols{{columns:2;column-gap:28px}}@media(max-width:800px){{.cols{{columns:1}}}}
 section{{break-inside:avoid;border:1px solid #bbb;border-radius:8px;padding:8px 12px;margin:0 0 10px}}
 code{{background:#eee;padding:0 3px}}table{{border-collapse:collapse}}td,th{{border:1px solid #ccc;padding:3px 7px;text-align:left}}
-.big{{font-size:19px;line-height:1.6}}input,button{{font-size:15px;padding:5px}}</style></head><body>
+.big{{font-size:19px;line-height:1.6}}.big h1{{font-size:26px}}.big h2{{font-size:21px}}.big input,.big button{{font-size:18px}}table{{width:100%}}td,th{{overflow-wrap:anywhere}}input,button{{font-size:15px;padding:5px}}</style></head><body>
 <header><h1>Aadresside arhitektuur</h1>
 <p>Versioon {VERSION} · uuendusi {VERSION} · {NOW} · <a href="https://idee-varavad-eesti1.vercel.app/">Väravate kataloog</a> · <a href="https://idee-varavad-kasutus-eesti1.vercel.app/">Väravate kasutus</a> · <a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a> · <button onclick="document.body.classList.toggle('big')">Suur kiri</button></p></header>
 <div class="cols">
 <section><h2>Mis on ee.startupideas/varavad</h2>
 <p>See on MCP registri nimi kahes osas. <b>Vasak pool</b> <code>ee.startupideas</code> on startupideas.ee domeen tagurpidi kirjutatuna. Selle saad ainult siis, kui tõestad domeeni kontrolli: DNS TXT kirje või fail <code>https://startupideas.ee/.well-known/mcp-registry-auth</code>. <b>Parem pool</b> <code>varavad</code> on vaba valik, rakenduse nimi.</p>
-<p>Nimi valitakse <code>server.json</code> failis enne avaldamist ja see on <b>püsiv, ümber nimetada ei saa</b>. Alternatiiv GitHubi kaudu: <code>io.github.maailmaparandus/varavad</code>, tõestus on GitHubi konto. Domeeninimi on püsivam, sest GitHubi nimi võib muutuda, domeen on meie oma.</p>
-<p><b>Kontrollitud {NOW} ametliku registri API-st:</b> <code>ee.startupideas/*</code> vaba, <code>io.github.maailmaparandus/*</code> vaba, otsingud startupideas ja varavad andsid 0 kirjet. Vaba täna ei tähenda vaba homme, nimi tasub varakult ära võtta.</p></section>
+<p>Nimi valitakse <code>server.json</code> failis enne avaldamist ja see on <b>püsiv, ümber nimetada ei saa</b>. Alternatiiv GitHubi kaudu: <code>io.github.maailmaparandus/varavad</code>, tõestus on GitHubi konto. Domeeninimi on püsivam, sest GitHubi nimi võib muutuda, domeen on omaniku teatatud meie oma.</p>
+<p><b>Kontrollitud {NOW} ametliku registri API-st:</b> <code>ee.startupideas/*</code> ja <code>io.github.maailmaparandus/*</code> otsing andis 0 kirjet; see ei garanteeri, et nimi on vaba, aga keegi pole selle all veel avaldanud. Nimi tasub varakult ära võtta.</p></section>
 
 <section><h2>Nimekontrollija: vaata ise, mis olemas on</h2>
 <p>Registri nimed on avalikud: <code>registry.modelcontextprotocol.io/v0/servers?search=...</code>. APIs.guru nimekiri: apis.guru. Euroopa kataloogid: data.europa.eu. Allolev kast küsib MCP registrit elusalt:</p>
-<p><input id="q" value="ee.startupideas" size="28"> <button onclick="check()">Kontrolli nime</button></p>
+<p><label for="q">Nimi</label> <input id="q" value="ee.startupideas" size="28"> <button onclick="check()">Kontrolli nime</button></p>
 <p id="res">Tulemus tuleb siia. Kui brauser päringut ei luba, ava registri API aadress otse.</p>
-<script>async function check(){{const q=document.getElementById('q').value.trim();const r=document.getElementById('res');r.textContent='Küsin registrit...';try{{const a=await fetch('https://registry.modelcontextprotocol.io/v0/servers?search='+encodeURIComponent(q)+'&limit=10');const j=await a.json();const n=(j.servers||[]).length;r.textContent=n===0?('Vaba: "'+q+'" all kirjeid ei ole ('+new Date().toISOString().slice(0,10)+').'):('Leitud '+n+' kirjet: '+j.servers.map(s=>s.server?s.server.name:s.name).join(', '));}}catch(e){{r.textContent='Päring ei õnnestunud brauserist. Ava otse: registry.modelcontextprotocol.io/v0/servers?search='+q;}}}}</script>
+<script>async function check(){{const q=document.getElementById('q').value.trim();const r=document.getElementById('res');if(!q){{r.textContent='Kirjuta nimi kõigepealt.';return;}}r.textContent='Küsin registrit...';try{{const a=await fetch('https://registry.modelcontextprotocol.io/v0/servers?search='+encodeURIComponent(q)+'&limit=100');if(!a.ok)throw new Error(a.status);const j=await a.json();if(!Array.isArray(j.servers))throw new Error('shape');const names=j.servers.map(s=>(s.server&&s.server.name)||s.name).filter(Boolean);const exact=names.filter(n=>n===q||n.startsWith(q+'/'));r.textContent=exact.length?('Leitud '+exact.length+' kirjet selle nime all: '+exact.join(', ')):('Selle nime all kirjeid ei leitud ('+new Date().toISOString().slice(0,10)+'). See ei garanteeri, et nimi on vaba.');}}catch(e){{r.textContent='Päring ei õnnestunud brauserist. Ava otse registri API: registry.modelcontextprotocol.io/v0/servers?search='+encodeURIComponent(q);}}}}document.getElementById('q').addEventListener('keydown',e=>{{if(e.key==='Enter')check();}});</script>
 </section>
 
 <section><h2>Domeenide inventuur {NOW}</h2>
@@ -66,7 +66,7 @@ code{{background:#eee;padding:0 3px}}table{{border-collapse:collapse}}td,th{{bor
 <section><h2>Aadressiskeem: riigid, maakonnad, partnerid</h2>
 <p>Üks reegel igal pool: <code>ee.&lt;domeen&gt;/&lt;rakendus&gt;</code>. Näited: <code>ee.linnapea/portal</code>, <code>ee.arvutiministeerium/varavad</code>, <code>ee.jumalale/piibel</code>.</p>
 <p><b>Teised riigid:</b> iga riigi portaal saab oma aadressiruumi kas domeeniga, näiteks <code>lv.linnapea/portal</code> kui domeen on olemas, või ühe domeeni all <code>ee.startupideas/lv-portal</code>. Riigikood ees hoiab nimed lahus ja sorteeritavana. Partner riigis saab alamruumi meie reeglite all, näiteks <code>ee.startupideas/lv-partner-portal</code>, ja hiljem oma domeeniga oma ruumi, vana nimi jääb aliasena alles.</p>
-<p><b>Eesti maakonnad</b> (15), näide linnapea.ee all:</p><ul>{county_rows}</ul>
+<p><b>Eesti maakonnad</b> (15), ettepanek linnapea.ee all, olemasolu ei ole kontrollitud:</p><ul>{county_rows}</ul>
 <p><b>Reeglid:</b> nimi on unikaalne ja püsiv, ümber ei nimetata; muutus käib alias/ümbersuunamise kihiga, vana aadress töötab edasi. Reserveeri nimi varakult, üks kanooniline aadress, litsents ja kontakt kirjes, versioon kirje sees. Partner saab nime ainult kokkuleppel ja reeglitega, mitte vabalt.</p></section>
 
 <section><h2>Hajutatud uksed: üks ei kuku kõike</h2>
