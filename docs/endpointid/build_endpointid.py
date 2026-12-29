@@ -113,7 +113,7 @@ vf.write_text(str(VERSION))
 def esc(x): return html.escape(str(x if x is not None else ""))
 cards=""
 for e in eps:
-    cards+=f"""<article class="card" data-status="{e['status']}" data-text="{esc((e['name']+' '+e['namespace_draft']+' '+e['english_alias']+' '+e['description']+' '+' '.join(e['tools_draft'])).lower())}">
+    cards+=f"""<article class="card" data-status="{e['status']}" data-text="{esc((e['name']+' '+e['status']+' '+e['namespace_draft']+' '+e['english_alias']+' '+e['description']+' '+' '.join(e['tools_draft'])+' '+e['licence_draft']+' '+(e['url'] or '')).lower())}">
 <h3>{esc(e['name'])} <span class="tag">{e['status']}</span></h3>
 <p><code>{esc(e['namespace_draft'])}</code> · alias <code>{esc(e['english_alias'])}</code> · profiil {e['profile_completeness_pct']}% · publish-ready draft: {'jah' if e['publish_ready_draft'] else 'ei'}</p>
 <p>{esc(e['description'])}</p>
@@ -131,25 +131,28 @@ versions=" · ".join([f'<a href="vana-v{i}.html">v{i}</a>' for i in range(1,VERS
 page=f"""<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Endpointide tehas — profiilid ja IP/DNS kaardid</title>
 <style>body{{font-family:system-ui,sans-serif;font-size:15.5px;line-height:1.5;letter-spacing:.01em;margin:0;padding:12px;background:#fff;color:#111}}
-header{{border-bottom:2px solid #111;padding-bottom:6px}} .grid{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}@media(max-width:800px){{.grid{{grid-template-columns:1fr}}}}
+header{{border-bottom:2px solid #111;padding-bottom:4px}} h1{{font-size:1.45em;margin:0}} header p{{margin:3px 0}} :focus{{outline:3px solid #005fcc}} .grid{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}@media(max-width:800px){{.grid{{grid-template-columns:1fr}}}}
 .card{{border:1px solid #bbb;border-radius:8px;padding:10px}} .tag{{background:#e8eef7;border-radius:4px;padding:1px 6px}} pre{{white-space:pre-wrap;word-break:break-word;font-size:12.5px}}
 button,input{{font-size:16px;padding:6px 10px;margin:2px}} .big{{font-size:19px;line-height:1.65}}</style></head><body>
 <header><h1>Endpointide tehas</h1><p>Versioon {VERSION} · uuendusi {VERSION} · {now} EET · {versions}</p>
 <p>{len(eps)} endpointi: elus {cnt['live']} · mustand {cnt['draft']} · planeeritud {cnt['planned']} · publish-ready draft {reg['publish_ready_draft']}. Registrisse veel EI avaldata — avaldame kui paigas, eesmärk enne aastavahetust 2026-12-31.</p>
 <nav><a href="https://idee-varavad-eesti1.vercel.app/">Väravate kataloog</a> · <a href="https://idee-varavad-kasutus-eesti1.vercel.app/">Kasutus</a> · <a href="https://idee-aadressid-eesti1.vercel.app/">Aadressid</a> · <a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a></nav>
-<p><input id="q" placeholder="Otsi endpointi, tööriista, ASN, domeeni" size="38">
+<p><label>Otsing <input id="q" aria-label="Otsing" placeholder="Otsi endpointi, tööriista, ASN, domeeni" size="30"></label>
 <button data-f="all">Kõik</button><button data-f="live">Elus</button><button data-f="draft">Mustand</button><button data-f="planned">Planeeritud</button><button data-f="ip">IP/DNS</button>
-<button id="big">Suur kiri</button> <span id="count"></span></p></header>
-<section><h2>Uusaasta plaan ja omaniku klikid</h2><pre>{esc(json.dumps(reg['new_year_plan'],ensure_ascii=False,indent=1))}</pre></section>
-<section><h2>Endpointide profiilid</h2><div class="grid" id="grid">{cards}</div></section>
-<section><h2>IP/DNS kaardid — 35 väravat</h2><p>Passiivne avalik: DoH A/AAAA, PTR, ASN/RDAP, TLS SAN seotud domeenid. Katte: {esc(ipcov)}. SORM ainult avalik dokumenteeritud info, süüdistust ei ole.</p>
+<button id="big">Suur kiri</button> <button id="clear">Tühjenda</button> <span id="count" aria-live="polite"></span></p><p id="zero" hidden>Tulemusi ei ole. Proovi teist sõna või tühjenda otsing.</p></header>
+<details><summary>Uusaasta plaan ja omaniku klikid</summary><pre>{esc(json.dumps(reg['new_year_plan'],ensure_ascii=False,indent=1))}</pre></details>
+<section id="epsec"><h2>Endpointide profiilid</h2><div class="grid" id="grid">{cards}</div></section>
+<section id="ipsec"><h2>IP/DNS kaardid — 35 väravat</h2><p>Passiivne avalik: DoH A/AAAA, PTR, ASN/RDAP, TLS SAN seotud domeenid. Katte: {esc(ipcov)}. SORM ainult avalik dokumenteeritud info, süüdistust ei ole.</p>
 <div class="grid" id="ipgrid">{iprows}</div></section>
-<p id="zero" hidden>Tulemusi ei ole. Proovi teist sõna või tühjenda otsing.</p>
 <script>
 const q=document.getElementById('q');let f='all';
-function run(){{let n=0;document.querySelectorAll('.card').forEach(c=>{{const ok=(f=='all'||c.dataset.status==f)&&(!q.value||c.dataset.text.includes(q.value.toLowerCase()));c.style.display=ok?'':'none';if(ok)n++}});
-document.getElementById('count').textContent=n+' kaarti';document.getElementById('zero').hidden=n>0}}
-q.oninput=run;document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{{f=b.dataset.f;run()}});
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/õ/g,'o').replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u');
+function run(){{let n=0,ne=0,ni=0;const toks=fold(q.value.trim()).split(/\s+/).filter(Boolean);
+document.querySelectorAll('.card').forEach(c=>{{const txt=fold(c.dataset.text);const ok=(f=='all'||c.dataset.status==f)&&toks.every(t=>txt.includes(t));c.style.display=ok?'':'none';if(ok){{n++;if(c.dataset.status=='ip')ni++;else ne++}}}});
+document.getElementById('count').textContent=n+' kaarti ('+ne+' endpointi + '+ni+' IP/DNS)';document.getElementById('zero').hidden=n>0;
+document.getElementById('epsec').style.display=ne?'':'none';document.getElementById('ipsec').style.display=ni?'':'none'}}
+q.oninput=run;document.querySelectorAll('[data-f]').forEach(b=>{{b.setAttribute('aria-pressed',b.dataset.f=='all');b.onclick=()=>{{f=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x==b));run()}}}});
+document.getElementById('clear').onclick=()=>{{q.value='';f='all';run()}};
 document.getElementById('big').onclick=()=>document.body.classList.toggle('big');run();
 </script></body></html>"""
 (OUT/"index.html").write_text(page,encoding="utf-8")

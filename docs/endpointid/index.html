@@ -1,16 +1,16 @@
 <!doctype html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Endpointide tehas — profiilid ja IP/DNS kaardid</title>
 <style>body{font-family:system-ui,sans-serif;font-size:15.5px;line-height:1.5;letter-spacing:.01em;margin:0;padding:12px;background:#fff;color:#111}
-header{border-bottom:2px solid #111;padding-bottom:6px} .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:800px){.grid{grid-template-columns:1fr}}
+header{border-bottom:2px solid #111;padding-bottom:4px} h1{font-size:1.45em;margin:0} header p{margin:3px 0} :focus{outline:3px solid #005fcc} .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:800px){.grid{grid-template-columns:1fr}}
 .card{border:1px solid #bbb;border-radius:8px;padding:10px} .tag{background:#e8eef7;border-radius:4px;padding:1px 6px} pre{white-space:pre-wrap;word-break:break-word;font-size:12.5px}
 button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;line-height:1.65}</style></head><body>
-<header><h1>Endpointide tehas</h1><p>Versioon 1 · uuendusi 1 · 2026-12-29 12:52 EET · v1 praegune</p>
+<header><h1>Endpointide tehas</h1><p>Versioon 2 · uuendusi 2 · 2026-12-29 12:55 EET · <a href="vana-v1.html">v1</a> · v2 praegune</p>
 <p>57 endpointi: elus 18 · mustand 14 · planeeritud 25 · publish-ready draft 18. Registrisse veel EI avaldata — avaldame kui paigas, eesmärk enne aastavahetust 2026-12-31.</p>
 <nav><a href="https://idee-varavad-eesti1.vercel.app/">Väravate kataloog</a> · <a href="https://idee-varavad-kasutus-eesti1.vercel.app/">Kasutus</a> · <a href="https://idee-aadressid-eesti1.vercel.app/">Aadressid</a> · <a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a></nav>
-<p><input id="q" placeholder="Otsi endpointi, tööriista, ASN, domeeni" size="38">
+<p><label>Otsing <input id="q" aria-label="Otsing" placeholder="Otsi endpointi, tööriista, ASN, domeeni" size="30"></label>
 <button data-f="all">Kõik</button><button data-f="live">Elus</button><button data-f="draft">Mustand</button><button data-f="planned">Planeeritud</button><button data-f="ip">IP/DNS</button>
-<button id="big">Suur kiri</button> <span id="count"></span></p></header>
-<section><h2>Uusaasta plaan ja omaniku klikid</h2><pre>{
+<button id="big">Suur kiri</button> <button id="clear">Tühjenda</button> <span id="count" aria-live="polite"></span></p><p id="zero" hidden>Tulemusi ei ole. Proovi teist sõna või tühjenda otsing.</p></header>
+<details><summary>Uusaasta plaan ja omaniku klikid</summary><pre>{
  &quot;by_2026_12_31&quot;: [
   &quot;nimed valitud (varavad vs data-gates otsus)&quot;,
   &quot;compare_gates+audit_gate lisatud&quot;,
@@ -25,8 +25,8 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;mcp-publisher login kinnitus avaldamisel&quot;,
   &quot;ATV organisatsioon (eraldi tee)&quot;
  ]
-}</pre></section>
-<section><h2>Endpointide profiilid</h2><div class="grid" id="grid"><article class="card" data-status="live" data-text="väravate kataloog ee.startupideas/varavad ee.startupideas/data-gates 35 väravat süvamaatriksiga search_gates get_gate list_access_cards">
+}</pre></details>
+<section id="epsec"><h2>Endpointide profiilid</h2><div class="grid" id="grid"><article class="card" data-status="live" data-text="väravate kataloog live ee.startupideas/varavad ee.startupideas/data-gates 35 väravat süvamaatriksiga search_gates get_gate list_access_cards cc by 4.0 (ettepanek, omanik kinnitab) https://idee-varavad-eesti1.vercel.app/">
 <h3>Väravate kataloog <span class="tag">live</span></h3>
 <p><code>ee.startupideas/varavad</code> · alias <code>ee.startupideas/data-gates</code> · profiil 100% · publish-ready draft: jah</p>
 <p>35 väravat süvamaatriksiga</p>
@@ -70,7 +70,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   ]
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="väravate kasutus ee.startupideas/varavad-kasutus ee.startupideas/gate-usage kasutus/saada/säilita/hosting gate_usage send_routes save_priority">
+}</pre></details></article><article class="card" data-status="live" data-text="väravate kasutus live ee.startupideas/varavad-kasutus ee.startupideas/gate-usage kasutus/saada/säilita/hosting gate_usage send_routes save_priority cc by 4.0 (ettepanek, omanik kinnitab) https://idee-varavad-kasutus-eesti1.vercel.app/">
 <h3>Väravate kasutus <span class="tag">live</span></h3>
 <p><code>ee.startupideas/varavad-kasutus</code> · alias <code>ee.startupideas/gate-usage</code> · profiil 89% · publish-ready draft: jah</p>
 <p>kasutus/saada/säilita/hosting</p>
@@ -109,7 +109,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="aadresside arhitektuur ee.startupideas/aadressid ee.startupideas/addresses namespace/domeenid/maakonnad check_name list_domains county_scheme">
+}</pre></details></article><article class="card" data-status="live" data-text="aadresside arhitektuur live ee.startupideas/aadressid ee.startupideas/addresses namespace/domeenid/maakonnad check_name list_domains county_scheme cc by 4.0 (ettepanek, omanik kinnitab) https://idee-aadressid-eesti1.vercel.app/">
 <h3>Aadresside arhitektuur <span class="tag">live</span></h3>
 <p><code>ee.startupideas/aadressid</code> · alias <code>ee.startupideas/addresses</code> · profiil 89% · publish-ready draft: jah</p>
 <p>namespace/domeenid/maakonnad</p>
@@ -148,7 +148,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="süvauuringud ee.startupideas/uuringud ee.startupideas/deep-research deep research lineage 18 jooksu search_runs get_cluster lineage">
+}</pre></details></article><article class="card" data-status="live" data-text="süvauuringud live ee.startupideas/uuringud ee.startupideas/deep-research deep research lineage 18 jooksu search_runs get_cluster lineage cc by 4.0 (ettepanek, omanik kinnitab) https://idee-uuringud-eesti1.vercel.app/">
 <h3>Süvauuringud <span class="tag">live</span></h3>
 <p><code>ee.startupideas/uuringud</code> · alias <code>ee.startupideas/deep-research</code> · profiil 89% · publish-ready draft: jah</p>
 <p>deep research lineage 18 jooksu</p>
@@ -187,7 +187,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="leiud / research register ee.startupideas/leiud ee.startupideas/research 109 research kirjet search_research get_entry">
+}</pre></details></article><article class="card" data-status="live" data-text="leiud / research register live ee.startupideas/leiud ee.startupideas/research 109 research kirjet search_research get_entry cc by 4.0 (ettepanek, omanik kinnitab) https://idee-leiud-eesti1.vercel.app/">
 <h3>Leiud / research register <span class="tag">live</span></h3>
 <p><code>ee.startupideas/leiud</code> · alias <code>ee.startupideas/research</code> · profiil 89% · publish-ready draft: jah</p>
 <p>109 research kirjet</p>
@@ -225,7 +225,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="lõimed ee.startupideas/loimed ee.startupideas/threads thread logid/tulemused list_threads get_thread">
+}</pre></details></article><article class="card" data-status="live" data-text="lõimed live ee.startupideas/loimed ee.startupideas/threads thread logid/tulemused list_threads get_thread cc by 4.0 (ettepanek, omanik kinnitab) https://idee-loimed-eesti1.vercel.app/">
 <h3>Lõimed <span class="tag">live</span></h3>
 <p><code>ee.startupideas/loimed</code> · alias <code>ee.startupideas/threads</code> · profiil 89% · publish-ready draft: jah</p>
 <p>thread logid/tulemused</p>
@@ -263,7 +263,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="info koondleht ee.startupideas/info ee.startupideas/info-hub kõik lehed + paremaks list_pages paremaks_board">
+}</pre></details></article><article class="card" data-status="live" data-text="info koondleht live ee.startupideas/info ee.startupideas/info-hub kõik lehed + paremaks list_pages paremaks_board cc by 4.0 (ettepanek, omanik kinnitab) https://idee-info-eesti1.vercel.app/">
 <h3>Info koondleht <span class="tag">live</span></h3>
 <p><code>ee.startupideas/info</code> · alias <code>ee.startupideas/info-hub</code> · profiil 89% · publish-ready draft: jah</p>
 <p>kõik lehed + paremaks</p>
@@ -301,7 +301,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="tere uus ai ee.startupideas/tere ee.startupideas/incoming-ai taustakiri q1-q50 dossier questions">
+}</pre></details></article><article class="card" data-status="live" data-text="tere uus ai live ee.startupideas/tere ee.startupideas/incoming-ai taustakiri q1-q50 dossier questions cc by 4.0 (ettepanek, omanik kinnitab) https://idee-tere-eesti1.vercel.app/">
 <h3>Tere uus AI <span class="tag">live</span></h3>
 <p><code>ee.startupideas/tere</code> · alias <code>ee.startupideas/incoming-ai</code> · profiil 89% · publish-ready draft: jah</p>
 <p>taustakiri Q1-Q50</p>
@@ -339,7 +339,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="ligipääsuteed ja radarid ee.startupideas/ligipaas ee.startupideas/access-radars 11 radarit, ligipääsutasemed list_radars access_levels">
+}</pre></details></article><article class="card" data-status="live" data-text="ligipääsuteed ja radarid live ee.startupideas/ligipaas ee.startupideas/access-radars 11 radarit, ligipääsutasemed list_radars access_levels cc by 4.0 (ettepanek, omanik kinnitab) https://idee-ligipaas-eesti1.vercel.app/">
 <h3>Ligipääsuteed ja radarid <span class="tag">live</span></h3>
 <p><code>ee.startupideas/ligipaas</code> · alias <code>ee.startupideas/access-radars</code> · profiil 89% · publish-ready draft: jah</p>
 <p>11 radarit, ligipääsutasemed</p>
@@ -377,7 +377,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="tagasiside register ee.startupideas/tagasiside ee.startupideas/feedback fb/bug/dev list_feedback search_feedback">
+}</pre></details></article><article class="card" data-status="live" data-text="tagasiside register live ee.startupideas/tagasiside ee.startupideas/feedback fb/bug/dev list_feedback search_feedback cc by 4.0 (ettepanek, omanik kinnitab) https://idee-tagasiside-eesti1.vercel.app/">
 <h3>Tagasiside register <span class="tag">live</span></h3>
 <p><code>ee.startupideas/tagasiside</code> · alias <code>ee.startupideas/feedback</code> · profiil 89% · publish-ready draft: jah</p>
 <p>FB/BUG/DEV</p>
@@ -415,7 +415,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="teostamata aga tehtav ee.startupideas/teostamata ee.startupideas/unrealised 40 unrealised ideed search_unrealised get_idea">
+}</pre></details></article><article class="card" data-status="live" data-text="teostamata aga tehtav live ee.startupideas/teostamata ee.startupideas/unrealised 40 unrealised ideed search_unrealised get_idea cc by 4.0 (ettepanek, omanik kinnitab) https://idee-teostamata-eesti1.vercel.app/">
 <h3>Teostamata aga tehtav <span class="tag">live</span></h3>
 <p><code>ee.startupideas/teostamata</code> · alias <code>ee.startupideas/unrealised</code> · profiil 89% · publish-ready draft: jah</p>
 <p>40 unrealised ideed</p>
@@ -453,7 +453,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="sword explorer ee.startupideas/sword ee.startupideas/sword-modules 2367 moodulit litsentsiklassidega search_modules licence_class">
+}</pre></details></article><article class="card" data-status="live" data-text="sword explorer live ee.startupideas/sword ee.startupideas/sword-modules 2367 moodulit litsentsiklassidega search_modules licence_class cc by 4.0 (ettepanek, omanik kinnitab) https://idee-sword-eesti1.vercel.app/">
 <h3>SWORD Explorer <span class="tag">live</span></h3>
 <p><code>ee.startupideas/sword</code> · alias <code>ee.startupideas/sword-modules</code> · profiil 89% · publish-ready draft: jah</p>
 <p>2367 moodulit litsentsiklassidega</p>
@@ -491,7 +491,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="fbi most wanted ee.startupideas/fbi ee.startupideas/fbi-wanted 57 kirjet register list_wanted history">
+}</pre></details></article><article class="card" data-status="live" data-text="fbi most wanted live ee.startupideas/fbi ee.startupideas/fbi-wanted 57 kirjet register list_wanted history cc by 4.0 (ettepanek, omanik kinnitab) https://idee-fbi-eesti1.vercel.app/">
 <h3>FBI Most Wanted <span class="tag">live</span></h3>
 <p><code>ee.startupideas/fbi</code> · alias <code>ee.startupideas/fbi-wanted</code> · profiil 89% · publish-ready draft: jah</p>
 <p>57 kirjet register</p>
@@ -529,7 +529,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="masinalaulud ee.startupideas/masinalaulud ee.startupideas/machine-songs 26 kaarti 4 kihiga list_songs get_card">
+}</pre></details></article><article class="card" data-status="live" data-text="masinalaulud live ee.startupideas/masinalaulud ee.startupideas/machine-songs 26 kaarti 4 kihiga list_songs get_card cc by 4.0 (ettepanek, omanik kinnitab) https://idee-masinalaulud-eesti1.vercel.app/">
 <h3>Masinalaulud <span class="tag">live</span></h3>
 <p><code>ee.startupideas/masinalaulud</code> · alias <code>ee.startupideas/machine-songs</code> · profiil 89% · publish-ready draft: jah</p>
 <p>26 kaarti 4 kihiga</p>
@@ -567,7 +567,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="idee portaal ee.startupideas/portaal ee.startupideas/ideas-portal ideede postitamine dry-run post_idea search_ideas get_passport">
+}</pre></details></article><article class="card" data-status="live" data-text="idee portaal live ee.startupideas/portaal ee.startupideas/ideas-portal ideede postitamine dry-run post_idea search_ideas get_passport cc by 4.0 (ettepanek, omanik kinnitab) https://idee-portaal-eesti1.vercel.app/">
 <h3>iDee portaal <span class="tag">live</span></h3>
 <p><code>ee.startupideas/portaal</code> · alias <code>ee.startupideas/ideas-portal</code> · profiil 89% · publish-ready draft: jah</p>
 <p>ideede postitamine dry-run</p>
@@ -606,7 +606,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="kindad ee.startupideas/kindad ee.startupideas/kindad-links linkide kodu json list_links export_json">
+}</pre></details></article><article class="card" data-status="live" data-text="kindad live ee.startupideas/kindad ee.startupideas/kindad-links linkide kodu json list_links export_json cc by 4.0 (ettepanek, omanik kinnitab) https://idee-kindad.vercel.app/">
 <h3>Kindad <span class="tag">live</span></h3>
 <p><code>ee.startupideas/kindad</code> · alias <code>ee.startupideas/kindad-links</code> · profiil 89% · publish-ready draft: jah</p>
 <p>linkide kodu JSON</p>
@@ -644,7 +644,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="zip-tests ee.startupideas/zip-tests ee.startupideas/zip-tests kindad+meigo vanad versioonid list_apps">
+}</pre></details></article><article class="card" data-status="live" data-text="zip-tests live ee.startupideas/zip-tests ee.startupideas/zip-tests kindad+meigo vanad versioonid list_apps cc by 4.0 (ettepanek, omanik kinnitab) https://idee-zip-tests-eesti1.vercel.app/">
 <h3>Zip-tests <span class="tag">live</span></h3>
 <p><code>ee.startupideas/zip-tests</code> · alias <code>ee.startupideas/zip-tests</code> · profiil 89% · publish-ready draft: jah</p>
 <p>Kindad+Meigo vanad versioonid</p>
@@ -681,7 +681,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="live" data-text="väravate mcp ots ee.startupideas/varavad-mcp ee.startupideas/data-gates-mcp ainult-lugemine anonüümne mcp 0.1.0 search_gates get_gate list_access_cards">
+}</pre></details></article><article class="card" data-status="live" data-text="väravate mcp ots live ee.startupideas/varavad-mcp ee.startupideas/data-gates-mcp ainult-lugemine anonüümne mcp 0.1.0 search_gates get_gate list_access_cards cc by 4.0 (ettepanek, omanik kinnitab) https://idee-varavad-eesti1.vercel.app/api/mcp">
 <h3>Väravate MCP ots <span class="tag">live</span></h3>
 <p><code>ee.startupideas/varavad-mcp</code> · alias <code>ee.startupideas/data-gates-mcp</code> · profiil 100% · publish-ready draft: jah</p>
 <p>ainult-lugemine anonüümne MCP 0.1.0</p>
@@ -725,7 +725,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   ]
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="idee ideede api ee.startupideas/ideas-api ee.startupideas/ideas post /api/ideas dry-run, passport, family post_idea search_ideas get_passport family">
+}</pre></details></article><article class="card" data-status="draft" data-text="idee ideede api draft ee.startupideas/ideas-api ee.startupideas/ideas post /api/ideas dry-run, passport, family post_idea search_ideas get_passport family cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>iDee ideede API <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/ideas-api</code> · alias <code>ee.startupideas/ideas</code> · profiil 78% · publish-ready draft: ei</p>
 <p>POST /api/ideas dry-run, passport, family</p>
@@ -765,7 +765,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="research mcp ee.startupideas/research-mcp ee.startupideas/research-mcp 109 kirjet masinotsing search_research get_entry similar">
+}</pre></details></article><article class="card" data-status="draft" data-text="research mcp draft ee.startupideas/research-mcp ee.startupideas/research-mcp 109 kirjet masinotsing search_research get_entry similar cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Research MCP <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/research-mcp</code> · alias <code>ee.startupideas/research-mcp</code> · profiil 78% · publish-ready draft: ei</p>
 <p>109 kirjet masinotsing</p>
@@ -804,7 +804,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="unrealised mcp ee.startupideas/unrealised-mcp ee.startupideas/unrealised-mcp 40 ideed lanes search_unrealised pilot_status">
+}</pre></details></article><article class="card" data-status="draft" data-text="unrealised mcp draft ee.startupideas/unrealised-mcp ee.startupideas/unrealised-mcp 40 ideed lanes search_unrealised pilot_status cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Unrealised MCP <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/unrealised-mcp</code> · alias <code>ee.startupideas/unrealised-mcp</code> · profiil 78% · publish-ready draft: ei</p>
 <p>40 ideed lanes</p>
@@ -842,7 +842,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="sword mcp ee.startupideas/sword-mcp ee.startupideas/sword-mcp 2367 moodulit search_modules licence manifest_diff">
+}</pre></details></article><article class="card" data-status="draft" data-text="sword mcp draft ee.startupideas/sword-mcp ee.startupideas/sword-mcp 2367 moodulit search_modules licence manifest_diff cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>SWORD MCP <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/sword-mcp</code> · alias <code>ee.startupideas/sword-mcp</code> · profiil 78% · publish-ready draft: ei</p>
 <p>2367 moodulit</p>
@@ -881,7 +881,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="facts/digest mcp ee.startupideas/facts-mcp ee.startupideas/facts 17 fakti + digest latest_facts search_facts">
+}</pre></details></article><article class="card" data-status="draft" data-text="facts/digest mcp draft ee.startupideas/facts-mcp ee.startupideas/facts 17 fakti + digest latest_facts search_facts cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Facts/digest MCP <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/facts-mcp</code> · alias <code>ee.startupideas/facts</code> · profiil 78% · publish-ready draft: ei</p>
 <p>17 fakti + digest</p>
@@ -919,7 +919,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="ligipääsukaardid mcp ee.startupideas/access-cards-mcp ee.startupideas/access-cards 7 kaarti konto x värav list_access_cards who_has_access">
+}</pre></details></article><article class="card" data-status="draft" data-text="ligipääsukaardid mcp draft ee.startupideas/access-cards-mcp ee.startupideas/access-cards 7 kaarti konto x värav list_access_cards who_has_access cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Ligipääsukaardid MCP <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/access-cards-mcp</code> · alias <code>ee.startupideas/access-cards</code> · profiil 78% · publish-ready draft: ei</p>
 <p>7 kaarti konto x värav</p>
@@ -957,7 +957,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="värava audit mcp ee.startupideas/gate-audit ee.startupideas/gate-audit compare+audit tööriistad enne registrit compare_gates audit_gate ip_dns_card">
+}</pre></details></article><article class="card" data-status="draft" data-text="värava audit mcp draft ee.startupideas/gate-audit ee.startupideas/gate-audit compare+audit tööriistad enne registrit compare_gates audit_gate ip_dns_card cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Värava audit MCP <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/gate-audit</code> · alias <code>ee.startupideas/gate-audit</code> · profiil 78% · publish-ready draft: ei</p>
 <p>compare+audit tööriistad enne registrit</p>
@@ -996,7 +996,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="ip/dns kaart mcp ee.startupideas/ip-dns ee.startupideas/ip-dns ptr/asn/san/seotud domeenid 35 väraval ip_card reverse_dns related_domains signals">
+}</pre></details></article><article class="card" data-status="draft" data-text="ip/dns kaart mcp draft ee.startupideas/ip-dns ee.startupideas/ip-dns ptr/asn/san/seotud domeenid 35 väraval ip_card reverse_dns related_domains signals cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>IP/DNS kaart MCP <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/ip-dns</code> · alias <code>ee.startupideas/ip-dns</code> · profiil 78% · publish-ready draft: ei</p>
 <p>PTR/ASN/SAN/seotud domeenid 35 väraval</p>
@@ -1036,7 +1036,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="skanni-vastuvõtt ee.startupideas/scan-inbox ee.startupideas/scan-inbox skeem+validaator 4/4 submit_scan validate_scan">
+}</pre></details></article><article class="card" data-status="draft" data-text="skanni-vastuvõtt draft ee.startupideas/scan-inbox ee.startupideas/scan-inbox skeem+validaator 4/4 submit_scan validate_scan cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Skanni-vastuvõtt <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/scan-inbox</code> · alias <code>ee.startupideas/scan-inbox</code> · profiil 78% · publish-ready draft: ei</p>
 <p>skeem+validaator 4/4</p>
@@ -1074,7 +1074,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="dcat-ap voog ee.startupideas/dcat-feed ee.startupideas/dcat-catalogue atv/data.europa harvest mustand catalogue_dcat datasets">
+}</pre></details></article><article class="card" data-status="draft" data-text="dcat-ap voog draft ee.startupideas/dcat-feed ee.startupideas/dcat-catalogue atv/data.europa harvest mustand catalogue_dcat datasets cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>DCAT-AP voog <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/dcat-feed</code> · alias <code>ee.startupideas/dcat-catalogue</code> · profiil 78% · publish-ready draft: ei</p>
 <p>ATV/data.europa harvest mustand</p>
@@ -1112,7 +1112,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="gates openapi ee.startupideas/openapi-gates ee.startupideas/gates-openapi openapi 3.1 mustand get /gates get /gates/{id}">
+}</pre></details></article><article class="card" data-status="draft" data-text="gates openapi draft ee.startupideas/openapi-gates ee.startupideas/gates-openapi openapi 3.1 mustand get /gates get /gates/{id} cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Gates OpenAPI <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/openapi-gates</code> · alias <code>ee.startupideas/gates-openapi</code> · profiil 78% · publish-ready draft: ei</p>
 <p>OpenAPI 3.1 mustand</p>
@@ -1150,7 +1150,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="paremaks mcp ee.startupideas/paremaks-mcp ee.startupideas/improvements 18 kaarti list_improvements add_candidate">
+}</pre></details></article><article class="card" data-status="draft" data-text="paremaks mcp draft ee.startupideas/paremaks-mcp ee.startupideas/improvements 18 kaarti list_improvements add_candidate cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Paremaks MCP <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/paremaks-mcp</code> · alias <code>ee.startupideas/improvements</code> · profiil 78% · publish-ready draft: ei</p>
 <p>18 kaarti</p>
@@ -1188,7 +1188,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="registri audit mcp ee.startupideas/registry-audit ee.startupideas/registry-audit docs/cards/registers audit audit_summary drift">
+}</pre></details></article><article class="card" data-status="draft" data-text="registri audit mcp draft ee.startupideas/registry-audit ee.startupideas/registry-audit docs/cards/registers audit audit_summary drift cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Registri audit MCP <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/registry-audit</code> · alias <code>ee.startupideas/registry-audit</code> · profiil 78% · publish-ready draft: ei</p>
 <p>docs/cards/registers audit</p>
@@ -1226,7 +1226,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="draft" data-text="nimekontrollija ee.startupideas/name-checker ee.startupideas/name-checker mcp registri nimede eluskontroll check_namespace search_registry">
+}</pre></details></article><article class="card" data-status="draft" data-text="nimekontrollija draft ee.startupideas/name-checker ee.startupideas/name-checker mcp registri nimede eluskontroll check_namespace search_registry cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Nimekontrollija <span class="tag">draft</span></h3>
 <p><code>ee.startupideas/name-checker</code> · alias <code>ee.startupideas/name-checker</code> · profiil 78% · publish-ready draft: ei</p>
 <p>MCP registri nimede eluskontroll</p>
@@ -1264,7 +1264,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="läti portaal ee.startupideas/portal-lv ee.startupideas/lv-portal riigiportaal skeemiga ee.startupideas/lv-portal search_ideas gates counties">
+}</pre></details></article><article class="card" data-status="planned" data-text="läti portaal planned ee.startupideas/portal-lv ee.startupideas/lv-portal riigiportaal skeemiga ee.startupideas/lv-portal search_ideas gates counties cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Läti portaal <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/portal-lv</code> · alias <code>ee.startupideas/lv-portal</code> · profiil 78% · publish-ready draft: ei</p>
 <p>riigiportaal skeemiga ee.startupideas/lv-portal</p>
@@ -1303,7 +1303,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="leedu portaal ee.startupideas/portal-lt ee.startupideas/lt-portal riigiportaal skeemiga ee.startupideas/lt-portal search_ideas gates counties">
+}</pre></details></article><article class="card" data-status="planned" data-text="leedu portaal planned ee.startupideas/portal-lt ee.startupideas/lt-portal riigiportaal skeemiga ee.startupideas/lt-portal search_ideas gates counties cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Leedu portaal <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/portal-lt</code> · alias <code>ee.startupideas/lt-portal</code> · profiil 78% · publish-ready draft: ei</p>
 <p>riigiportaal skeemiga ee.startupideas/lt-portal</p>
@@ -1342,7 +1342,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="soome portaal ee.startupideas/portal-fi ee.startupideas/fi-portal riigiportaal skeemiga ee.startupideas/fi-portal search_ideas gates counties">
+}</pre></details></article><article class="card" data-status="planned" data-text="soome portaal planned ee.startupideas/portal-fi ee.startupideas/fi-portal riigiportaal skeemiga ee.startupideas/fi-portal search_ideas gates counties cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Soome portaal <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/portal-fi</code> · alias <code>ee.startupideas/fi-portal</code> · profiil 78% · publish-ready draft: ei</p>
 <p>riigiportaal skeemiga ee.startupideas/fi-portal</p>
@@ -1381,7 +1381,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="rootsi portaal ee.startupideas/portal-se ee.startupideas/se-portal riigiportaal skeemiga ee.startupideas/se-portal search_ideas gates counties">
+}</pre></details></article><article class="card" data-status="planned" data-text="rootsi portaal planned ee.startupideas/portal-se ee.startupideas/se-portal riigiportaal skeemiga ee.startupideas/se-portal search_ideas gates counties cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Rootsi portaal <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/portal-se</code> · alias <code>ee.startupideas/se-portal</code> · profiil 78% · publish-ready draft: ei</p>
 <p>riigiportaal skeemiga ee.startupideas/se-portal</p>
@@ -1420,7 +1420,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="saksamaa portaal ee.startupideas/portal-de ee.startupideas/de-portal riigiportaal skeemiga ee.startupideas/de-portal search_ideas gates counties">
+}</pre></details></article><article class="card" data-status="planned" data-text="saksamaa portaal planned ee.startupideas/portal-de ee.startupideas/de-portal riigiportaal skeemiga ee.startupideas/de-portal search_ideas gates counties cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Saksamaa portaal <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/portal-de</code> · alias <code>ee.startupideas/de-portal</code> · profiil 78% · publish-ready draft: ei</p>
 <p>riigiportaal skeemiga ee.startupideas/de-portal</p>
@@ -1459,7 +1459,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="euroopa portaal ee.startupideas/portal-eu ee.startupideas/eu-portal riigiportaal skeemiga ee.startupideas/eu-portal search_ideas gates counties">
+}</pre></details></article><article class="card" data-status="planned" data-text="euroopa portaal planned ee.startupideas/portal-eu ee.startupideas/eu-portal riigiportaal skeemiga ee.startupideas/eu-portal search_ideas gates counties cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Euroopa portaal <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/portal-eu</code> · alias <code>ee.startupideas/eu-portal</code> · profiil 78% · publish-ready draft: ei</p>
 <p>riigiportaal skeemiga ee.startupideas/eu-portal</p>
@@ -1498,7 +1498,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: harjumaa ee.startupideas/county-harjumaa ee.startupideas/harjumaa linnapea skeem ee.linnapea/harjumaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: harjumaa planned ee.startupideas/county-harjumaa ee.startupideas/harjumaa linnapea skeem ee.linnapea/harjumaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: harjumaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-harjumaa</code> · alias <code>ee.startupideas/harjumaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/harjumaa</p>
@@ -1537,7 +1537,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: tartumaa ee.startupideas/county-tartumaa ee.startupideas/tartumaa linnapea skeem ee.linnapea/tartumaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: tartumaa planned ee.startupideas/county-tartumaa ee.startupideas/tartumaa linnapea skeem ee.linnapea/tartumaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: tartumaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-tartumaa</code> · alias <code>ee.startupideas/tartumaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/tartumaa</p>
@@ -1576,7 +1576,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: ida-virumaa ee.startupideas/county-ida-virumaa ee.startupideas/ida-virumaa linnapea skeem ee.linnapea/ida-virumaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: ida-virumaa planned ee.startupideas/county-ida-virumaa ee.startupideas/ida-virumaa linnapea skeem ee.linnapea/ida-virumaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: ida-virumaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-ida-virumaa</code> · alias <code>ee.startupideas/ida-virumaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/ida-virumaa</p>
@@ -1615,7 +1615,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: parnumaa ee.startupideas/county-parnumaa ee.startupideas/parnumaa linnapea skeem ee.linnapea/parnumaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: parnumaa planned ee.startupideas/county-parnumaa ee.startupideas/parnumaa linnapea skeem ee.linnapea/parnumaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: parnumaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-parnumaa</code> · alias <code>ee.startupideas/parnumaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/parnumaa</p>
@@ -1654,7 +1654,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: laane-virumaa ee.startupideas/county-laane-virumaa ee.startupideas/laane-virumaa linnapea skeem ee.linnapea/laane-virumaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: laane-virumaa planned ee.startupideas/county-laane-virumaa ee.startupideas/laane-virumaa linnapea skeem ee.linnapea/laane-virumaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: laane-virumaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-laane-virumaa</code> · alias <code>ee.startupideas/laane-virumaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/laane-virumaa</p>
@@ -1693,7 +1693,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: viljandimaa ee.startupideas/county-viljandimaa ee.startupideas/viljandimaa linnapea skeem ee.linnapea/viljandimaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: viljandimaa planned ee.startupideas/county-viljandimaa ee.startupideas/viljandimaa linnapea skeem ee.linnapea/viljandimaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: viljandimaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-viljandimaa</code> · alias <code>ee.startupideas/viljandimaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/viljandimaa</p>
@@ -1732,7 +1732,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: raplamaa ee.startupideas/county-raplamaa ee.startupideas/raplamaa linnapea skeem ee.linnapea/raplamaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: raplamaa planned ee.startupideas/county-raplamaa ee.startupideas/raplamaa linnapea skeem ee.linnapea/raplamaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: raplamaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-raplamaa</code> · alias <code>ee.startupideas/raplamaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/raplamaa</p>
@@ -1771,7 +1771,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: vorumaa ee.startupideas/county-vorumaa ee.startupideas/vorumaa linnapea skeem ee.linnapea/vorumaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: vorumaa planned ee.startupideas/county-vorumaa ee.startupideas/vorumaa linnapea skeem ee.linnapea/vorumaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: vorumaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-vorumaa</code> · alias <code>ee.startupideas/vorumaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/vorumaa</p>
@@ -1810,7 +1810,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: saaremaa ee.startupideas/county-saaremaa ee.startupideas/saaremaa linnapea skeem ee.linnapea/saaremaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: saaremaa planned ee.startupideas/county-saaremaa ee.startupideas/saaremaa linnapea skeem ee.linnapea/saaremaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: saaremaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-saaremaa</code> · alias <code>ee.startupideas/saaremaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/saaremaa</p>
@@ -1849,7 +1849,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: jogevamaa ee.startupideas/county-jogevamaa ee.startupideas/jogevamaa linnapea skeem ee.linnapea/jogevamaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: jogevamaa planned ee.startupideas/county-jogevamaa ee.startupideas/jogevamaa linnapea skeem ee.linnapea/jogevamaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: jogevamaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-jogevamaa</code> · alias <code>ee.startupideas/jogevamaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/jogevamaa</p>
@@ -1888,7 +1888,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: jarvamaa ee.startupideas/county-jarvamaa ee.startupideas/jarvamaa linnapea skeem ee.linnapea/jarvamaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: jarvamaa planned ee.startupideas/county-jarvamaa ee.startupideas/jarvamaa linnapea skeem ee.linnapea/jarvamaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: jarvamaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-jarvamaa</code> · alias <code>ee.startupideas/jarvamaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/jarvamaa</p>
@@ -1927,7 +1927,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: valgamaa ee.startupideas/county-valgamaa ee.startupideas/valgamaa linnapea skeem ee.linnapea/valgamaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: valgamaa planned ee.startupideas/county-valgamaa ee.startupideas/valgamaa linnapea skeem ee.linnapea/valgamaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: valgamaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-valgamaa</code> · alias <code>ee.startupideas/valgamaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/valgamaa</p>
@@ -1966,7 +1966,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: polvamaa ee.startupideas/county-polvamaa ee.startupideas/polvamaa linnapea skeem ee.linnapea/polvamaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: polvamaa planned ee.startupideas/county-polvamaa ee.startupideas/polvamaa linnapea skeem ee.linnapea/polvamaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: polvamaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-polvamaa</code> · alias <code>ee.startupideas/polvamaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/polvamaa</p>
@@ -2005,7 +2005,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: laanemaa ee.startupideas/county-laanemaa ee.startupideas/laanemaa linnapea skeem ee.linnapea/laanemaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: laanemaa planned ee.startupideas/county-laanemaa ee.startupideas/laanemaa linnapea skeem ee.linnapea/laanemaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: laanemaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-laanemaa</code> · alias <code>ee.startupideas/laanemaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/laanemaa</p>
@@ -2044,7 +2044,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="maakond: hiiumaa ee.startupideas/county-hiiumaa ee.startupideas/hiiumaa linnapea skeem ee.linnapea/hiiumaa local_ideas local_gates municipalities">
+}</pre></details></article><article class="card" data-status="planned" data-text="maakond: hiiumaa planned ee.startupideas/county-hiiumaa ee.startupideas/hiiumaa linnapea skeem ee.linnapea/hiiumaa local_ideas local_gates municipalities cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Maakond: hiiumaa <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/county-hiiumaa</code> · alias <code>ee.startupideas/hiiumaa</code> · profiil 78% · publish-ready draft: ei</p>
 <p>linnapea skeem ee.linnapea/hiiumaa</p>
@@ -2083,7 +2083,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="linnapea.ee portaal ee.startupideas/linnapea ee.startupideas/mayor-portal kohalikud asutused euroopa municipalities local_ideas">
+}</pre></details></article><article class="card" data-status="planned" data-text="linnapea.ee portaal planned ee.startupideas/linnapea ee.startupideas/mayor-portal kohalikud asutused euroopa municipalities local_ideas cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Linnapea.ee portaal <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/linnapea</code> · alias <code>ee.startupideas/mayor-portal</code> · profiil 78% · publish-ready draft: ei</p>
 <p>kohalikud asutused Euroopa</p>
@@ -2121,7 +2121,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="arvutiministeerium ee.startupideas/arvutiministeerium ee.startupideas/computer-ministry master arhiiv/audit teenus audit gates access_cards">
+}</pre></details></article><article class="card" data-status="planned" data-text="arvutiministeerium planned ee.startupideas/arvutiministeerium ee.startupideas/computer-ministry master arhiiv/audit teenus audit gates access_cards cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Arvutiministeerium <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/arvutiministeerium</code> · alias <code>ee.startupideas/computer-ministry</code> · profiil 78% · publish-ready draft: ei</p>
 <p>master arhiiv/audit teenus</p>
@@ -2160,7 +2160,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="kriminaalpolitsei osint (mitteametlik) ee.startupideas/kriminaalpolitsei-osint ee.startupideas/osint-public avalikud allikad, mitteametlik märge public_sources signals">
+}</pre></details></article><article class="card" data-status="planned" data-text="kriminaalpolitsei osint (mitteametlik) planned ee.startupideas/kriminaalpolitsei-osint ee.startupideas/osint-public avalikud allikad, mitteametlik märge public_sources signals cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Kriminaalpolitsei OSINT (mitteametlik) <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/kriminaalpolitsei-osint</code> · alias <code>ee.startupideas/osint-public</code> · profiil 78% · publish-ready draft: ei</p>
 <p>avalikud allikad, mitteametlik märge</p>
@@ -2198,7 +2198,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;remotes&quot;: []
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
-}</pre></details></article><article class="card" data-status="planned" data-text="partnerite alamruum ee.startupideas/partner-namespace ee.startupideas/partner-apps partner saab ee.startupideas/&lt;partner-app&gt; reserve_name partner_profile">
+}</pre></details></article><article class="card" data-status="planned" data-text="partnerite alamruum planned ee.startupideas/partner-namespace ee.startupideas/partner-apps partner saab ee.startupideas/&lt;partner-app&gt; reserve_name partner_profile cc by 4.0 (ettepanek, omanik kinnitab) ">
 <h3>Partnerite alamruum <span class="tag">planned</span></h3>
 <p><code>ee.startupideas/partner-namespace</code> · alias <code>ee.startupideas/partner-apps</code> · profiil 78% · publish-ready draft: ei</p>
 <p>partner saab ee.startupideas/&lt;partner-app&gt;</p>
@@ -2237,7 +2237,7 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
  },
  &quot;checked&quot;: &quot;2026-12-29&quot;
 }</pre></details></article></div></section>
-<section><h2>IP/DNS kaardid — 35 väravat</h2><p>Passiivne avalik: DoH A/AAAA, PTR, ASN/RDAP, TLS SAN seotud domeenid. Katte: {&#x27;gates&#x27;: 35, &#x27;with_card&#x27;: 35, &#x27;a&#x27;: 35, &#x27;ptr&#x27;: 17, &#x27;asn&#x27;: 35, &#x27;san&#x27;: 35}. SORM ainult avalik dokumenteeritud info, süüdistust ei ole.</p>
+<section id="ipsec"><h2>IP/DNS kaardid — 35 väravat</h2><p>Passiivne avalik: DoH A/AAAA, PTR, ASN/RDAP, TLS SAN seotud domeenid. Katte: {&#x27;gates&#x27;: 35, &#x27;with_card&#x27;: 35, &#x27;a&#x27;: 35, &#x27;ptr&#x27;: 17, &#x27;asn&#x27;: 35, &#x27;san&#x27;: 35}. SORM ainult avalik dokumenteeritud info, süüdistust ei ole.</p>
 <div class="grid" id="ipgrid"><article class="card" data-status="ip" data-text="eesti andmete teabevärav (andmed.eesti.ee) {&#x27;id&#x27;: &#x27;ee-andmed-eesti&#x27;, &#x27;host&#x27;: &#x27;andmed.eesti.ee&#x27;, &#x27;url&#x27;: &#x27;https://andmed.eesti.ee/&#x27;, &#x27;checked&#x27;: &#x27;2026-12-29&#x27;, &#x27;errors&#x27;: [], &#x27;sorm_note&#x27;: &#x27;avalikku seost ei leitud / kontrollimata&#x27;, &#x27;cname&#x27;: [], &#x27;a&#x27;: [&#x27;141.101.90.16&#x27;, &#x27;141.101.90.17&#x27;], &#x27;aaaa&#x27;: [&#x27;2a06:98c1:3200::6&#x27;, &#x27;2a06:98c1:3200::7&#x27;], &#x27;ptr&#x27;: [], &#x27;asn&#x27;: &#x27;as13335&#x27;, &#x27;as_org&#x27;: &#x27;cloudflarenet - cloudflare, inc.&#x27;, &#x27;country&#x27;: none, &#x27;tls_sans&#x27;: [&#x27;andmed.eesti.ee&#x27;], &#x27;tls_issuer&#x27;: &#x27;c = us, o = google trust services, cn = we1&#x27;, &#x27;tls_expiry&#x27;: &#x27;feb  9 11:26:41 2027 gmt&#x27;, &#x27;related_domains&#x27;: [], &#x27;signals&#x27;: [&#x27;jagatud cdn/pilv: cloudflarenet - cloudflare, inc. — ip ei ole operaatori oma server&#x27;]}"><h3>Eesti andmete teabevärav (andmed.eesti.ee)</h3>
 <p>host andmed.eesti.ee · A 141.101.90.16, 141.101.90.17 · PTR  · ASN AS13335 CLOUDFLARENET - Cloudflare, Inc. · riik teadmata</p>
 <p>SAN/seotud: andmed.eesti.ee</p><p>Signaalid: jagatud CDN/pilv: CLOUDFLARENET - Cloudflare, Inc. — IP ei ole operaatori oma server</p>
@@ -3580,11 +3580,14 @@ button,input{font-size:16px;padding:6px 10px;margin:2px} .big{font-size:19px;lin
   &quot;jagatud CDN/pilv: AMAZON-02 - Amazon.com, Inc. — IP ei ole operaatori oma server&quot;
  ]
 }</pre></details></article></div></section>
-<p id="zero" hidden>Tulemusi ei ole. Proovi teist sõna või tühjenda otsing.</p>
 <script>
 const q=document.getElementById('q');let f='all';
-function run(){let n=0;document.querySelectorAll('.card').forEach(c=>{const ok=(f=='all'||c.dataset.status==f)&&(!q.value||c.dataset.text.includes(q.value.toLowerCase()));c.style.display=ok?'':'none';if(ok)n++});
-document.getElementById('count').textContent=n+' kaarti';document.getElementById('zero').hidden=n>0}
-q.oninput=run;document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{f=b.dataset.f;run()});
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/õ/g,'o').replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u');
+function run(){let n=0,ne=0,ni=0;const toks=fold(q.value.trim()).split(/\s+/).filter(Boolean);
+document.querySelectorAll('.card').forEach(c=>{const txt=fold(c.dataset.text);const ok=(f=='all'||c.dataset.status==f)&&toks.every(t=>txt.includes(t));c.style.display=ok?'':'none';if(ok){n++;if(c.dataset.status=='ip')ni++;else ne++}});
+document.getElementById('count').textContent=n+' kaarti ('+ne+' endpointi + '+ni+' IP/DNS)';document.getElementById('zero').hidden=n>0;
+document.getElementById('epsec').style.display=ne?'':'none';document.getElementById('ipsec').style.display=ni?'':'none'}
+q.oninput=run;document.querySelectorAll('[data-f]').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.f=='all');b.onclick=()=>{f=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x==b));run()}});
+document.getElementById('clear').onclick=()=>{q.value='';f='all';run()};
 document.getElementById('big').onclick=()=>document.body.classList.toggle('big');run();
 </script></body></html>
