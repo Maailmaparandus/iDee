@@ -97,7 +97,7 @@ for g in gates:
 send_count=sum(1 for r in rows if r["send_capable"].startswith("jah"))
 tested_count=len(TESTED)
 snap=json.load(open(ROOT/"data/varavad-snapshots/manifest.json"))
-usage={"register":"varavad-kasutus","created":"2026-12-29","updates":2,"generated":now,
+usage={"register":"varavad-kasutus","created":"2026-12-29","updates":3,"generated":now,
  "source":"data/varavad-register.json (35 väravat) + elus testid 2026-12-29",
  "rule":"midagi päriselt ei saadetud; saatmine ainult kirjeldatud. Salvestamine: ainult selge avatud litsents, väike näidis, päritolu+kuupäev; bulk kraapimist pole",
  "gates":rows,"snapshots":snap}
@@ -118,11 +118,11 @@ _vf.write_text(str(VERSION))
 def esc(s): return html.escape(str(s))
 cards=""
 for r in rows:
-    cards+=f"""<article class="card" id="{r['id']}" data-send="{'jah' if r['send_capable'].startswith('jah') else 'ei'}" data-save="{r['save_priority']}" data-formats="{esc(' '.join(r['formats']).lower())}" data-text="{esc((r['name']+' '+r['country']+' '+' '.join(r['formats'])+' '+r['send_what_why_how']).lower())}">
+    cards+=f"""<article class="card" id="{r['id']}" data-send="{'jah' if r['send_capable'].startswith('jah') else 'ei'}" data-save="{r['save_priority']}" data-formats="{esc(' '.join(r['formats']).lower())}" data-text="{esc((r['name']+' '+r['country']+' '+' '.join(r['formats'])+' '+str(r['licence'])+' '+r['save_priority']+' '+r['send_what_why_how']+' '+' '.join(r['use_modes'])).lower())}">
 <h3>{esc(r['name'])} <span class="meta">{r['country']}</span></h3>
 <p><a href="{esc(r['url'])}">{esc(r['url'])}</a> · <a href="https://idee-varavad-eesti1.vercel.app/#{r['id']}">kataloogi kaart</a></p>
 <p><b>Kuidas kasutada:</b> {esc('; '.join(r['use_modes']))}</p>
-<p><b>Data kätte:</b> formaadid {esc(', '.join(r['formats']))}; litsents {esc(r['licence'])}; anonüümne lugemine {esc(r['anonymous_read'])}; maht {esc(r['counts'] or 'kontrollimata')}</p>
+<p><b>Data kätte:</b> formaadid {esc(', '.join(r['formats']))}; litsents {esc(r['licence'])}; anonüümne lugemine {esc('jah' if r['anonymous_read'] is True else 'kontrollimata')}; maht {esc(r['counts'] or 'kontrollimata')}</p>
 <p><b>API näidis:</b> {esc(r['api_example'] or 'kontrollimata')}</p>
 <p><b>Testitud:</b> {esc(r['tested_example'])}</p>
 <p><b>Saata saab:</b> {esc(r['send_capable'])}. {esc(r['send_what_why_how'])}</p>
@@ -136,8 +136,8 @@ a{{color:#14532d}}header{{max-width:none}}h1{{font-size:24px;margin:4px 0}}h2{{f
 .meta{{color:#5a5548;font-size:13px}}.bar{{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}}
 input,select,button{{font:inherit;padding:6px 8px}}.grid{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
 @media(max-width:800px){{.grid{{grid-template-columns:1fr}}}}
-.card{{background:#fff;border:1px solid #d8d2c4;border-radius:8px;padding:10px 12px}}p{{margin:5px 0;max-width:75ch}}
-.big{{font-size:19px;line-height:1.6}}</style></head><body>
+.card{{background:#fff;border:1px solid #d8d2c4;border-radius:8px;padding:10px 12px}}p,li{{margin:5px 0;max-width:65ch;overflow-wrap:anywhere}}
+.big{{font-size:19px;line-height:1.6}}.big h3{{font-size:20px}}.big .meta{{font-size:15px}}</style></head><body>
 <header><h1>Väravate kasutus</h1>
 <p>Versioon {VERSION} · uuendusi 1 · {now} EET · <a href="https://idee-varavad-eesti1.vercel.app/">Väravate kataloog</a> · <a href="register.json">register.json</a> · <a href="register.txt">register.txt</a> · <a href="feed.xml">RSS</a></p>
 <p>Kataloog ütleb, mis väravad olemas on. See leht ütleb, kuidas inimene neid uksena kasutab: mis data kätte saab ja mis formaadis, kuhu saab ise data saata ja miks, ning mis data on ajatundlik ja tasub endale koopia salvestada enne kui kaob. Midagi päriselt ei saadetud, saatmine on ainult kirjeldatud.</p>
@@ -145,14 +145,14 @@ input,select,button{{font:inherit;padding:6px 8px}}.grid{{display:grid;grid-temp
 <div class="bar"><input id="q" type="search" placeholder="Otsi väravat, formaati, riiki" aria-label="Otsing">
 <select id="fsend" aria-label="Saatmine"><option value="">saatmine: kõik</option><option value="jah">saata saab (tõendatud)</option><option value="ei">kontrollimata</option></select>
 <select id="fsave" aria-label="Salvestus"><option value="">salvestus: kõik</option><option>kõrge</option><option>keskmine</option><option>madal</option></select>
-<select id="ffmt" aria-label="Formaat"><option value="">formaat: kõik</option><option>csv</option><option>json</option><option>xml</option><option>sparql</option><option>mcp</option><option>rss</option><option>dcat</option></select>
-<button id="big" aria-pressed="false">Suur kiri</button><span id="count" class="meta"></span></div>
+<select id="ffmt" aria-label="Formaat"><option value="">formaat: kõik</option><option>csv</option><option>json</option><option>xml</option><option>sparql</option><option>mcp</option><option>rss</option><option>dcat</option><option>wms</option><option>openapi</option></select>
+<button id="clear">Tühjenda</button><button id="big" aria-pressed="false">Suur kiri</button><span id="count" class="meta"></span></div>
 <p id="empty" hidden>Tulemusi ei ole. Proovi lühemat otsingut või tühjenda filtrid.</p></header>
-<h2>Salvestamise reegel ja esimesed snapshotid</h2>
+<details><summary><b>Salvestamise reegel ja snapshotid</b></summary><h2>Salvestamise reegel ja esimesed snapshotid</h2>
 <p>Ajatundlik data: andmestike arvud, kirjeldused, litsentsitekstid ja staatus muutuvad või kaovad. Salvestada tasub väike metaandmete koopia kuupäeva ja päritoluga, ainult selge avatud litsentsi korral. Ebaselge litsentsi korral ainult märge, koopiat mitte. Bulk kraapimist ei tee, rate limit ja tingimusi austame.</p>
 <ul>{snap_rows}</ul>
 
-<h2>Avalda ise registritesse</h2>
+</details><details><summary><b>Avalda ise registritesse</b></summary><h2>Avalda ise registritesse</h2>
 <p>Jah, saame oma MCP ja API samadesse registritesse avaldada, kus teised väravad on. Veel ei ole avaldatud. Teed ja näited, allikad kontrollitud 2026-12-29:</p>
 <ul>
 <li><b>Ametlik MCP register</b> (registry.modelcontextprotocol.io): server.json + mcp-publisher CLI, nimi io.github.* GitHubi tõendiga või domeeni DNS/HTTP tõendiga, register hoiab ainult metaandmeid, mitte koodi; preview olek, võib muutuda. Näide: io.github.Maailmaparandus/varavad-mcp. Allikas: https://agentsindex.org/guides/publish-mcp-server-to-official-registry/ (uuendatud 2026-11-18).</li>
@@ -164,15 +164,30 @@ input,select,button{{font:inherit;padding:6px 8px}}.grid{{display:grid;grid-temp
 </ul>
 <p><b>Meie esimesed kandidaadid, veel avaldamata:</b> 1) Väravate kataloogi MCP, otsib väravaid ja nende võimalusi; vaja: MCP server avalikul URL-il, server.json, GitHubi namespace tõend. 2) iDee ideede API; vaja: OpenAPI spec stabiilsel URL-il, tasuta lugemine, siis APIs.guru ja public-apis. Sammud on kirjas, avaldamist ei ole tehtud.</p>
 <h2>Väravad kasutuse järgi</h2><main class="grid" id="grid">{cards}</main>
-<h2>Versioonid</h2><p>v{VERSION} esimene kasutusleht: 35 väravat, saatmine, formaadid, salvestusprioriteet, testitud näited, snapshotid. Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
+
+</details>
+<h2>Leitavuse ahel: idee iDees, leitav igal pool</h2>
+<p>Kui inimene postitab idee iDee portaali, ei pea leitavus sõltuma ainult Google õnnest. Idee pass on üks stabiilne URL pluss masinloetav kirje, mida teised väravad saavad korjata. Ausalt: ahel töötab ainult siis, kui iga lüli on päriselt ehitatud ja kvaliteedikriteeriumid täidetud, garantii ei ole.</p>
+<ul>
+<li><b>Struktureeritud metaandmed iga idee kohta</b> (schema.org + DCAT-AP): nimi, kirjeldus, autor, litsents, kuupäevad, teemad. Olemas täna: osaliselt registrites; ehitada: iga idee passil.</li>
+<li><b>Avalik API + MCP + RSS + sitemap + llms.txt:</b> masinad ja AI-d leiavad ideed ilma otsingumootorita. Olemas täna: registrite JSON/RSS lehtedel; ehitada: ideede API ja MCP.</li>
+<li><b>Andmete teabevärav → data.europa.eu:</b> iDee kataloog andmestikuna registreeritud organisatsiooni kontoga, siis võib data.europa.eu selle korjata Euroopa tasemele. Tingimused: DCAT-AP kvaliteet, avalik või kolmanda sektori raam, harvest ei ole garanteeritud. Ehitada.</li>
+<li><b>MCP register:</b> iDee tööriistad kirjas, teised AI-d leiavad ja kasutavad. Ehitada, kandidaat Väravate MCP.</li>
+<li><b>APIs.guru ja public-apis:</b> arendajad leiavad ideede API. Ehitada, vaja OpenAPI spec ja tasuta lugemine.</li>
+<li><b>GitHub ja Zulip peeglid:</b> iga idee arutelu ja ajalugu leitav ka seal. Olemas täna: repo ja Zulip olemas; ehitada: idee kaupa sidumine.</li>
+<li><b>Otsingumootorid:</b> ainult üks rada paljudest, mitte ainuke lootus.</li>
+</ul>
+<p>Tulemus inimesele: postitad ühe korra iDeesse, idee pass rändab väravate kaudu Euroopasse ja maailma, iga värav toob oma publiku. Mis täna olemas ja mis ehitada, on iga lüli juures ausalt märgitud.</p>
+<h2>Versioonid</h2><p><a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · v3 leitavuse ahel + kriitiku parandused</p><p>v{VERSION} esimene kasutusleht: 35 väravat, saatmine, formaadid, salvestusprioriteet, testitud näited, snapshotid. Kataloog jääb eraldi: <a href="https://idee-varavad-eesti1.vercel.app/">idee-varavad-eesti1.vercel.app</a></p>
 <script>
 const q=document.getElementById('q'),fs=document.getElementById('fsend'),fv=document.getElementById('fsave'),ff=document.getElementById('ffmt');
 function fold(s){{return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')}}
 function run(){{let n=0;document.querySelectorAll('.card').forEach(c=>{{
- const ok=(!q.value||fold(c.dataset.text).includes(fold(q.value)))&&(!fs.value||c.dataset.send===fs.value)&&(!fv.value||c.dataset.save===fv.value)&&(!ff.value||c.dataset.formats.includes(ff.value));
+ const ok=(!q.value||fold(q.value).split(/\s+/).every(w=>fold(c.dataset.text).includes(w)))&&(!fs.value||c.dataset.send===fs.value)&&(!fv.value||c.dataset.save===fv.value)&&(!ff.value||c.dataset.formats.includes(ff.value));
  c.style.display=ok?'':'none';if(ok)n++}});
  document.getElementById('count').textContent=n+' väravat';document.getElementById('empty').hidden=n>0}}
 [q,fs,fv,ff].forEach(e=>e.addEventListener('input',run));run();
+document.getElementById('clear').onclick=()=>{{q.value='';fs.value='';fv.value='';ff.value='';run()}};
 document.getElementById('big').onclick=e=>{{document.body.classList.toggle('big');e.target.setAttribute('aria-pressed',document.body.classList.contains('big'))}};
 </script></body></html>"""
 assert not re.search(r"[★☆✪✩⛤⛥]",page)
