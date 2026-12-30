@@ -1,5 +1,5 @@
-iDee LEIUD - research register raw text, generated 2026-12-30 17:32 EET
-130 entries: dead 1, inbox 17, parked 1, verified 111
+iDee LEIUD - research register raw text, generated 2026-12-30 18:27 EET
+130 entries: dead 1, inbox 16, parked 1, verified 112
 
 [RES-130] danluu/post-mortems (failure catalogue by cause) | inbox | score 66 | code | counter-angle failure / postmortem catalogue / cause taxonomy
   url: https://github.com/danluu/post-mortems
@@ -145,14 +145,14 @@ iDee LEIUD - research register raw text, generated 2026-12-30 17:32 EET
   relations: RES-023 EU Funding portal = open calls (future money), OpenAIRE = funded projects already running (neighbours/evidence), RES-039 OpenAlex entity model beside OpenAIRE graph: both typed entities + pids, OpenAIRE adds funder/project links for EU
   sources: https://api.openaire.eu/graph/llms.txt https://lobehub.com/skills/wentorai-research-plugins-openaire-api
 
-[RES-114] GLEIF LEI (global legal-entity identifier, open API) | inbox | score 67 | dataset | organisation identifiers / open data API
+[RES-114] GLEIF LEI (global legal-entity identifier, open API) | verified | score 67 | dataset | organisation identifiers / open data API
   url: https://www.gleif.org/
   why: 3,543,007 LEI records in the live API (golden copy 2026-12-29, primary fetch): permanent 20-char ID, legal name/address/jurisdiction/status, local registry id (registeredAs), parent/child consolidation links, keyless JSON:API, fuzzy name completion.
   idee_use: Advances C13/C03: optional ids.lei on sponsor/company entities beside EE registrikood and ROR, so a foreign sponsor or partner resolves across systems; fuzzy match is suggestion-only, absence means nothing, never a posting gate.
-  risk: COUNTER 2026-12-30: coverage is finance-driven - most EE hobby firms/NGOs/informal groups have no LEI; name filter is fuzzy/prefix, taking data[0] can be catastrophically wrong (independent live test); parent data = accounting consolidation, not beneficial ownership; sole-trader records can carry personal addresses. Guard: human-confirmed match only, store LEI as dated assertion, registrikood stays EE canonical.
-  licence/cost: Free, no key/registration; data CC0 1.0 per two independent sources (primary licence page not fetched this run - inbox); ~60 req/min polite limit reported. | effort S | found 2026-12-30 by hourly scout
+  risk: COUNTER 2026-12-30: coverage is finance-driven - most EE hobby firms/NGOs/informal groups have no LEI; name filter is fuzzy/prefix, taking data[0] can be catastrophically wrong (independent live test); parent data = accounting consolidation, not beneficial ownership; sole-trader records can carry personal addresses. Guard: human-confirmed match only, store LEI as dated assertion, registrikood stays EE canonical. COUNTER-ADD 2026-12-30: FSB 2019 peer review - coverage too low outside securities/derivatives, uneven by jurisdiction, Level 2 gaps, weak links to business-registry ids; embedded LEIs in other registers are not assured at the boundary (truncated/invalid values found downstream), so iDee must validate 20-char check digits and re-resolve, never trust a copied LEI.
+  licence/cost: Free, no key/registration; LEI data CC0 1.0 per GLEIF LEI Data Terms of Use primary page fetched 2026-12-30 (Access Service free, data CC0, no endorsement impression, access only via Access Service, as-is/no warranty, CHF 100'000 liquidated damages clause for non-compliance); ~60 req/min polite limit reported. | effort S | found 2026-12-30 by hourly scout
   relations: RES-068 ROR = research orgs, LEI = legal entities in finance, registrikood = EE canonical - three ids{} assertions, none a gate, RES-024 e-Business Register proves EE existence; LEI connects the same entity cross-border when it has one
-  sources: https://www.gleif.org/ https://api.gleif.org/api/v1/lei-records?page[size]=1 https://dev.to/agent002_a9n9/free-company-data-api-four-endpoints-with-no-key-and-the-four-traps-that-corrupt-your-dataset-28g5 https://getregdata.com/skills/gleif-lei-lookup/
+  sources: https://www.gleif.org/ https://api.gleif.org/api/v1/lei-records?page[size]=1 https://dev.to/agent002_a9n9/free-company-data-api-four-endpoints-with-no-key-and-the-four-traps-that-corrupt-your-dataset-28g5 https://getregdata.com/skills/gleif-lei-lookup/ https://www.gleif.org/en/meta/lei-data-terms-of-use https://www.fsb.org/2019/05/fsb-publishes-peer-review-of-implementation-of-the-legal-entity-identifier/
 
 [RES-113] Zenodo (CERN DOI archive for research artifacts) | verified | score 76 | site | persistent identifier / artifact archive
   url: https://about.zenodo.org/policies/

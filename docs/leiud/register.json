@@ -5016,7 +5016,7 @@
   },
   {
    "category": "organisation identifiers / open data API",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "S",
    "found_at": "2026-12-30",
    "found_by": "hourly scout",
@@ -5025,13 +5025,18 @@
      "at": "2026-12-30",
      "by": "hourly scout angle10",
      "note": "Keep: keyless API + golden copy + registeredAs bridge. Advance now: added inbox 67 (use18+cool12+novel12+reuse12+alive10+evidence8-risk5), primary licence page owed before verified. Advance next: fetch GLEIF terms/CC0 primary + test one EE sponsor lookup. Risk+guard: fuzzy-match wrong-entity trap - suggestion only."
+    },
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle16 rotation2",
+     "note": "Keep: keyless API + golden copy + registeredAs bridge. Advance now: inbox->verified score_total 67 unchanged - primary terms page fetched (CC0 1.0, free Access Service, no-endorsement + as-is clauses), live API golden copy 2026-12-30T08:00:00Z total 3,543,667 records, independent FSB peer review counter added. Advance next: test one EE sponsor lookup, human-confirmed match only; validate check digits on any embedded LEI. Risk+guard: coverage finance-driven, fuzzy match suggestion-only, registrikood stays EE canonical, never a posting gate."
     }
    ],
    "id": "RES-114",
    "idee_use": "Advances C13/C03: optional ids.lei on sponsor/company entities beside EE registrikood and ROR, so a foreign sponsor or partner resolves across systems; fuzzy match is suggestion-only, absence means nothing, never a posting gate.",
    "kind": "dataset",
    "last_verified": "2026-12-30",
-   "license_or_cost": "Free, no key/registration; data CC0 1.0 per two independent sources (primary licence page not fetched this run - inbox); ~60 req/min polite limit reported.",
+   "license_or_cost": "Free, no key/registration; LEI data CC0 1.0 per GLEIF LEI Data Terms of Use primary page fetched 2026-12-30 (Access Service free, data CC0, no endorsement impression, access only via Access Service, as-is/no warranty, CHF 100'000 liquidated damages clause for non-compliance); ~60 req/min polite limit reported.",
    "name": "GLEIF LEI (global legal-entity identifier, open API)",
    "relations": [
     {
@@ -5043,7 +5048,7 @@
      "rel": "e-Business Register proves EE existence; LEI connects the same entity cross-border when it has one"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-30: coverage is finance-driven - most EE hobby firms/NGOs/informal groups have no LEI; name filter is fuzzy/prefix, taking data[0] can be catastrophically wrong (independent live test); parent data = accounting consolidation, not beneficial ownership; sole-trader records can carry personal addresses. Guard: human-confirmed match only, store LEI as dated assertion, registrikood stays EE canonical.",
+   "risk_counter": "COUNTER 2026-12-30: coverage is finance-driven - most EE hobby firms/NGOs/informal groups have no LEI; name filter is fuzzy/prefix, taking data[0] can be catastrophically wrong (independent live test); parent data = accounting consolidation, not beneficial ownership; sole-trader records can carry personal addresses. Guard: human-confirmed match only, store LEI as dated assertion, registrikood stays EE canonical. COUNTER-ADD 2026-12-30: FSB 2019 peer review - coverage too low outside securities/derivatives, uneven by jurisdiction, Level 2 gaps, weak links to business-registry ids; embedded LEIs in other registers are not assured at the boundary (truncated/invalid values found downstream), so iDee must validate 20-char check digits and re-resolve, never trust a copied LEI.",
    "score_1_5": 3,
    "score_total": 67,
    "source_url": "https://api.gleif.org/api/v1/lei-records?page[size]=1",
@@ -5051,9 +5056,11 @@
     "https://www.gleif.org/",
     "https://api.gleif.org/api/v1/lei-records?page[size]=1",
     "https://dev.to/agent002_a9n9/free-company-data-api-four-endpoints-with-no-key-and-the-four-traps-that-corrupt-your-dataset-28g5",
-    "https://getregdata.com/skills/gleif-lei-lookup/"
+    "https://getregdata.com/skills/gleif-lei-lookup/",
+    "https://www.gleif.org/en/meta/lei-data-terms-of-use",
+    "https://www.fsb.org/2019/05/fsb-publishes-peer-review-of-implementation-of-the-legal-entity-identifier/"
    ],
-   "status": "inbox",
+   "status": "verified",
    "url": "https://www.gleif.org/",
    "why_cool": "3,543,007 LEI records in the live API (golden copy 2026-12-29, primary fetch): permanent 20-char ID, legal name/address/jurisdiction/status, local registry id (registeredAs), parent/child consolidation links, keyless JSON:API, fuzzy name completion."
   },
