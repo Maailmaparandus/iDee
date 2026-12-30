@@ -2538,6 +2538,13 @@
    "effort": "M",
    "found_at": "2026-12-28",
    "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle16",
+     "note": "Keep: 4-phase topic lifecycle + action report-back + ET e-ID lane. Advance now: inbox->verified score_total 70 unchanged; primary repo LICENSE.txt + 8761 commits/not archived, Apache-2.0 per ET Wikipedia (GitHub NOASSERTION), independent Civic Tech Field Guide active + Designing Open Democracy RSS 2026-12-25, annual report 2025 published Feb 2026 / People Powered top tools. Advance next: pilot-round lane beside Zulip only if a sponsor round exists; steal report-back milestone. Risk+guard: no-anon + admin sees emails/votes + invite-only usage; pattern only, never C02 gate."
+    }
+   ],
    "id": "RES-061",
    "idee_use": "Advances C02/C04 as pattern + possible hosted lane, never the door: steal the 4-phase topic lifecycle (gather/discuss/decide/report-back) for iDee sponsor/community rounds and the action-phase report-back as a milestone Art-iFact; a Citizen OS group could host a pilot round beside Zulip without iDee building voting",
    "kind": "code",
@@ -2569,14 +2576,7 @@
    ],
    "status": "verified",
    "url": "https://www.citizenos.com/platform",
-   "why_cool": "EE non-profit (2015, Tallinn+Jakarta) free open-source participation platform: topic phases idea-gathering -> pro-con discussion -> voting (multiple/veto/neutral/delegation) -> action follow-up, ET among 5 languages, ID-card/Mobile-ID/Smart-ID login and digitally signed votes in Estonia; primary page reports 15173 users, 5540 discussions, 21335 votes since creation",
-   "history": [
-    {
-     "at": "2026-12-30",
-     "by": "hourly scout angle16",
-     "note": "Keep: 4-phase topic lifecycle + action report-back + ET e-ID lane. Advance now: inbox->verified score_total 70 unchanged; primary repo LICENSE.txt + 8761 commits/not archived, Apache-2.0 per ET Wikipedia (GitHub NOASSERTION), independent Civic Tech Field Guide active + Designing Open Democracy RSS 2026-12-25, annual report 2025 published Feb 2026 / People Powered top tools. Advance next: pilot-round lane beside Zulip only if a sponsor round exists; steal report-back milestone. Risk+guard: no-anon + admin sees emails/votes + invite-only usage; pattern only, never C02 gate."
-    }
-   ]
+   "why_cool": "EE non-profit (2015, Tallinn+Jakarta) free open-source participation platform: topic phases idea-gathering -> pro-con discussion -> voting (multiple/veto/neutral/delegation) -> action follow-up, ET among 5 languages, ID-card/Mobile-ID/Smart-ID login and digitally signed votes in Estonia; primary page reports 15173 users, 5540 discussions, 21335 votes since creation"
   },
   {
    "category": "Estonia civic / collective address",
@@ -3524,7 +3524,7 @@
   },
   {
    "category": "counter-angle failure / idea platform / votes != demand",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "S",
    "found_at": "2026-12-28",
    "found_by": "hourly scout",
@@ -3533,13 +3533,18 @@
      "at": "2026-12-28",
      "by": "hourly scout angle15",
      "note": "Keep: open-door ancestor + votes!=demand lesson. Advance now: added inbox score_total 70 (use24+cool16+novel9+reuse12+alive6+evidence8-risk5), HBR primary analysis fetched + Harvard/Failory independent. Advance next: fold intent-type split + listing!=promise wording into C02/C04 passport copy. Risk+guard: hardware-cost death != catalogue death; never import the gate, only the expectation lesson."
+    },
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle16",
+     "note": "Keep: open-door ancestor, votes!=demand, listing!=promise. Advance now: inbox->verified score_total 70 unchanged - primary bankruptcy-court declaration fetched (Chapter 11 2015-09-22, >1M members, Wink $15M bid, debt stack) + HBR autopsy re-fetched + independent relaunch evidence (Q Holdings $4.7M buyout, 2017 licensing-only, inventor 1.5%/3% royalty, partner-curated gate) + Threadless counter-counter (votes predict within narrow category, extremes signal/middle noise, voters ~2% of sales). Advance next: fold intent-split + strong-reaction + listing!=promise wording into C02/C04 passport copy; no card (70<75). Risk+guard: hardware/debt death != catalogue death; never import partner curation or single-score gate, posting ungated."
     }
    ],
    "id": "RES-082",
    "idee_use": "Advances C02/C03/C04/C10: iDee keeps Quirky's open door but never its promise - posting/listing is guaranteed, building/money is not; intent signals on a passport must separate like / would-use / would-pay / would-help (C04/C10) instead of one vote score, and categories K1-K8 are shelves not product lines iDee must execute.",
    "kind": "outcome",
-   "last_verified": "2026-12-28",
-   "license_or_cost": "Free to read HBR/Harvard/Failory summaries (own summary + links only, no copying); no licence needed for the lesson, Quirky brand/IP not reusable",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Free to read HBR/Harvard/Failory summaries + public bankruptcy-court declaration (own summary + links only, no copying); no licence needed for the lesson, Quirky brand/IP not reusable; relaunched Quirky royalty terms are theirs, not iDee's",
    "name": "Quirky post-mortem (crowdsourced invention, bankrupt 2015)",
    "relations": [
     {
@@ -3551,16 +3556,19 @@
      "rel": "Failory cemetery entry is the short version; HBR is the deep autopsy"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: Quirky died carrying manufacturing/inventory/retail costs iDee never takes on, so 'open ideas fail' is the wrong import - the transferable failures are vote-as-demand, expectation management and breadth-without-coherence; relaunched Quirky (2017, different owners/model per Failory) is a different entity, do not conflate. Guard: passport wording states listing != endorsement/building/funding, intent types kept separate, no single popularity score gates visibility.",
+   "risk_counter": "VERIFIED counter-angle 2026-12-30: primary court declaration (filed 2015-09-22) confirms >1M members, >150 products/4M units/>$50M revenue prior year, Chapter 11 to sell Wink ($15M Flextronics bid) + Quirky community/name; debt stack ($19.9M revolver maturing Oct 2015, $9.3M term loan, ~$28M trade) shows manufacturing/inventory/retail + acquisition debt iDee never takes on, so 'open ideas fail' is the wrong import. Relaunch correction: Q Holdings bought Quirky out of bankruptcy late 2015 ($4.7M reported), relaunched 2017 licensing-only (no manufacturing; inventor 1.5% of royalty via retailers, 3% via own site, partners select from curated list) - a different entity/model, do not conflate, and partner-curated selection is a gate iDee refuses at posting. Votes counter-counter: Threadless research (150k designs/150M votes) found high ratings DID predict sales in one narrow category where voters resemble buyers, extreme ratings carried the signal, middle ratings were noise, and voters were only ~2% of sales - so votes are not useless, they are category-bound applause. Guard: passport wording listing != endorsement/building/funding, intent types like/would-use/would-pay/would-help kept separate, strong-reaction shown not averaged away, no single popularity score gates visibility or posting (C02).",
    "score_1_5": 4,
    "score_total": 70,
    "source_url": "https://hbr.org/2016/12/a-case-study-of-crowdsourcing-gone-wrong?ref=scopeofwork.net",
    "sources": [
     "https://hbr.org/2016/12/a-case-study-of-crowdsourcing-gone-wrong?ref=scopeofwork.net",
     "https://digital.hbs.edu/platform-digit/submission/quirky-the-failure-of-invention-crowdsourcing/",
-    "https://www.failory.com/cemetery/quirky"
+    "https://www.failory.com/cemetery/quirky",
+    "http://bankrupt.com/misc/14_QUIRKY_Declaration.pdf",
+    "https://licensinginternational.org/news/inside-licensing-news-and-notes-september-29-2017/",
+    "https://sites.lsa.umich.edu/collectiveintelligence/wp-content/uploads/sites/176/2015/02/Wang-CI-2105-Abstract.pdf"
    ],
-   "status": "inbox",
+   "status": "verified",
    "url": "https://hbr.org/2016/12/a-case-study-of-crowdsourcing-gone-wrong?ref=scopeofwork.net",
    "why_cool": "Closest big ancestor of iDee: anyone submits an invention idea, community comments/combines/rates, winners get built - 1M+ members, 100+ products, $180M+ raised, bankrupt Sep 2015 (HBR autopsy fetched 2026-12-28). Lessons: voters are not customers (likes did not predict willingness to pay), open call clustered on incremental familiar gadgets not breakthroughs, 26 categories with one product each killed quality control and scale, community expected democratic control the company could not honour."
   },
