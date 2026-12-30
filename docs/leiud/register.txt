@@ -1,5 +1,5 @@
-iDee LEIUD - research register raw text, generated 2026-12-29 18:27 EET
-109 entries: dead 1, inbox 18, parked 1, verified 89
+iDee LEIUD - research register raw text, generated 2026-12-29 19:28 EET
+109 entries: dead 1, inbox 17, parked 1, verified 90
 
 [RES-109] sTARTUp Day + sTARTUp Pitching (Tartu) | verified | score 64 | site | Estonia startup festival / pitching
   url: https://www.startupday.ee/program/pitching
@@ -532,14 +532,14 @@ iDee LEIUD - research register raw text, generated 2026-12-29 18:27 EET
   relations: RES-021 Product Hunt editorial featuring vs Uneed queue-as-price + score-to-stay; both daily amplification, neither is the door, RES-050 Peerlist weekly random-order cohort vs Uneed daily queue; C21 lanes differ, RES-030 AgentLaunch directory router target: Uneed is one lane with queue/score fields
   sources: https://help.uneed.best/getting-started/what-happens-after-you-submit https://help.uneed.best/llms-full.txt https://saascity.io/directories/uneed https://launchwhere.com/listing/uneed
 
-[RES-050] Peerlist Launchpad | inbox | score 69 | site | launch platform / builder network
-  url: https://another.directory/where-to-launch/peerlist-launchpad
+[RES-050] Peerlist Launchpad | verified | score 71 | site | launch platform / builder network
+  url: https://help.peerlist.io/individual/launchpad/frequently-asked-questions-about-spotlight-by-peerlist
   why: Weekly launch cohort inside a builder network: Monday window, runs all week, projects shown in RANDOM order Mon-Tue so early votes do not bury others, combined score (upvotes/comments/views/link visits), top 3 badge+newsletter; free with verified profile
   idee_use: Advances C03/C21, never the door: steal weekly-cohort + random-order-first-2-days fairness for an iDee 'new this week' lane over the evergreen grid (early votes cannot bury late posters), and list Peerlist Launchpad in C21 router as graduation lane for dev/design projects with honest verified-profile field; anonymous iDee posting unaffected
-  risk: COUNTER 2026-12-28: gate is identity, not quality - verified personal profile only (no company profiles/agencies), project page must be 100% complete or scheduled launch fails, hobby/anonymous/ET makers without work email may pay ID fee; only weekly top 5 get a backlink (nofollow ugc on sampled pages), ranking score opaque (upvotes+comments+views+link visits+traction), audience skews dev/design. Guard: copy the random-order fairness + weekly rhythm, never the verification gate; C21 states gate honestly, iDee door stays account-free.
-  licence/cost: Free launch per independent Dec 2026 checks of Peerlist help centre; verified personal profile required (workplace/work-email verification free, government-ID verification one-time fee, $19 reported); featured slot from $29/day reported; primary pricing not fetched (site blocks automated readers) | effort S | found 2026-12-28 by hourly scout
+  risk: VERIFIED counter 2026-12-29: gate is identity, not quality - verified individual profile only (company/non-personal profile launch removed, primary FAQ), project must be 100% complete or scheduled launch fails, hobby/anonymous/ET makers without current work email pay ID fee (student emails do not count, independent); outcome is modest for most - independent week-51 count (14-20 Dec 2026): 413 launches, median 6 upvotes, 301/413 under 10, only top 5 get a backlink (rel=ugc; ranks 6+ Visit is a button, no anchor), top 3 badge+newsletter; ranking aggregate (upvotes/comments/views/link visits/traction, verified weight higher, qualitative comments only) is opaque - rank 2 had more upvotes than rank 1. Guard: copy random-order Mon-Tue fairness + weekly rhythm for C03, never the verification gate; C21 states gate + median honestly, iDee door stays account-free.
+  licence/cost: Free launch verified primary 2026-12-29 (help centre FAQ/how-to: no launch fee named; verified individual profile + 100%-complete project required); workplace verification free via current work email, government-ID verification one-time fee (amount not printed in primary help, $19 reported in independent Dec 2026 checks, non-refundable); paid Featured Launch from $29/day (independent, ads page) | effort S | found 2026-12-28 by hourly scout
   relations: RES-021 Product Hunt daily cohort vs Peerlist weekly cohort with random order Mon-Tue; both amplification, neither is the door, RES-022 Indie Hackers evergreen milestones vs Peerlist builder profile + weekly launch; C21 lanes differ, RES-051 Uneed daily queue-as-price vs Peerlist weekly no-queue Monday window
-  sources: https://another.directory/where-to-launch/peerlist-launchpad https://launchwhere.com/listing/peerlist https://saascity.io/directories/peerlist https://www.placestolaunch.com/blog/product-hunt-alternatives-for-indie-makers
+  sources: https://help.peerlist.io/individual/launchpad/frequently-asked-questions-about-spotlight-by-peerlist https://help.peerlist.io/individual/launchpad/how-to-launch-a-project-on-peerlist-launchpad https://codetrendy.com/blog/peerlist-launchpad-review-developers https://saascity.io/directories/peerlist https://another.directory/where-to-launch/peerlist-launchpad https://launchwhere.com/listing/peerlist https://www.placestolaunch.com/blog/product-hunt-alternatives-for-indie-makers
 
 [RES-049] OpenAlternative | inbox | score 56 | site | open-source alternatives directory
   url: https://openalternative.co/submit

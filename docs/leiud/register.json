@@ -2010,7 +2010,7 @@
   },
   {
    "category": "launch platform / builder network",
-   "confidence": "med",
+   "confidence": "high",
    "effort": "S",
    "found_at": "2026-12-28",
    "found_by": "hourly scout",
@@ -2019,13 +2019,18 @@
      "at": "2026-12-28",
      "by": "hourly scout angle4",
      "note": "Keep: weekly Monday cohort + random order first 2 days (anti rich-get-richer) + combined score. Advance now: added inbox score_total 69 (use24+cool12+novel12+reuse12+alive8+evidence6-risk5); primary site blocks automated readers per independent checks, rules via help-centre quotes Dec 2026, so NOT verified. Advance next: verify primary help centre + whether EE hobby maker without work email can verify free; fold random-order fairness into C03 weekly lane design. Risk+guard: verified-profile gate excludes anonymous/hobby; iDee cohort stays account-free, Peerlist = C21 graduation lane only."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "hourly scout angle16",
+     "note": "Keep: weekly Monday cohort + random order Mon-Tue + aggregate score. Advance now: inbox->verified (primary help FAQ fetched + how-to + independent CodeTrendy week-51/52 read 22 Dec 2026), score_total 69->71 (use24+cool12+novel12+reuse12+alive8+evidence8-risk5); median outcome added (413 launches, median 6 upvotes, top-5-only backlink). Advance next: no card (71<75, C03/C21 exist); fold random-order first-2-days + honest median into C03 weekly lane / C21 router row. Risk+guard: verified-profile gate + opaque aggregate; iDee cohort account-free, amplification earned, never blocks C02."
     }
    ],
    "id": "RES-050",
    "idee_use": "Advances C03/C21, never the door: steal weekly-cohort + random-order-first-2-days fairness for an iDee 'new this week' lane over the evergreen grid (early votes cannot bury late posters), and list Peerlist Launchpad in C21 router as graduation lane for dev/design projects with honest verified-profile field; anonymous iDee posting unaffected",
    "kind": "site",
-   "last_verified": null,
-   "license_or_cost": "Free launch per independent Dec 2026 checks of Peerlist help centre; verified personal profile required (workplace/work-email verification free, government-ID verification one-time fee, $19 reported); featured slot from $29/day reported; primary pricing not fetched (site blocks automated readers)",
+   "last_verified": "2026-12-29",
+   "license_or_cost": "Free launch verified primary 2026-12-29 (help centre FAQ/how-to: no launch fee named; verified individual profile + 100%-complete project required); workplace verification free via current work email, government-ID verification one-time fee (amount not printed in primary help, $19 reported in independent Dec 2026 checks, non-refundable); paid Featured Launch from $29/day (independent, ads page)",
    "name": "Peerlist Launchpad",
    "relations": [
     {
@@ -2041,18 +2046,21 @@
      "rel": "Uneed daily queue-as-price vs Peerlist weekly no-queue Monday window"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: gate is identity, not quality - verified personal profile only (no company profiles/agencies), project page must be 100% complete or scheduled launch fails, hobby/anonymous/ET makers without work email may pay ID fee; only weekly top 5 get a backlink (nofollow ugc on sampled pages), ranking score opaque (upvotes+comments+views+link visits+traction), audience skews dev/design. Guard: copy the random-order fairness + weekly rhythm, never the verification gate; C21 states gate honestly, iDee door stays account-free.",
+   "risk_counter": "VERIFIED counter 2026-12-29: gate is identity, not quality - verified individual profile only (company/non-personal profile launch removed, primary FAQ), project must be 100% complete or scheduled launch fails, hobby/anonymous/ET makers without current work email pay ID fee (student emails do not count, independent); outcome is modest for most - independent week-51 count (14-20 Dec 2026): 413 launches, median 6 upvotes, 301/413 under 10, only top 5 get a backlink (rel=ugc; ranks 6+ Visit is a button, no anchor), top 3 badge+newsletter; ranking aggregate (upvotes/comments/views/link visits/traction, verified weight higher, qualitative comments only) is opaque - rank 2 had more upvotes than rank 1. Guard: copy random-order Mon-Tue fairness + weekly rhythm for C03, never the verification gate; C21 states gate + median honestly, iDee door stays account-free.",
    "score_1_5": 4,
-   "score_total": 69,
-   "source_url": "https://another.directory/where-to-launch/peerlist-launchpad",
+   "score_total": 71,
+   "source_url": "https://help.peerlist.io/individual/launchpad/frequently-asked-questions-about-spotlight-by-peerlist",
    "sources": [
+    "https://help.peerlist.io/individual/launchpad/frequently-asked-questions-about-spotlight-by-peerlist",
+    "https://help.peerlist.io/individual/launchpad/how-to-launch-a-project-on-peerlist-launchpad",
+    "https://codetrendy.com/blog/peerlist-launchpad-review-developers",
+    "https://saascity.io/directories/peerlist",
     "https://another.directory/where-to-launch/peerlist-launchpad",
     "https://launchwhere.com/listing/peerlist",
-    "https://saascity.io/directories/peerlist",
     "https://www.placestolaunch.com/blog/product-hunt-alternatives-for-indie-makers"
    ],
-   "status": "inbox",
-   "url": "https://another.directory/where-to-launch/peerlist-launchpad",
+   "status": "verified",
+   "url": "https://help.peerlist.io/individual/launchpad/frequently-asked-questions-about-spotlight-by-peerlist",
    "why_cool": "Weekly launch cohort inside a builder network: Monday window, runs all week, projects shown in RANDOM order Mon-Tue so early votes do not bury others, combined score (upvotes/comments/views/link visits), top 3 badge+newsletter; free with verified profile"
   },
   {
