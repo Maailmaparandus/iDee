@@ -1,5 +1,32 @@
-iDee LEIUD - research register raw text, generated 2026-12-30 23:44 EET
-139 entries: dead 1, inbox 16, parked 1, verified 121
+iDee LEIUD - research register raw text, generated 2026-12-31 00:27 EET
+142 entries: dead 1, inbox 17, parked 1, verified 123
+
+[RES-142] WIP (paid daily-shipping accountability network) | verified | score 66 | community | maker community / shipping streak
+  url: https://wip.co/join
+  why: Makers log only finished work each day, public project pages + shared timeline + shipping streaks, no algorithm; 3,887 makers on join page per independent check 2026-12-26.
+  idee_use: Advances C03/C04: steal free done-today milestone streak on the idea passport (shipped updates only, streak as earned amplification, reset never deletes history) so posters return after posting; WIP itself is a paid C21 community lane for solo makers, never a gate.
+  risk: COUNTER: paywall excludes exactly the broke/pre-revenue poster, no regional discount, tiny maker-only audience (weak customer discovery), streak resets punish illness/care/life and can turn into engagement theatre, invite/free-tier claims in older lists are stale. Guard: iDee streak free and optional, history permanent even when streak breaks, never rank or gate by streak, never blocks C02.
+  licence/cost: $29/mo or $199/yr, no free plan (independent check of primary join page 2026-12-26; primary join page fetched 2026-12-31); no licence (hosted community). | effort S | found 2026-12-31 by hourly scout
+  relations: RES-022 Indie Hackers Build Board/milestones vs WIP daily done-log streak; both return-loop patterns for C03, RES-021 Product Hunt launch-day spike vs WIP daily shipping record
+  sources: https://wip.co/join https://launchwhere.com/listing/wip
+
+[RES-141] SideProjectors (sell / co-founder / showcase marketplace) | verified | score 72 | site | maker marketplace / handover lane
+  url: https://www.sideprojectors.com/
+  why: Since 2014 (independent check): three listing intents on one project page - sell, find co-founder, or showcase for feedback - free listing, no commission, manual review, paste-URL prefill.
+  idee_use: Advances C04/C21/C28: steal intent-typed listing (sell/hand-over, co-founder, showcase) as explicit poster intent states beside join/help/test/sponsor, and list SideProjectors in C21 as the hand-over/sell graduation lane for built projects; iDee never holds money or escrow.
+  risk: COUNTER: account+email gate and manual review 2-5 business days, ideas with nothing built are rejected (exactly iDee core), English/grammar quality rejection reported, no escrow/verification - revenue/traffic self-reported, deal risk entirely on parties, outbound links nofollow ugc, audience is buyers not customers. Guard: graduation lane only with honest gate/odds in C21, hand-over intent on iDee stays open to unfinished ideas, never blocks C02.
+  licence/cost: Free listing/browse, no commission verified primary+independent 2026-12-31; paid priority review (price shown at submit), sponsored $10/day, optional memberships; no licence (hosted). | effort S | found 2026-12-31 by hourly scout
+  relations: RES-022 Indie Hackers milestone page vs SideProjectors sell/co-founder/showcase intent page, RES-028 Wellfound hiring gate vs SideProjectors co-founder intent for an existing project
+  sources: https://www.sideprojectors.com/ https://launchwhere.com/listing/sideprojectors
+
+[RES-140] directree (evergreen directory, fact-provenance labels) | inbox | score 71 | site | launch platform / evergreen directory
+  url: https://www.directree.io/product-hunt-alternative
+  why: Evergreen structured listing (no launch-day clock, no pay-to-rank claimed) where every fact is labelled Observed / AI-inferred / Founder-edited; paste URL, claim, correct inferred facts.
+  idee_use: Advances C02/C05/C09: steal per-field provenance labels (observed/inferred/poster-edited) for paste-draft intake and the idea passport, so AI-filled fields are never silently presented as poster facts; directree itself is only a possible C21 evergreen lane, never the door.
+  risk: COUNTER: primary page is self-marketing (comparison vs Product Hunt, do-follow badge is an SEO incentive that can attract badge-farming); no independent source found this run, so stays inbox; AI-inferred facts about a product can be wrong and claim/correct burden falls on founder; young directory, traffic unproven. Guard: copy the labelling pattern into C05/C09, do not depend on the service, inferred never auto-publishes as fact.
+  licence/cost: Free submit/claim/edit/verified badge per primary page 2026-12-31; optional Plus one-time $49, Featured Week $29/wk; no licence (hosted service). | effort S | found 2026-12-31 by hourly scout
+  relations: RES-021 evergreen provenance-labelled listing vs Product Hunt 24h cohort, RES-022 both evergreen product pages; directree labels fact source, Indie Hackers labels revenue evidence
+  sources: https://www.directree.io/product-hunt-alternative
 
 [RES-139] LaunchMori (free launch directory, API+MCP twin) | verified | score 65 | site | launch directory / agent-readable catalogue
   url: https://launchmori.com/developers
@@ -1060,7 +1087,7 @@ iDee LEIUD - research register raw text, generated 2026-12-30 23:44 EET
   idee_use: Advances C02/C03/C21, never the door: steal milestone Art-iFacts on the idea passport (first tester/customer/grant, each timestamped with evidence level self-reported vs verified) and Build Board daily-update vote as earned amplification over the evergreen grid; list Indie Hackers in C21 router as graduation target for launched products with a story/numbers, honest fields account-required/verified-first-sort/nofollow; anonymous pre-revenue idea posting on iDee unaffected
   risk: VERIFIED counter-angle 2026-12-27: survivorship/selection bias is structural - revenue is opt-in and Stripe-verified products sort first by default, so visible numbers overstate the median (independent Dec 2026: >83k products listed, category medians far below feed highlights; failures/shutdowns/never-listed rarely appear, winners stop posting); account required and full directory gated behind signup (primary fetch 2026-12-27 shows top-5 + signup wall, crawl Oct 2026), audience is other founders not customers, bare page without participation sits quietly, nofollow link, spun out from Stripe 2023 (platform/ownership churn possible). Guard: iDee milestones show evidence level + date + freshness decay and keep $0/stalled/dead entries visible (median honesty), never sort catalogue by revenue, never import their data, C21 states account/verified-first honestly.
   licence/cost: Free verified 2026-12-27: free account (email/Google) required to add product, no editorial approval/queue reported, no listing fee; one Dec 2026 independent check reports free account allows 2 products (single source, re-check before C21); optional Stripe connection shows verified trailing-30-day revenue, website link nofollow | effort S | found 2026-12-27 by worker B
-  relations: RES-021 Product Hunt daily launch cohort vs Indie Hackers evergreen product page + milestone log; both amplification, neither is the door, RES-030 C21 router target: Indie Hackers for launched products with numbers/story, beside vibe directories, RES-020 Startup Estonia EE-company gate vs Indie Hackers global founder community; different graduation lanes in C21
+  relations: RES-021 Product Hunt daily launch cohort vs Indie Hackers evergreen product page + milestone log; both amplification, neither is the door, RES-030 C21 router target: Indie Hackers for launched products with numbers/story, beside vibe directories, RES-020 Startup Estonia EE-company gate vs Indie Hackers global founder community; different graduation lanes in C21, RES-141 2026-12-31: sell/co-founder/showcase intent page beside IH milestone page, RES-142 2026-12-31: WIP daily done-streak vs IH Build Board daily vote - return loop without paywall, RES-140 2026-12-31: directree fact-provenance labels beside IH revenue-evidence levels
   sources: https://www.indiehackers.com/products https://indiemakershub.com/submit-to/indie-hackers/ https://launchto.win/directories/indie-hackers https://marketplace.stripe.com/apps/indie-hackers https://youstartups.com/indie-hacker
 
 [RES-021] Product Hunt | verified | score 68 | site | launch platform

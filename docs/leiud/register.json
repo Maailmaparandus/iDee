@@ -820,12 +820,17 @@
      "at": "2026-12-27",
      "by": "hourly scout angle16",
      "note": "Keep: evergreen product page + milestone log, verified-revenue badge as evidence-level pattern, Build Board daily update. Advance now: verified primary (gated, Oct crawl) + cost (free/account/no approval) + aliveness (Stripe app Nov 2026, independent checks Nov-Dec 2026) + independent, score 5->4, score_total 71 (use24+cool16+novel9+reuse9+alive10+evidence8-risk5), counter-angles documented (survivorship/opt-in verified-first sort, account+directory gate, founder audience, nofollow). Advance next: no card (71<75, C21/C03 exist) - fold milestone Art-iFact evidence levels + freshness decay into C03 passport and honest IH fields into C21. Risk+guard: copying revenue-sort highlight reel; iDee keeps $0/stalled visible, never sorts by money."
+    },
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle4 rotation3 advance",
+     "note": "Keep: evergreen page + milestone evidence levels, score_total 71 unchanged. Advance now: return-loop ladder completed - PH day RES-021, IH milestones RES-022, WIP daily streak RES-142 (paid), SideProjectors intent/handover RES-141, directree provenance labels RES-140; iDee takes all patterns free on passport. Advance next: C03 passport shows milestone+streak+intent+provenance in one view. Risk+guard: pattern pile-up; one passport timeline, never gates/ranks by money or streak."
     }
    ],
    "id": "RES-022",
    "idee_use": "Advances C02/C03/C21, never the door: steal milestone Art-iFacts on the idea passport (first tester/customer/grant, each timestamped with evidence level self-reported vs verified) and Build Board daily-update vote as earned amplification over the evergreen grid; list Indie Hackers in C21 router as graduation target for launched products with a story/numbers, honest fields account-required/verified-first-sort/nofollow; anonymous pre-revenue idea posting on iDee unaffected",
    "kind": "site",
-   "last_verified": "2026-12-27",
+   "last_verified": "2026-12-31",
    "license_or_cost": "Free verified 2026-12-27: free account (email/Google) required to add product, no editorial approval/queue reported, no listing fee; one Dec 2026 independent check reports free account allows 2 products (single source, re-check before C21); optional Stripe connection shows verified trailing-30-day revenue, website link nofollow",
    "name": "Indie Hackers Products",
    "relations": [
@@ -840,6 +845,18 @@
     {
      "id": "RES-020",
      "rel": "Startup Estonia EE-company gate vs Indie Hackers global founder community; different graduation lanes in C21"
+    },
+    {
+     "id": "RES-141",
+     "rel": "2026-12-31: sell/co-founder/showcase intent page beside IH milestone page"
+    },
+    {
+     "id": "RES-142",
+     "rel": "2026-12-31: WIP daily done-streak vs IH Build Board daily vote - return loop without paywall"
+    },
+    {
+     "id": "RES-140",
+     "rel": "2026-12-31: directree fact-provenance labels beside IH revenue-evidence levels"
     }
    ],
    "risk_counter": "VERIFIED counter-angle 2026-12-27: survivorship/selection bias is structural - revenue is opt-in and Stripe-verified products sort first by default, so visible numbers overstate the median (independent Dec 2026: >83k products listed, category medians far below feed highlights; failures/shutdowns/never-listed rarely appear, winners stop posting); account required and full directory gated behind signup (primary fetch 2026-12-27 shows top-5 + signup wall, crawl Oct 2026), audience is other founders not customers, bare page without participation sits quietly, nofollow link, spun out from Stripe 2023 (platform/ownership churn possible). Guard: iDee milestones show evidence level + date + freshness decay and keep $0/stalled/dead entries visible (median honesty), never sort catalogue by revenue, never import their data, C21 states account/verified-first honestly.",
@@ -5933,29 +5950,24 @@
    "why_cool": "MIT reactive in-memory tabular+key-value store, 7.3-16.7kB, zero dependencies, native CRDT MergeableStore sync (WebSocket/BroadcastChannel/custom), persistence to IndexedDB/OPFS/SQLite/Postgres/PGlite/Supabase, indexes/relationships/TinyQL queries/metrics, undo checkpoints, inspector; primary repo 4731 commits/224 releases, not archived, v10.1 authorized sync."
   },
   {
-   "id": "RES-134",
-   "name": "Sveltia CMS (git-based headless CMS, Decap successor)",
-   "kind": "code",
    "category": "git-backed catalogue editing / no-DB admin",
-   "url": "https://github.com/sveltia/sveltia-cms",
-   "source_url": "https://github.com/sveltia/sveltia-cms",
-   "why_cool": "MIT complete Svelte rewrite of Netlify/Decap CMS, out of beta Nov 2026, 6769 commits/845 releases primary repo, reads Decap config.yml, GitHub/GitLab/Gitea/Forgejo via GraphQL, first-class i18n + DAM, mobile, single-page admin served from CDN, 940-site showcase; independent Decap comparison 2026-12-16 confirms MIT, release 5.27.1 2026-12-29, one maintainer.",
-   "idee_use": "Advances C02/C26: trusted editors/owners-with-Git get a form editor over idea entity files in the repo (every save a commit, i18n ET/EN side by side) with no database and no build-time lock-in, while anonymous direct posting stays the front door and never requires Git or an account.",
-   "license_or_cost": "MIT verified primary repo 2026-12-30; free, no hosted service to pay; GitHub OAuth needs own small auth worker (sveltia-cms-auth, Cloudflare) per independent check.",
-   "effort": "S",
-   "score_1_5": 5,
-   "score_total": 82,
-   "status": "verified",
    "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: one maintainer (Decap comparison + independent reviews) - bus factor 1 despite fast releases; no Bitbucket/Azure/Git Gateway, so no Netlify-Identity-style editor invites; Git-commit-per-save does not scale to public anonymous posting (rate limits, repo write access = trust). Guard: editor lane only for trusted maintainers, public C02 posting writes via scoped poster bot, config.yml kept portable back to Decap, pin version.",
-   "found_by": "hourly scout",
+   "effort": "S",
    "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://github.com/sveltia/sveltia-cms",
-    "https://decapcms.org/compare/git-based-cms/",
-    "https://alpina-tech.com/sveltia/"
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle2 rotation3",
+     "note": "Keep: MIT, out of beta, i18n-first, config-compatible. Advance now: verified primary+licence+aliveness+independent, score_total 82 (use26+cool16+novel11+reuse14+alive10+evidence10-risk5), card IDEE-C67 proposed. Advance next: editor-lane spike vs Keystatic RES-102/Pages CMS RES-135. Risk+guard: single maintainer, editor lane only, C02 door untouched."
+    }
    ],
+   "id": "RES-134",
+   "idee_use": "Advances C02/C26: trusted editors/owners-with-Git get a form editor over idea entity files in the repo (every save a commit, i18n ET/EN side by side) with no database and no build-time lock-in, while anonymous direct posting stays the front door and never requires Git or an account.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "MIT verified primary repo 2026-12-30; free, no hosted service to pay; GitHub OAuth needs own small auth worker (sveltia-cms-auth, Cloudflare) per independent check.",
+   "name": "Sveltia CMS (git-based headless CMS, Decap successor)",
    "relations": [
     {
      "id": "RES-102",
@@ -5966,38 +5978,38 @@
      "rel": "Awesome-list diff angle: found via git-CMS comparison lists, same entity-file model as Awesome Self-Hosted"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: one maintainer (Decap comparison + independent reviews) - bus factor 1 despite fast releases; no Bitbucket/Azure/Git Gateway, so no Netlify-Identity-style editor invites; Git-commit-per-save does not scale to public anonymous posting (rate limits, repo write access = trust). Guard: editor lane only for trusted maintainers, public C02 posting writes via scoped poster bot, config.yml kept portable back to Decap, pin version.",
+   "score_1_5": 5,
+   "score_total": 82,
+   "source_url": "https://github.com/sveltia/sveltia-cms",
+   "sources": [
+    "https://github.com/sveltia/sveltia-cms",
+    "https://decapcms.org/compare/git-based-cms/",
+    "https://alpina-tech.com/sveltia/"
+   ],
+   "status": "verified",
+   "url": "https://github.com/sveltia/sveltia-cms",
+   "why_cool": "MIT complete Svelte rewrite of Netlify/Decap CMS, out of beta Nov 2026, 6769 commits/845 releases primary repo, reads Decap config.yml, GitHub/GitLab/Gitea/Forgejo via GraphQL, first-class i18n + DAM, mobile, single-page admin served from CDN, 940-site showcase; independent Decap comparison 2026-12-16 confirms MIT, release 5.27.1 2026-12-29, one maintainer."
+  },
+  {
+   "category": "git-backed catalogue editing / hosted-or-self-host",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle2 rotation3",
-     "note": "Keep: MIT, out of beta, i18n-first, config-compatible. Advance now: verified primary+licence+aliveness+independent, score_total 82 (use26+cool16+novel11+reuse14+alive10+evidence10-risk5), card IDEE-C67 proposed. Advance next: editor-lane spike vs Keystatic RES-102/Pages CMS RES-135. Risk+guard: single maintainer, editor lane only, C02 door untouched."
+     "note": "Keep: MIT, hosted try in minutes, JSON editing. Advance now: verified, score_total 75 (use24+cool14+novel11+reuse13+alive9+evidence9-risk5); no second card this run, folds into C67 comparison. Advance next: if hosted UX wins, self-host cost check. Risk+guard: GitHub-only + Pro split, test repo only."
     }
-   ]
-  },
-  {
-   "id": "RES-135",
-   "name": "Pages CMS (GitHub content editor, hunvreus/pagescms)",
-   "kind": "code",
-   "category": "git-backed catalogue editing / hosted-or-self-host",
-   "url": "https://github.com/hunvreus/pagescms",
-   "source_url": "https://github.com/hunvreus/pagescms",
-   "why_cool": "MIT editor for Markdown/YAML/JSON/media already in a GitHub repo, .pages.yml defines editable collections, every save a commit; v3 2026-12-01, release 3.12.0 2026-12-29 independent check, self-host Node/Cloudflare Workers with SQLite/libSQL/D1 app state, hosted free tier exists.",
-   "idee_use": "Advances C02/C26 as the zero-install comparison lane: authorise hosted app against a test repo and edit idea entity JSON via forms in minutes to learn what editor UX owners need, before committing to Sveltia/Keystatic self-hosting; posting door unchanged.",
-   "license_or_cost": "MIT verified search-primary 2026-12-30; self-host free (no Pro roles/cloud media/hosted MCP), hosted Pro $24-29/project/mo per independent Dec 2026 checks - never required.",
-   "effort": "S",
-   "score_1_5": 4,
-   "score_total": 75,
-   "status": "verified",
-   "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: GitHub-only (no GitLab/Forgejo), one maintainer, self-host still needs own GitHub App + secrets + app DB, best features (roles, per-collection permissions, MCP) are hosted-Pro only so self-hosted core is thinner than marketing. Guard: test repo only, no production repo authorisation in spike, export .pages.yml + entity files stay plain Git.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://github.com/hunvreus/pagescms",
-    "https://alpina-tech.com/pages-cms/",
-    "https://busyless.space/headless-cms/git-based/pages-cms"
    ],
+   "id": "RES-135",
+   "idee_use": "Advances C02/C26 as the zero-install comparison lane: authorise hosted app against a test repo and edit idea entity JSON via forms in minutes to learn what editor UX owners need, before committing to Sveltia/Keystatic self-hosting; posting door unchanged.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "MIT verified search-primary 2026-12-30; self-host free (no Pro roles/cloud media/hosted MCP), hosted Pro $24-29/project/mo per independent Dec 2026 checks - never required.",
+   "name": "Pages CMS (GitHub content editor, hunvreus/pagescms)",
    "relations": [
     {
      "id": "RES-134",
@@ -6008,38 +6020,38 @@
      "rel": "Third git-CMS lane vs Keystatic embedded editor"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: GitHub-only (no GitLab/Forgejo), one maintainer, self-host still needs own GitHub App + secrets + app DB, best features (roles, per-collection permissions, MCP) are hosted-Pro only so self-hosted core is thinner than marketing. Guard: test repo only, no production repo authorisation in spike, export .pages.yml + entity files stay plain Git.",
+   "score_1_5": 4,
+   "score_total": 75,
+   "source_url": "https://github.com/hunvreus/pagescms",
+   "sources": [
+    "https://github.com/hunvreus/pagescms",
+    "https://alpina-tech.com/pages-cms/",
+    "https://busyless.space/headless-cms/git-based/pages-cms"
+   ],
+   "status": "verified",
+   "url": "https://github.com/hunvreus/pagescms",
+   "why_cool": "MIT editor for Markdown/YAML/JSON/media already in a GitHub repo, .pages.yml defines editable collections, every save a commit; v3 2026-12-01, release 3.12.0 2026-12-29 independent check, self-host Node/Cloudflare Workers with SQLite/libSQL/D1 app state, hosted free tier exists."
+  },
+  {
+   "category": "catalogue admin / no-code DB UI",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle2 rotation3",
-     "note": "Keep: MIT, hosted try in minutes, JSON editing. Advance now: verified, score_total 75 (use24+cool14+novel11+reuse13+alive9+evidence9-risk5); no second card this run, folds into C67 comparison. Advance next: if hosted UX wins, self-host cost check. Risk+guard: GitHub-only + Pro split, test repo only."
+     "note": "Keep: own-DB spreadsheet admin, no migration. Advance now: verified with licence counter front and centre, score_total 60 (use22+cool13+novel7+reuse13+alive10+evidence10-risk15 high). Advance next: none until Postgres register decision; internal-only. Risk+guard: SUL-1.0, never public access without licence."
     }
-   ]
-  },
-  {
-   "id": "RES-136",
-   "name": "NocoDB (spreadsheet UI over own SQL database)",
-   "kind": "code",
-   "category": "catalogue admin / no-code DB UI",
-   "url": "https://enrai.web.id/blog/nocodb-airtable-alternative",
-   "source_url": "https://enrai.web.id/blog/nocodb-airtable-alternative",
-   "why_cool": "Airtable-style grid/kanban/gallery/form views + auto REST/GraphQL APIs over existing Postgres/MySQL/SQLite, data stays in own tables, self-hosted Community unlimited records/seats, release 2026.12.0 2026-12-18 and last commit 2026-12-28 per independent checks.",
-   "idee_use": "Parked-internal lane for C26 catalogue admin: if iDee register lands in Postgres, NocoDB could give maintainers a spreadsheet/form admin over the same tables with zero data migration - internal staff only, never the public posting door (C02 stays own form).",
-   "license_or_cost": "NOT open source since 2026-01: Sustainable Use License 1.0 (was AGPL-3.0), free internal/non-commercial self-host, commercial licence needed to offer hosted access or external-customer direct access; paid tiers for SSO/audit/field permissions.",
-   "effort": "M",
-   "score_1_5": 3,
-   "score_total": 60,
-   "status": "verified",
-   "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: licence change AGPL->SUL-1.0 is exactly the trap for a public portal - letting idea posters log into NocoDB or embedding it likely needs paid licence; Community lacks SSO/2FA/audit/field-level permissions, ~2GB RAM floor, first-signup super-admin footgun. Guard: internal-only or not at all, Baserow RES-053 (MIT) preferred for anything public, re-read licence before any install.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://enrai.web.id/blog/nocodb-airtable-alternative",
-    "https://selfhostatlas.com/self-host/nocodb",
-    "https://opensourcefinder.dev/guides/nocodb-review/"
    ],
+   "id": "RES-136",
+   "idee_use": "Parked-internal lane for C26 catalogue admin: if iDee register lands in Postgres, NocoDB could give maintainers a spreadsheet/form admin over the same tables with zero data migration - internal staff only, never the public posting door (C02 stays own form).",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "NOT open source since 2026-01: Sustainable Use License 1.0 (was AGPL-3.0), free internal/non-commercial self-host, commercial licence needed to offer hosted access or external-customer direct access; paid tiers for SSO/audit/field permissions.",
+   "name": "NocoDB (spreadsheet UI over own SQL database)",
    "relations": [
     {
      "id": "RES-053",
@@ -6050,38 +6062,38 @@
      "rel": "PocketBase single-file backend vs NocoDB layer over existing Postgres"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: licence change AGPL->SUL-1.0 is exactly the trap for a public portal - letting idea posters log into NocoDB or embedding it likely needs paid licence; Community lacks SSO/2FA/audit/field-level permissions, ~2GB RAM floor, first-signup super-admin footgun. Guard: internal-only or not at all, Baserow RES-053 (MIT) preferred for anything public, re-read licence before any install.",
+   "score_1_5": 3,
+   "score_total": 60,
+   "source_url": "https://enrai.web.id/blog/nocodb-airtable-alternative",
+   "sources": [
+    "https://enrai.web.id/blog/nocodb-airtable-alternative",
+    "https://selfhostatlas.com/self-host/nocodb",
+    "https://opensourcefinder.dev/guides/nocodb-review/"
+   ],
+   "status": "verified",
+   "url": "https://enrai.web.id/blog/nocodb-airtable-alternative",
+   "why_cool": "Airtable-style grid/kanban/gallery/form views + auto REST/GraphQL APIs over existing Postgres/MySQL/SQLite, data stays in own tables, self-hosted Community unlimited records/seats, release 2026.12.0 2026-12-18 and last commit 2026-12-28 per independent checks."
+  },
+  {
+   "category": "accountless collaboration / invite-link identity",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
-     "by": "hourly scout angle2 rotation3",
-     "note": "Keep: own-DB spreadsheet admin, no migration. Advance now: verified with licence counter front and centre, score_total 60 (use22+cool13+novel7+reuse13+alive10+evidence10-risk15 high). Advance next: none until Postgres register decision; internal-only. Risk+guard: SUL-1.0, never public access without licence."
+     "by": "hourly scout angle3 rotation3",
+     "note": "Keep: accountless join, placeholder+claim links, fragment token, op log with server seq. Advance now: added verified score_total 76 (use27+cool16+novel12+reuse12+alive6+evidence8-risk5 med); card IDEE-C68 proposed. Advance next: spike one idea-collaborator space, export op log. Risk+guard: experimental/Cloudflare/bearer link; pattern only, C02 door unchanged."
     }
-   ]
-  },
-  {
-   "id": "RES-137",
-   "name": "spaces-kit (accountless local-first shared spaces, peetzweg/spaces-kit)",
-   "kind": "code",
-   "category": "accountless collaboration / invite-link identity",
-   "url": "https://github.com/peetzweg/spaces-kit",
-   "source_url": "https://github.com/peetzweg/spaces-kit",
-   "why_cool": "Show HN 2026-12-14: shared space = one Cloudflare Durable Object with own SQLite, members/invites/append-only op log; join by invite link + pick a name, nobody needs an account; device holds random member key (server stores hash only), token in URL fragment never reaches server log; placeholder members, claim links for lost phone, view links, roles, offline IndexedDB-first sync, wire protocol documented for non-JS clients/CLI/bots; two real apps run on it.",
-   "idee_use": "Advances C02/C26/C04 directly: steal placeholder+claim-link+member-key shape for idea collaborators and return path - poster can add 'Anna, not joined yet', Anna claims by link, lost phone re-claimed, all without account gate; try-test card IDEE-C68.",
-   "license_or_cost": "MIT verified primary 2026-12-30 (repo created 2026-12-12, 11 commits, 6 stars, not archived); npm package; hosting = own Cloudflare Workers/Durable Objects plan limits/pricing.",
-   "effort": "M",
-   "score_1_5": 4,
-   "score_total": 76,
-   "status": "verified",
-   "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: experimental and 18 days old - API/wire protocol/schema may break often, pin version; Cloudflare-tied (Durable Objects), not end-to-end encrypted, no files/presence in 1.0, defaults 200 members/100k ops per space = small-group tool not public catalogue; invite link is a bearer secret (forwarded link = joined stranger, group link 50 uses/24h). Guard: pattern/spike only beside canonical register, claim links one-use+expiring, public posting stays C02 form, never a gate.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://github.com/peetzweg/spaces-kit",
-    "https://peetzweg.github.io/spaces-kit/docs/",
-    "https://www.vibeleaderboard.ai/app/c84629f4-a0bc-46fb-bd4e-bd505563e592"
    ],
+   "id": "RES-137",
+   "idee_use": "Advances C02/C26/C04 directly: steal placeholder+claim-link+member-key shape for idea collaborators and return path - poster can add 'Anna, not joined yet', Anna claims by link, lost phone re-claimed, all without account gate; try-test card IDEE-C68.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "MIT verified primary 2026-12-30 (repo created 2026-12-12, 11 commits, 6 stars, not archived); npm package; hosting = own Cloudflare Workers/Durable Objects plan limits/pricing.",
+   "name": "spaces-kit (accountless local-first shared spaces, peetzweg/spaces-kit)",
    "relations": [
     {
      "id": "RES-086",
@@ -6096,38 +6108,38 @@
      "rel": "Both Cloudflare-shaped; spaces-kit needs Durable Objects, exit-ramp test C53 must cover op-log export"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: experimental and 18 days old - API/wire protocol/schema may break often, pin version; Cloudflare-tied (Durable Objects), not end-to-end encrypted, no files/presence in 1.0, defaults 200 members/100k ops per space = small-group tool not public catalogue; invite link is a bearer secret (forwarded link = joined stranger, group link 50 uses/24h). Guard: pattern/spike only beside canonical register, claim links one-use+expiring, public posting stays C02 form, never a gate.",
+   "score_1_5": 4,
+   "score_total": 76,
+   "source_url": "https://github.com/peetzweg/spaces-kit",
+   "sources": [
+    "https://github.com/peetzweg/spaces-kit",
+    "https://peetzweg.github.io/spaces-kit/docs/",
+    "https://www.vibeleaderboard.ai/app/c84629f4-a0bc-46fb-bd4e-bd505563e592"
+   ],
+   "status": "verified",
+   "url": "https://github.com/peetzweg/spaces-kit",
+   "why_cool": "Show HN 2026-12-14: shared space = one Cloudflare Durable Object with own SQLite, members/invites/append-only op log; join by invite link + pick a name, nobody needs an account; device holds random member key (server stores hash only), token in URL fragment never reaches server log; placeholder members, claim links for lost phone, view links, roles, offline IndexedDB-first sync, wire protocol documented for non-JS clients/CLI/bots; two real apps run on it."
+  },
+  {
+   "category": "app catalogue / package index pattern",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle3 rotation3",
-     "note": "Keep: accountless join, placeholder+claim links, fragment token, op log with server seq. Advance now: added verified score_total 76 (use27+cool16+novel12+reuse12+alive6+evidence8-risk5 med); card IDEE-C68 proposed. Advance next: spike one idea-collaborator space, export op log. Risk+guard: experimental/Cloudflare/bearer link; pattern only, C02 door unchanged."
+     "note": "Keep: sha256 package index, retired flag, dry-run/private-by-default publisher. Advance now: added verified score_total 70 (use22+cool15+novel11+reuse12+alive7+evidence8-risk5 med); no card (70<75, fold into C11). Advance next: add sha256+retired to C11 export shape. Risk+guard: young, Mu/credit lanes, hash!=trust."
     }
-   ]
-  },
-  {
-   "id": "RES-138",
-   "name": "micro/xyz catalogue (tiny open apps, catalog.json sha256 packages)",
-   "kind": "code",
-   "category": "app catalogue / package index pattern",
-   "url": "https://github.com/micro/xyz",
-   "source_url": "https://github.com/micro/xyz",
-   "why_cool": "Catalogue of small standalone HTML apps (no account/API key/build step, python http.server) plus machine index catalog.json: each entry has relative package, sha256 of exact package bytes, content-derived version, requirements, retired:true keeps package for existing installs but hides from new discovery; forks serve own index via APPS_CATALOG_URL; publisher defaults dry-run, new apps private unless --public, never overwrites another account's app; per-app folder app.json+build.py+built index.html+test.",
-   "idee_use": "Advances C11/C03 catalogue export: copy sha256+content-version+retired-not-deleted index shape for iDee idea/app packages so mirrors and forks verify bytes and withdrawn ideas keep tombstone package; user HTML 1-page apps get same package manifest.",
-   "license_or_cost": "MIT verified primary 2026-12-30 (created 2026-12-03, 82 commits, 1 star, 1 release, not archived); companion Mu server AGPL-3.0 separate; some media/assets externally hosted (jsDelivr defaults).",
-   "effort": "S",
-   "score_1_5": 4,
-   "score_total": 70,
-   "status": "verified",
-   "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: 4-week-old catalogue, 1 star, optional catalogue runner archived, several apps need Mu/credits, anonymous persistence not guaranteed, asset-dependent apps still need external assets-base (not yet archive installer), XYZ sync can create public listings so private apps must never be submitted. Guard: steal index/package shape only, iDee passport canonical, hash proves bytes not authorship/safety.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://github.com/micro/xyz",
-    "https://www.aibotplay.com/index.php?a=topic&id=1474",
-    "https://github.com/micro"
    ],
+   "id": "RES-138",
+   "idee_use": "Advances C11/C03 catalogue export: copy sha256+content-version+retired-not-deleted index shape for iDee idea/app packages so mirrors and forks verify bytes and withdrawn ideas keep tombstone package; user HTML 1-page apps get same package manifest.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "MIT verified primary 2026-12-30 (created 2026-12-03, 82 commits, 1 star, 1 release, not archived); companion Mu server AGPL-3.0 separate; some media/assets externally hosted (jsDelivr defaults).",
+   "name": "micro/xyz catalogue (tiny open apps, catalog.json sha256 packages)",
    "relations": [
     {
      "id": "RES-067",
@@ -6138,38 +6150,38 @@
      "rel": "Neocities gallery/tag discovery vs xyz machine catalog.json: human ring + machine index together"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: 4-week-old catalogue, 1 star, optional catalogue runner archived, several apps need Mu/credits, anonymous persistence not guaranteed, asset-dependent apps still need external assets-base (not yet archive installer), XYZ sync can create public listings so private apps must never be submitted. Guard: steal index/package shape only, iDee passport canonical, hash proves bytes not authorship/safety.",
+   "score_1_5": 4,
+   "score_total": 70,
+   "source_url": "https://github.com/micro/xyz",
+   "sources": [
+    "https://github.com/micro/xyz",
+    "https://www.aibotplay.com/index.php?a=topic&id=1474",
+    "https://github.com/micro"
+   ],
+   "status": "verified",
+   "url": "https://github.com/micro/xyz",
+   "why_cool": "Catalogue of small standalone HTML apps (no account/API key/build step, python http.server) plus machine index catalog.json: each entry has relative package, sha256 of exact package bytes, content-derived version, requirements, retired:true keeps package for existing installs but hides from new discovery; forks serve own index via APPS_CATALOG_URL; publisher defaults dry-run, new apps private unless --public, never overwrites another account's app; per-app folder app.json+build.py+built index.html+test."
+  },
+  {
+   "category": "launch directory / agent-readable catalogue",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle3 rotation3",
-     "note": "Keep: sha256 package index, retired flag, dry-run/private-by-default publisher. Advance now: added verified score_total 70 (use22+cool15+novel11+reuse12+alive7+evidence8-risk5 med); no card (70<75, fold into C11). Advance next: add sha256+retired to C11 export shape. Risk+guard: young, Mu/credit lanes, hash!=trust."
+     "note": "Keep: API/MCP/llms twin, launch-vs-catalog kind, sponsored never reorders. Advance now: added verified score_total 65 (use20+cool13+novel10+reuse10+alive8+evidence9-risk5 med); no card (65<75, C21 exists). Advance next: C21 row with queue+vote-gate honesty. Risk+guard: queued free + vote-before-submit gate; never import gate to C02."
     }
-   ]
-  },
-  {
-   "id": "RES-139",
-   "name": "LaunchMori (free launch directory, API+MCP twin)",
-   "kind": "site",
-   "category": "launch directory / agent-readable catalogue",
-   "url": "https://launchmori.com/developers",
-   "source_url": "https://launchmori.com/developers",
-   "why_cool": "Free launch directory (~1,501 products/20 categories per llms.txt) where every listing is plain HTML + llms.txt + free read-only JSON API (no account/key, launch vs catalog kind, sponsored label never changes order) + remote MCP search tools; paid placements labelled and never buy votes/organic rank; imported catalog entries carry source attribution/licence in API.",
-   "idee_use": "Advances C21/C11: LaunchMori as honest free graduation lane in router, and steal launch-vs-catalog kind + sponsored-label-never-reorders fields for iDee catalogue/API; never blocks C02.",
-   "license_or_cost": "Free listing, no backlink; Publish now $9, Spotlight $49/7d, Featured $129/30d one-time (primary developers page 2026-12-30); API/MCP free read-only, 300 uncached req/h/IP.",
-   "effort": "S",
-   "score_1_5": 3,
-   "score_total": 65,
-   "status": "verified",
-   "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: free is queued not instant (20 free listings/day, review wait up to 14 days per independent listings) and every maker must vote for 3 recent launches before submitting - a reciprocity gate; $9 buys skipping the queue into vote pool; no agent submission route (person must submit/pay via maker account), votes are not quality, young single-operator directory (Waveroom). Guard: C21 lane with honest queue/gate/odds, iDee posting stays instant and free, never copy vote-before-post.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://launchmori.com/developers",
-    "https://launchmori.com/llms.txt",
-    "https://madelaunch.com/products/launchmori"
    ],
+   "id": "RES-139",
+   "idee_use": "Advances C21/C11: LaunchMori as honest free graduation lane in router, and steal launch-vs-catalog kind + sponsored-label-never-reorders fields for iDee catalogue/API; never blocks C02.",
+   "kind": "site",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Free listing, no backlink; Publish now $9, Spotlight $49/7d, Featured $129/30d one-time (primary developers page 2026-12-30); API/MCP free read-only, 300 uncached req/h/IP.",
+   "name": "LaunchMori (free launch directory, API+MCP twin)",
    "relations": [
     {
      "id": "RES-096",
@@ -6180,13 +6192,140 @@
      "rel": "DevHunt weekly cohort vs LaunchMori always-on queue: cohort rhythm vs evergreen"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: free is queued not instant (20 free listings/day, review wait up to 14 days per independent listings) and every maker must vote for 3 recent launches before submitting - a reciprocity gate; $9 buys skipping the queue into vote pool; no agent submission route (person must submit/pay via maker account), votes are not quality, young single-operator directory (Waveroom). Guard: C21 lane with honest queue/gate/odds, iDee posting stays instant and free, never copy vote-before-post.",
+   "score_1_5": 3,
+   "score_total": 65,
+   "source_url": "https://launchmori.com/developers",
+   "sources": [
+    "https://launchmori.com/developers",
+    "https://launchmori.com/llms.txt",
+    "https://madelaunch.com/products/launchmori"
+   ],
+   "status": "verified",
+   "url": "https://launchmori.com/developers",
+   "why_cool": "Free launch directory (~1,501 products/20 categories per llms.txt) where every listing is plain HTML + llms.txt + free read-only JSON API (no account/key, launch vs catalog kind, sponsored label never changes order) + remote MCP search tools; paid placements labelled and never buy votes/organic rank; imported catalog entries carry source attribution/licence in API."
+  },
+  {
+   "category": "launch platform / evergreen directory",
+   "confidence": "med",
+   "effort": "S",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
    "history": [
     {
-     "at": "2026-12-30",
-     "by": "hourly scout angle3 rotation3",
-     "note": "Keep: API/MCP/llms twin, launch-vs-catalog kind, sponsored never reorders. Advance now: added verified score_total 65 (use20+cool13+novel10+reuse10+alive8+evidence9-risk5 med); no card (65<75, C21 exists). Advance next: C21 row with queue+vote-gate honesty. Risk+guard: queued free + vote-before-submit gate; never import gate to C02."
+     "at": "2026-12-31",
+     "by": "hourly scout angle4 rotation3",
+     "note": "Keep: fact-provenance labels + evergreen/no-pay-to-rank claim. Advance now: added inbox score_total 71 (use24+cool16+novel12+reuse12+alive6+evidence6-risk5), primary fetched, no independent source yet. Advance next: independent listing/traffic check before verified; fold labels into C05 draft provenance. Risk+guard: self-marketing claims; pattern only, never blocks C02."
     }
-   ]
+   ],
+   "id": "RES-140",
+   "idee_use": "Advances C02/C05/C09: steal per-field provenance labels (observed/inferred/poster-edited) for paste-draft intake and the idea passport, so AI-filled fields are never silently presented as poster facts; directree itself is only a possible C21 evergreen lane, never the door.",
+   "kind": "site",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "Free submit/claim/edit/verified badge per primary page 2026-12-31; optional Plus one-time $49, Featured Week $29/wk; no licence (hosted service).",
+   "name": "directree (evergreen directory, fact-provenance labels)",
+   "relations": [
+    {
+     "id": "RES-021",
+     "rel": "evergreen provenance-labelled listing vs Product Hunt 24h cohort"
+    },
+    {
+     "id": "RES-022",
+     "rel": "both evergreen product pages; directree labels fact source, Indie Hackers labels revenue evidence"
+    }
+   ],
+   "risk_counter": "COUNTER: primary page is self-marketing (comparison vs Product Hunt, do-follow badge is an SEO incentive that can attract badge-farming); no independent source found this run, so stays inbox; AI-inferred facts about a product can be wrong and claim/correct burden falls on founder; young directory, traffic unproven. Guard: copy the labelling pattern into C05/C09, do not depend on the service, inferred never auto-publishes as fact.",
+   "score_1_5": 4,
+   "score_total": 71,
+   "source_url": "https://www.directree.io/product-hunt-alternative",
+   "sources": [
+    "https://www.directree.io/product-hunt-alternative"
+   ],
+   "status": "inbox",
+   "url": "https://www.directree.io/product-hunt-alternative",
+   "why_cool": "Evergreen structured listing (no launch-day clock, no pay-to-rank claimed) where every fact is labelled Observed / AI-inferred / Founder-edited; paste URL, claim, correct inferred facts."
+  },
+  {
+   "category": "maker marketplace / handover lane",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle4 rotation3",
+     "note": "Keep: three-intent listing + free/no-commission + paste-URL prefill. Advance now: verified primary+cost+aliveness+independent, score_total 72 (use24+cool12+novel9+reuse12+alive10+evidence10-risk5). Advance next: no card (72<75, C04/C21/C28 exist); fold hand-over intent + C21 lane. Risk+guard: review/account gate + no escrow; lane only, never door."
+    }
+   ],
+   "id": "RES-141",
+   "idee_use": "Advances C04/C21/C28: steal intent-typed listing (sell/hand-over, co-founder, showcase) as explicit poster intent states beside join/help/test/sponsor, and list SideProjectors in C21 as the hand-over/sell graduation lane for built projects; iDee never holds money or escrow.",
+   "kind": "site",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "Free listing/browse, no commission verified primary+independent 2026-12-31; paid priority review (price shown at submit), sponsored $10/day, optional memberships; no licence (hosted).",
+   "name": "SideProjectors (sell / co-founder / showcase marketplace)",
+   "relations": [
+    {
+     "id": "RES-022",
+     "rel": "Indie Hackers milestone page vs SideProjectors sell/co-founder/showcase intent page"
+    },
+    {
+     "id": "RES-028",
+     "rel": "Wellfound hiring gate vs SideProjectors co-founder intent for an existing project"
+    }
+   ],
+   "risk_counter": "COUNTER: account+email gate and manual review 2-5 business days, ideas with nothing built are rejected (exactly iDee core), English/grammar quality rejection reported, no escrow/verification - revenue/traffic self-reported, deal risk entirely on parties, outbound links nofollow ugc, audience is buyers not customers. Guard: graduation lane only with honest gate/odds in C21, hand-over intent on iDee stays open to unfinished ideas, never blocks C02.",
+   "score_1_5": 4,
+   "score_total": 72,
+   "source_url": "https://www.sideprojectors.com/",
+   "sources": [
+    "https://www.sideprojectors.com/",
+    "https://launchwhere.com/listing/sideprojectors"
+   ],
+   "status": "verified",
+   "url": "https://www.sideprojectors.com/",
+   "why_cool": "Since 2014 (independent check): three listing intents on one project page - sell, find co-founder, or showcase for feedback - free listing, no commission, manual review, paste-URL prefill."
+  },
+  {
+   "category": "maker community / shipping streak",
+   "confidence": "med",
+   "effort": "S",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle4 rotation3",
+     "note": "Keep: done-only daily log + public project page + no-algorithm timeline. Advance now: verified primary+cost+aliveness+independent, score_total 66 (use18+cool16+novel9+reuse12+alive8+evidence8-risk5). Advance next: no card (66<75, C03/C04 exist); fold free optional streak into passport milestones. Risk+guard: paywall + streak punishment; free/optional/permanent-history guard, never door."
+    }
+   ],
+   "id": "RES-142",
+   "idee_use": "Advances C03/C04: steal free done-today milestone streak on the idea passport (shipped updates only, streak as earned amplification, reset never deletes history) so posters return after posting; WIP itself is a paid C21 community lane for solo makers, never a gate.",
+   "kind": "community",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "$29/mo or $199/yr, no free plan (independent check of primary join page 2026-12-26; primary join page fetched 2026-12-31); no licence (hosted community).",
+   "name": "WIP (paid daily-shipping accountability network)",
+   "relations": [
+    {
+     "id": "RES-022",
+     "rel": "Indie Hackers Build Board/milestones vs WIP daily done-log streak; both return-loop patterns for C03"
+    },
+    {
+     "id": "RES-021",
+     "rel": "Product Hunt launch-day spike vs WIP daily shipping record"
+    }
+   ],
+   "risk_counter": "COUNTER: paywall excludes exactly the broke/pre-revenue poster, no regional discount, tiny maker-only audience (weak customer discovery), streak resets punish illness/care/life and can turn into engagement theatre, invite/free-tier claims in older lists are stale. Guard: iDee streak free and optional, history permanent even when streak breaks, never rank or gate by streak, never blocks C02.",
+   "score_1_5": 3,
+   "score_total": 66,
+   "source_url": "https://wip.co/join",
+   "sources": [
+    "https://wip.co/join",
+    "https://launchwhere.com/listing/wip"
+   ],
+   "status": "verified",
+   "url": "https://wip.co/join",
+   "why_cool": "Makers log only finished work each day, public project pages + shared timeline + shipping streaks, no algorithm; 3,887 makers on join page per independent check 2026-12-26."
   }
  ],
  "north_star": "Portal catalogue where everyone posts their idea directly from our site; trust first, safety/amplification earned later.",
