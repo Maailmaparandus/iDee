@@ -9,7 +9,7 @@ import html, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STATE = json.loads((ROOT/"data/thread-watch-state.json").read_text())
 DOC33 = (ROOT.parent/"goals/startupideas-idee-catalogue-build/files/33-loimevalve-15min-markmed.md").read_text()
-VERSION, UPDATES = 2, 2
+VERSION, UPDATES = 7, 10
 
 # name -> purpose, pages[(label,url)], docs, raw, withheld, click
 M = {
@@ -21,7 +21,7 @@ M = {
  "dok 10 register, data/research-register.json (103 kirjet), GitHub docs/leiud/, Drive mirror","raw register.txt/json/RSS/doc10.md leiud lehel + entity-kaardid täies mahus","—","—"),
 "Lae see video alla": ("Prohvetlikud masinalaulud: robot/kratt laulud, videod, subtiitrid, krattoloogia.",
  [("Masinalaulud","https://idee-masinalaulud-eesti1.vercel.app/")],
- "Drive Prohvetlikud masinalaulud + MANIFEST.txt, workspace/prohvetlikud-masinalaulud/","manifest ja kandidaadid lehel/Drive'is","videofailid Drive'is, mitte avalikul lehel (suurus/õigused)","—"),
+ "Drive Prohvetlikud masinalaulud + MANIFEST.txt, workspace/prohvetlikud-masinalaulud/","ring 7 kaardid lehel (IBM 1130 tango 1967, Computer Grandma 1981), manifest Drive'is","videofailid Drive'is, mitte avalikul lehel (suurus/õigused)","—"),
 "Linuxi küsimus ja Windowsi võimalused": ("Void Linux + Windows sama arvuti, AHK läbipaistev aken, kettad ja vahetusala.",
  [("Ligipääs","https://idee-ligipaas-eesti1.vercel.app/")],
  "dok 31 Void kaart, dok 38 ext4 register, AHK skriptid v1-v3","dok 31/38 kokkuvõte ligipääsu lehel","—","ext4 installeriklõps / autostart linnuke (lõimes)"),
@@ -67,6 +67,17 @@ M = {
 "Portal catalogue for user ideas": ("Algne portaali kataloog: north star, UID, usaldusredel, kategooriad K1-K8.",
  [("Portaal","https://idee-portaal-eesti1.vercel.app/"),("Info hub","https://idee-info-eesti1.vercel.app/")],
  "dok 01 brief, dok 06/07, seed register","seemned portaali lehel","—","—"),
+"Koodide lunastamine sõprade vahel": ("Muse kutsukoodide 48 tunni reegel: kell loeb lunastaja liitumisest, kutsuja kood ei sure; uued inimesed lunastavad oma esimese 48 tunni jooksul.",
+ [("Tagasiside register","https://idee-tagasiside-eesti1.vercel.app/")],
+ "lõim ise (kogu sisu valve poolt loetud 2026-12-29 05:47)","kokkuvõte sellel kaardil","koodide väärtusi ei avaldata kunagi","—"),
+"Teabe küsimine virtuaalarvuti ruumi kohta": ("Muse VM kiirustest 2026-12-29 11:26-11:51: AMD EPYC 9D64 host (88 tuuma), näitab 4 virtuaaltuuma, piir umbes 1,5 CPU ja 6 GB RAM (näitab 7,8 GB), ketas 150 GB vaba 147 GB, asukoht Ashburn USA idarannik, masin restartis keset testi ja failid tulid kaasa. Allalaadimine 1 ühendus: Ashburn 92,6 / Sydney 73,6 / Singapore 66 / USA lääs 61 / Saksamaa 16 Mbit/s; 4 ühendust kokku 332 Mbit/s; üles umbes 8 Mbit/s; ICMP ping kinni, liiklus läbi vaheserveri. AVX-512 float64: 1 lõim 45,7 GFLOPS, kõik lõimed 56,9 GFLOPS (numpy 2,4 GFLOPS on aeglase viite-BLAS-i süü, mitte protsessori). Ketas: kirjutus 29-30 MB/s, lugemine 55 MB/s, 4K juhuslik 727 IOPS. Enne testi koormus 0,02, pausi polnud vaja; suurim tarbija Muse põhiprogramm 2-4% CPU. Kui RAM/ketas hiljem muutub, uuendatakse sama kaarti, mitte uut lõime.",
+ [("Kiirustest seletus ja nohikukaart","https://idee-loimed-eesti1.vercel.app/kiirustest.html")],
+ "your_files/virtuaalarvuti-kiirustest-2026-12-29.md (täisraport), lõim ise","põhinumbrid sellel kaardil, täisraport failis","—","—"),
+"Laadi YouTube Short alla subtiitritega": ("Video allalaadimine subtiitritega + süvaanalüüs: George W. Bush 2011 C-SPAN kolm -ismi (isolatsionism, protektsionism, nativism), täiendatud nimekiri asjadest, mis minutisse ei mahtunud.",
+ [("Bushi kolm -ismi analüüs","https://idee-bush-ismid-eesti1.vercel.app/"),("Analüüs markdown","https://idee-bush-ismid-eesti1.vercel.app/analyys.md")],
+ "your_files/video/ George-Bush-...-oqqzA393BIM.mp4 + .et.srt/.en.srt/.vtt/.txt + George-Bush-2011-kolm-ismi-analyys.md; koopia omaniku Windowsis C:\\UUELE-AILE\\video\\",
+ "analüüs bush-ismid lehel v14 2026-12-30, master 62 939 märki, EI ole veel lõplik tõenditega tugevdatud (omaniku küsimus 05:16, alguse 120+ lause parandatud; lõplik ring ootab omaniku sõna; vanad versioonid alles, otsing, font -/+), video eesti subtiitritega vaikimisi + inglise valitavana",
+ "videofaili ennast avalikule lehele ei panda (suurus/õigused) — lehel on analüüs ja allikalingid, fail omaniku Windowsis ja VM-i videote kaustas","—"),
 }
 
 threads = STATE["threads"]
@@ -108,9 +119,9 @@ pre{{white-space:pre-wrap;word-break:break-word;background:#fff;border:1px solid
 summary{{cursor:pointer;font-weight:600}}
 </style></head><body>
 <h1>iDee lõimed — logid, tulemused, lehed</h1>
-<p class="meta">Versioon {VERSION} · uuendusi {UPDATES} · 2026-12-29 · lõimi {len(threads)} · versioonid: <a href="vana-v1.html">v1</a> · v{VERSION} (see leht)</p>
+<p class="meta">Versioon {VERSION} · uuendusi {UPDATES} · 2026-12-30 · lõimi {len(threads)} · versioonid: <a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · <a href="vana-v3.html">v3</a> · <a href="vana-v4.html">v4</a> · <a href="vana-v5.html">v5</a> · <a href="vana-v6.html">v6</a> · v{VERSION} (see leht)</p>
 <p><a href="https://idee-info-eesti1.vercel.app/">Info hub</a> · <a href="https://idee-koik-eesti1.vercel.app/">Kõik lehed</a> · <a href="https://idee-portaal-eesti1.vercel.app/">Portaal</a> · <a href="https://idee-leiud-eesti1.vercel.app/">Leiud</a> · <a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside</a></p>
-<p><input id="q" type="search" placeholder="Otsi lõime, tulemust, lehte..."> <button onclick="document.body.classList.toggle('big')">Suur tekst</button></p>
+<p><input id="q" type="search" placeholder="Otsi lõime, tulemust, lehte..."> <span class="fontctl"><button type="button" aria-label="Väiksem kiri" title="Väiksem kiri" onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)-1)+'px'">−</button> font <button type="button" aria-label="Suurem kiri" title="Suurem kiri" onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)+1)+'px'">+</button></span></p>
 <h2>Reegel (omanik, 2026-12-29)</h2>
 <p>Kõik lõimed, mis head tööd teevad, panevad oma logid ja tulemused ning nendest tehtud lehed alati veebilehtedele, nii palju kui saab — lisaks toortekstile. Saladusi, terviseväärtusi, näidissignatuure ja privaatset dok 02 sisu ei avaldata; kinni hoidmise põhjus kirjutatakse iga kaardi juurde konkreetselt.</p>
 <p><b>Oma leht puudub:</b> {html.escape(', '.join(missing) or 'mitte ühelgi')} — nende kaart siin ongi nende leht, kuni fookuslõim oma lehe teeb.</p>
