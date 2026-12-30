@@ -479,6 +479,11 @@
      "at": "2026-12-28",
      "by": "deep-research CL03",
      "note": "Verified primary: stable semver claim, production-signed, SiVa+DigiDoc4 accept signatures (README record). Correction to rapid: maturity no longer unverified; verify-only rung needs NO contract — C08 first slice unblocked without SK. EUDI rung watch-only: EE wallet procurement ~1yr from 2026-05-18, RP register MVP end-2026/early-2027, access certs TBD (RIA primary)."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "deep-research CL03 rotation3",
+     "note": "SiVa terms re-checked primary RIA page (updated 2026-11-29): SiGa gov-sector only + open-source self-host; SiVa demo/prod endpoints listed but private-use terms NOT stated - still unverified, demo not for prod reliance. SiVa demo app EUPL-1.2 Java17, avoid adopt (weight). Reserved-statement guard shipped so badge cannot be self-asserted before C08 lands."
     }
    ],
    "id": "RES-014",
@@ -2491,6 +2496,11 @@
      "at": "2026-12-28",
      "by": "hourly scout angle7",
      "note": "Keep: minimised-claims verifier pattern. Advance now: inbox score_total 56 (use18+cool20+novel15+reuse6+alive6+evidence6-risk15), parked-in-effect for C08. Advance next: re-check at EE RP registration / 1.0. Risk+guard: young+heavy+registration-blocked; watch-only, steal policy pattern only."
+    },
+    {
+     "at": "2026-12-29",
+     "by": "deep-research CL03 rotation3",
+     "note": "OpenID4VP verifier landscape: eudi-verify Apache-2.0 primary repo 2 stars/140 commits/preview/not audited/development paused until spring 2027 = watch only; eudiw-adapter stays parked. EE RP registration still blocker; no adoption."
     }
    ],
    "id": "RES-060",
@@ -2531,8 +2541,8 @@
    "id": "RES-061",
    "idee_use": "Advances C02/C04 as pattern + possible hosted lane, never the door: steal the 4-phase topic lifecycle (gather/discuss/decide/report-back) for iDee sponsor/community rounds and the action-phase report-back as a milestone Art-iFact; a Citizen OS group could host a pilot round beside Zulip without iDee building voting",
    "kind": "code",
-   "last_verified": "2026-12-28",
-   "license_or_cost": "Free hosted platform, no fees/ads/data sale (primary page 2026-12-28), funded by donations/EU grants; open-source code on GitHub per primary/independent, but specific code licence NOT stated in sources checked - stays inbox until LICENSE verified",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Free hosted platform, no fees/ads/data sale (primary 2026-12-30), funded by donations/EU grants; code Apache-2.0 per ET Wikipedia + LICENSE.txt present in primary citizenos/citizenos-api repo (8,761 commits, not archived, GitHub licence detection NOASSERTION - read LICENSE.txt before reuse); API token revocable, terms last updated 2019, no uptime guarantee",
    "name": "Citizen OS",
    "relations": [
     {
@@ -2544,18 +2554,29 @@
      "rel": "Decidim heavy city platform vs Citizen OS light non-profit topics; steal phases, adopt neither as core"
     }
    ],
-   "risk_counter": "COUNTER 2026-12-28: login required (email/Google/Facebook/e-ID - no anonymous posting, real names encouraged, group admins see member emails, vote report shows admins how each user voted) so it inverts iDee trust-first anonymous door; small scale (15k users lifetime, ~1249 project participations last year per primary) and independent profile notes shrinking civic funding; API partners no longer supported since 2019 (2022 report), licence unverified. Guard: pattern/pilot lane only, iDee passport stays canonical record, never gate posting on it.",
+   "risk_counter": "COUNTER 2026-12-30: login required, no anonymous posting/commenting/voting, real names encouraged, group admins see member emails and can download vote report showing how each user voted - inverts iDee trust-first anonymous door; most users only come to invited topics/groups (primary FAQ), small scale vs lifetime counts, funding = philanthropy/EU grants, API terms 2019 revocable/no-uptime. Guard: pattern/pilot lane only, iDee passport canonical, never gate posting on it; label claim (open source) vs licence file separately.",
    "score_1_5": 4,
    "score_total": 70,
    "source_url": "https://www.citizenos.com/platform",
    "sources": [
     "https://www.citizenos.com/platform",
     "https://www.civillyengaged.org/pgf/scorecard/product/citizen-os",
-    "https://www.designingopendemocracy.com/organisations/citizen-os/"
+    "https://www.designingopendemocracy.com/organisations/citizen-os/",
+    "https://github.com/citizenos/citizenos-api",
+    "https://et.wikipedia.org/wiki/Citizen_OS",
+    "https://civictech.guide/projects/citizen-os",
+    "https://www.citizenos.com/legal/api"
    ],
-   "status": "inbox",
+   "status": "verified",
    "url": "https://www.citizenos.com/platform",
-   "why_cool": "EE non-profit (2015, Tallinn+Jakarta) free open-source participation platform: topic phases idea-gathering -> pro-con discussion -> voting (multiple/veto/neutral/delegation) -> action follow-up, ET among 5 languages, ID-card/Mobile-ID/Smart-ID login and digitally signed votes in Estonia; primary page reports 15173 users, 5540 discussions, 21335 votes since creation"
+   "why_cool": "EE non-profit (2015, Tallinn+Jakarta) free open-source participation platform: topic phases idea-gathering -> pro-con discussion -> voting (multiple/veto/neutral/delegation) -> action follow-up, ET among 5 languages, ID-card/Mobile-ID/Smart-ID login and digitally signed votes in Estonia; primary page reports 15173 users, 5540 discussions, 21335 votes since creation",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle16",
+     "note": "Keep: 4-phase topic lifecycle + action report-back + ET e-ID lane. Advance now: inbox->verified score_total 70 unchanged; primary repo LICENSE.txt + 8761 commits/not archived, Apache-2.0 per ET Wikipedia (GitHub NOASSERTION), independent Civic Tech Field Guide active + Designing Open Democracy RSS 2026-12-25, annual report 2025 published Feb 2026 / People Powered top tools. Advance next: pilot-round lane beside Zulip only if a sponsor round exists; steal report-back milestone. Risk+guard: no-anon + admin sees emails/votes + invite-only usage; pattern only, never C02 gate."
+    }
+   ]
   },
   {
    "category": "Estonia civic / collective address",

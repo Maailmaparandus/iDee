@@ -1,5 +1,5 @@
-iDee LEIUD - research register raw text, generated 2026-12-29 19:28 EET
-109 entries: dead 1, inbox 17, parked 1, verified 90
+iDee LEIUD - research register raw text, generated 2026-12-30 01:17 EET
+109 entries: dead 1, inbox 16, parked 1, verified 91
 
 [RES-109] sTARTUp Day + sTARTUp Pitching (Tartu) | verified | score 64 | site | Estonia startup festival / pitching
   url: https://www.startupday.ee/program/pitching
@@ -433,14 +433,14 @@ iDee LEIUD - research register raw text, generated 2026-12-29 19:28 EET
   relations: RES-061 built on Citizen OS open-source software, RES-020 Startup Estonia company gate vs Rahvaalgatus signature gate; both C21 graduation lanes, neither is the door
   sources: https://kogu.ee/en/2016/03/09/rahvaalgatus-ee-a-website-that-enables-to-collectively-address-the-estonian-parliament-riigikogu-is-launched/ https://www.opengovpartnership.org/stories/rahvaalgatus-ee-yet-another-e-platform-for-civic-engagement-no-a-process-of-democratic-renewal-instead/ https://taltech.ee/en/news/kulli-taro-democracy-looking-way-forward-everywhere-world https://veebiarhiiv.digar.ee/a/20260413085634mp_/https://e-estonia.com/wp-content/uploads/factsheet_participatory-democracy.pdf https://rahvaalgatus.ee/ https://www.inimoigustegiid.ee/en/themes/civic-participation/public-initiatives/legislative-initiatives https://www.interregeurope.eu/index.php/good-practices/citizen-initiative-portal
 
-[RES-061] Citizen OS | inbox | score 70 | code | civic participation / idea gathering + voting (Estonia)
+[RES-061] Citizen OS | verified | score 70 | code | civic participation / idea gathering + voting (Estonia)
   url: https://www.citizenos.com/platform
   why: EE non-profit (2015, Tallinn+Jakarta) free open-source participation platform: topic phases idea-gathering -> pro-con discussion -> voting (multiple/veto/neutral/delegation) -> action follow-up, ET among 5 languages, ID-card/Mobile-ID/Smart-ID login and digitally signed votes in Estonia; primary page reports 15173 users, 5540 discussions, 21335 votes since creation
   idee_use: Advances C02/C04 as pattern + possible hosted lane, never the door: steal the 4-phase topic lifecycle (gather/discuss/decide/report-back) for iDee sponsor/community rounds and the action-phase report-back as a milestone Art-iFact; a Citizen OS group could host a pilot round beside Zulip without iDee building voting
-  risk: COUNTER 2026-12-28: login required (email/Google/Facebook/e-ID - no anonymous posting, real names encouraged, group admins see member emails, vote report shows admins how each user voted) so it inverts iDee trust-first anonymous door; small scale (15k users lifetime, ~1249 project participations last year per primary) and independent profile notes shrinking civic funding; API partners no longer supported since 2019 (2022 report), licence unverified. Guard: pattern/pilot lane only, iDee passport stays canonical record, never gate posting on it.
-  licence/cost: Free hosted platform, no fees/ads/data sale (primary page 2026-12-28), funded by donations/EU grants; open-source code on GitHub per primary/independent, but specific code licence NOT stated in sources checked - stays inbox until LICENSE verified | effort M | found 2026-12-28 by hourly scout
+  risk: COUNTER 2026-12-30: login required, no anonymous posting/commenting/voting, real names encouraged, group admins see member emails and can download vote report showing how each user voted - inverts iDee trust-first anonymous door; most users only come to invited topics/groups (primary FAQ), small scale vs lifetime counts, funding = philanthropy/EU grants, API terms 2019 revocable/no-uptime. Guard: pattern/pilot lane only, iDee passport canonical, never gate posting on it; label claim (open source) vs licence file separately.
+  licence/cost: Free hosted platform, no fees/ads/data sale (primary 2026-12-30), funded by donations/EU grants; code Apache-2.0 per ET Wikipedia + LICENSE.txt present in primary citizenos/citizenos-api repo (8,761 commits, not archived, GitHub licence detection NOASSERTION - read LICENSE.txt before reuse); API token revocable, terms last updated 2019, no uptime guarantee | effort M | found 2026-12-28 by hourly scout
   relations: RES-062 Rahvaalgatus was built on Citizen OS software; hosted platform vs parliament petition lane, RES-017 Decidim heavy city platform vs Citizen OS light non-profit topics; steal phases, adopt neither as core
-  sources: https://www.citizenos.com/platform https://www.civillyengaged.org/pgf/scorecard/product/citizen-os https://www.designingopendemocracy.com/organisations/citizen-os/
+  sources: https://www.citizenos.com/platform https://www.civillyengaged.org/pgf/scorecard/product/citizen-os https://www.designingopendemocracy.com/organisations/citizen-os/ https://github.com/citizenos/citizenos-api https://et.wikipedia.org/wiki/Citizen_OS https://civictech.guide/projects/citizen-os https://www.citizenos.com/legal/api
 
 [RES-060] eudiw-adapter (EUDI Wallet verifier) | inbox | score 56 | code | identity/trust EUDI wallet
   url: https://github.com/su-engineering/eudiw-adapter.git
