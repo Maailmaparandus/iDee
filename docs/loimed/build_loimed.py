@@ -9,7 +9,7 @@ import html, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STATE = json.loads((ROOT/"data/thread-watch-state.json").read_text())
 DOC33 = (ROOT.parent/"goals/startupideas-idee-catalogue-build/files/33-loimevalve-15min-markmed.md").read_text()
-VERSION, UPDATES = 7, 10
+VERSION, UPDATES = 9, 12
 
 # name -> purpose, pages[(label,url)], docs, raw, withheld, click
 M = {
@@ -78,6 +78,12 @@ M = {
  "your_files/video/ George-Bush-...-oqqzA393BIM.mp4 + .et.srt/.en.srt/.vtt/.txt + George-Bush-2011-kolm-ismi-analyys.md; koopia omaniku Windowsis C:\\UUELE-AILE\\video\\",
  "analüüs bush-ismid lehel v14 2026-12-30, master 62 939 märki, EI ole veel lõplik tõenditega tugevdatud (omaniku küsimus 05:16, alguse 120+ lause parandatud; lõplik ring ootab omaniku sõna; vanad versioonid alles, otsing, font -/+), video eesti subtiitritega vaikimisi + inglise valitavana",
  "videofaili ennast avalikule lehele ei panda (suurus/õigused) — lehel on analüüs ja allikalingid, fail omaniku Windowsis ja VM-i videote kaustas","—"),
+"Vastulause enesearmastuse ja suhete kohta": ("Soullove: omaniku tunnistus emast ja viiest lapsest, hing mitte enesearmastus, M83 ja SHAMAN We paar, AI rabi käsiraamat, Amen.",
+ [("Soullove v8.4","https://soullove-eesti1.vercel.app/"),("Manual","https://soullove-eesti1.vercel.app/manual.html"),("Masinalaulud","https://idee-masinalaulud-eesti1.vercel.app/")],
+ "zip-tests/soullove/ generaator ja toortekstid, Codex failid omaniku PC-s","algne sõnastus + ainult õigekiri parandatud + essee + eesti väljaanne lehel","—","—"),
+"Tasuta ekraanisalvesti Windowsile ilma prooviversioonita": ("Windowsi ekraanisalvesti nagu Simple Screen Recorder: tasuta, lihtne, kerge, heliga, ilma trialita, vesimärgita ja kontota; OBS ei ole lihtne ega kerge tööriist (omaniku parandus 2026-12-30). Lihtsaim tee on Windowsi enda oma: Win + Shift + R, tõmba kast ala ümber, mikrofon ja arvuti heli sisse, Start ja Stop; video läheb kausta C:\\Users\\margu\\Videos\\Screen Recordings\\ (eesti Windowsis Ekraanisalvestised). Omaniku arvutis Downloads kaustas on ShareX portable v22.5.0 (ShareX-22.5.0-portable-x64.zip, 221,8 MB, lahti pakitud, ShareX.exe olemas; allalaadimine väljakirjutatult: https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-portable-x64.zip ) — aga salvestamisel andis ShareX vea HRESULT 0x80004005 E_FAIL, seega sellel arvutil mitte usaldusväärselt töötav. Varuks on vokoscreenNG 4.11.0 installer samas Downloads kaustas (vokoscreenNG-4.11.0-win64 (1).exe, 126 MB; ametlik leht väljakirjutatult: https://linuxecke.volkoh.de/vokoscreen/vokoscreen-download.html ), programm töötab ja aken on olemas, võib olla teiste akende taga — Alt + Tab toob ette. URL-id kirjutatakse alati täielikult välja, mitte ainult linkkaardina, ja kausta täistee öeldakse välja. Aus piir: Muse ei näe Windowsi Event Viewer logisid ega saa akent ette tuua; Computer use valikut rakenduses pole. Omaniku testsalvestuse kinnitus on veel puudu — kas Win + Shift + R või vokoscreenNG salvestus heliga lõpuni õnnestus, pole kinnitatud.",
+ [("ShareX portable v22.5.0 zip","https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-portable-x64.zip"),("vokoscreenNG ametlik allalaadimisleht","https://linuxecke.volkoh.de/vokoscreen/vokoscreen-download.html"),("Lõimede indeks","https://idee-loimed-eesti1.vercel.app/")],
+ "lõim ise; failid omaniku Windowsis C:\\Users\\margu\\Downloads\\ (ShareX portable v22.5.0 + vokoscreenNG 4.11.0)","kokkuvõte sellel kaardil, URL-id täielikult väljakirjutatult","—","Testsalvestus heliga + kinnitus lõimes (Win + Shift + R või vokoscreenNG Alt + Tab aken)"),
 }
 
 threads = STATE["threads"]
@@ -104,6 +110,7 @@ for tid, t in threads.items():
 
 # cleaned raw log: doc33 full, escaped
 raw33 = html.escape(DOC33)
+(pathlib.Path(__file__).parent/"doc33.html").write_text(f"<!doctype html><meta charset=utf-8><meta name=robots content=noindex,nofollow><title>dok 33</title><pre>{raw33}</pre>")
 page = f"""<!DOCTYPE html><html lang="et"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>iDee lõimed — logid, tulemused, lehed</title>
@@ -119,7 +126,7 @@ pre{{white-space:pre-wrap;word-break:break-word;background:#fff;border:1px solid
 summary{{cursor:pointer;font-weight:600}}
 </style></head><body>
 <h1>iDee lõimed — logid, tulemused, lehed</h1>
-<p class="meta">Versioon {VERSION} · uuendusi {UPDATES} · 2026-12-30 · lõimi {len(threads)} · versioonid: <a href="vana-v1.html">v1</a> · <a href="vana-v2.html">v2</a> · <a href="vana-v3.html">v3</a> · <a href="vana-v4.html">v4</a> · <a href="vana-v5.html">v5</a> · <a href="vana-v6.html">v6</a> · v{VERSION} (see leht)</p>
+<p class="meta">Versioon {VERSION} · uuendusi {UPDATES} · 2026-12-31 · lõimi {len(threads)} · versioonid: <a href="https://idee-loimed-prvzgmlww-eesti1.vercel.app/vana-v1.html">v1</a> · <a href="https://idee-loimed-prvzgmlww-eesti1.vercel.app/vana-v2.html">v2</a> · <a href="https://idee-loimed-prvzgmlww-eesti1.vercel.app/vana-v3.html">v3</a> · <a href="https://idee-loimed-prvzgmlww-eesti1.vercel.app/vana-v4.html">v4</a> · <a href="https://idee-loimed-prvzgmlww-eesti1.vercel.app/vana-v5.html">v5</a> · <a href="https://idee-loimed-prvzgmlww-eesti1.vercel.app/vana-v6.html">v6</a> · <a href="https://idee-loimed-eesti1.vercel.app/vana-v7.html">v7</a> · <a href="https://idee-loimed-eesti1.vercel.app/vana-v8.html">v8</a> · v{VERSION} (see leht)</p>
 <p><a href="https://idee-info-eesti1.vercel.app/">Info hub</a> · <a href="https://idee-koik-eesti1.vercel.app/">Kõik lehed</a> · <a href="https://idee-portaal-eesti1.vercel.app/">Portaal</a> · <a href="https://idee-leiud-eesti1.vercel.app/">Leiud</a> · <a href="https://idee-tagasiside-eesti1.vercel.app/">Tagasiside</a></p>
 <p><input id="q" type="search" placeholder="Otsi lõime, tulemust, lehte..."> <span class="fontctl"><button type="button" aria-label="Väiksem kiri" title="Väiksem kiri" onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)-1)+'px'">−</button> font <button type="button" aria-label="Suurem kiri" title="Suurem kiri" onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)+1)+'px'">+</button></span></p>
 <h2>Reegel (omanik, 2026-12-29)</h2>
@@ -128,7 +135,7 @@ summary{{cursor:pointer;font-weight:600}}
 <h2>Lõimed ({len(threads)})</h2>
 <div class="grid">{''.join(cards)}</div>
 <h2>Lõimevalve logi täistekst (dok 33, puhastatud)</h2>
-<details><summary>Ava kogu logi ({len(DOC33)} märki)</summary><pre>{raw33}</pre></details>
+<p>Ava kogu logi ({len(DOC33)} märki): <a href="doc33-1.html">osa 1</a> · <a href="doc33-2.html">osa 2</a> · <a href="doc33-3.html">osa 3</a> · <a href="doc33-4.html">osa 4</a> · <a href="doc33-5.html">osa 5</a> · <a href="doc33-6.html">osa 6</a> · <a href="doc33-7.html">osa 7</a> · <a href="doc33-8.html">osa 8</a> · <a href="doc33-9.html">osa 9</a></p>
 <script>
 document.getElementById('q').addEventListener('input',e=>{{const q=e.target.value.toLowerCase();
 document.querySelectorAll('.card').forEach(c=>c.style.display=c.dataset.s.includes(q)?'':'none');}});
