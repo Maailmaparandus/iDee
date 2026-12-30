@@ -1366,6 +1366,13 @@
    "effort": "S",
    "found_at": "2026-12-27",
    "found_by": "worker B",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle10",
+     "note": "Keep: topic taxonomy + MIT list. Advance now: inbox->verified, score_total 59 (use18+cool12+novel6+reuse12+alive8+evidence8-risk5), primary MIT/not-archived fetched. Advance next: EE/EU subset picks only when an idea needs data. Risk+guard: list rot/AI-PR flood - per-dataset check, never bulk import."
+    }
+   ],
    "id": "RES-034",
    "idee_use": "Advances C03/C21 as a curated shelf source only: pick EE/EU-relevant datasets per idea topic with licence+checked-date statement; never bulk-import the list into the catalogue.",
    "kind": "dataset",
@@ -1374,22 +1381,15 @@
    "name": "Awesome Public Datasets",
    "risk_counter": "COUNTER 2026-12-30: awesome-list rot is documented (Nov 2026 HN discussion: stale links, self-promotion/AI-PR flood, maintainer burnout; stars 81,265 are evidence of attention not freshness). Guard: per-dataset licence+aliveness check at pick time, dated statement, small curated subset.",
    "score_1_5": 3,
-   "source_url": "https://github.com/awesomedata/awesome-public-datasets",
-   "status": "verified",
-   "url": "https://github.com/awesomedata/awesome-public-datasets",
-   "why_cool": "Topic HQ datasets, 81k stars reported, MIT list, freshness markers",
    "score_total": 59,
+   "source_url": "https://github.com/awesomedata/awesome-public-datasets",
    "sources": [
     "https://github.com/awesomedata/awesome-public-datasets",
     "https://hndistilled.com/story/50377821/"
    ],
-   "history": [
-    {
-     "at": "2026-12-30",
-     "by": "hourly scout angle10",
-     "note": "Keep: topic taxonomy + MIT list. Advance now: inbox->verified, score_total 59 (use18+cool12+novel6+reuse12+alive8+evidence8-risk5), primary MIT/not-archived fetched. Advance next: EE/EU subset picks only when an idea needs data. Risk+guard: list rot/AI-PR flood - per-dataset check, never bulk import."
-    }
-   ]
+   "status": "verified",
+   "url": "https://github.com/awesomedata/awesome-public-datasets",
+   "why_cool": "Topic HQ datasets, 81k stars reported, MIT list, freshness markers"
   },
   {
    "category": "free APIs directory",
@@ -3173,12 +3173,17 @@
      "at": "2026-12-29",
      "by": "hourly scout angle16",
      "note": "Keep: fiscal host + public ledger, iDee never custody. Advance now: inbox->verified score_total72 unchanged - primary OSE apply docs + OCE FAQ (EUR, no-entity, 10% OCE / 8-10% OSE, admins real identity to host), MIT platform licence + OFiCo stewardship independent (Wikipedia), OCF dissolution counter (600+ collectives). Advance next: C10 money-lane template fields host/fee/eligibility/exit/ledger-export; ET tax/VAT note before any recommendation. Risk+guard: host can die or decline; link-out only, never gates C02."
+    },
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle12",
+     "note": "Keep: fiscal host + public ledger verified 72. Advance now: relation to RES-119/120/121 money-lane taxonomy (norm/decision/custody/splits), tea.xyz farming counter noted in RES-120/121. Advance next: C10 template fields who-holds/who-decides/fee/gate/exit. Risk+guard: host death/gate; link-out only, never blocks C02."
     }
    ],
    "id": "RES-073",
    "idee_use": "Advances C10/C21: when pledge-intent threshold is met, link out to a fiscal host of this shape (host holds money, public ledger) — iDee never escrow/custody; steal transparent-ledger + expense-approval fields for the money Art-iFact.",
    "kind": "site",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "license_or_cost": "Platform code MIT (Wikipedia citing repo LICENSE; repo github.com/opencollective/opencollective) - but hosted service + fiscal host is the usable lane, self-host not checked as supported. OSC host 10% incoming + processor fees; Open Source Europe (Belgium ASBL, EUR balance) 8% online + Stripe/PayPal, 10% bank transfer/grants (primary profile); Open Collective Europe Foundation admin contribution 10% of funds received (primary FAQ). Re-verify per host before recommending.",
    "name": "Open Collective / Open Source Collective fiscal hosting",
    "relations": [
@@ -3189,6 +3194,10 @@
     {
      "id": "RES-083",
      "rel": "OCF host dissolution 2024 = Cohost lesson in money lane: platform/host sunset + exit terms stated before money moves"
+    },
+    {
+     "id": "RES-120",
+     "rel": "2026-12-30 money-lane taxonomy: custody (Open Collective host) vs decision (Manifund regrantor) vs norm (RES-119 Pledge) vs splits (RES-121 Drips) - label each lane who-holds/who-decides/fee/gate"
     }
    ],
    "risk_counter": "COUNTER 2026-12-28: host is a gatekeeper (eligibility = open-source ecosystem for OSC, agreements need host sign-off, expense approval workflow, USD denomination for OSC) and 10%+processor is real rent on small sums; public ledger exposes amounts some sponsors/creators won't want. Guard: link-out option only beside Liberapay/Hooandja lanes, pledge-intent stays free/anonymous, never blocks C02, iDee holds no money. COUNTER 2026-12-29 host-death: Open Collective Foundation (separate 501c3 host, 5% fee) dissolved 2024-12-31, 600+ collectives had to move/close/spend down - platform survived under OFiCo (2024), host did not. Guard: iDee money-lane card must name host-exit (move collective, remaining-funds rule in hosting agreement) beside fee/eligibility, keep pledge-intent + ledger export on iDee side so a host death loses custody route, never the record or the door (C02).",
@@ -4937,29 +4946,24 @@
    "why_cool": "Draft ERC (MetaMask/Ethereum Foundation/Google/Coinbase authors) with three per-chain singleton registries - Identity (ERC-721 handle -> registration JSON listing A2A/MCP endpoints), Reputation (signed feedback signals), Validation (validator hooks). Permissionless agent discovery without a platform in the middle; identity/reputation/validation split is a clean schema lesson."
   },
   {
-   "id": "RES-113",
-   "name": "Zenodo (CERN DOI archive for research artifacts)",
-   "kind": "site",
    "category": "persistent identifier / artifact archive",
-   "url": "https://about.zenodo.org/policies/",
-   "source_url": "https://about.zenodo.org/policies/",
-   "why_cool": "Anyone may register and deposit research artifacts of any type/format (50GB/record), metadata CC0 + OAI-PMH harvestable, files versioned with MD5 fixity, CERN Geneva+Budapest replicas, nightly tape backup, retention for lifetime of CERN; published records get a DataCite DOI (version + concept DOI per independent sources).",
-   "idee_use": "Advances C02/C11/C45 as an opt-in archive lane: a posted idea's passport export (single-file HTML/JSON, C50) can be deposited for a citable DOI in ids.doi, so the idea survives iDee itself; never required to post, never a gate.",
-   "license_or_cost": "Free service (CERN/OpenAIRE); depositor keeps ownership, must specify a licence for public files; metadata CC0 except emails; platform code GPL-3.0 (zenodo-rdm, independent). Primary policies fetched 2026-12-30.",
-   "effort": "S",
-   "score_1_5": 4,
-   "score_total": 76,
-   "status": "verified",
    "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: scope is research artifacts - out-of-scope content is removed and its DOI revoked (primary policy), withdrawal leaves a tombstone; a hobby idea may not qualify, and account-level moderation can erase many records at once (2026 incident reported by affected party, partisan source). Guard: DOI is a copy lane, iDee passport + export stay canonical, deposit only research-shaped artifacts with honest metadata.",
-   "found_by": "hourly scout",
+   "effort": "S",
    "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://about.zenodo.org/policies/",
-    "https://dev.to/landisaac1/zenodo-cerns-free-research-repository-that-registers-dois-for-data-and-code-with-github-4ha9",
-    "https://www.aipotluck.org/product/zenodo"
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle10",
+     "note": "Keep: CC0 metadata + DOI + fixity + anyone-can-deposit. Advance now: added verified score_total 76 (use24+cool16+novel9+reuse12+alive10+evidence10-risk5), card C59 proposed. Advance next: sandbox deposit of one seed passport export. Risk+guard: research-scope removal/DOI revocation - copy lane only, never gate."
+    }
    ],
+   "id": "RES-113",
+   "idee_use": "Advances C02/C11/C45 as an opt-in archive lane: a posted idea's passport export (single-file HTML/JSON, C50) can be deposited for a citable DOI in ids.doi, so the idea survives iDee itself; never required to post, never a gate.",
+   "kind": "site",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Free service (CERN/OpenAIRE); depositor keeps ownership, must specify a licence for public files; metadata CC0 except emails; platform code GPL-3.0 (zenodo-rdm, independent). Primary policies fetched 2026-12-30.",
+   "name": "Zenodo (CERN DOI archive for research artifacts)",
    "relations": [
     {
      "id": "RES-067",
@@ -4970,39 +4974,38 @@
      "rel": "Wayback saves pages, Zenodo preserves deposited files with fixity - both copy lanes, neither canonical"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: scope is research artifacts - out-of-scope content is removed and its DOI revoked (primary policy), withdrawal leaves a tombstone; a hobby idea may not qualify, and account-level moderation can erase many records at once (2026 incident reported by affected party, partisan source). Guard: DOI is a copy lane, iDee passport + export stay canonical, deposit only research-shaped artifacts with honest metadata.",
+   "score_1_5": 4,
+   "score_total": 76,
+   "source_url": "https://about.zenodo.org/policies/",
+   "sources": [
+    "https://about.zenodo.org/policies/",
+    "https://dev.to/landisaac1/zenodo-cerns-free-research-repository-that-registers-dois-for-data-and-code-with-github-4ha9",
+    "https://www.aipotluck.org/product/zenodo"
+   ],
+   "status": "verified",
+   "url": "https://about.zenodo.org/policies/",
+   "why_cool": "Anyone may register and deposit research artifacts of any type/format (50GB/record), metadata CC0 + OAI-PMH harvestable, files versioned with MD5 fixity, CERN Geneva+Budapest replicas, nightly tape backup, retention for lifetime of CERN; published records get a DataCite DOI (version + concept DOI per independent sources)."
+  },
+  {
+   "category": "organisation identifiers / open data API",
+   "confidence": "med",
+   "effort": "S",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle10",
-     "note": "Keep: CC0 metadata + DOI + fixity + anyone-can-deposit. Advance now: added verified score_total 76 (use24+cool16+novel9+reuse12+alive10+evidence10-risk5), card C59 proposed. Advance next: sandbox deposit of one seed passport export. Risk+guard: research-scope removal/DOI revocation - copy lane only, never gate."
+     "note": "Keep: keyless API + golden copy + registeredAs bridge. Advance now: added inbox 67 (use18+cool12+novel12+reuse12+alive10+evidence8-risk5), primary licence page owed before verified. Advance next: fetch GLEIF terms/CC0 primary + test one EE sponsor lookup. Risk+guard: fuzzy-match wrong-entity trap - suggestion only."
     }
-   ]
-  },
-  {
-   "id": "RES-114",
-   "name": "GLEIF LEI (global legal-entity identifier, open API)",
-   "kind": "dataset",
-   "category": "organisation identifiers / open data API",
-   "url": "https://www.gleif.org/",
-   "source_url": "https://api.gleif.org/api/v1/lei-records?page[size]=1",
-   "why_cool": "3,543,007 LEI records in the live API (golden copy 2026-12-29, primary fetch): permanent 20-char ID, legal name/address/jurisdiction/status, local registry id (registeredAs), parent/child consolidation links, keyless JSON:API, fuzzy name completion.",
-   "idee_use": "Advances C13/C03: optional ids.lei on sponsor/company entities beside EE registrikood and ROR, so a foreign sponsor or partner resolves across systems; fuzzy match is suggestion-only, absence means nothing, never a posting gate.",
-   "license_or_cost": "Free, no key/registration; data CC0 1.0 per two independent sources (primary licence page not fetched this run - inbox); ~60 req/min polite limit reported.",
-   "effort": "S",
-   "score_1_5": 3,
-   "score_total": 67,
-   "status": "inbox",
-   "confidence": "med",
-   "risk_counter": "COUNTER 2026-12-30: coverage is finance-driven - most EE hobby firms/NGOs/informal groups have no LEI; name filter is fuzzy/prefix, taking data[0] can be catastrophically wrong (independent live test); parent data = accounting consolidation, not beneficial ownership; sole-trader records can carry personal addresses. Guard: human-confirmed match only, store LEI as dated assertion, registrikood stays EE canonical.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://www.gleif.org/",
-    "https://api.gleif.org/api/v1/lei-records?page[size]=1",
-    "https://dev.to/agent002_a9n9/free-company-data-api-four-endpoints-with-no-key-and-the-four-traps-that-corrupt-your-dataset-28g5",
-    "https://getregdata.com/skills/gleif-lei-lookup/"
    ],
+   "id": "RES-114",
+   "idee_use": "Advances C13/C03: optional ids.lei on sponsor/company entities beside EE registrikood and ROR, so a foreign sponsor or partner resolves across systems; fuzzy match is suggestion-only, absence means nothing, never a posting gate.",
+   "kind": "dataset",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Free, no key/registration; data CC0 1.0 per two independent sources (primary licence page not fetched this run - inbox); ~60 req/min polite limit reported.",
+   "name": "GLEIF LEI (global legal-entity identifier, open API)",
    "relations": [
     {
      "id": "RES-068",
@@ -5013,37 +5016,39 @@
      "rel": "e-Business Register proves EE existence; LEI connects the same entity cross-border when it has one"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: coverage is finance-driven - most EE hobby firms/NGOs/informal groups have no LEI; name filter is fuzzy/prefix, taking data[0] can be catastrophically wrong (independent live test); parent data = accounting consolidation, not beneficial ownership; sole-trader records can carry personal addresses. Guard: human-confirmed match only, store LEI as dated assertion, registrikood stays EE canonical.",
+   "score_1_5": 3,
+   "score_total": 67,
+   "source_url": "https://api.gleif.org/api/v1/lei-records?page[size]=1",
+   "sources": [
+    "https://www.gleif.org/",
+    "https://api.gleif.org/api/v1/lei-records?page[size]=1",
+    "https://dev.to/agent002_a9n9/free-company-data-api-four-endpoints-with-no-key-and-the-four-traps-that-corrupt-your-dataset-28g5",
+    "https://getregdata.com/skills/gleif-lei-lookup/"
+   ],
+   "status": "inbox",
+   "url": "https://www.gleif.org/",
+   "why_cool": "3,543,007 LEI records in the live API (golden copy 2026-12-29, primary fetch): permanent 20-char ID, legal name/address/jurisdiction/status, local registry id (registeredAs), parent/child consolidation links, keyless JSON:API, fuzzy name completion."
+  },
+  {
+   "category": "data source / public API",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle10",
-     "note": "Keep: keyless API + golden copy + registeredAs bridge. Advance now: added inbox 67 (use18+cool12+novel12+reuse12+alive10+evidence8-risk5), primary licence page owed before verified. Advance next: fetch GLEIF terms/CC0 primary + test one EE sponsor lookup. Risk+guard: fuzzy-match wrong-entity trap - suggestion only."
+     "note": "Keep: CC-BY + project/funder links + llms.txt self-doc. Advance now: added verified 66 (use18+cool12+novel9+reuse12+alive10+evidence10-risk5). Advance next: one EE-topic project query snapshot shape for C21. Risk+guard: V4 beta churn - pin V3, cache dated."
     }
-   ]
-  },
-  {
-   "id": "RES-115",
-   "name": "OpenAIRE Graph API (EU research products/projects/orgs)",
-   "kind": "dataset",
-   "category": "data source / public API",
-   "url": "https://api.openaire.eu/graph/llms.txt",
-   "source_url": "https://api.openaire.eu/graph/llms.txt",
-   "why_cool": "Read-only JSON API over the OpenAIRE Graph: research products (publications/datasets/software/other), funded projects, organisations, data sources, persons - linked product<->project<->funder<->org; V3 stable, V4 beta filter syntax with filter=help self-documentation and an llms.txt agent guide; no sign-up, 60 req/h unauthenticated, data CC-BY (primary).",
-   "idee_use": "Advances C21/C13: neighbour lookup for a posted idea - ongoing EU-funded projects and orgs in its topic/country as dated statements on the passport (who already works on this, which funder), beside RES-023 funding portal; read-only enrichment, never a gate.",
-   "license_or_cost": "Free, no sign-up (60/h unauth, token 7200/h); data CC-BY with OpenAIRE acknowledgement (primary llms.txt fetched 2026-12-30); bulk full-graph download for whole-graph work.",
-   "effort": "S",
-   "score_1_5": 3,
-   "score_total": 66,
-   "status": "verified",
-   "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: V4 is beta - filter names may change, V2 deprecated/V1 retired (version churn is real); unauth 60/h is a trickle, placeholder dates (9999-01-01) poison sorting, pid filter matches any scheme (no DOI-only), results unordered vs filter values. Guard: pin V3 for anything durable, cache dated snapshots, match back by pid, treat links as statements not proof of relevance.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://api.openaire.eu/graph/llms.txt",
-    "https://lobehub.com/skills/wentorai-research-plugins-openaire-api"
    ],
+   "id": "RES-115",
+   "idee_use": "Advances C21/C13: neighbour lookup for a posted idea - ongoing EU-funded projects and orgs in its topic/country as dated statements on the passport (who already works on this, which funder), beside RES-023 funding portal; read-only enrichment, never a gate.",
+   "kind": "dataset",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Free, no sign-up (60/h unauth, token 7200/h); data CC-BY with OpenAIRE acknowledgement (primary llms.txt fetched 2026-12-30); bulk full-graph download for whole-graph work.",
+   "name": "OpenAIRE Graph API (EU research products/projects/orgs)",
    "relations": [
     {
      "id": "RES-023",
@@ -5054,38 +5059,37 @@
      "rel": "OpenAlex entity model beside OpenAIRE graph: both typed entities + pids, OpenAIRE adds funder/project links for EU"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: V4 is beta - filter names may change, V2 deprecated/V1 retired (version churn is real); unauth 60/h is a trickle, placeholder dates (9999-01-01) poison sorting, pid filter matches any scheme (no DOI-only), results unordered vs filter values. Guard: pin V3 for anything durable, cache dated snapshots, match back by pid, treat links as statements not proof of relevance.",
+   "score_1_5": 3,
+   "score_total": 66,
+   "source_url": "https://api.openaire.eu/graph/llms.txt",
+   "sources": [
+    "https://api.openaire.eu/graph/llms.txt",
+    "https://lobehub.com/skills/wentorai-research-plugins-openaire-api"
+   ],
+   "status": "verified",
+   "url": "https://api.openaire.eu/graph/llms.txt",
+   "why_cool": "Read-only JSON API over the OpenAIRE Graph: research products (publications/datasets/software/other), funded projects, organisations, data sources, persons - linked product<->project<->funder<->org; V3 stable, V4 beta filter syntax with filter=help self-documentation and an llms.txt agent guide; no sign-up, 60 req/h unauthenticated, data CC-BY (primary)."
+  },
+  {
+   "category": "Art-iFact gallery / UX",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
-     "by": "hourly scout angle10",
-     "note": "Keep: CC-BY + project/funder links + llms.txt self-doc. Advance now: added verified 66 (use18+cool12+novel9+reuse12+alive10+evidence10-risk5). Advance next: one EE-topic project query snapshot shape for C21. Risk+guard: V4 beta churn - pin V3, cache dated."
+     "by": "hourly scout angle11",
+     "note": "Keep: MIT no-dep lightbox, plain-link fallback. Advance now: added verified 75 (use24+cool12+novel6+reuse15+alive8+evidence10-risk0). Advance next: C60 spike on seed passport. Risk+guard: thumbnail-grid flattening; text view equal."
     }
-   ]
-  },
-  {
-   "id": "RES-116",
-   "name": "PhotoSwipe (MIT image gallery / lightbox)",
-   "kind": "code",
-   "category": "Art-iFact gallery / UX",
-   "url": "https://photoswipe.com/",
-   "source_url": "https://photoswipe.com/",
-   "why_cool": "Modular framework-independent ES-module lightbox: touch/pinch/swipe/keyboard, no runtime deps, no build step needed (primary site fetched 200 2026-12-30); gallery markup stays plain HTML links, so images remain crawlable/shareable without JS.",
-   "idee_use": "Advances C02/C03 Art-iFact display: posted idea photos/screenshots get a phone-friendly gallery on the passport with zero account/server, plain <a> fallback if JS fails; skin choice stays viewer's.",
-   "license_or_cost": "MIT, free personal+commercial (primary photoswipe.com + LICENSE in dimsemenov/PhotoSwipe); support via Open Collective.",
-   "effort": "S",
-   "score_1_5": 4,
-   "score_total": 75,
-   "status": "verified",
-   "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: gallery-first design flattens work into thumbnails - Behance/Dribbble criticism: small/niche work buried, shot format rewards what photographs well, platform owns layout/audience (independent Dec 2026). PhotoSwipe itself: you write markup/wiring, v6 in development (pin v5), lightbox can trap keyboard/screen-reader users if captions/alt missing. Guard: gallery is one view over passport JSON, text/list view equal and default-readable, alt+caption mandatory fields, never sort ideas by looks.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://photoswipe.com/",
-    "https://github.com/dimsemenov/PhotoSwipe/blob/master/LICENSE",
-    "https://alloquy.app/blog/behance-alternatives"
    ],
+   "id": "RES-116",
+   "idee_use": "Advances C02/C03 Art-iFact display: posted idea photos/screenshots get a phone-friendly gallery on the passport with zero account/server, plain <a> fallback if JS fails; skin choice stays viewer's.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "MIT, free personal+commercial (primary photoswipe.com + LICENSE in dimsemenov/PhotoSwipe); support via Open Collective.",
+   "name": "PhotoSwipe (MIT image gallery / lightbox)",
    "relations": [
     {
      "id": "RES-072",
@@ -5096,37 +5100,38 @@
      "rel": "Are.na blocks/channels vs PhotoSwipe single-passport gallery view over same JSON"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: gallery-first design flattens work into thumbnails - Behance/Dribbble criticism: small/niche work buried, shot format rewards what photographs well, platform owns layout/audience (independent Dec 2026). PhotoSwipe itself: you write markup/wiring, v6 in development (pin v5), lightbox can trap keyboard/screen-reader users if captions/alt missing. Guard: gallery is one view over passport JSON, text/list view equal and default-readable, alt+caption mandatory fields, never sort ideas by looks.",
+   "score_1_5": 4,
+   "score_total": 75,
+   "source_url": "https://photoswipe.com/",
+   "sources": [
+    "https://photoswipe.com/",
+    "https://github.com/dimsemenov/PhotoSwipe/blob/master/LICENSE",
+    "https://alloquy.app/blog/behance-alternatives"
+   ],
+   "status": "verified",
+   "url": "https://photoswipe.com/",
+   "why_cool": "Modular framework-independent ES-module lightbox: touch/pinch/swipe/keyboard, no runtime deps, no build step needed (primary site fetched 200 2026-12-30); gallery markup stays plain HTML links, so images remain crawlable/shareable without JS."
+  },
+  {
+   "category": "Art-iFact gallery / EU data source",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle11",
-     "note": "Keep: MIT no-dep lightbox, plain-link fallback. Advance now: added verified 75 (use24+cool12+novel6+reuse15+alive8+evidence10-risk0). Advance next: C60 spike on seed passport. Risk+guard: thumbnail-grid flattening; text view equal."
+     "note": "Keep: CC0 metadata + reusability filter + rights per item. Advance now: added verified 74 (use24+cool16+novel9+reuse12+alive10+evidence8-risk5); 401 without key confirmed. Advance next: owner-key query snapshot shape only if C21 wants heritage lane. Risk+guard: media rights trap, open-filter only."
     }
-   ]
-  },
-  {
-   "id": "RES-117",
-   "name": "Europeana API (EU cultural heritage, CC0 metadata)",
-   "kind": "dataset",
-   "category": "Art-iFact gallery / EU data source",
-   "url": "https://europeana.atlassian.net/wiki/spaces/EF/pages/2360508417",
-   "source_url": "https://europeana.atlassian.net/wiki/spaces/EF/pages/2360508417",
-   "why_cool": "Search/Record APIs over 50M+ items from 4,000+ European institutions (independent), metadata CC0, reusability=open filter returns only PD/CC0/CC-BY/CC-BY-SA, EDM model + rights field per item (primary docs).",
-   "idee_use": "Advances C21/C13: EU heritage neighbour lane beside a posted idea (prior art, images with rights stated, EE/EU institutions) and a model for iDee's own rights-per-Art-iFact field; enrichment only, never a gate.",
-   "license_or_cost": "Free API key required (register at europeana.eu; unauthenticated call returned 401 on 2026-12-30 check - no signup done); metadata CC0, media rights per-item in edm:rights.",
-   "effort": "M",
-   "score_1_5": 4,
-   "score_total": 74,
-   "status": "verified",
-   "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: key gate + ingestion-only for adding records (APIs mostly read-only, primary FAQ) = iDee ideas cannot post INTO Europeana directly; CC0 covers metadata not media - rights trap if thumbnail reused blindly; EDM vocabulary heavy like IIIF. Guard: reusability=open only, show rights+dataProvider credit, cache dated snapshots, link out.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://europeana.atlassian.net/wiki/spaces/EF/pages/2360508417",
-    "https://www.claudepluginhub.com/skills/kltng-europeana-collections-europeana-collections/europeana-collections"
    ],
+   "id": "RES-117",
+   "idee_use": "Advances C21/C13: EU heritage neighbour lane beside a posted idea (prior art, images with rights stated, EE/EU institutions) and a model for iDee's own rights-per-Art-iFact field; enrichment only, never a gate.",
+   "kind": "dataset",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Free API key required (register at europeana.eu; unauthenticated call returned 401 on 2026-12-30 check - no signup done); metadata CC0, media rights per-item in edm:rights.",
+   "name": "Europeana API (EU cultural heritage, CC0 metadata)",
    "relations": [
     {
      "id": "RES-072",
@@ -5137,50 +5142,185 @@
      "rel": "OpenAIRE = EU research neighbours; Europeana = EU heritage neighbours"
     }
    ],
-   "history": [
-    {
-     "at": "2026-12-30",
-     "by": "hourly scout angle11",
-     "note": "Keep: CC0 metadata + reusability filter + rights per item. Advance now: added verified 74 (use24+cool16+novel9+reuse12+alive10+evidence8-risk5); 401 without key confirmed. Advance next: owner-key query snapshot shape only if C21 wants heritage lane. Risk+guard: media rights trap, open-filter only."
-    }
-   ]
+   "risk_counter": "COUNTER 2026-12-30: key gate + ingestion-only for adding records (APIs mostly read-only, primary FAQ) = iDee ideas cannot post INTO Europeana directly; CC0 covers metadata not media - rights trap if thumbnail reused blindly; EDM vocabulary heavy like IIIF. Guard: reusability=open only, show rights+dataProvider credit, cache dated snapshots, link out.",
+   "score_1_5": 4,
+   "score_total": 74,
+   "source_url": "https://europeana.atlassian.net/wiki/spaces/EF/pages/2360508417",
+   "sources": [
+    "https://europeana.atlassian.net/wiki/spaces/EF/pages/2360508417",
+    "https://www.claudepluginhub.com/skills/kltng-europeana-collections-europeana-collections/europeana-collections"
+   ],
+   "status": "verified",
+   "url": "https://europeana.atlassian.net/wiki/spaces/EF/pages/2360508417",
+   "why_cool": "Search/Record APIs over 50M+ items from 4,000+ European institutions (independent), metadata CC0, reusability=open filter returns only PD/CC0/CC-BY/CC-BY-SA, EDM model + rights field per item (primary docs)."
   },
   {
-   "id": "RES-118",
-   "name": "Met Museum Open Access API (CC0 collection)",
-   "kind": "dataset",
    "category": "Art-iFact gallery / open collection",
-   "url": "https://metmuseum.github.io/",
-   "source_url": "https://metmuseum.github.io/",
-   "why_cool": "470,000+ artworks, CC0 dataset + high-res public-domain images, no API key, 80 req/s, weekly CSV (primary docs, updated Sept 2026 with paginated v1.1 search).",
-   "idee_use": "Advances C03/C11 seed/demo lane: legally clean CC0 images to test Art-iFact gallery skins/passport layouts without touching user uploads; also proof a big catalogue can be keyless+CC0.",
-   "license_or_cost": "CC0 for Open Access data/images believed public domain (primary); no key/fee; check isPublicDomain per object.",
-   "effort": "S",
-   "score_1_5": 3,
-   "score_total": 68,
-   "status": "verified",
    "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: US museum scope, not EE/EU ideas; old /v1/search retired 2026-10-01 (410) breaking tutorials - version churn even at keyless APIs; search returns IDs only (N+1 requests), some records no image, dimensions free-text. Guard: pin v1.1, seed/demo use only, never present Met content as iDee community work.",
-   "found_by": "hourly scout",
+   "effort": "S",
    "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://metmuseum.github.io/",
-    "https://artsearch.io/articles/best-art-apis/"
-   ],
-   "relations": [
-    {
-     "id": "RES-117",
-     "rel": "Met keyless CC0 vs Europeana key+CC0-metadata: keyless is the friendlier catalogue proof"
-    }
-   ],
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle11",
      "note": "Keep: keyless CC0 at scale. Advance now: added verified 68 (use18+cool12+novel6+reuse12+alive10+evidence10-risk0). Advance next: seed gallery test data for C60. Risk+guard: v1 search retired; pin v1.1."
     }
-   ]
+   ],
+   "id": "RES-118",
+   "idee_use": "Advances C03/C11 seed/demo lane: legally clean CC0 images to test Art-iFact gallery skins/passport layouts without touching user uploads; also proof a big catalogue can be keyless+CC0.",
+   "kind": "dataset",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "CC0 for Open Access data/images believed public domain (primary); no key/fee; check isPublicDomain per object.",
+   "name": "Met Museum Open Access API (CC0 collection)",
+   "relations": [
+    {
+     "id": "RES-117",
+     "rel": "Met keyless CC0 vs Europeana key+CC0-metadata: keyless is the friendlier catalogue proof"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-30: US museum scope, not EE/EU ideas; old /v1/search retired 2026-10-01 (410) breaking tutorials - version churn even at keyless APIs; search returns IDs only (N+1 requests), some records no image, dimensions free-text. Guard: pin v1.1, seed/demo use only, never present Met content as iDee community work.",
+   "score_1_5": 3,
+   "score_total": 68,
+   "source_url": "https://metmuseum.github.io/",
+   "sources": [
+    "https://metmuseum.github.io/",
+    "https://artsearch.io/articles/best-art-apis/"
+   ],
+   "status": "verified",
+   "url": "https://metmuseum.github.io/",
+   "why_cool": "470,000+ artworks, CC0 dataset + high-res public-domain images, no API key, 80 req/s, weekly CSV (primary docs, updated Sept 2026 with paginated v1.1 search)."
+  },
+  {
+   "category": "monetisation / sponsor norm / public report",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle12",
+     "note": "Keep: number+norm+annual report, zero custody. Advance now: added verified 71 (use22+cool14+novel12+reuse12+alive7+evidence9-risk5). Advance next: EE sponsor pledge one-pager when first sponsor talks. Risk+guard: unaudited self-report; dated statement only, never gate."
+    }
+   ],
+   "id": "RES-119",
+   "idee_use": "Advances C10/C21 sponsor lane: copy the shape as an iDee sponsor pledge (EUR x per employee/year to idea creators of sponsor's choosing, public annual report on sponsor entity page, money direct via existing lanes) so companies can fund posted ideas without iDee ever holding money; parked until C02 posting + first sponsor conversation.",
+   "kind": "outcome",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Free to adopt the norm; no membership fee found, Pledge handles no funds (primary). Single-person companies welcome, individuals cannot join (primary FAQ).",
+   "name": "Open Source Pledge (companies pay maintainers, norm not platform)",
+   "relations": [
+    {
+     "id": "RES-073",
+     "rel": "Pledge = norm + public report, money direct; Open Collective = fiscal host actually holds money with ledger - complementary C10 lanes"
+    },
+    {
+     "id": "RES-074",
+     "rel": "Liberapay recurring donations (individuals) vs Pledge company norm (per-developer budget)"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-30: norm without enforcement = peer pressure only (LWN independent); flat US$2000/dev ignores purchasing-power differences (primary admits, issue #36 open), companies choose recipients so popular projects win and unknown EE hobby ideas may see nothing, annual self-report is unaudited. Guard: iDee pledge page shows report + recipients as dated statements, never a verified-funding badge; sponsor money is amplification after posting, never a posting gate (C02).",
+   "score_1_5": 4,
+   "score_total": 71,
+   "source_url": "https://opensourcepledge.com/about/",
+   "sources": [
+    "https://opensourcepledge.com/about/",
+    "https://lwn.net/Articles/993073/",
+    "https://safeguard.sh/resources/blog/open-source-pledge-explained-what-counts-as-a-payment"
+   ],
+   "status": "verified",
+   "url": "https://opensourcepledge.com/about/",
+   "why_cool": "A social norm with a number: companies pay minimum $2000/year per full-time-equivalent developer directly to maintainers/foundations of their choosing, publish an annual report itemising who got what, and the Pledge itself never handles funds (primary about page fetched 2026-12-30). Only no-strings cash counts; own-trademark projects, exclusive-benefit and employed-maintainer payments are out of scope."
+  },
+  {
+   "category": "monetisation / regranting / fiscal sponsor",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle12",
+     "note": "Keep: delegated budgets + public writeup per grant + fiscal sponsor for individuals. Advance now: added verified 77 (use24+cool16+novel13+reuse12+alive8+evidence9-risk5), card IDEE-C61 proposed. Advance next: paper regrantor lane on 5 seed passports. Risk+guard: network favouritism/veto; public track record, never gate."
+    }
+   ],
+   "id": "RES-120",
+   "idee_use": "Advances C10/C21 and UND-041 matching pool: a sponsor/foundation gives a named regrantor a budget to fund ideas already posted through C02, each funding decision + reasoning becomes a public Art-iFact on the idea passport, fiscal sponsor (not iDee) holds and pays money - iDee never custody.",
+   "kind": "site",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Large donors asked to cover 5% fiscal sponsorship fee (primary); US 501c3, tax-deductible for US donors; no political campaign/lobbying grants.",
+   "name": "Manifund regranting (delegated sponsor budgets, public writeups)",
+   "relations": [
+    {
+     "id": "RES-073",
+     "rel": "Open Collective host holds collective money; Manifund regrantor decides who gets sponsor budget - decision layer vs custody layer in C10"
+    },
+    {
+     "id": "RES-075",
+     "rel": "Goteo matchfunding pool vs Manifund delegated regrantor budgets: crowd threshold vs trusted-person judgement"
+    },
+    {
+     "id": "RES-107",
+     "rel": "NULA incubator selects ideas centrally; regranting distributes selection to many named regrantors with public writeups"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-30: regrantor choice is the real gate - hidden opportunities also means network favouritism, solo decisions have no committee check, Manifund can veto any grant, all-public rule excludes sensitive grants (primary admits), US 501c3/AI-safety focus does not transfer to EE ideas directly. Counter-angle tea.xyz: paying for contributions at scale farms spam (15k npm packages Apr 2024, >150k Nov 2025 campaign) - regranting avoids per-unit rewards because a named human stakes reputation per grant. Guard: regrantor track record public, conflict/self-grant rules stated, funding is earned amplification over open posting, never a gate (C02).",
+   "score_1_5": 4,
+   "score_total": 77,
+   "source_url": "https://manifund.org/about/regranting",
+   "sources": [
+    "https://manifund.org/about/regranting",
+    "https://manifund.substack.com/p/manifund-2025-regrants",
+    "https://grantedai.com/grants/manifund-ai-safety-regranting-program-manifund-cd136e67"
+   ],
+   "status": "verified",
+   "url": "https://manifund.org/about/regranting",
+   "why_cool": "Donor delegates budget to trusted regrantors (experts) who make fast solo grant decisions with a public explanation per grant; Manifund 501c3 acts as fiscal sponsor so individuals and not-yet-charities can receive, grants in days not months, all grant info public incl. recipient, size and writeup (primary page fetched 2026-12-30; 2025 round $2.25m, regrantors $100k+ budgets, $5k-$50k seeds per independent Substack)."
+  },
+  {
+   "category": "monetisation / funding splits / dependency graph",
+   "confidence": "med",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle12",
+     "note": "Keep: fundable-before-claimed + recursive splits as data. Advance now: added verified 73 (use20+cool17+novel14+reuse10+alive8+evidence9-risk5). Advance next: split-declaration fields in C10 money-lane template. Risk+guard: crypto exclusion/farming; declaration only, never gate."
+    }
+   ],
+   "id": "RES-121",
+   "idee_use": "Advances C10/C13: steal fundable-before-claimed + percentage splits as data model - an iDee idea passport can declare split shares to collaborators/dependencies (who gets what if sponsor money arrives via any lane) before those people claim profiles; actual crypto rail parked, split declaration is the reusable part.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Ethereum ERC-20 streaming/splitting, non-custodial contracts (GPL-3.0 per independent analysis); gas + token conversion costs on users; primary disclaimer: experimental, as-is, no entity responsible, use at own risk.",
+   "name": "Drips (recursive dependency splits, fundable before claimed)",
+   "relations": [
+    {
+     "id": "RES-119",
+     "rel": "Pledge decides budget norm; Drips decides split mechanics down dependency tree"
+    },
+    {
+     "id": "RES-081",
+     "rel": "Webmention claim-by-link vs Drips claim-by-FUNDING.json: both fundable/addressable before account"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-30: crypto rail excludes ordinary EE creators (wallet, gas, token volatility, tax), GitHub-only identity, unclaimed funds sit in contract if maintainer never claims, monthly split cadence. Counter-angle tea.xyz farming shows token incentives corrupt registries - Drips pays chosen lists not per-package rewards, but any iDee split must stay declaration + human sponsor choice, never automatic token emission per post. Guard: splits as passport data + link-out lanes (RES-073/074), no wallet required to post (C02).",
+   "score_1_5": 4,
+   "score_total": 73,
+   "source_url": "https://docs.drips.network/",
+   "sources": [
+    "https://docs.drips.network/",
+    "https://gitcoin.co/apps/drips",
+    "https://www.onchainatlas.org/drips/history/",
+    "https://nesbitt.io/2026/06/11/what-happened-to-tea.html"
+   ],
+   "status": "verified",
+   "url": "https://docs.drips.network/",
+   "why_cool": "Drip List splits funds across up to 200 GitHub repos/addresses by percentage, monthly; claimed projects forward a chosen share to their own dependencies, recursively - a global dependency tree where invisible libraries get paid (primary docs fetched 2026-12-30). Every public GitHub repo is fundable while unclaimed; maintainers claim later via FUNDING.json proof and collect accumulated funds."
   }
  ],
  "north_star": "Portal catalogue where everyone posts their idea directly from our site; trust first, safety/amplification earned later.",
