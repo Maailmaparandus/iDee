@@ -3807,6 +3807,11 @@
      "at": "2026-12-30",
      "by": "hourly scout angle1 rotation3 counter-angle",
      "note": "Keep: Automerge CRDT history for private drafts/userspace, server canonical. Advance now: TinyBase RES-133 verified 79 as lighter tabular alternative (~10kB, native CRDT MergeableStore, authorized sync v10.1) - draft-form state may not need Automerge document history; relation added both ways, score unchanged. Advance next: C02 offline-draft spike compares TinyBase vs Automerge vs plain localStorage+Workbox outbox on reload/offline/conflict tests. Risk+guard: neither enforces UID/withdraw/authorization; server stays canonical, never a posting gate."
+    },
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle3 rotation3",
+     "note": "Keep: Automerge private-draft CRDT history, server canonical. Advance now: spaces-kit RES-137 verified 76 added as counterpoint - accountless shared spaces with server seq + canApply invariants + claim links; relation added, score unchanged 74. Advance next: C68 spike compares claim-link space vs Automerge draft for collaborator lane. Risk+guard: neither replaces canonical register/C02 door; bearer-link and CRDT-history risks labelled separately."
     }
    ],
    "id": "RES-086",
@@ -3827,6 +3832,10 @@
     {
      "id": "RES-133",
      "rel": "TinyBase tabular reactive store+sync (~10kB) vs Automerge CRDT JSON history; compare in C02 offline-draft spike"
+    },
+    {
+     "id": "RES-137",
+     "rel": "spaces-kit server-ordered op log + roles/canApply vs Automerge merge-anywhere: use spaces shape when invariants/claim links matter, Automerge for private draft history"
     }
    ],
    "risk_counter": "COUNTER 2026-12-28: CRDTs converge but cannot enforce hard invariants - UID uniqueness, withdraw/moderation, pledge thresholds, authorization at write time and referential integrity still need a server authority (independent local-first critiques; ElectricSQL deleted bidirectional sync); automatic merge is not always the merge a human would choose, history/tombstone metadata grows with edits (v3 ~10x memory cut helps, does not erase), WASM packaging + thinner editor bindings than Yjs, access control/schema migration for stale devices remain open problems. Guard: drafts/userspace only, plain JSON export always, server register canonical, never blocks C02.",
@@ -6046,6 +6055,136 @@
      "at": "2026-12-30",
      "by": "hourly scout angle2 rotation3",
      "note": "Keep: own-DB spreadsheet admin, no migration. Advance now: verified with licence counter front and centre, score_total 60 (use22+cool13+novel7+reuse13+alive10+evidence10-risk15 high). Advance next: none until Postgres register decision; internal-only. Risk+guard: SUL-1.0, never public access without licence."
+    }
+   ]
+  },
+  {
+   "id": "RES-137",
+   "name": "spaces-kit (accountless local-first shared spaces, peetzweg/spaces-kit)",
+   "kind": "code",
+   "category": "accountless collaboration / invite-link identity",
+   "url": "https://github.com/peetzweg/spaces-kit",
+   "source_url": "https://github.com/peetzweg/spaces-kit",
+   "why_cool": "Show HN 2026-12-14: shared space = one Cloudflare Durable Object with own SQLite, members/invites/append-only op log; join by invite link + pick a name, nobody needs an account; device holds random member key (server stores hash only), token in URL fragment never reaches server log; placeholder members, claim links for lost phone, view links, roles, offline IndexedDB-first sync, wire protocol documented for non-JS clients/CLI/bots; two real apps run on it.",
+   "idee_use": "Advances C02/C26/C04 directly: steal placeholder+claim-link+member-key shape for idea collaborators and return path - poster can add 'Anna, not joined yet', Anna claims by link, lost phone re-claimed, all without account gate; try-test card IDEE-C68.",
+   "license_or_cost": "MIT verified primary 2026-12-30 (repo created 2026-12-12, 11 commits, 6 stars, not archived); npm package; hosting = own Cloudflare Workers/Durable Objects plan limits/pricing.",
+   "effort": "M",
+   "score_1_5": 4,
+   "score_total": 76,
+   "status": "verified",
+   "confidence": "high",
+   "risk_counter": "COUNTER 2026-12-30: experimental and 18 days old - API/wire protocol/schema may break often, pin version; Cloudflare-tied (Durable Objects), not end-to-end encrypted, no files/presence in 1.0, defaults 200 members/100k ops per space = small-group tool not public catalogue; invite link is a bearer secret (forwarded link = joined stranger, group link 50 uses/24h). Guard: pattern/spike only beside canonical register, claim links one-use+expiring, public posting stays C02 form, never a gate.",
+   "found_by": "hourly scout",
+   "found_at": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "sources": [
+    "https://github.com/peetzweg/spaces-kit",
+    "https://peetzweg.github.io/spaces-kit/docs/",
+    "https://www.vibeleaderboard.ai/app/c84629f4-a0bc-46fb-bd4e-bd505563e592"
+   ],
+   "relations": [
+    {
+     "id": "RES-086",
+     "rel": "Automerge CRDT merges without server order; spaces-kit server orders ops (seq) and enforces roles/canApply - invariants possible, Cloudflare dependency is price"
+    },
+    {
+     "id": "RES-008",
+     "rel": "Better Auth anonymous session vs spaces-kit member-key+claim link: both accountless-first, claim later"
+    },
+    {
+     "id": "RES-101",
+     "rel": "Both Cloudflare-shaped; spaces-kit needs Durable Objects, exit-ramp test C53 must cover op-log export"
+    }
+   ],
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle3 rotation3",
+     "note": "Keep: accountless join, placeholder+claim links, fragment token, op log with server seq. Advance now: added verified score_total 76 (use27+cool16+novel12+reuse12+alive6+evidence8-risk5 med); card IDEE-C68 proposed. Advance next: spike one idea-collaborator space, export op log. Risk+guard: experimental/Cloudflare/bearer link; pattern only, C02 door unchanged."
+    }
+   ]
+  },
+  {
+   "id": "RES-138",
+   "name": "micro/xyz catalogue (tiny open apps, catalog.json sha256 packages)",
+   "kind": "code",
+   "category": "app catalogue / package index pattern",
+   "url": "https://github.com/micro/xyz",
+   "source_url": "https://github.com/micro/xyz",
+   "why_cool": "Catalogue of small standalone HTML apps (no account/API key/build step, python http.server) plus machine index catalog.json: each entry has relative package, sha256 of exact package bytes, content-derived version, requirements, retired:true keeps package for existing installs but hides from new discovery; forks serve own index via APPS_CATALOG_URL; publisher defaults dry-run, new apps private unless --public, never overwrites another account's app; per-app folder app.json+build.py+built index.html+test.",
+   "idee_use": "Advances C11/C03 catalogue export: copy sha256+content-version+retired-not-deleted index shape for iDee idea/app packages so mirrors and forks verify bytes and withdrawn ideas keep tombstone package; user HTML 1-page apps get same package manifest.",
+   "license_or_cost": "MIT verified primary 2026-12-30 (created 2026-12-03, 82 commits, 1 star, 1 release, not archived); companion Mu server AGPL-3.0 separate; some media/assets externally hosted (jsDelivr defaults).",
+   "effort": "S",
+   "score_1_5": 4,
+   "score_total": 70,
+   "status": "verified",
+   "confidence": "high",
+   "risk_counter": "COUNTER 2026-12-30: 4-week-old catalogue, 1 star, optional catalogue runner archived, several apps need Mu/credits, anonymous persistence not guaranteed, asset-dependent apps still need external assets-base (not yet archive installer), XYZ sync can create public listings so private apps must never be submitted. Guard: steal index/package shape only, iDee passport canonical, hash proves bytes not authorship/safety.",
+   "found_by": "hourly scout",
+   "found_at": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "sources": [
+    "https://github.com/micro/xyz",
+    "https://www.aibotplay.com/index.php?a=topic&id=1474",
+    "https://github.com/micro"
+   ],
+   "relations": [
+    {
+     "id": "RES-067",
+     "rel": "SWHID intrinsic ID vs xyz sha256 package hash: both content-addressed, xyz adds retired flag + forkable index"
+    },
+    {
+     "id": "RES-070",
+     "rel": "Neocities gallery/tag discovery vs xyz machine catalog.json: human ring + machine index together"
+    }
+   ],
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle3 rotation3",
+     "note": "Keep: sha256 package index, retired flag, dry-run/private-by-default publisher. Advance now: added verified score_total 70 (use22+cool15+novel11+reuse12+alive7+evidence8-risk5 med); no card (70<75, fold into C11). Advance next: add sha256+retired to C11 export shape. Risk+guard: young, Mu/credit lanes, hash!=trust."
+    }
+   ]
+  },
+  {
+   "id": "RES-139",
+   "name": "LaunchMori (free launch directory, API+MCP twin)",
+   "kind": "site",
+   "category": "launch directory / agent-readable catalogue",
+   "url": "https://launchmori.com/developers",
+   "source_url": "https://launchmori.com/developers",
+   "why_cool": "Free launch directory (~1,501 products/20 categories per llms.txt) where every listing is plain HTML + llms.txt + free read-only JSON API (no account/key, launch vs catalog kind, sponsored label never changes order) + remote MCP search tools; paid placements labelled and never buy votes/organic rank; imported catalog entries carry source attribution/licence in API.",
+   "idee_use": "Advances C21/C11: LaunchMori as honest free graduation lane in router, and steal launch-vs-catalog kind + sponsored-label-never-reorders fields for iDee catalogue/API; never blocks C02.",
+   "license_or_cost": "Free listing, no backlink; Publish now $9, Spotlight $49/7d, Featured $129/30d one-time (primary developers page 2026-12-30); API/MCP free read-only, 300 uncached req/h/IP.",
+   "effort": "S",
+   "score_1_5": 3,
+   "score_total": 65,
+   "status": "verified",
+   "confidence": "high",
+   "risk_counter": "COUNTER 2026-12-30: free is queued not instant (20 free listings/day, review wait up to 14 days per independent listings) and every maker must vote for 3 recent launches before submitting - a reciprocity gate; $9 buys skipping the queue into vote pool; no agent submission route (person must submit/pay via maker account), votes are not quality, young single-operator directory (Waveroom). Guard: C21 lane with honest queue/gate/odds, iDee posting stays instant and free, never copy vote-before-post.",
+   "found_by": "hourly scout",
+   "found_at": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "sources": [
+    "https://launchmori.com/developers",
+    "https://launchmori.com/llms.txt",
+    "https://madelaunch.com/products/launchmori"
+   ],
+   "relations": [
+    {
+     "id": "RES-096",
+     "rel": "BetaList agent drafts, human claims/pays; LaunchMori read-only agent surface, human submits - iDee wants agent draft + free instant publish"
+    },
+    {
+     "id": "RES-097",
+     "rel": "DevHunt weekly cohort vs LaunchMori always-on queue: cohort rhythm vs evergreen"
+    }
+   ],
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle3 rotation3",
+     "note": "Keep: API/MCP/llms twin, launch-vs-catalog kind, sponsored never reorders. Advance now: added verified score_total 65 (use20+cool13+novel10+reuse10+alive8+evidence9-risk5 med); no card (65<75, C21 exists). Advance next: C21 row with queue+vote-gate honesty. Risk+guard: queued free + vote-before-submit gate; never import gate to C02."
     }
    ]
   }
