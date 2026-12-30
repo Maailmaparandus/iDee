@@ -4538,12 +4538,17 @@
      "at": "2026-12-29",
      "by": "hourly scout angle6 rotation2",
      "note": "Keep: no-DB file CMS. Advance now: verified primary MIT/not-archived + independent, score_total 68 (use18+cool16+novel9+reuse12+alive8+evidence10-risk5). Advance next: none, parked curator lane. Risk+guard: experimental + GitHub gate; curator-only, never C02 door."
+    },
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle2 rotation3",
+     "note": "Keep: git-backed no-DB editing fits entity files. Advance now: added RES-134/135 relations + C67 three-way editor spike, score unchanged 68 until spike evidence. Advance next: spike winner becomes maintainer editor lane. Risk+guard: editor lane never gates C02 anonymous posting; Git write access = trusted only."
     }
    ],
    "id": "RES-102",
    "idee_use": "Advances C03/C11 curator lane only: friendly editing of seed/passport JSON files by trusted editors without a DB or raw-GitHub friction; explicitly NOT the public C02 door (GitHub write-access gate), parked until catalogue files hurt to edit.",
    "kind": "code",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "license_or_cost": "MIT verified primary 2026-12-29 (Thinkmill, not archived, 1173 commits, 2581 stars evidence only); core free no paid tier, optional Cloud free <=3 users/team, Pro from $10/mo (independent).",
    "name": "Keystatic (Git-backed CMS, no DB)",
    "relations": [
@@ -4554,6 +4559,10 @@
     {
      "id": "RES-100",
      "rel": "CollectionBuilder spreadsheet-curator vs Keystatic form-curator over same static files"
+    },
+    {
+     "id": "RES-134",
+     "rel": "2026-12-30 advance: Sveltia (framework-agnostic, i18n, Decap config) + Pages CMS RES-135 (hosted/GitHub-only) now bracket Keystatic; C67 compares all three on same entity files"
     }
    ],
    "risk_counter": "COUNTER 2026-12-29: README still says experimental, 0.6 series, many open issues (independent Dec 2026); GitHub mode editors need GitHub account + repo write access via GitHub App - a gate iDee refuses at posting; needs Next/Astro/Remix + Node host for admin route, iDee is plain HTML today; rebuild-per-save latency. Guard: curator-only, pin version, files remain truth so leaving is free, never blocks C02.",
@@ -5913,6 +5922,132 @@
    "status": "verified",
    "url": "https://github.com/tinyplex/tinybase",
    "why_cool": "MIT reactive in-memory tabular+key-value store, 7.3-16.7kB, zero dependencies, native CRDT MergeableStore sync (WebSocket/BroadcastChannel/custom), persistence to IndexedDB/OPFS/SQLite/Postgres/PGlite/Supabase, indexes/relationships/TinyQL queries/metrics, undo checkpoints, inspector; primary repo 4731 commits/224 releases, not archived, v10.1 authorized sync."
+  },
+  {
+   "id": "RES-134",
+   "name": "Sveltia CMS (git-based headless CMS, Decap successor)",
+   "kind": "code",
+   "category": "git-backed catalogue editing / no-DB admin",
+   "url": "https://github.com/sveltia/sveltia-cms",
+   "source_url": "https://github.com/sveltia/sveltia-cms",
+   "why_cool": "MIT complete Svelte rewrite of Netlify/Decap CMS, out of beta Nov 2026, 6769 commits/845 releases primary repo, reads Decap config.yml, GitHub/GitLab/Gitea/Forgejo via GraphQL, first-class i18n + DAM, mobile, single-page admin served from CDN, 940-site showcase; independent Decap comparison 2026-12-16 confirms MIT, release 5.27.1 2026-12-29, one maintainer.",
+   "idee_use": "Advances C02/C26: trusted editors/owners-with-Git get a form editor over idea entity files in the repo (every save a commit, i18n ET/EN side by side) with no database and no build-time lock-in, while anonymous direct posting stays the front door and never requires Git or an account.",
+   "license_or_cost": "MIT verified primary repo 2026-12-30; free, no hosted service to pay; GitHub OAuth needs own small auth worker (sveltia-cms-auth, Cloudflare) per independent check.",
+   "effort": "S",
+   "score_1_5": 5,
+   "score_total": 82,
+   "status": "verified",
+   "confidence": "high",
+   "risk_counter": "COUNTER 2026-12-30: one maintainer (Decap comparison + independent reviews) - bus factor 1 despite fast releases; no Bitbucket/Azure/Git Gateway, so no Netlify-Identity-style editor invites; Git-commit-per-save does not scale to public anonymous posting (rate limits, repo write access = trust). Guard: editor lane only for trusted maintainers, public C02 posting writes via scoped poster bot, config.yml kept portable back to Decap, pin version.",
+   "found_by": "hourly scout",
+   "found_at": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "sources": [
+    "https://github.com/sveltia/sveltia-cms",
+    "https://decapcms.org/compare/git-based-cms/",
+    "https://alpina-tech.com/sveltia/"
+   ],
+   "relations": [
+    {
+     "id": "RES-102",
+     "rel": "Keystatic git-backed CMS vs Sveltia: Keystatic is React/Next-embedded, Sveltia is framework-agnostic single-page admin reading Decap config - compare in C67"
+    },
+    {
+     "id": "RES-003",
+     "rel": "Awesome-list diff angle: found via git-CMS comparison lists, same entity-file model as Awesome Self-Hosted"
+    }
+   ],
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle2 rotation3",
+     "note": "Keep: MIT, out of beta, i18n-first, config-compatible. Advance now: verified primary+licence+aliveness+independent, score_total 82 (use26+cool16+novel11+reuse14+alive10+evidence10-risk5), card IDEE-C67 proposed. Advance next: editor-lane spike vs Keystatic RES-102/Pages CMS RES-135. Risk+guard: single maintainer, editor lane only, C02 door untouched."
+    }
+   ]
+  },
+  {
+   "id": "RES-135",
+   "name": "Pages CMS (GitHub content editor, hunvreus/pagescms)",
+   "kind": "code",
+   "category": "git-backed catalogue editing / hosted-or-self-host",
+   "url": "https://github.com/hunvreus/pagescms",
+   "source_url": "https://github.com/hunvreus/pagescms",
+   "why_cool": "MIT editor for Markdown/YAML/JSON/media already in a GitHub repo, .pages.yml defines editable collections, every save a commit; v3 2026-12-01, release 3.12.0 2026-12-29 independent check, self-host Node/Cloudflare Workers with SQLite/libSQL/D1 app state, hosted free tier exists.",
+   "idee_use": "Advances C02/C26 as the zero-install comparison lane: authorise hosted app against a test repo and edit idea entity JSON via forms in minutes to learn what editor UX owners need, before committing to Sveltia/Keystatic self-hosting; posting door unchanged.",
+   "license_or_cost": "MIT verified search-primary 2026-12-30; self-host free (no Pro roles/cloud media/hosted MCP), hosted Pro $24-29/project/mo per independent Dec 2026 checks - never required.",
+   "effort": "S",
+   "score_1_5": 4,
+   "score_total": 75,
+   "status": "verified",
+   "confidence": "high",
+   "risk_counter": "COUNTER 2026-12-30: GitHub-only (no GitLab/Forgejo), one maintainer, self-host still needs own GitHub App + secrets + app DB, best features (roles, per-collection permissions, MCP) are hosted-Pro only so self-hosted core is thinner than marketing. Guard: test repo only, no production repo authorisation in spike, export .pages.yml + entity files stay plain Git.",
+   "found_by": "hourly scout",
+   "found_at": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "sources": [
+    "https://github.com/hunvreus/pagescms",
+    "https://alpina-tech.com/pages-cms/",
+    "https://busyless.space/headless-cms/git-based/pages-cms"
+   ],
+   "relations": [
+    {
+     "id": "RES-134",
+     "rel": "Pages CMS hosted-first/GitHub-only vs Sveltia self-contained admin/multi-host; both commit entity files"
+    },
+    {
+     "id": "RES-102",
+     "rel": "Third git-CMS lane vs Keystatic embedded editor"
+    }
+   ],
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle2 rotation3",
+     "note": "Keep: MIT, hosted try in minutes, JSON editing. Advance now: verified, score_total 75 (use24+cool14+novel11+reuse13+alive9+evidence9-risk5); no second card this run, folds into C67 comparison. Advance next: if hosted UX wins, self-host cost check. Risk+guard: GitHub-only + Pro split, test repo only."
+    }
+   ]
+  },
+  {
+   "id": "RES-136",
+   "name": "NocoDB (spreadsheet UI over own SQL database)",
+   "kind": "code",
+   "category": "catalogue admin / no-code DB UI",
+   "url": "https://enrai.web.id/blog/nocodb-airtable-alternative",
+   "source_url": "https://enrai.web.id/blog/nocodb-airtable-alternative",
+   "why_cool": "Airtable-style grid/kanban/gallery/form views + auto REST/GraphQL APIs over existing Postgres/MySQL/SQLite, data stays in own tables, self-hosted Community unlimited records/seats, release 2026.12.0 2026-12-18 and last commit 2026-12-28 per independent checks.",
+   "idee_use": "Parked-internal lane for C26 catalogue admin: if iDee register lands in Postgres, NocoDB could give maintainers a spreadsheet/form admin over the same tables with zero data migration - internal staff only, never the public posting door (C02 stays own form).",
+   "license_or_cost": "NOT open source since 2026-01: Sustainable Use License 1.0 (was AGPL-3.0), free internal/non-commercial self-host, commercial licence needed to offer hosted access or external-customer direct access; paid tiers for SSO/audit/field permissions.",
+   "effort": "M",
+   "score_1_5": 3,
+   "score_total": 60,
+   "status": "verified",
+   "confidence": "high",
+   "risk_counter": "COUNTER 2026-12-30: licence change AGPL->SUL-1.0 is exactly the trap for a public portal - letting idea posters log into NocoDB or embedding it likely needs paid licence; Community lacks SSO/2FA/audit/field-level permissions, ~2GB RAM floor, first-signup super-admin footgun. Guard: internal-only or not at all, Baserow RES-053 (MIT) preferred for anything public, re-read licence before any install.",
+   "found_by": "hourly scout",
+   "found_at": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "sources": [
+    "https://enrai.web.id/blog/nocodb-airtable-alternative",
+    "https://selfhostatlas.com/self-host/nocodb",
+    "https://opensourcefinder.dev/guides/nocodb-review/"
+   ],
+   "relations": [
+    {
+     "id": "RES-053",
+     "rel": "Baserow MIT no-code DB vs NocoDB SUL-1.0 source-available: licence decides for public portal"
+    },
+    {
+     "id": "RES-001",
+     "rel": "PocketBase single-file backend vs NocoDB layer over existing Postgres"
+    }
+   ],
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle2 rotation3",
+     "note": "Keep: own-DB spreadsheet admin, no migration. Advance now: verified with licence counter front and centre, score_total 60 (use22+cool13+novel7+reuse13+alive10+evidence10-risk15 high). Advance next: none until Postgres register decision; internal-only. Risk+guard: SUL-1.0, never public access without licence."
+    }
+   ]
   }
  ],
  "north_star": "Portal catalogue where everyone posts their idea directly from our site; trust first, safety/amplification earned later.",
