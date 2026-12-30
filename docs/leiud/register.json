@@ -3802,12 +3802,17 @@
      "at": "2026-12-28",
      "by": "hourly scout angle1",
      "note": "Keep: JSON-like CRDT + full history + sync protocol, MIT, alive (140 releases, not archived, primary). Advance now: added verified score_total 74 (use18+cool20+novel12+reuse9+alive10+evidence10-risk5); counter-angle: CRDTs merge but cannot enforce invariants/authorization/uniqueness. Advance next: private-draft/userspace spike only vs Workbox outbox (RES-056), no card (74<75). Risk+guard: WASM/history growth/access control; server stays authoritative for posting, never blocks C02."
+    },
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle1 rotation3 counter-angle",
+     "note": "Keep: Automerge CRDT history for private drafts/userspace, server canonical. Advance now: TinyBase RES-133 verified 79 as lighter tabular alternative (~10kB, native CRDT MergeableStore, authorized sync v10.1) - draft-form state may not need Automerge document history; relation added both ways, score unchanged. Advance next: C02 offline-draft spike compares TinyBase vs Automerge vs plain localStorage+Workbox outbox on reload/offline/conflict tests. Risk+guard: neither enforces UID/withdraw/authorization; server stays canonical, never a posting gate."
     }
    ],
    "id": "RES-086",
    "idee_use": "Advances C02/C26 userspace later, never the door: private idea drafts / own-space JSON that edits offline on phone+PC and merges with visible history, then posts through the normal server-authoritative C02 form; compare against Workbox outbox (RES-056) which stays the posting queue",
    "kind": "code",
-   "last_verified": "2026-12-28",
+   "last_verified": "2026-12-30",
    "license_or_cost": "MIT verified primary 2026-12-28 (not archived, 140 releases, 2002 commits; Rust core via WASM in JS); free library, sync/storage/auth are ours to run",
    "name": "Automerge (local-first CRDT JSON)",
    "relations": [
@@ -3818,6 +3823,10 @@
     {
      "id": "RES-079",
      "rel": "TiddlyWiki single file carries a copy; Automerge document carries mergeable history between copies"
+    },
+    {
+     "id": "RES-133",
+     "rel": "TinyBase tabular reactive store+sync (~10kB) vs Automerge CRDT JSON history; compare in C02 offline-draft spike"
     }
    ],
    "risk_counter": "COUNTER 2026-12-28: CRDTs converge but cannot enforce hard invariants - UID uniqueness, withdraw/moderation, pledge thresholds, authorization at write time and referential integrity still need a server authority (independent local-first critiques; ElectricSQL deleted bidirectional sync); automatic merge is not always the merge a human would choose, history/tombstone metadata grows with edits (v3 ~10x memory cut helps, does not erase), WASM packaging + thinner editor bindings than Yjs, access control/schema migration for stale devices remain open problems. Guard: drafts/userspace only, plain JSON export always, server register canonical, never blocks C02.",
@@ -5357,29 +5366,24 @@
    "why_cool": "Drip List splits funds across up to 200 GitHub repos/addresses by percentage, monthly; claimed projects forward a chosen share to their own dependencies, recursively - a global dependency tree where invisible libraries get paid (primary docs fetched 2026-12-30). Every public GitHub repo is fundable while unclaimed; maintainers claim later via FUNDING.json proof and collect accumulated funds."
   },
   {
-   "id": "RES-122",
-   "name": "Discourse trust levels TL0-TL4 (earned amplification ladder)",
-   "kind": "outcome",
    "category": "anti-spam / moderation light / trust ladder",
-   "url": "https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/",
-   "source_url": "https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/",
-   "why_cool": "Five-level ladder, primary guide updated Dec 2025 (fetched 2026-12-30): TL0 new users CAN post from minute one but capped (1 image, 2 links, 2 mentions, 3 topics/10 replies first day, no PM/flag/attachments); TL1 earned by READING (5 topics, 30 posts, 10 min) removes all new-user restrictions; TL2 by returning over 15 days + participation; TL3 rolling 100-day regulars can recategorize and their spam flags hide TL0 posts, and TL3 can be lost; TL4 manual staff only. 2023-2025 shift: 30+ permissions moved from trust level to custom groups, so specific rights need no whole-level promotion. Bootstrap mode: first 50 users auto-TL1.",
-   "idee_use": "Advances C02/C08 directly: copy the ladder shape as iDee amplification levels - anonymous/new poster publishes immediately into unreviewed lane with link/media/rate caps (never blocked), reading/returning/being flagged-clean earns catalogue amplification, search prominence and flag weight; group-based rights (e.g. pilot testers, ET editors) granted without identity gate. This is the concrete mechanics for trust-first, amplification-earned-later.",
-   "license_or_cost": "Pattern/concept free to implement in own code (no Discourse code copied); Discourse itself is open-source self-host or paid hosting - exact software licence not relied on here, pattern only.",
-   "effort": "S",
-   "score_1_5": 5,
-   "score_total": 81,
-   "status": "verified",
    "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: TL0 caps can feel like a gate to a genuine first-time idea poster (2 links may not fit a project pitch) and reading-based promotion is gameable (idle tabs, like-trading, low-quality replies - primary guide itself warns to watch gaming); TL3 auto-hide concentrates power in regulars who may entrench norms. Guard: iDee caps limit amplification/rate, never existence - post is live and linkable at TL0-equivalent, caps generous for one rich passport, promotion signals diverse (return days + clean flags + claimed links), demotion/appeal visible, group rights auditable.",
-   "found_by": "hourly scout",
+   "effort": "S",
    "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/",
-    "https://forumcat.com/blog/discourse-trust-levels",
-    "https://www.stylesfactory.pl/blog/community-building/discourse-moderation-trust-levels/"
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle13 rotation2",
+     "note": "Keep: post-at-TL0 + reading-earned TL1 + losable TL3 + group rights. Advance now: added verified 81 (use27+cool16+novel10+reuse14+alive10+evidence9-risk5), card IDEE-C62. Advance next: map caps to C02 unreviewed lane fields. Risk+guard: caps-as-gate/gaming; existence never capped, only amplification."
+    }
    ],
+   "id": "RES-122",
+   "idee_use": "Advances C02/C08 directly: copy the ladder shape as iDee amplification levels - anonymous/new poster publishes immediately into unreviewed lane with link/media/rate caps (never blocked), reading/returning/being flagged-clean earns catalogue amplification, search prominence and flag weight; group-based rights (e.g. pilot testers, ET editors) granted without identity gate. This is the concrete mechanics for trust-first, amplification-earned-later.",
+   "kind": "outcome",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Pattern/concept free to implement in own code (no Discourse code copied); Discourse itself is open-source self-host or paid hosting - exact software licence not relied on here, pattern only.",
+   "name": "Discourse trust levels TL0-TL4 (earned amplification ladder)",
    "relations": [
     {
      "id": "RES-042",
@@ -5394,40 +5398,43 @@
      "rel": "Open Badges can carry ladder level as portable credential later"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: TL0 caps can feel like a gate to a genuine first-time idea poster (2 links may not fit a project pitch) and reading-based promotion is gameable (idle tabs, like-trading, low-quality replies - primary guide itself warns to watch gaming); TL3 auto-hide concentrates power in regulars who may entrench norms. Guard: iDee caps limit amplification/rate, never existence - post is live and linkable at TL0-equivalent, caps generous for one rich passport, promotion signals diverse (return days + clean flags + claimed links), demotion/appeal visible, group rights auditable.",
+   "score_1_5": 5,
+   "score_total": 81,
+   "source_url": "https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/",
+   "sources": [
+    "https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/",
+    "https://forumcat.com/blog/discourse-trust-levels",
+    "https://www.stylesfactory.pl/blog/community-building/discourse-moderation-trust-levels/"
+   ],
+   "status": "verified",
+   "url": "https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/",
+   "why_cool": "Five-level ladder, primary guide updated Dec 2025 (fetched 2026-12-30): TL0 new users CAN post from minute one but capped (1 image, 2 links, 2 mentions, 3 topics/10 replies first day, no PM/flag/attachments); TL1 earned by READING (5 topics, 30 posts, 10 min) removes all new-user restrictions; TL2 by returning over 15 days + participation; TL3 rolling 100-day regulars can recategorize and their spam flags hide TL0 posts, and TL3 can be lost; TL4 manual staff only. 2023-2025 shift: 30+ permissions moved from trust level to custom groups, so specific rights need no whole-level promotion. Bootstrap mode: first 50 users auto-TL1."
+  },
+  {
+   "category": "anti-spam / moderation light / composable labels",
+   "confidence": "med",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle13 rotation2",
-     "note": "Keep: post-at-TL0 + reading-earned TL1 + losable TL3 + group rights. Advance now: added verified 81 (use27+cool16+novel10+reuse14+alive10+evidence9-risk5), card IDEE-C62. Advance next: map caps to C02 unreviewed lane fields. Risk+guard: caps-as-gate/gaming; existence never capped, only amplification."
+     "note": "Keep: labels-not-deletion + viewer subscription + team queue. Advance now: added inbox 80 (use25+cool18+novel13+reuse12+alive9+evidence8-risk5); inbox not verified - exact Ozone licence not fetched. Advance next: read Ozone repo licence, then label schema fields. Risk+guard: labeler harassment/de-facto censorship; signed labels, appeal, one-click drop."
+    },
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle14 rotation2 advance-old",
+     "note": "Keep: labels-not-deletion, viewer-chosen labelers. Advance now: inbox->verified, Ozone licence read (dual MIT/Apache-2.0, updated 2026-12-28), score_total 80 unchanged. Advance next: label schema fields {labeler,val,reason,appeal} with C62. Risk+guard: labeler harassment/de-facto censor; signed labels, appeal, one-click drop, unlabelled visible by default."
     }
-   ]
-  },
-  {
-   "id": "RES-123",
-   "name": "Bluesky Ozone + stackable labelers (viewer-chosen moderation labels)",
-   "kind": "code",
-   "category": "anti-spam / moderation light / composable labels",
-   "url": "https://treasure.rosie.land/resources/blueskys-stackable-approach-to-moderation",
-   "source_url": "https://treasure.rosie.land/resources/blueskys-stackable-approach-to-moderation",
-   "why_cool": "Moderation as signed labels, not deletion: independent labeler services (run with open-source Ozone review queue, custom labels, report intake, team-managed not tied to one account) attach labels to posts/accounts; viewers subscribe to labelers like following an account and choose hide/warn/badge per label, stacked over a baseline service. Labels can also curate/verify, not only hide. Model works across apps on the protocol, so a labeler outlives one frontend.",
-   "idee_use": "Advances C02/C08/C14: iDee catalogue entries carry labels from multiple named labelers (iDee baseline, community/AI labelers, spam/toxicity signals like RES-018) and the VIEWER chooses which labelers filter their catalogue - posting never needs labeler approval, unlabelled stays visible by default, skins/labels are viewer-side over same JSON.",
-   "license_or_cost": "Ozone dual-licensed MIT and Apache 2.0 (primary repo README fetched via search 2026-12-30, LICENSE-MIT/LICENSE-APACHE files, GitHub detection NOASSERTION due dual licence); repo updated 2026-12-28, 550 stars evidence only; self-host cost = small server + team time if ever run, pattern free.",
-   "effort": "M",
-   "score_1_5": 4,
-   "score_total": 80,
-   "status": "verified",
-   "confidence": "med",
-   "risk_counter": "COUNTER 2026-12-30 (counter-angle): labelers can harass - false/duplicate labels at scale reported (tens of thousands duplicate labels/month, appeals sometimes adding worse labels, labellers largely unchanged since launch per Dec 2026 discussion); a popular labeler becomes de-facto censor for its subscribers and baseline service cannot be unsubscribed in the official app. Guard: iDee default view shows unlabelled + baseline only for illegal/spam, every label signed by named labeler with reason+appeal route, viewer can drop any labeler in one click, labels never delete the passport.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://treasure.rosie.land/resources/blueskys-stackable-approach-to-moderation",
-    "https://fediversereport.com/last-month-in-bluesky-march-24/",
-    "https://eztoolset.com/blueskys-user-run-moderation-services-are-real-but-they-do-not-replace-blueskys-rules/",
-    "https://leaflet.pub/5a28037b-7590-4f88-a3da-a8adf172758c",
-    "https://github.com/bluesky-social/ozone/"
    ],
+   "id": "RES-123",
+   "idee_use": "Advances C02/C08/C14: iDee catalogue entries carry labels from multiple named labelers (iDee baseline, community/AI labelers, spam/toxicity signals like RES-018) and the VIEWER chooses which labelers filter their catalogue - posting never needs labeler approval, unlabelled stays visible by default, skins/labels are viewer-side over same JSON.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Ozone dual-licensed MIT and Apache 2.0 (primary repo README fetched via search 2026-12-30, LICENSE-MIT/LICENSE-APACHE files, GitHub detection NOASSERTION due dual licence); repo updated 2026-12-28, 550 stars evidence only; self-host cost = small server + team time if ever run, pattern free.",
+   "name": "Bluesky Ozone + stackable labelers (viewer-chosen moderation labels)",
    "relations": [
     {
      "id": "RES-018",
@@ -5442,43 +5449,40 @@
      "rel": "ladder earns flag weight; labelers decide whose flags you see"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30 (counter-angle): labelers can harass - false/duplicate labels at scale reported (tens of thousands duplicate labels/month, appeals sometimes adding worse labels, labellers largely unchanged since launch per Dec 2026 discussion); a popular labeler becomes de-facto censor for its subscribers and baseline service cannot be unsubscribed in the official app. Guard: iDee default view shows unlabelled + baseline only for illegal/spam, every label signed by named labeler with reason+appeal route, viewer can drop any labeler in one click, labels never delete the passport.",
+   "score_1_5": 4,
+   "score_total": 80,
+   "source_url": "https://treasure.rosie.land/resources/blueskys-stackable-approach-to-moderation",
+   "sources": [
+    "https://treasure.rosie.land/resources/blueskys-stackable-approach-to-moderation",
+    "https://fediversereport.com/last-month-in-bluesky-march-24/",
+    "https://eztoolset.com/blueskys-user-run-moderation-services-are-real-but-they-do-not-replace-blueskys-rules/",
+    "https://leaflet.pub/5a28037b-7590-4f88-a3da-a8adf172758c",
+    "https://github.com/bluesky-social/ozone/"
+   ],
+   "status": "verified",
+   "url": "https://treasure.rosie.land/resources/blueskys-stackable-approach-to-moderation",
+   "why_cool": "Moderation as signed labels, not deletion: independent labeler services (run with open-source Ozone review queue, custom labels, report intake, team-managed not tied to one account) attach labels to posts/accounts; viewers subscribe to labelers like following an account and choose hide/warn/badge per label, stacked over a baseline service. Labels can also curate/verify, not only hide. Model works across apps on the protocol, so a labeler outlives one frontend."
+  },
+  {
+   "category": "anti-spam / anonymous attestation / protocol",
+   "confidence": "med",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle13 rotation2",
-     "note": "Keep: labels-not-deletion + viewer subscription + team queue. Advance now: added inbox 80 (use25+cool18+novel13+reuse12+alive9+evidence8-risk5); inbox not verified - exact Ozone licence not fetched. Advance next: read Ozone repo licence, then label schema fields. Risk+guard: labeler harassment/de-facto censorship; signed labels, appeal, one-click drop."
-    },
-    {
-     "at": "2026-12-30",
-     "by": "hourly scout angle14 rotation2 advance-old",
-     "note": "Keep: labels-not-deletion, viewer-chosen labelers. Advance now: inbox->verified, Ozone licence read (dual MIT/Apache-2.0, updated 2026-12-28), score_total 80 unchanged. Advance next: label schema fields {labeler,val,reason,appeal} with C62. Risk+guard: labeler harassment/de-facto censor; signed labels, appeal, one-click drop, unlabelled visible by default."
+     "note": "Keep: unlinkable rate budget, no tracking cookie. Advance now: added verified 73 (use22+cool17+novel13+reuse9+alive8+evidence9-risk5). Advance next: parked until spam volume data exists. Risk+guard: issuer centralisation/tiny anonymity set; optional booster only, base lane open."
     }
-   ]
-  },
-  {
-   "id": "RES-124",
-   "name": "Privacy Pass (IETF RFC 9576-9578 anonymous rate-limit tokens)",
-   "kind": "tool",
-   "category": "anti-spam / anonymous attestation / protocol",
-   "url": "https://pike.lysator.liu.se/docs/ietf/rfc/95/rfc9576.xml",
-   "source_url": "https://pike.lysator.liu.se/docs/ietf/rfc/95/rfc9576.xml",
-   "why_cool": "IETF architecture (RFC 9576, June 2024, fetched primary): client passes one check (CAPTCHA, device attestation) with an Attester, Issuer blind-signs tokens it cannot later recognise, Origin redeems a token learning only that a trusted issuer vouched - unlinkable proof instead of tracking cookies/fingerprinting. Motivating case: rate-limit abusive Tor traffic without punishing every honest Tor user. Apple Private Access Tokens and Cloudflare issuance show real deployment (independent sources).",
-   "idee_use": "Advances C02 anonymous posting: a poster who solves one ALTCHA/Cap challenge could receive a batch of unlinkable tokens to post/comment at higher rate without account or tracking cookie; token = rate budget, never identity, and no-token posting still works at base rate so nobody is gated out.",
-   "license_or_cost": "RFC text under IETF Trust provisions; code components Revised BSD (primary RFC copyright notice fetched); implementation/issuer operation is own cost, no per-token fee in protocol itself.",
-   "effort": "M",
-   "score_1_5": 4,
-   "score_total": 73,
-   "status": "verified",
-   "confidence": "med",
-   "risk_counter": "COUNTER 2026-12-30: needs an issuer/attester someone trusts - if that is Apple/Cloudflare, iDee imports big-tech gatekeeping and excludes non-Apple/no-account users; if iDee self-issues, anonymity set is tiny and tokens add crypto complexity over plain rate limits; tokens prove a check passed, not humanity or good faith, and can be farmed/stolen. Guard: optional rate-budget booster only, base anonymous lane always open, prefer self-issued batch after PoW, revisit only if spam volume proves need.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://pike.lysator.liu.se/docs/ietf/rfc/95/rfc9576.xml",
-    "https://safeguard.sh/resources/blog/privacy-pass-explained-anonymous-tokens-rfc-9576-to-9578-and-where-they-replace-captchas",
-    "https://clientn.com/blog/privacy-pass-prove-youre-human-without-being-tracked"
    ],
+   "id": "RES-124",
+   "idee_use": "Advances C02 anonymous posting: a poster who solves one ALTCHA/Cap challenge could receive a batch of unlinkable tokens to post/comment at higher rate without account or tracking cookie; token = rate budget, never identity, and no-token posting still works at base rate so nobody is gated out.",
+   "kind": "tool",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "RFC text under IETF Trust provisions; code components Revised BSD (primary RFC copyright notice fetched); implementation/issuer operation is own cost, no per-token fee in protocol itself.",
+   "name": "Privacy Pass (IETF RFC 9576-9578 anonymous rate-limit tokens)",
    "relations": [
     {
      "id": "RES-042",
@@ -5493,38 +5497,38 @@
      "rel": "Web Bot Auth identifies agents; Privacy Pass anonymises humans - opposite lanes"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: needs an issuer/attester someone trusts - if that is Apple/Cloudflare, iDee imports big-tech gatekeeping and excludes non-Apple/no-account users; if iDee self-issues, anonymity set is tiny and tokens add crypto complexity over plain rate limits; tokens prove a check passed, not humanity or good faith, and can be farmed/stolen. Guard: optional rate-budget booster only, base anonymous lane always open, prefer self-issued batch after PoW, revisit only if spam volume proves need.",
+   "score_1_5": 4,
+   "score_total": 73,
+   "source_url": "https://pike.lysator.liu.se/docs/ietf/rfc/95/rfc9576.xml",
+   "sources": [
+    "https://pike.lysator.liu.se/docs/ietf/rfc/95/rfc9576.xml",
+    "https://safeguard.sh/resources/blog/privacy-pass-explained-anonymous-tokens-rfc-9576-to-9578-and-where-they-replace-captchas",
+    "https://clientn.com/blog/privacy-pass-prove-youre-human-without-being-tracked"
+   ],
+   "status": "verified",
+   "url": "https://pike.lysator.liu.se/docs/ietf/rfc/95/rfc9576.xml",
+   "why_cool": "IETF architecture (RFC 9576, June 2024, fetched primary): client passes one check (CAPTCHA, device attestation) with an Attester, Issuer blind-signs tokens it cannot later recognise, Origin redeems a token learning only that a trusted issuer vouched - unlinkable proof instead of tracking cookies/fingerprinting. Motivating case: rate-limit abusive Tor traffic without punishing every honest Tor user. Apple Private Access Tokens and Cloudflare issuance show real deployment (independent sources)."
+  },
+  {
+   "category": "wildcard / distribution / signed passport lane",
+   "confidence": "med",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
-     "by": "hourly scout angle13 rotation2",
-     "note": "Keep: unlinkable rate budget, no tracking cookie. Advance now: added verified 73 (use22+cool17+novel13+reuse9+alive8+evidence9-risk5). Advance next: parked until spam volume data exists. Risk+guard: issuer centralisation/tiny anonymity set; optional booster only, base lane open."
+     "by": "hourly scout angle14 rotation2",
+     "note": "Keep: signed-event passport + dumb relays, survival copy. Advance now: added verified 76 (use24+cool18+novel13+reuse12+alive8+evidence6-risk5). Advance next: C64 relay fan-out spike with test key. Risk+guard: relay concentration/key loss; copy lane only, never gate."
     }
-   ]
-  },
-  {
-   "id": "RES-125",
-   "name": "Nostr protocol (signed events + dumb relays)",
-   "kind": "tool",
-   "category": "wildcard / distribution / signed passport lane",
-   "url": "https://nostr-nips.com/nip-01",
-   "source_url": "https://nostr-nips.com/nip-01",
-   "why_cool": "One object type only: a signed JSON event (id=sha256 of serialised event, Schnorr signature, kind, tags, content) published to simple WebSocket relays that do not need to be trusted; anyone can verify authorship from the event itself, and replaceable/parameterised-replaceable kinds give updatable records. Identity is a keypair, so an idea passport signed once can be rebroadcast to many relays and survive any single host dying.",
-   "idee_use": "Advances C02/C21: after posting on iDee, optionally sign the idea passport as a Nostr event and fan it out to public relays as a distribution/survival copy (ids.nostr_event), so the idea is findable and verifiable even if iDee is down; posting on iDee never requires a Nostr key.",
-   "license_or_cost": "Protocol/NIPs public domain per independent source; relay use free or paid per relay, own relay = small server cost. No account or signup in protocol itself.",
-   "effort": "M",
-   "score_1_5": 4,
-   "score_total": 76,
-   "status": "verified",
-   "confidence": "med",
-   "risk_counter": "COUNTER 2026-12-30 (counter-angle): decentralisation in name, concentration in practice - default relay lists in clients make 10-15 big relays the practical network, relay economics unsolved (most free relays lose money), spam/moderation pushed to clients, key loss = identity loss with no recovery, usage plateaued below 100k weekly actives in 2025 per independent measurement. Guard: Nostr is a copy/distribution lane only, iDee passport + normal account stay canonical, admin help after lost key stays possible because material is public, never a posting gate.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://nostr-nips.com/nip-01",
-    "https://www.punkscience.ca/tech-briefs/nostr-as-social-media.html",
-    "https://leonacosta.medium.com/nostr-is-centralizing-by-design-da67b8f53966"
    ],
+   "id": "RES-125",
+   "idee_use": "Advances C02/C21: after posting on iDee, optionally sign the idea passport as a Nostr event and fan it out to public relays as a distribution/survival copy (ids.nostr_event), so the idea is findable and verifiable even if iDee is down; posting on iDee never requires a Nostr key.",
+   "kind": "tool",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Protocol/NIPs public domain per independent source; relay use free or paid per relay, own relay = small server cost. No account or signup in protocol itself.",
+   "name": "Nostr protocol (signed events + dumb relays)",
    "relations": [
     {
      "id": "RES-081",
@@ -5539,39 +5543,38 @@
      "rel": "labelers filter views; nostr relays store signed events - labels could ride as events"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30 (counter-angle): decentralisation in name, concentration in practice - default relay lists in clients make 10-15 big relays the practical network, relay economics unsolved (most free relays lose money), spam/moderation pushed to clients, key loss = identity loss with no recovery, usage plateaued below 100k weekly actives in 2025 per independent measurement. Guard: Nostr is a copy/distribution lane only, iDee passport + normal account stay canonical, admin help after lost key stays possible because material is public, never a posting gate.",
+   "score_1_5": 4,
+   "score_total": 76,
+   "source_url": "https://nostr-nips.com/nip-01",
+   "sources": [
+    "https://nostr-nips.com/nip-01",
+    "https://www.punkscience.ca/tech-briefs/nostr-as-social-media.html",
+    "https://leonacosta.medium.com/nostr-is-centralizing-by-design-da67b8f53966"
+   ],
+   "status": "verified",
+   "url": "https://nostr-nips.com/nip-01",
+   "why_cool": "One object type only: a signed JSON event (id=sha256 of serialised event, Schnorr signature, kind, tags, content) published to simple WebSocket relays that do not need to be trusted; anyone can verify authorship from the event itself, and replaceable/parameterised-replaceable kinds give updatable records. Identity is a keypair, so an idea passport signed once can be rebroadcast to many relays and survive any single host dying."
+  },
+  {
+   "category": "wildcard / code collaboration / sovereign hosting",
+   "confidence": "med",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle14 rotation2",
-     "note": "Keep: signed-event passport + dumb relays, survival copy. Advance now: added verified 76 (use24+cool18+novel13+reuse12+alive8+evidence6-risk5). Advance next: C64 relay fan-out spike with test key. Risk+guard: relay concentration/key loss; copy lane only, never gate."
+     "note": "Keep: signed social artifacts in Git, sovereign code lane. Advance now: added verified 73 (use21+cool17+novel13+reuse11+alive9+evidence7-risk5). Advance next: ids.rad field in passport schema. Risk+guard: private-repo leak disclosure; public-only extra link."
     }
-   ]
-  },
-  {
-   "id": "RES-126",
-   "name": "Radicle (peer-to-peer Git forge, signed social artifacts)",
-   "kind": "code",
-   "category": "wildcard / code collaboration / sovereign hosting",
-   "url": "https://radicle.dev/",
-   "source_url": "https://radicle.dev/",
-   "why_cool": "Open-source peer-to-peer code forge on Git (primary fetched, v1.11.0 released 2026-12-23): repositories replicate across peers, issues/patches/reviews are signed Git objects (Collaborative Objects) inside the repo itself, cryptographic identities, local-first/offline, no central entity controlling the network, CLI+web+TUI modular stack.",
-   "idee_use": "Advances C21/C11: a vibe-coded project's code Art-iFact can carry a rad: repository id beside its GitHub URL, so the project survives GitHub account loss and issues/patches travel with the code; iDee lists and links it, never hosts or gates on it.",
-   "license_or_cost": "MIT and Apache 2.0 (primary site + heartwood README); free, own node cost only; Linux/macOS/BSD only for now.",
-   "effort": "M",
-   "score_1_5": 4,
-   "score_total": 73,
-   "status": "verified",
-   "confidence": "med",
-   "risk_counter": "COUNTER 2026-12-30: Sept 2026 disclosure - node traffic was never encrypted/properly authenticated, private repos can leak on the network path, fix is a breaking protocol change (iroh); private repos unsafe until upgrade. Also keypair identity = key-loss problem, no Windows build, small network/discovery weak, grant-funded. Guard: public code only, rad: id is an extra survival link beside GitHub/passport, never the only copy, never a gate.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://radicle.dev/",
-    "https://raw.githubusercontent.com/radicle-dev/heartwood/main/README.md",
-    "https://lwn.net/Articles/966869/",
-    "https://cloudparts.dev/technologies/radicle/"
    ],
+   "id": "RES-126",
+   "idee_use": "Advances C21/C11: a vibe-coded project's code Art-iFact can carry a rad: repository id beside its GitHub URL, so the project survives GitHub account loss and issues/patches travel with the code; iDee lists and links it, never hosts or gates on it.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "MIT and Apache 2.0 (primary site + heartwood README); free, own node cost only; Linux/macOS/BSD only for now.",
+   "name": "Radicle (peer-to-peer Git forge, signed social artifacts)",
    "relations": [
     {
      "id": "RES-067",
@@ -5582,38 +5585,39 @@
      "rel": "both keypair-signed distribution; Radicle for code, Nostr for passport events"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: Sept 2026 disclosure - node traffic was never encrypted/properly authenticated, private repos can leak on the network path, fix is a breaking protocol change (iroh); private repos unsafe until upgrade. Also keypair identity = key-loss problem, no Windows build, small network/discovery weak, grant-funded. Guard: public code only, rad: id is an extra survival link beside GitHub/passport, never the only copy, never a gate.",
+   "score_1_5": 4,
+   "score_total": 73,
+   "source_url": "https://radicle.dev/",
+   "sources": [
+    "https://radicle.dev/",
+    "https://raw.githubusercontent.com/radicle-dev/heartwood/main/README.md",
+    "https://lwn.net/Articles/966869/",
+    "https://cloudparts.dev/technologies/radicle/"
+   ],
+   "status": "verified",
+   "url": "https://radicle.dev/",
+   "why_cool": "Open-source peer-to-peer code forge on Git (primary fetched, v1.11.0 released 2026-12-23): repositories replicate across peers, issues/patches/reviews are signed Git objects (Collaborative Objects) inside the repo itself, cryptographic identities, local-first/offline, no central entity controlling the network, CLI+web+TUI modular stack."
+  },
+  {
+   "category": "wildcard / local-first sync / userspace",
+   "confidence": "med",
+   "effort": "L",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle14 rotation2",
-     "note": "Keep: signed social artifacts in Git, sovereign code lane. Advance now: added verified 73 (use21+cool17+novel13+reuse11+alive9+evidence7-risk5). Advance next: ids.rad field in passport schema. Risk+guard: private-repo leak disclosure; public-only extra link."
+     "note": "Keep: named+deletable local-first model, capability areas. Advance now: added verified 66 (use18+cool16+novel13+reuse9+alive7+evidence8-risk5), parked use. Advance next: none until userspace card. Risk+guard: generic/low-level, deletion is marker not proof."
     }
-   ]
-  },
-  {
-   "id": "RES-127",
-   "name": "Willow protocol / willow-js (deletable local-first sync)",
-   "kind": "code",
-   "category": "wildcard / local-first sync / userspace",
-   "url": "https://github.com/earthstar-project/willow-js/",
-   "source_url": "https://github.com/earthstar-project/willow-js/",
-   "why_cool": "Family of peer-to-peer protocols for independent digital spaces: data has a name (namespace/subspace/path/timestamp) rather than only a hash and can actually be deleted (single marker deletes many items), capability system (Meadowcap), confidential sync revealing nothing to uninterested peers, sideloading drops for sync without a connection. willow-js is the TypeScript implementation (Store + sync messenger + drops), LGPL-3.0, not archived, 261 commits primary.",
-   "idee_use": "Parked for C13/userspace: a poster's own space could sync offline-first between phone and computer and delete/withdraw cleanly, which CRDT-forever models (RES-086) cannot; revisit only when userspace sync is a real card, never blocks C02.",
-   "license_or_cost": "willow-js LGPL-3.0 (primary repo); protocol specs free to implement; own hosting/relay cost if ever run.",
-   "effort": "L",
-   "score_1_5": 3,
-   "score_total": 66,
-   "status": "verified",
-   "confidence": "med",
-   "risk_counter": "COUNTER 2026-12-30: low-level and extremely generic (many scheme interfaces to configure before anything works), small team/grant-funded, confidential sync design paused, Earthstar rebuild still beta, deletion in a replicated network is a marker other peers must honour - not erasure proof. Guard: pattern study only (named+deletable entries, capability areas), Automerge/plain export first for any real userspace slice.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://github.com/earthstar-project/willow-js/",
-    "https://lwn.net/Articles/1005639/",
-    "https://ngi.eu/ngi-interviews/sam-gwilym-and-aljoscha-meyer-earthstar/"
    ],
+   "id": "RES-127",
+   "idee_use": "Parked for C13/userspace: a poster's own space could sync offline-first between phone and computer and delete/withdraw cleanly, which CRDT-forever models (RES-086) cannot; revisit only when userspace sync is a real card, never blocks C02.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "willow-js LGPL-3.0 (primary repo); protocol specs free to implement; own hosting/relay cost if ever run.",
+   "name": "Willow protocol / willow-js (deletable local-first sync)",
    "relations": [
     {
      "id": "RES-086",
@@ -5624,39 +5628,38 @@
      "rel": "single-file passport vs synced userspace: file first, sync later"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: low-level and extremely generic (many scheme interfaces to configure before anything works), small team/grant-funded, confidential sync design paused, Earthstar rebuild still beta, deletion in a replicated network is a marker other peers must honour - not erasure proof. Guard: pattern study only (named+deletable entries, capability areas), Automerge/plain export first for any real userspace slice.",
+   "score_1_5": 3,
+   "score_total": 66,
+   "source_url": "https://github.com/earthstar-project/willow-js/",
+   "sources": [
+    "https://github.com/earthstar-project/willow-js/",
+    "https://lwn.net/Articles/1005639/",
+    "https://ngi.eu/ngi-interviews/sam-gwilym-and-aljoscha-meyer-earthstar/"
+   ],
+   "status": "verified",
+   "url": "https://github.com/earthstar-project/willow-js/",
+   "why_cool": "Family of peer-to-peer protocols for independent digital spaces: data has a name (namespace/subspace/path/timestamp) rather than only a hash and can actually be deleted (single marker deletes many items), capability system (Meadowcap), confidential sync revealing nothing to uninterested peers, sideloading drops for sync without a connection. willow-js is the TypeScript implementation (Store + sync messenger + drops), LGPL-3.0, not archived, 261 commits primary."
+  },
+  {
+   "category": "counter-angle failure / backup restore drill / transparency",
+   "confidence": "med",
+   "effort": "S",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
-     "by": "hourly scout angle14 rotation2",
-     "note": "Keep: named+deletable local-first model, capability areas. Advance now: added verified 66 (use18+cool16+novel13+reuse9+alive7+evidence8-risk5), parked use. Advance next: none until userspace card. Risk+guard: generic/low-level, deletion is marker not proof."
+     "by": "hourly scout angle15 rotation2",
+     "note": "Keep: untested-backup rule + public postmortem. Advance now: added inbox 76 (use27+cool16+novel9+reuse15+alive6+evidence8-risk5), primary fetch blocked by policy so not verified. Advance next: card IDEE-C65 restore drill. Risk+guard: file-scale drill, not DB machinery."
     }
-   ]
-  },
-  {
-   "id": "RES-128",
-   "name": "GitLab 2017 database deletion postmortem (untested backups)",
-   "kind": "outcome",
-   "category": "counter-angle failure / backup restore drill / transparency",
-   "url": "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/",
-   "source_url": "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/",
-   "why_cool": "31 Jan 2017 a tired engineer deleted the primary PostgreSQL data directory instead of the secondary; all five backup/replication layers failed (pg_dump version mismatch silently failing, failure mail rejected, snapshots not enabled on DB servers, replication broken, only a manual staging snapshot ~6h old saved them); ~18h down, ~6h of changes lost. GitLab published a candid postmortem and recovered in public. The durable rule: a backup never restored is not a backup, and replication is not backup.",
-   "idee_use": "Advances C02/C11 trust: iDee posting data (passports, receipts, register JSON) gets a scheduled restore drill - rebuild the catalogue from export/GitHub/Drive copies alone on a clean machine and time it, with the drill result dated on the public page; a poster trusting their life's work to iDee sees proof, not a promise.",
-   "license_or_cost": "Free to read (own summary + link only); primary page fetch blocked by policy in this run, so inbox until primary is read directly; no licence needed for the lesson.",
-   "effort": "S",
-   "score_1_5": 4,
-   "score_total": 76,
-   "status": "inbox",
-   "confidence": "med",
-   "risk_counter": "COUNTER 2026-12-30: GitLab-scale Postgres ops is not iDee-scale static/JSON - importing heavy DB backup machinery would bloat a catalogue whose canonical data is files in Git; the failure class that transfers is silent failure + untested restore + alert that never arrives, not the tooling. Transparency also has a cost: live-streaming recovery worked for GitLab's audience, iDee incident notes should be dated and factual, not theatre. Guard: file-level copies in 3 places + restore drill + drill-failure alert that is itself tested; never let backup work gate C02 posting.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/",
-    "https://dead-programmer.com/postmortems/gitlab-database-deletion-2017/",
-    "https://data.noblerworks.com/resources/postmortem-gitlab-database-2017/",
-    "https://angri-tech.org/en/blog/gitlab-com-database-outage-2017-five-backup-layers-none-working-reliably"
    ],
+   "id": "RES-128",
+   "idee_use": "Advances C02/C11 trust: iDee posting data (passports, receipts, register JSON) gets a scheduled restore drill - rebuild the catalogue from export/GitHub/Drive copies alone on a clean machine and time it, with the drill result dated on the public page; a poster trusting their life's work to iDee sees proof, not a promise.",
+   "kind": "outcome",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Free to read (own summary + link only); primary page fetch blocked by policy in this run, so inbox until primary is read directly; no licence needed for the lesson.",
+   "name": "GitLab 2017 database deletion postmortem (untested backups)",
    "relations": [
     {
      "id": "RES-083",
@@ -5671,38 +5674,39 @@
      "rel": "danluu list is where this class of failure is catalogued by cause"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: GitLab-scale Postgres ops is not iDee-scale static/JSON - importing heavy DB backup machinery would bloat a catalogue whose canonical data is files in Git; the failure class that transfers is silent failure + untested restore + alert that never arrives, not the tooling. Transparency also has a cost: live-streaming recovery worked for GitLab's audience, iDee incident notes should be dated and factual, not theatre. Guard: file-level copies in 3 places + restore drill + drill-failure alert that is itself tested; never let backup work gate C02 posting.",
+   "score_1_5": 4,
+   "score_total": 76,
+   "source_url": "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/",
+   "sources": [
+    "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/",
+    "https://dead-programmer.com/postmortems/gitlab-database-deletion-2017/",
+    "https://data.noblerworks.com/resources/postmortem-gitlab-database-2017/",
+    "https://angri-tech.org/en/blog/gitlab-com-database-outage-2017-five-backup-layers-none-working-reliably"
+   ],
+   "status": "inbox",
+   "url": "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/",
+   "why_cool": "31 Jan 2017 a tired engineer deleted the primary PostgreSQL data directory instead of the secondary; all five backup/replication layers failed (pg_dump version mismatch silently failing, failure mail rejected, snapshots not enabled on DB servers, replication broken, only a manual staging snapshot ~6h old saved them); ~18h down, ~6h of changes lost. GitLab published a candid postmortem and recovered in public. The durable rule: a backup never restored is not a backup, and replication is not backup."
+  },
+  {
+   "category": "counter-angle failure / site rescue / WARC archive",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle15 rotation2",
-     "note": "Keep: untested-backup rule + public postmortem. Advance now: added inbox 76 (use27+cool16+novel9+reuse15+alive6+evidence8-risk5), primary fetch blocked by policy so not verified. Advance next: card IDEE-C65 restore drill. Risk+guard: file-scale drill, not DB machinery."
+     "note": "Keep: deadline rescue crawler + WARC. Advance now: added verified 72 (use24+cool16+novel9+reuse12+alive8+evidence8-risk5), primary repo + licence + independent comparison fetched. Advance next: rescue recipe beside sunset charter. Risk+guard: preservation not republication, polite rate."
     }
-   ]
-  },
-  {
-   "id": "RES-129",
-   "name": "ArchiveTeam grab-site (rescue crawler, WARC output)",
-   "kind": "code",
-   "category": "counter-angle failure / site rescue / WARC archive",
-   "url": "https://github.com/ArchiveTeam/grab-site",
-   "source_url": "https://github.com/ArchiveTeam/grab-site",
-   "why_cool": "Preconfigured archivist crawler: give it a URL, it recursively crawls and writes standard WARC files, with a live dashboard, ignore patterns editable mid-crawl, duplicate-page detection, on-disk URL queue (millions of pages), maintained wpull fork, Docker image published. This is the tool for the deadline case: a community/idea site announces shutdown and its content must be grabbed before the door closes, keeping your own copy (unlike Warrior, which donates bandwidth and keeps nothing).",
-   "idee_use": "Advances C02/C11/C03 survival: when a linked idea/demo/community site announces closure, iDee (or the poster, with a one-page recipe) can rescue-crawl it to WARC and record the archive beside the passport snapshot statement (RES-069), so a dead link becomes an archived lesson instead of a hole; also the self-rescue recipe if iDee itself ever sunsets (RES-083).",
-   "license_or_cost": "MIT per ArchiveTeam wiki WARC-ecosystem table; repo LICENSE file present (GitHub shows NOASSERTION), includes ArchiveBot code; free, own bandwidth/disk cost; Python 3.12-3.14 or Docker.",
-   "effort": "M",
-   "score_1_5": 4,
-   "score_total": 72,
-   "status": "verified",
-   "confidence": "high",
-   "risk_counter": "COUNTER 2026-12-30: rescue crawling is deadline work with sharp edges - fast crawling gets IPs banned, JS-heavy/login-walled sites capture badly, WARC playback needs extra tooling, archived copies raise copyright/privacy questions (grabbing is not a right to republish), and a WARC of a site is not structured passport data. Guard: polite rate, only public pages, archive is preservation/evidence not republication, structured export stays canonical; never crawl a poster's site without their say-so except a public shutdown rescue.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://github.com/ArchiveTeam/grab-site",
-    "https://www.bigiron.cc/guides/wget-warc-vs-grab-site-vs-browsertrix-crawler-for-site-scale-archiving",
-    "https://github.com/iipc/awesome-web-archiving"
    ],
+   "id": "RES-129",
+   "idee_use": "Advances C02/C11/C03 survival: when a linked idea/demo/community site announces closure, iDee (or the poster, with a one-page recipe) can rescue-crawl it to WARC and record the archive beside the passport snapshot statement (RES-069), so a dead link becomes an archived lesson instead of a hole; also the self-rescue recipe if iDee itself ever sunsets (RES-083).",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "MIT per ArchiveTeam wiki WARC-ecosystem table; repo LICENSE file present (GitHub shows NOASSERTION), includes ArchiveBot code; free, own bandwidth/disk cost; Python 3.12-3.14 or Docker.",
+   "name": "ArchiveTeam grab-site (rescue crawler, WARC output)",
    "relations": [
     {
      "id": "RES-069",
@@ -5717,37 +5721,38 @@
      "rel": "archive copy only counts if playback/restore is tested"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: rescue crawling is deadline work with sharp edges - fast crawling gets IPs banned, JS-heavy/login-walled sites capture badly, WARC playback needs extra tooling, archived copies raise copyright/privacy questions (grabbing is not a right to republish), and a WARC of a site is not structured passport data. Guard: polite rate, only public pages, archive is preservation/evidence not republication, structured export stays canonical; never crawl a poster's site without their say-so except a public shutdown rescue.",
+   "score_1_5": 4,
+   "score_total": 72,
+   "source_url": "https://github.com/ArchiveTeam/grab-site",
+   "sources": [
+    "https://github.com/ArchiveTeam/grab-site",
+    "https://www.bigiron.cc/guides/wget-warc-vs-grab-site-vs-browsertrix-crawler-for-site-scale-archiving",
+    "https://github.com/iipc/awesome-web-archiving"
+   ],
+   "status": "verified",
+   "url": "https://github.com/ArchiveTeam/grab-site",
+   "why_cool": "Preconfigured archivist crawler: give it a URL, it recursively crawls and writes standard WARC files, with a live dashboard, ignore patterns editable mid-crawl, duplicate-page detection, on-disk URL queue (millions of pages), maintained wpull fork, Docker image published. This is the tool for the deadline case: a community/idea site announces shutdown and its content must be grabbed before the door closes, keeping your own copy (unlike Warrior, which donates bandwidth and keeps nothing)."
+  },
+  {
+   "category": "counter-angle failure / postmortem catalogue / cause taxonomy",
+   "confidence": "med",
+   "effort": "S",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
      "by": "hourly scout angle15 rotation2",
-     "note": "Keep: deadline rescue crawler + WARC. Advance now: added verified 72 (use24+cool16+novel9+reuse12+alive8+evidence8-risk5), primary repo + licence + independent comparison fetched. Advance next: rescue recipe beside sunset charter. Risk+guard: preservation not republication, polite rate."
+     "note": "Keep: failure catalogue shape (category+summary+link). Advance now: added inbox 66 (use21+cool12+novel9+reuse12+alive8+evidence9-risk5), no licence file so inbox. Advance next: cause vocabulary for C03 stopped state. Risk+guard: pattern only, no wholesale copy."
     }
-   ]
-  },
-  {
-   "id": "RES-130",
-   "name": "danluu/post-mortems (failure catalogue by cause)",
-   "kind": "code",
-   "category": "counter-angle failure / postmortem catalogue / cause taxonomy",
-   "url": "https://github.com/danluu/post-mortems",
-   "source_url": "https://github.com/danluu/post-mortems",
-   "why_cool": "Long-lived curated catalogue of public incident postmortems organised by failure category (config errors, hardware/power, conflicts, time, database, uncategorised) with one-line own summaries linking to originals, plus other-lists and analysis sections; 392 commits, not archived, still updated with recent incidents. A working example of a register whose entries are failures, kept useful by category + summary + link, not by copying reports.",
-   "idee_use": "Advances C03/C13: iDee's stopped/paused project state borrows this shape - cause categories, one-line poster summary, link to full postmortem if any - so dead ideas stay searchable lessons beside living ones, and builders can browse 'how things like mine died' before repeating it; never a verdict imposed on a living project.",
-   "license_or_cost": "No licence file in repo root (README only) - link + own summary only, do not copy the list wholesale; free to read.",
-   "effort": "S",
-   "score_1_5": 3,
-   "score_total": 66,
-   "status": "inbox",
-   "confidence": "med",
-   "risk_counter": "COUNTER 2026-12-30: catalogue skews big-company infra incidents (config/DNS/database) over hobby/startup deaths, maintainer merge delay is stated in the repo title, no licence means reuse is limited to the pattern, and one-line summaries flatten multi-cause failures the same way Failory labels do (RES-084). Guard: iDee categories cover idea-scale causes too (no time, no users, money, team, platform death), multiple causes allowed, poster-stated first.",
-   "found_by": "hourly scout",
-   "found_at": "2026-12-30",
-   "last_verified": "2026-12-30",
-   "sources": [
-    "https://github.com/danluu/post-mortems",
-    "https://github.com/zevtos/agentpipe/blob/HEAD/research/03_post_mortem_resources.md"
    ],
+   "id": "RES-130",
+   "idee_use": "Advances C03/C13: iDee's stopped/paused project state borrows this shape - cause categories, one-line poster summary, link to full postmortem if any - so dead ideas stay searchable lessons beside living ones, and builders can browse 'how things like mine died' before repeating it; never a verdict imposed on a living project.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "No licence file in repo root (README only) - link + own summary only, do not copy the list wholesale; free to read.",
+   "name": "danluu/post-mortems (failure catalogue by cause)",
    "relations": [
     {
      "id": "RES-084",
@@ -5762,13 +5767,152 @@
      "rel": "Quirky business death vs infra death: different cause vocabularies"
     }
    ],
+   "risk_counter": "COUNTER 2026-12-30: catalogue skews big-company infra incidents (config/DNS/database) over hobby/startup deaths, maintainer merge delay is stated in the repo title, no licence means reuse is limited to the pattern, and one-line summaries flatten multi-cause failures the same way Failory labels do (RES-084). Guard: iDee categories cover idea-scale causes too (no time, no users, money, team, platform death), multiple causes allowed, poster-stated first.",
+   "score_1_5": 3,
+   "score_total": 66,
+   "source_url": "https://github.com/danluu/post-mortems",
+   "sources": [
+    "https://github.com/danluu/post-mortems",
+    "https://github.com/zevtos/agentpipe/blob/HEAD/research/03_post_mortem_resources.md"
+   ],
+   "status": "inbox",
+   "url": "https://github.com/danluu/post-mortems",
+   "why_cool": "Long-lived curated catalogue of public incident postmortems organised by failure category (config errors, hardware/power, conflicts, time, database, uncategorised) with one-line own summaries linking to originals, plus other-lists and analysis sections; 392 commits, not archived, still updated with recent incidents. A working example of a register whose entries are failures, kept useful by category + summary + link, not by copying reports."
+  },
+  {
+   "category": "browser database / offline catalogue",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
    "history": [
     {
      "at": "2026-12-30",
-     "by": "hourly scout angle15 rotation2",
-     "note": "Keep: failure catalogue shape (category+summary+link). Advance now: added inbox 66 (use21+cool12+novel9+reuse12+alive8+evidence9-risk5), no licence file so inbox. Advance next: cause vocabulary for C03 stopped state. Risk+guard: pattern only, no wholesale copy."
+     "by": "hourly scout angle1 rotation3",
+     "note": "Keep: real Postgres in browser, dual licence, alive (624 releases, Neon-maintained), pgvector inside. Advance now: verified primary+licence+aliveness+independent, score_total 82 (use24+cool16+novel12+reuse15+alive10+evidence10-risk5), card IDEE-C66 proposed. Advance next: C66 spike loads C11 export, FTS+facets offline, measure phone load. Risk+guard: alpha/single-connection/3MB; lazy read-only mirror only, never C02 door."
     }
-   ]
+   ],
+   "id": "RES-131",
+   "idee_use": "Advances C02/C11/C18/C52: the whole public catalogue export can be loaded into PGlite in the visitor's browser (or a single-file passport page) and queried with real SQL/FTS/pgvector offline with no server, and the same schema/SQL runs in tests and later on hosted Postgres (pgDump restores anywhere) - a query mirror that survives iDee server death; never the posting door itself.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Dual Apache-2.0 / PostgreSQL License verified primary repo 2026-12-30; free, no hosted cost; alpha status badge in README.",
+   "name": "PGlite (Postgres in WASM, electric-sql/pglite)",
+   "relations": [
+    {
+     "id": "RES-007",
+     "rel": "same Postgres schema/SQL as Supabase lane; PGlite = browser/test copy, Supabase = shared hosted copy (C18)"
+    },
+    {
+     "id": "RES-010",
+     "rel": "pgvector extension runs inside PGlite, so semantic neighbours can be tested offline before any server embedding pipeline"
+    },
+    {
+     "id": "RES-099",
+     "rel": "Datasette server query mirror vs PGlite in-browser query mirror over same C11 export; PGlite needs no host"
+    },
+    {
+     "id": "RES-132",
+     "rel": "PGlite OLTP Postgres vs DuckDB-Wasm OLAP analytics in browser; pick by query shape, both ~3MB"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-30: single user/connection by design (WASM cannot fork; primary README limitation) - concurrent transaction+second-connection deadlocks reported, pglite-socket multiplexing not guaranteed and no SSL; alpha, ~170 open issues, OPFS/memory-crash themes; 3MB gz is heavy for a phone-first posting page, so lazy-load only on catalogue/query views, never block C02 form; IndexedDB persistence is per-browser and evictable, canonical copy stays export/Git. Guard: read-only mirror over public-fields whitelist, pin version, plain JSON export remains truth.",
+   "score_1_5": 5,
+   "score_total": 82,
+   "source_url": "https://github.com/electric-sql/pglite",
+   "sources": [
+    "https://github.com/electric-sql/pglite",
+    "https://www.reviewramble.com/github-repos/pglite"
+   ],
+   "status": "verified",
+   "url": "https://github.com/electric-sql/pglite",
+   "why_cool": "Real Postgres compiled to WASM (no Linux VM), ~3MB gzipped, runs in browser/Node/Bun/Deno, IndexedDB or filesystem persistence, extensions incl. pgvector/PostGIS, reactive live-query bindings; primary repo 612 commits/624 releases, not archived, maintained by Neon (Databricks)."
+  },
+  {
+   "category": "browser analytics / catalogue query",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle1 rotation3",
+     "note": "Keep: MIT, alive, Parquet/JSON analytics with no server. Advance now: verified primary+licence+aliveness+independent, score_total 74 (use24+cool16+novel9+reuse12+alive8+evidence10-risk5). Advance next: no card (74<75); Parquet export shape noted for C11/C52. Risk+guard: 3MB+ first load/single-thread; analyst lane only, never blocks C02."
+    }
+   ],
+   "id": "RES-132",
+   "idee_use": "Advances C11/C13/C03: publish the catalogue export also as Parquet/JSON and let anyone (sponsor, researcher, agent) run heavy facet/aggregate/neighbour queries client-side on a static page with zero iDee server cost - the analytics twin of the Datasette mirror (RES-099); never needed to post (C02).",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "MIT verified primary repo 2026-12-30; free, no paid edition (support contracts separate).",
+   "name": "DuckDB-Wasm (in-browser SQL analytics)",
+   "relations": [
+    {
+     "id": "RES-099",
+     "rel": "Datasette hosted query mirror vs DuckDB-Wasm static analytics page over same export"
+    },
+    {
+     "id": "RES-131",
+     "rel": "OLAP analytics vs PGlite OLTP Postgres in browser; same ~3MB cost class, different query shape"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-30: ~3.2MB compressed Wasm first load (primary shell figure; independent core ~2.8MB gz + 1-2MB per extension) is slow on mobile; single-threaded default, multithreading experimental and needs cross-origin isolation; sandboxed, limited out-of-core/filesystem, data must fit client memory; remote files need CORS + range headers; extension subset only, ICU autoload unreliable (explicit LOAD). Guard: opt-in analyst page only, cached, plain catalogue/search stays light; export formats open so engine is replaceable.",
+   "score_1_5": 4,
+   "score_total": 74,
+   "source_url": "https://github.com/duckdb/duckdb-wasm",
+   "sources": [
+    "https://github.com/duckdb/duckdb-wasm",
+    "https://theprobe.co/posts/duckdb-webassembly-deployment-for-browser-side-analytics"
+   ],
+   "status": "verified",
+   "url": "https://github.com/duckdb/duckdb-wasm",
+   "why_cool": "DuckDB OLAP engine in WASM: full analytical SQL (joins/window/aggregates) in the browser over Parquet/CSV/JSON via HTTP or filesystem APIs, Arrow results, lazy-loaded extensions, tested Chrome/Firefox/Safari/Node; primary repo MIT, 3233 commits, not archived, based on DuckDB v2.0.1."
+  },
+  {
+   "category": "local-first client store / offline drafts",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle1 rotation3",
+     "note": "Keep: MIT, ~10kB, CRDT sync + persistence adapters, alive v10.1. Advance now: verified primary+licence+aliveness+independent, score_total 79 (use24+cool16+novel9+reuse15+alive10+evidence10-risk5). Advance next: no second card this run (one-card rule, C66 PGlite); draft-autosave slice folds into C02/C26 backlog. Risk+guard: in-memory/single-author/no auth; draft layer only, server canonical."
+    }
+   ],
+   "id": "RES-133",
+   "idee_use": "Advances C02/C26: tiny offline draft layer for the posting form and userspace - idea draft autosaves locally, survives reload/offline, syncs later with authorized sync, at ~10kB instead of a framework; server register stays canonical and receipt/manage-token stays independent, posting never requires sync or account.",
+   "kind": "code",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "MIT verified primary repo 2026-12-30; free library, no hosted service; bring own persistence/sync backend.",
+   "name": "TinyBase (reactive local-first store + sync, tinyplex)",
+   "relations": [
+    {
+     "id": "RES-086",
+     "rel": "Automerge general CRDT JSON vs TinyBase tabular reactive store+sync at ~10kB; TinyBase fits draft form state, Automerge fits document history"
+    },
+    {
+     "id": "RES-056",
+     "rel": "Workbox offline outbox queues the POST; TinyBase holds the draft state itself - complementary C02 offline lanes"
+    },
+    {
+     "id": "RES-131",
+     "rel": "TinyBase persists/syncs via PGlite among other backends (primary README storage list)"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-30: in-memory store - authoritative dataset must fit memory, not a hosted DB; persistence/sync/auth/UI bindings are bring-your-own (31 peer ranges, independent count) so integration choices are ours to get wrong; single-author spare-time project (agents guide says response times may vary), no built-in auth/E2EE (independent check); CRDT merge cannot enforce UID/withdraw/authorization (same guard as Automerge RES-086). Guard: draft/userspace layer only, server canonical, export plain JSON, pin version.",
+   "score_1_5": 4,
+   "score_total": 79,
+   "source_url": "https://github.com/tinyplex/tinybase",
+   "sources": [
+    "https://github.com/tinyplex/tinybase",
+    "https://hysenlabs.com/projects/tinyplex-tinybase"
+   ],
+   "status": "verified",
+   "url": "https://github.com/tinyplex/tinybase",
+   "why_cool": "MIT reactive in-memory tabular+key-value store, 7.3-16.7kB, zero dependencies, native CRDT MergeableStore sync (WebSocket/BroadcastChannel/custom), persistence to IndexedDB/OPFS/SQLite/Postgres/PGlite/Supabase, indexes/relationships/TinyQL queries/metrics, undo checkpoints, inspector; primary repo 4731 commits/224 releases, not archived, v10.1 authorized sync."
   }
  ],
  "north_star": "Portal catalogue where everyone posts their idea directly from our site; trust first, safety/amplification earned later.",
