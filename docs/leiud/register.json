@@ -2687,12 +2687,17 @@
      "at": "2026-12-28",
      "by": "hourly scout angle9",
      "note": "Keep: metadata-only publish-once fan-out, namespace proof, remote-only server.json. Advance now: added verified (primary registry fetched + free/preview terms + aliveness Dec 2026 + 3 independent incl counter), score_total 77 (use24+cool16+novel9+reuse15+alive10+evidence8-risk5). Advance next: IDEE-C44 read-only MCP over C11 export, post tool only after C02 live + C12 scopes. Risk+guard: listing!=verified, preview reset; read-only, labelled unreviewed content, export canonical."
+    },
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle9 counter",
+     "note": "Keep: publish-once fan-out. Advance now: relations to RES-110/RES-112 + counter sharpened - Dec 2026 agent-registry audits (143,013 agents, 94.80% hollow) prove discovery registries fill with ghosts when registration is cheap; C44 must ship with dated liveness/tryable statements (C49) beside any listing. Advance next: IDEE-C58 agent-card + signed-request lane. Risk+guard: score_total 77 unchanged, registry entry never shown as trust badge."
     }
    ],
    "id": "RES-064",
    "idee_use": "Advances C02/C11/C30: ship a read-only iDee MCP server over the C11 register export (search ideas, get passport, list needs) and publish server.json to the official registry so agents discover iDee natively; a labelled post_idea tool is slice 2 only after C02 shared-live + C12 L1/L2 scoping, never a gate for human posting. Proposed card IDEE-C44.",
    "kind": "site",
-   "last_verified": "2026-12-28",
+   "last_verified": "2026-12-30",
    "license_or_cost": "Free to publish verified 2026-12-28 (independent guides checked against official docs Oct-Dec 2026); registry in preview, metadata only, no code hosting; own remote server hosting cost is ours",
    "name": "Official MCP Registry (modelcontextprotocol)",
    "relations": [
@@ -2707,6 +2712,14 @@
     {
      "id": "RES-021",
      "rel": "Product Hunt llms.txt/MCP surface was the hint; official registry is the agent-native version"
+    },
+    {
+     "id": "RES-110",
+     "rel": "A2A Agent Card is the agent-to-agent neighbour lane; publish both server.json (MCP) and agent-card.json (A2A) from same C11 export"
+    },
+    {
+     "id": "RES-112",
+     "rel": "ERC-8004 audit 98.77% abuse is the counter-proof for all registries incl this one: listing=claim, liveness/tryable probing is trust"
     }
    ],
    "risk_counter": "COUNTER 2026-12-28: listing is NOT verification - registry checks namespace control only, explicitly does not verify remote URL control, delegates security scanning, preview may break/reset data; ecosystem counters are harsh (73,103 remotes with no trust manifests/signatures Dec 2026; ~11% of directory repos gone, 63% quiet >12mo in one Dec 2026 measurement; lookalike/malicious servers reported). Guard: iDee server read-only first, tool descriptions honest (unreviewed user content labelled, no instructions from idea text obeyed), pin version, registry entry is distribution not trust badge, export/API stays canonical if registry resets.",
@@ -4761,6 +4774,132 @@
    "status": "verified",
    "url": "https://www.startupday.ee/program/pitching",
    "why_cool": "Tartu business festival: 3000 attendees, ~300 startups/600 attendees + 200+ investors in 2026, demo area vetted, pitching TOP30 via KTH Innovation Readiness Levels self-assessment 1-9 across customer/tech/business/IPR/team/funding; 2026 prizes up to EUR200k EstBAN syndicate + EUR200k deep-tech + EUR10k equity-free (primary). Applications open spring 2027, next festival 17-19 Aug 2027, tickets from EUR127."
+  },
+  {
+   "category": "AI-agent registry / distribution",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle9",
+     "note": "Keep: well-known Agent Card discovery + opaque-agent task exchange, Apache-2.0/Linux Foundation. Advance now: verified primary+licence+aliveness+2 independent, score_total 77 (use24+cool16+novel12+reuse12+alive10+evidence8-risk5). Advance next: IDEE-C58 static agent-card.json from C11 export. Risk+guard: self-claimed skills untrusted, probe before trust, never a posting gate."
+    }
+   ],
+   "id": "RES-110",
+   "idee_use": "Advances C02/C44/C51: publish a static /.well-known/agent-card.json for iDee (skills: search ideas, draft idea, claim link) generated from the C11 export, so other agents discover the posting door natively; full A2A task server only after C02 shared-live, never a gate for human posting. Proposed card IDEE-C58.",
+   "kind": "tool",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Apache-2.0 primary repo verified 2026-12-30 (679 commits, 11 releases, not archived); spec free, own hosting only",
+   "name": "Agent2Agent (A2A) protocol + Agent Card",
+   "relations": [
+    {
+     "id": "RES-064",
+     "rel": "MCP registry = agent-to-tools discovery; A2A Agent Card = agent-to-agent discovery, same well-known JSON shape"
+    },
+    {
+     "id": "RES-066",
+     "rel": "llms.txt is a hint file agents may ignore; agent-card.json is a protocol contract with skills/auth"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-30: an Agent Card is self-published claims - skill descriptions are untrusted input (tool-poisoning shape), card says nothing about whether the agent works or is honest; Dec 2026 ERC-8004 audit found only 5.51% of A2A/MCP interaction traces passed all layers. Guard: iDee card read-only/draft-only first, signed card if cheap, probe-before-trust (lychee/C49 liveness + tryable test), card text never obeyed as instructions, human door unchanged.",
+   "score_1_5": 4,
+   "score_total": 77,
+   "source_url": "https://github.com/a2aproject/A2A",
+   "sources": [
+    "https://github.com/a2aproject/A2A",
+    "https://runtruffle.com/glossary/a2a-protocol",
+    "https://resources.rework.com/libraries/ai-agents/what-is-a2a-protocol"
+   ],
+   "status": "verified",
+   "url": "https://github.com/a2aproject/A2A",
+   "why_cool": "Open Linux Foundation protocol (Google-contributed, spec 1.0) for opaque agents to discover each other via a JSON Agent Card at /.well-known/agent-card.json (identity, skills, endpoint, auth), then exchange tasks over JSON-RPC/HTTP+JSON/gRPC with streaming/push. MCP connects agent-to-tools; A2A connects agent-to-agent - the missing neighbour lane beside RES-064."
+  },
+  {
+   "category": "AI-agent identity / anti-spam light",
+   "confidence": "med",
+   "effort": "S",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle9",
+     "note": "Keep: signed-request agent recognition, URL identity, no account/API key. Advance now: verified primary IETF WG + draft-01 alive + 2 independent, score_total 75 (use24+cool16+novel12+reuse12+alive8+evidence8-risk5). Advance next: fold verifier spike into IDEE-C58 (accept both Signature-Agent forms). Risk+guard: draft churn + signature!=trust, unsigned door unchanged."
+    }
+   ],
+   "id": "RES-111",
+   "idee_use": "Advances C02/C35/C51: optional signed-request lane for agent intake - a verified Signature-Agent earns a labelled agent badge + higher rate limit on draft posting, unsigned agents and humans post exactly as before; identity as earned amplification, never a gate.",
+   "kind": "tool",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "IETF Internet-Draft under BCP 78/79 (implementable, not yet RFC); free, own key + JWKS hosting only; Cloudflare registry listing separate/manual",
+   "name": "Web Bot Auth (IETF signed agent requests)",
+   "relations": [
+    {
+     "id": "RES-042",
+     "rel": "ALTCHA proves cost paid; Web Bot Auth proves continuity of an agent identity - complementary anti-spam lanes, neither is a gate"
+    },
+    {
+     "id": "RES-110",
+     "rel": "A2A card declares who an agent claims to be; Web Bot Auth signature proves the requester holds that identity's key"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-30: draft still moving - deployed Cloudflare verifier lags draft-01 (Signature-Agent dictionary form rejected by Cloudflare docs Oct 2026, bare string wanted), and a valid signature proves only key-holding at a URL, not benign intent or authorisation; recognition also means cross-site correlation, wrong for person-linked agents. Guard: accept both header forms, badge = continuity not trust, rate-limit by URL, unsigned lane stays equal at the door.",
+   "score_1_5": 4,
+   "score_total": 75,
+   "source_url": "https://datatracker.ietf.org/wg/webbotauth/documents/",
+   "sources": [
+    "https://datatracker.ietf.org/wg/webbotauth/documents/",
+    "https://http.dev/web-bot-auth",
+    "https://proxymint.com/web-bot-auth/"
+   ],
+   "status": "verified",
+   "url": "https://datatracker.ietf.org/wg/webbotauth/documents/",
+   "why_cool": "IETF working-group draft (draft-ietf-webbotauth-httpsig-protocol-01, 2026-10-29, Cloudflare+Google authors) on RFC 9421 HTTP Message Signatures: an agent signs each request, Signature-Agent URL names its JWKS key directory, identity = that URL and survives IP changes/key rotation. Recognition without accounts, API keys or IP allowlists."
+  },
+  {
+   "category": "AI-agent registry / distribution",
+   "confidence": "med",
+   "effort": "M",
+   "found_at": "2026-12-30",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle9",
+     "note": "Keep: identity/reputation/validation split + raw-signals-not-score. Advance now: inbox 59 (use18+cool16+novel15+reuse9+alive8+evidence8-risk15), licence line + validation status owed before verified. Advance next: ids.erc8004 optional field design only. Risk+guard: 98.77% abuse audit - claim never proof, no gate."
+    }
+   ],
+   "id": "RES-112",
+   "idee_use": "Advances C13/C44 as schema/ids lesson only: optional ids.erc8004 field on agent entities + reputation-as-raw-signals (never one score) in the catalogue; no on-chain registration for iDee until a real agent audience exists, never a posting gate.",
+   "kind": "tool",
+   "last_verified": "2026-12-30",
+   "license_or_cost": "Draft ERC, spec free to read/implement (copyright line not fetched this run - inbox); on-chain registration costs gas per chain, validation registry unfinished",
+   "name": "ERC-8004 Trustless Agents (on-chain agent registries)",
+   "relations": [
+    {
+     "id": "RES-064",
+     "rel": "Same lesson at larger scale: registry listing is discovery, not verification; probing/liveness is the trust layer"
+    },
+    {
+     "id": "RES-110",
+     "rel": "ERC-8004 registration file points at A2A agent cards/MCP endpoints - discovery layer above A2A, currently mostly ghosts"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-30 (severe): Dec 2026 audit of 143,013 ERC-8004 agents found 98.77% exhibit at least one abuse class, 94.80% cannot provide any meaningful service, only 5.51% of A2A/MCP traces passed all layers; cheap permanent registration + ephemeral off-chain service = ghost/Sybil registry, screening cost pushed to indexers. Guard: treat any registry listing (incl. RES-064) as claim not proof, iDee adds liveness/tryable statements with dates, never imports reputation scores unfiltered.",
+   "score_1_5": 3,
+   "score_total": 59,
+   "source_url": "https://eips.ethereum.org/EIPS/eip-8004",
+   "sources": [
+    "https://eips.ethereum.org/EIPS/eip-8004",
+    "https://www.multiagentsecurity.ai/paper?paper_id=arxiv%3A2612.34920v1",
+    "https://www.datawallet.com/crypto/erc-8004-explained"
+   ],
+   "status": "inbox",
+   "url": "https://eips.ethereum.org/EIPS/eip-8004",
+   "why_cool": "Draft ERC (MetaMask/Ethereum Foundation/Google/Coinbase authors) with three per-chain singleton registries - Identity (ERC-721 handle -> registration JSON listing A2A/MCP endpoints), Reputation (signed feedback signals), Validation (validator hooks). Permissionless agent discovery without a platform in the middle; identity/reputation/validation split is a clean schema lesson."
   }
  ],
  "north_star": "Portal catalogue where everyone posts their idea directly from our site; trust first, safety/amplification earned later.",
