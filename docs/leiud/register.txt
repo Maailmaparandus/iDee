@@ -1,5 +1,32 @@
-iDee LEIUD - research register raw text, generated 2026-12-30 04:29 EET
-112 entries: dead 1, inbox 15, parked 1, verified 95
+iDee LEIUD - research register raw text, generated 2026-12-30 05:29 EET
+115 entries: dead 1, inbox 15, parked 1, verified 98
+
+[RES-115] OpenAIRE Graph API (EU research products/projects/orgs) | verified | score 66 | dataset | data source / public API
+  url: https://api.openaire.eu/graph/llms.txt
+  why: Read-only JSON API over the OpenAIRE Graph: research products (publications/datasets/software/other), funded projects, organisations, data sources, persons - linked product<->project<->funder<->org; V3 stable, V4 beta filter syntax with filter=help self-documentation and an llms.txt agent guide; no sign-up, 60 req/h unauthenticated, data CC-BY (primary).
+  idee_use: Advances C21/C13: neighbour lookup for a posted idea - ongoing EU-funded projects and orgs in its topic/country as dated statements on the passport (who already works on this, which funder), beside RES-023 funding portal; read-only enrichment, never a gate.
+  risk: COUNTER 2026-12-30: V4 is beta - filter names may change, V2 deprecated/V1 retired (version churn is real); unauth 60/h is a trickle, placeholder dates (9999-01-01) poison sorting, pid filter matches any scheme (no DOI-only), results unordered vs filter values. Guard: pin V3 for anything durable, cache dated snapshots, match back by pid, treat links as statements not proof of relevance.
+  licence/cost: Free, no sign-up (60/h unauth, token 7200/h); data CC-BY with OpenAIRE acknowledgement (primary llms.txt fetched 2026-12-30); bulk full-graph download for whole-graph work. | effort S | found 2026-12-30 by hourly scout
+  relations: RES-023 EU Funding portal = open calls (future money), OpenAIRE = funded projects already running (neighbours/evidence), RES-039 OpenAlex entity model beside OpenAIRE graph: both typed entities + pids, OpenAIRE adds funder/project links for EU
+  sources: https://api.openaire.eu/graph/llms.txt https://lobehub.com/skills/wentorai-research-plugins-openaire-api
+
+[RES-114] GLEIF LEI (global legal-entity identifier, open API) | inbox | score 67 | dataset | organisation identifiers / open data API
+  url: https://www.gleif.org/
+  why: 3,543,007 LEI records in the live API (golden copy 2026-12-29, primary fetch): permanent 20-char ID, legal name/address/jurisdiction/status, local registry id (registeredAs), parent/child consolidation links, keyless JSON:API, fuzzy name completion.
+  idee_use: Advances C13/C03: optional ids.lei on sponsor/company entities beside EE registrikood and ROR, so a foreign sponsor or partner resolves across systems; fuzzy match is suggestion-only, absence means nothing, never a posting gate.
+  risk: COUNTER 2026-12-30: coverage is finance-driven - most EE hobby firms/NGOs/informal groups have no LEI; name filter is fuzzy/prefix, taking data[0] can be catastrophically wrong (independent live test); parent data = accounting consolidation, not beneficial ownership; sole-trader records can carry personal addresses. Guard: human-confirmed match only, store LEI as dated assertion, registrikood stays EE canonical.
+  licence/cost: Free, no key/registration; data CC0 1.0 per two independent sources (primary licence page not fetched this run - inbox); ~60 req/min polite limit reported. | effort S | found 2026-12-30 by hourly scout
+  relations: RES-068 ROR = research orgs, LEI = legal entities in finance, registrikood = EE canonical - three ids{} assertions, none a gate, RES-024 e-Business Register proves EE existence; LEI connects the same entity cross-border when it has one
+  sources: https://www.gleif.org/ https://api.gleif.org/api/v1/lei-records?page[size]=1 https://dev.to/agent002_a9n9/free-company-data-api-four-endpoints-with-no-key-and-the-four-traps-that-corrupt-your-dataset-28g5 https://getregdata.com/skills/gleif-lei-lookup/
+
+[RES-113] Zenodo (CERN DOI archive for research artifacts) | verified | score 76 | site | persistent identifier / artifact archive
+  url: https://about.zenodo.org/policies/
+  why: Anyone may register and deposit research artifacts of any type/format (50GB/record), metadata CC0 + OAI-PMH harvestable, files versioned with MD5 fixity, CERN Geneva+Budapest replicas, nightly tape backup, retention for lifetime of CERN; published records get a DataCite DOI (version + concept DOI per independent sources).
+  idee_use: Advances C02/C11/C45 as an opt-in archive lane: a posted idea's passport export (single-file HTML/JSON, C50) can be deposited for a citable DOI in ids.doi, so the idea survives iDee itself; never required to post, never a gate.
+  risk: COUNTER 2026-12-30: scope is research artifacts - out-of-scope content is removed and its DOI revoked (primary policy), withdrawal leaves a tombstone; a hobby idea may not qualify, and account-level moderation can erase many records at once (2026 incident reported by affected party, partisan source). Guard: DOI is a copy lane, iDee passport + export stay canonical, deposit only research-shaped artifacts with honest metadata.
+  licence/cost: Free service (CERN/OpenAIRE); depositor keeps ownership, must specify a licence for public files; metadata CC0 except emails; platform code GPL-3.0 (zenodo-rdm, independent). Primary policies fetched 2026-12-30. | effort S | found 2026-12-30 by hourly scout
+  relations: RES-067 SWHID archives code, Zenodo DOI archives files/datasets/exports - complementary ids{} lanes, RES-069 Wayback saves pages, Zenodo preserves deposited files with fixity - both copy lanes, neither canonical
+  sources: https://about.zenodo.org/policies/ https://dev.to/landisaac1/zenodo-cerns-free-research-repository-that-registers-dois-for-data-and-code-with-github-4ha9 https://www.aipotluck.org/product/zenodo
 
 [RES-112] ERC-8004 Trustless Agents (on-chain agent registries) | inbox | score 59 | tool | AI-agent registry / distribution
   url: https://eips.ethereum.org/EIPS/eip-8004
@@ -327,7 +354,7 @@ iDee LEIUD - research register raw text, generated 2026-12-30 04:29 EET
 
 [RES-076] unicorns.ee / EFS Intelligence startup database | verified | score 87 | site | Estonia ecosystem/registry
   url: https://www.unicorns.ee/method
-  why: Launched 2026-12-10 (secondary): 5,414 EE startups (4,731 on register, 656 closed kept marked), daily Business Register reads, per-figure source/period/filed-computed-estimated method page, coverage %, blank=unknown, disagreeing values both shown - best method-honesty example in EE
+  why: Launched 2026-12-10 (secondary): 5,443 EE startups in database (4,758 on register, 658 deleted/liquidation/bankrupt kept marked, 27 no registry code; primary method page read 2026-12-30), daily Business Register reads, per-figure source/period/filed-computed-estimated, coverage %, absent=absent, both values shown on disagreement
   idee_use: Advances C21/C03/C13: claim/add router target for company-stage ideas + steal method discipline (source+period+type per figure, coverage, closed-stay-marked, correction-at-source). Editor-reviewed 4-criteria inclusion is the gate iDee refuses for ideas
   risk: Companies only, editor gate excludes pre-company/hobby/local/service ideas; inclusion not eligibility; hand-entered funding/revenue stale at 2026-07-17; personal-adjacent owner/tax-debt fields. Guard: router link + method steal only, iDee door stays open before company exists
   licence/cost: Free to read (primary pages); data reuse/API terms unverified - link out, do not mirror owners/tax fields | effort S | found 2026-12-28 by deep research CL09
@@ -680,8 +707,8 @@ iDee LEIUD - research register raw text, generated 2026-12-30 04:29 EET
   url: https://www.garage48.org/blog/garage48-cyber-security-hackathon-unified-participants-from-14-countries
   why: Alive idea->prototype pipeline: Garage48 hackathons Oct-Dec 2026 primary-listed (Jõhvi/Kenya/North Macedonia), Prototron prototype grants, Ajujaht competition; Friday pitch + team formation is a stealable mechanic
   idee_use: Advances C21/C04: next-event-to-test-this entity on idea passport (date, place, gate, checked-date, link), online Friday-pitch intent mechanic. Never a posting gate
-  risk: Event/cohort gated and dated; ideas die after weekend (CL08 evidence); Ajujaht official page stale so current round/prize unverified. Guard: dated event entities with checked-date, iDee page persists after event, no prize promises
-  licence/cost: Garage48 Empowering Women programme free for selected participants (primary, EU Just Transition co-funded); Ajujaht pool EUR150,000 claimed on stale primary page (winners to 2019) - current terms unverified; Prototron Spring 2026 EUR35,000 shared by 2 teams (secondary) | effort S | found 2026-12-27 by worker B
+  risk: Event/cohort gated and dated; ideas die after weekend (CL08). Rotation3 primary: Ajujaht+Prototron both closed with no announced next round at 2026-12-30 - ladder rows must show closed_as_checked, never evergreen apply-now. Guard: C21 router derived status + checked_date.
+  licence/cost: Prototron up to EUR35,000 equity-free, round CLOSED, no successor date on primary homepage read 2026-12-30 (108 teams/EUR1,483,000 given primary); Ajujaht season 16 submissions CLOSED primary, prize fund over EUR300,000 incl EUR150,000 angel investment proposal + at least EUR30,000 winner (primary submit page); Garage48 free for selected (primary earlier) | effort S | found 2026-12-27 by worker B
   relations: RES-107 NULA ideekorje/feedback-for-all beside Garage48 weekend; social vs prototype lane, RES-109 sTARTUp Pitching readiness axes + TOP30 gate as annual rung above hackathon
   sources: 
 
@@ -703,14 +730,14 @@ iDee LEIUD - research register raw text, generated 2026-12-30 04:29 EET
   relations: 
   sources: 
 
-[RES-034] Awesome Public Datasets | inbox | score - | dataset | awesome-list
+[RES-034] Awesome Public Datasets | verified | score 59 | dataset | awesome-list
   url: https://github.com/awesomedata/awesome-public-datasets
   why: Topic HQ datasets, 81k stars reported, MIT list, freshness markers
-  idee_use: Free-data shelf by topic, EE/EU subset first
-  risk: Quality varies, huge; curate small
-  licence/cost: Free list; datasets vary | effort S | found 2026-12-27 by worker B
+  idee_use: Advances C03/C21 as a curated shelf source only: pick EE/EU-relevant datasets per idea topic with licence+checked-date statement; never bulk-import the list into the catalogue.
+  risk: COUNTER 2026-12-30: awesome-list rot is documented (Nov 2026 HN discussion: stale links, self-promotion/AI-PR flood, maintainer burnout; stars 81,265 are evidence of attention not freshness). Guard: per-dataset licence+aliveness check at pick time, dated statement, small curated subset.
+  licence/cost: MIT list (primary repo fetched 2026-12-30, 1,696 commits, not archived); each dataset own licence - check per dataset | effort S | found 2026-12-27 by worker B
   relations: 
-  sources: 
+  sources: https://github.com/awesomedata/awesome-public-datasets https://hndistilled.com/story/50377821/
 
 [RES-033] data.europa.eu API | verified | score 61 | dataset | EU open data API
   url: https://data.europa.eu/en/about/sparql
