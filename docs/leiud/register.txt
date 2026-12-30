@@ -1,5 +1,5 @@
-iDee LEIUD - research register raw text, generated 2026-12-30 03:04 EET
-109 entries: dead 1, inbox 15, parked 1, verified 92
+iDee LEIUD - research register raw text, generated 2026-12-30 03:27 EET
+109 entries: dead 1, inbox 14, parked 1, verified 93
 
 [RES-109] sTARTUp Day + sTARTUp Pitching (Tartu) | verified | score 64 | site | Estonia startup festival / pitching
   url: https://www.startupday.ee/program/pitching
@@ -163,14 +163,14 @@ iDee LEIUD - research register raw text, generated 2026-12-30 03:04 EET
   relations: UND-013 bridging evidence for agreement-not-winners
   sources: https://github.com/twitter/communitynotes
 
-[RES-091] awesome-vitals (repo health checker for Markdown lists) | inbox | score 68 | code | register/list health automation
+[RES-091] awesome-vitals (repo health checker for Markdown lists) | verified | score 68 | code | register/list health automation
   url: https://github.com/Keremozdemirra/awesome-vitals
   why: Checks every GitHub repo linked from a Markdown list and reports archived/gone/renamed/abandoned/unlicensed with line numbers; GitHub Action modes: whole list weekly for maintainer, added-lines-only on PRs. Born from a census finding thousands of archived/quiet/unlicensed repos still listed. Exactly the register-hygiene job our scout does by hand.
   idee_use: Advances C03/register hygiene: weekly vitals sweep over research-register + seed repo URLs flags archived/renamed/unlicensed entries for scout advance-one queue; PR-mode pattern for future community catalogue submissions. Advisory only, never blocks C02.
-  risk: COUNTER 2026-12-28: very young (created Sep 2026), single author, GitHub-API dependent (403 in its own sandbox example fell back to census data), renamed/abandoned heuristics can mislabel quiet-but-finished tools. Guard: advisory flags only, scout verifies before status change, lychee RES-089 covers plain URLs meanwhile.
-  licence/cost: Licence not verified in this run (search extract showed no licence file info) - inbox until primary fetch confirms; do not copy code before that | effort S | found 2026-12-28 by hourly scout
+  risk: COUNTER 2026-12-28: very young (created Sep 2026), single author, GitHub-API dependent (403 in its own sandbox example fell back to census data), renamed/abandoned heuristics can mislabel quiet-but-finished tools. Guard: advisory flags only, scout verifies before status change, lychee RES-089 covers plain URLs meanwhile. COUNTER 2026-12-30: primary is thin - 3 commits, 0 stars/forks, single author, v0.1.0 only, so tool itself is unproven even though problem is proven: independent Browse Awesome audit 2026-12-21 of 51,377 repos from 218 lists found 1.4% gone, 4.6% archived, 37.9% quiet >1y, ~3,600 renamed (quiet often = finished, not dead). Unauthenticated GitHub API is 60 req/h per IP (GitHub docs), so a 109-entry register sweep needs a token or census fallback and 403s must read 'not checked', never 'dead'. Guard unchanged: advisory flags into scout advance-one queue, human verifies, quiet != removal, never blocks C02.
+  licence/cost: MIT verified 2026-12-30 on primary repo (created 2026-09-28, 3 commits, 1 tag v0.1.0, 0 releases, not archived); not on PyPI, install pinned from GitHub or run single stdlib-only Python file (3.9+); free, GitHub API token raises limit 60->5000 req/h | effort S | found 2026-12-28 by hourly scout
   relations: RES-089 lychee checks URLs alive; vitals checks repo archived/renamed/licensed - complementary, RES-031 awesome-list rot evidence this tool operationalises
-  sources: https://github.com/Keremozdemirra/awesome-vitals
+  sources: https://github.com/Keremozdemirra/awesome-vitals https://browseawesome.com/blog/awesome-lists-audit/ https://docs.github.com/api/article?pathname=/en/rest/using-the-rest-api/rate-limits-for-the-rest-api
 
 [RES-090] Awesome IndieWeb (pfefferle list) | verified | score 60 | list | own-domain identity/publishing building blocks map
   url: https://github.com/pfefferle/awesome-indieweb
