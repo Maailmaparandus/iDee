@@ -3701,12 +3701,17 @@
      "at": "2026-12-28",
      "by": "hourly scout angle15",
      "note": "Keep: dead-project passport fields + cause taxonomy. Advance now: added inbox score_total 60 (use18+cool12+novel9+reuse12+alive8+evidence6-risk5), primary pages fetched (108+140 entries). Advance next: fold multi-cause stopped-state fields into C03 inactive flow. Risk+guard: one-cause flattening + survivorship of the famous; poster-stated causes only."
+    },
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle15 rotation2",
+     "note": "Keep: cause taxonomy + dead-project fields. Advance now: primary re-fetched 2026-12-30 still 108 web-app entries, Digg/Dopplr still marked Closed=Active on the same page (flattening counter confirmed live), relations to RES-128/130 added, score 60 unchanged, stays inbox (content licence). Advance next: fold multi-cause stopped-state fields into C03. Risk+guard: poster-stated causes only, never iDee verdict."
     }
    ],
    "id": "RES-084",
    "idee_use": "Advances C03/C13/C02: steal the cause-of-death taxonomy + closed/funding fields for iDee's inactive/dead project state (showcase inactive is reversible, never deletion) so a stopped idea becomes a searchable lesson with a stated cause, and posters can mark 'paused/stopped + why' in one tap instead of silently rotting.",
    "kind": "site",
-   "last_verified": "2026-12-28",
+   "last_verified": "2026-12-30",
    "license_or_cost": "Free to browse; content is Failory's (link + own summary only, no scraping/republishing); taxonomy words are generic, reuse as field labels only",
    "name": "Failory Startup Cemetery (failure database by cause)",
    "relations": [
@@ -3717,6 +3722,14 @@
     {
      "id": "RES-003",
      "rel": "Awesome Self-Hosted lists the living, Failory lists the dead; iDee catalogue needs both states"
+    },
+    {
+     "id": "RES-130",
+     "rel": "danluu infra postmortems complement Failory startup deaths; one cause vocabulary, two shelves"
+    },
+    {
+     "id": "RES-128",
+     "rel": "GitLab shows a near-death with honest postmortem; Failory only lists the actually dead"
     }
    ],
    "risk_counter": "COUNTER 2026-12-28: single-cause labels flatten multi-cause deaths (CB Insights 111 post-mortems: rarely one reason; ran-out-of-cash 38% is usually a symptom), entries skew famous/US/funded, some 'closed' entries are actually active (Digg/Dopplr marked Active on the same page), no Estonian/hobby-scale coverage. Guard: iDee allows multiple causes + free-text post-mortem + evidence level, cause is poster's own statement first, never an iDee verdict on a living project.",
@@ -5609,6 +5622,144 @@
      "at": "2026-12-30",
      "by": "hourly scout angle14 rotation2",
      "note": "Keep: named+deletable local-first model, capability areas. Advance now: added verified 66 (use18+cool16+novel13+reuse9+alive7+evidence8-risk5), parked use. Advance next: none until userspace card. Risk+guard: generic/low-level, deletion is marker not proof."
+    }
+   ]
+  },
+  {
+   "id": "RES-128",
+   "name": "GitLab 2017 database deletion postmortem (untested backups)",
+   "kind": "outcome",
+   "category": "counter-angle failure / backup restore drill / transparency",
+   "url": "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/",
+   "source_url": "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/",
+   "why_cool": "31 Jan 2017 a tired engineer deleted the primary PostgreSQL data directory instead of the secondary; all five backup/replication layers failed (pg_dump version mismatch silently failing, failure mail rejected, snapshots not enabled on DB servers, replication broken, only a manual staging snapshot ~6h old saved them); ~18h down, ~6h of changes lost. GitLab published a candid postmortem and recovered in public. The durable rule: a backup never restored is not a backup, and replication is not backup.",
+   "idee_use": "Advances C02/C11 trust: iDee posting data (passports, receipts, register JSON) gets a scheduled restore drill - rebuild the catalogue from export/GitHub/Drive copies alone on a clean machine and time it, with the drill result dated on the public page; a poster trusting their life's work to iDee sees proof, not a promise.",
+   "license_or_cost": "Free to read (own summary + link only); primary page fetch blocked by policy in this run, so inbox until primary is read directly; no licence needed for the lesson.",
+   "effort": "S",
+   "score_1_5": 4,
+   "score_total": 76,
+   "status": "inbox",
+   "confidence": "med",
+   "risk_counter": "COUNTER 2026-12-30: GitLab-scale Postgres ops is not iDee-scale static/JSON - importing heavy DB backup machinery would bloat a catalogue whose canonical data is files in Git; the failure class that transfers is silent failure + untested restore + alert that never arrives, not the tooling. Transparency also has a cost: live-streaming recovery worked for GitLab's audience, iDee incident notes should be dated and factual, not theatre. Guard: file-level copies in 3 places + restore drill + drill-failure alert that is itself tested; never let backup work gate C02 posting.",
+   "found_by": "hourly scout",
+   "found_at": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "sources": [
+    "https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/",
+    "https://dead-programmer.com/postmortems/gitlab-database-deletion-2017/",
+    "https://data.noblerworks.com/resources/postmortem-gitlab-database-2017/",
+    "https://angri-tech.org/en/blog/gitlab-com-database-outage-2017-five-backup-layers-none-working-reliably"
+   ],
+   "relations": [
+    {
+     "id": "RES-083",
+     "rel": "Cohost sunset charter says export exists; GitLab says export must be restore-tested while alive"
+    },
+    {
+     "id": "RES-069",
+     "rel": "Wayback snapshot is one copy; restore drill proves the whole catalogue rebuilds"
+    },
+    {
+     "id": "RES-130",
+     "rel": "danluu list is where this class of failure is catalogued by cause"
+    }
+   ],
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle15 rotation2",
+     "note": "Keep: untested-backup rule + public postmortem. Advance now: added inbox 76 (use27+cool16+novel9+reuse15+alive6+evidence8-risk5), primary fetch blocked by policy so not verified. Advance next: card IDEE-C65 restore drill. Risk+guard: file-scale drill, not DB machinery."
+    }
+   ]
+  },
+  {
+   "id": "RES-129",
+   "name": "ArchiveTeam grab-site (rescue crawler, WARC output)",
+   "kind": "code",
+   "category": "counter-angle failure / site rescue / WARC archive",
+   "url": "https://github.com/ArchiveTeam/grab-site",
+   "source_url": "https://github.com/ArchiveTeam/grab-site",
+   "why_cool": "Preconfigured archivist crawler: give it a URL, it recursively crawls and writes standard WARC files, with a live dashboard, ignore patterns editable mid-crawl, duplicate-page detection, on-disk URL queue (millions of pages), maintained wpull fork, Docker image published. This is the tool for the deadline case: a community/idea site announces shutdown and its content must be grabbed before the door closes, keeping your own copy (unlike Warrior, which donates bandwidth and keeps nothing).",
+   "idee_use": "Advances C02/C11/C03 survival: when a linked idea/demo/community site announces closure, iDee (or the poster, with a one-page recipe) can rescue-crawl it to WARC and record the archive beside the passport snapshot statement (RES-069), so a dead link becomes an archived lesson instead of a hole; also the self-rescue recipe if iDee itself ever sunsets (RES-083).",
+   "license_or_cost": "MIT per ArchiveTeam wiki WARC-ecosystem table; repo LICENSE file present (GitHub shows NOASSERTION), includes ArchiveBot code; free, own bandwidth/disk cost; Python 3.12-3.14 or Docker.",
+   "effort": "M",
+   "score_1_5": 4,
+   "score_total": 72,
+   "status": "verified",
+   "confidence": "high",
+   "risk_counter": "COUNTER 2026-12-30: rescue crawling is deadline work with sharp edges - fast crawling gets IPs banned, JS-heavy/login-walled sites capture badly, WARC playback needs extra tooling, archived copies raise copyright/privacy questions (grabbing is not a right to republish), and a WARC of a site is not structured passport data. Guard: polite rate, only public pages, archive is preservation/evidence not republication, structured export stays canonical; never crawl a poster's site without their say-so except a public shutdown rescue.",
+   "found_by": "hourly scout",
+   "found_at": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "sources": [
+    "https://github.com/ArchiveTeam/grab-site",
+    "https://www.bigiron.cc/guides/wget-warc-vs-grab-site-vs-browsertrix-crawler-for-site-scale-archiving",
+    "https://github.com/iipc/awesome-web-archiving"
+   ],
+   "relations": [
+    {
+     "id": "RES-069",
+     "rel": "Wayback Save Page Now is per-page; grab-site is whole-site rescue under deadline"
+    },
+    {
+     "id": "RES-083",
+     "rel": "Cohost afterlife depended on others archiving; grab-site is how that rescue is done"
+    },
+    {
+     "id": "RES-128",
+     "rel": "archive copy only counts if playback/restore is tested"
+    }
+   ],
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle15 rotation2",
+     "note": "Keep: deadline rescue crawler + WARC. Advance now: added verified 72 (use24+cool16+novel9+reuse12+alive8+evidence8-risk5), primary repo + licence + independent comparison fetched. Advance next: rescue recipe beside sunset charter. Risk+guard: preservation not republication, polite rate."
+    }
+   ]
+  },
+  {
+   "id": "RES-130",
+   "name": "danluu/post-mortems (failure catalogue by cause)",
+   "kind": "code",
+   "category": "counter-angle failure / postmortem catalogue / cause taxonomy",
+   "url": "https://github.com/danluu/post-mortems",
+   "source_url": "https://github.com/danluu/post-mortems",
+   "why_cool": "Long-lived curated catalogue of public incident postmortems organised by failure category (config errors, hardware/power, conflicts, time, database, uncategorised) with one-line own summaries linking to originals, plus other-lists and analysis sections; 392 commits, not archived, still updated with recent incidents. A working example of a register whose entries are failures, kept useful by category + summary + link, not by copying reports.",
+   "idee_use": "Advances C03/C13: iDee's stopped/paused project state borrows this shape - cause categories, one-line poster summary, link to full postmortem if any - so dead ideas stay searchable lessons beside living ones, and builders can browse 'how things like mine died' before repeating it; never a verdict imposed on a living project.",
+   "license_or_cost": "No licence file in repo root (README only) - link + own summary only, do not copy the list wholesale; free to read.",
+   "effort": "S",
+   "score_1_5": 3,
+   "score_total": 66,
+   "status": "inbox",
+   "confidence": "med",
+   "risk_counter": "COUNTER 2026-12-30: catalogue skews big-company infra incidents (config/DNS/database) over hobby/startup deaths, maintainer merge delay is stated in the repo title, no licence means reuse is limited to the pattern, and one-line summaries flatten multi-cause failures the same way Failory labels do (RES-084). Guard: iDee categories cover idea-scale causes too (no time, no users, money, team, platform death), multiple causes allowed, poster-stated first.",
+   "found_by": "hourly scout",
+   "found_at": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "sources": [
+    "https://github.com/danluu/post-mortems",
+    "https://github.com/zevtos/agentpipe/blob/HEAD/research/03_post_mortem_resources.md"
+   ],
+   "relations": [
+    {
+     "id": "RES-084",
+     "rel": "Failory = startup deaths by cause; danluu = infra incidents by cause; iDee needs both shelves"
+    },
+    {
+     "id": "RES-128",
+     "rel": "GitLab 2017 is the database-category exemplar"
+    },
+    {
+     "id": "RES-082",
+     "rel": "Quirky business death vs infra death: different cause vocabularies"
+    }
+   ],
+   "history": [
+    {
+     "at": "2026-12-30",
+     "by": "hourly scout angle15 rotation2",
+     "note": "Keep: failure catalogue shape (category+summary+link). Advance now: added inbox 66 (use21+cool12+novel9+reuse12+alive8+evidence9-risk5), no licence file so inbox. Advance next: cause vocabulary for C03 stopped state. Risk+guard: pattern only, no wholesale copy."
     }
    ]
   }
