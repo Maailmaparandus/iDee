@@ -885,12 +885,17 @@
      "at": "2026-12-27",
      "by": "hourly scout angle16",
      "note": "Keep: single EU entry, partner search, funded-project results, CC BY 4.0 reuse, deadline/topic-id entities. Advance now: verified primary (crawl 2026-12-25) + cost (free/EU Login/PIC) + aliveness (2027 EIC calls listed) + independent, score 5->4, score_total 74 (use24+cool16+novel9+reuse12+alive10+evidence8-risk5), counter-angles documented (SME/TRL6+/consortium gates, ~5% EIC success, 70% funding, paperwork). Advance next: no card (74<75) - fold funding/deadline entity + honest-odds checklist into C21/C03, verify RES-025 EIS as smaller first step next. Risk+guard: grant-chasing theatre for hobby ideas; plain who-can-apply + smallest step + status-checked date, never blocks C02."
+    },
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle8 rotation3 advance",
+     "note": "Keep: funding/deadline Art-iFact + honest odds. Advance now: lane-type split added - grant (RES-023/025) vs partner-search-first (RES-153) vs prize (RES-154) vs incubator-feedback (RES-107); C21 passport must label lane type + who-can-apply + own-share/age gates before any deadline. Advance next: C21 router fields lane_type/feedback_guaranteed/own_share_pct. Risk+guard: lane list grows into brochure - capped shortlist + status-checked date, posting never gated. Score 74 unchanged."
     }
    ],
    "id": "RES-023",
    "idee_use": "Advances C21/C03, never the door: funding/deadline Art-iFact entities (programme, topic id, deadline, who-can-apply in plain ET/EN, smallest next step, status-checked date) matched by idea tags/stage on the C03 passport and listed in C21 router as graduation lane for company-stage ideas; anonymous pre-company posting on iDee unaffected, no eligibility promise",
    "kind": "site",
-   "last_verified": "2026-12-27",
+   "last_verified": "2026-12-31",
    "license_or_cost": "Free verified 2026-12-27: browsing/searching calls free, EU Login + Participant Identification Code (PIC) to apply; EU-owned portal content CC BY 4.0 per Commission legal notice (credit + indicate changes, unless otherwise indicated); public search API undocumented for third parties (unofficial wrappers exist) - link out, do not crawl",
    "name": "EU Funding & Tenders Portal",
    "relations": [
@@ -905,6 +910,14 @@
     {
      "id": "RES-033",
      "rel": "data.europa.eu API sibling for machine-readable EU data; portal search API undocumented, prefer link-out + CC BY credit"
+    },
+    {
+     "id": "RES-153",
+     "rel": "2026-12-31: partner-search-first lane inside EU funding map; eligibility = organisation + 20% own share, call-window dated"
+    },
+    {
+     "id": "RES-154",
+     "rel": "2026-12-31: prize lane (concept strand <=30 / completed champions / small-municipality Boost) beside grant lanes; prize != build funding"
     }
    ],
    "risk_counter": "VERIFIED counter-angle 2026-12-27: gate excludes most iDee core - EIC Accelerator wants single SME/startup (or founder intending to establish one), breakthrough/deep-tech, TRL 6+ for grant, non-bankable risk; Horizon collaborative calls want multi-country consortia; independent analysis: ~14% Horizon Europe proposals funded 2021-2025, ~5% main EIC calls 2024, grants often 70% of costs, months of waiting, PIC/SME proof/cap-table paperwork weeks of founder time, portal forms long with limited reuse (EIC Board overhaul call). Guard: iDee shows honest odds + effort + eligibility checklist + deadline freshness, never implies an idea qualifies, starts with smaller ET/EIS lanes (RES-025) for hobby/pre-company, funding lane is earned amplification not a gate.",
@@ -6779,6 +6792,133 @@
    "status": "inbox",
    "url": "https://passport.human.tech/",
    "why_cool": "Instead of one identity oracle, many differently-costly credentials (web2 accounts, KYC, biometrics, on-chain history, web of trust) each become a weighted Stamp (W3C VC, hashed signals not PII per independent reviews) summing to a Unique Humanity Score apps threshold themselves; primary site: proof-of-personhood + data services, free API over 2M+ users claimed, quadratic-funding/airdrop/governance lanes. Independent history: launched as Gitcoin Passport 2022, defended 9+ grants rounds, acquired by Holonym Foundation Feb 2025 for a reported $10M and rebranded."
+  },
+  {
+   "category": "Estonia research register / collaboration offers",
+   "confidence": "med",
+   "effort": "S",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle8 rotation3",
+     "note": "Keep: GUID records + DateModified delta + collaboration offers as entity. Advance now: inbox 68 (use24+cool12+novel9+reuse12+alive8+evidence8-risk5), licence owed so not verified. Advance next: licence + offer-freshness check, then C21 neighbour statement test on 5 seed ideas. Risk+guard: person-data fields in CV schema - never mirror CVs, link-out only."
+    }
+   ],
+   "id": "RES-152",
+   "idee_use": "Advances C21/C13/C04, never the door: neighbour lookup for a posted idea against ET research projects + collaboration offers + products/services (who already works on this in Estonia, which institution could test/help), shown as dated statements with GUID link-out beside OpenAIRE RES-115; steal GUID+DateModified delta-sync shape for iDee export. Suggestion-only, anonymous posting unaffected.",
+   "kind": "dataset",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "Free public API per primary doc (live api etis.ee:7443); reuse licence NOT named in the fetched API doc - licence owed before mirroring any records, link-out only until then",
+   "name": "ETIS open-data API (Estonian Research Information System)",
+   "relations": [
+    {
+     "id": "RES-115",
+     "rel": "OpenAIRE EU-wide research graph vs ETIS Estonia-national register; both neighbour-lookup lanes, neither a gate"
+    },
+    {
+     "id": "RES-032",
+     "rel": "Estonia Open Data Portal catalogue beside ETIS API; datasets-that-power-this-idea + who-works-on-this"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-31: register of evaluated research, not of ideas - hobby/pre-company/local ideas are invisible here, which is exactly iDee's gap; CV service exposes person data (birth date, email, phone fields in schema) so iDee must never mirror CVs, only project/offer titles + GUID links (GDPR, publication != permission, same guard as RES-024); API doc is a PDF in a code repo, versioning/rate limits unstated, port-7443 endpoint may move; collaboration offers may be stale (no freshness field verified). Guard: link-out neighbour statements with checked date, no person-data copy, licence check before any bulk use.",
+   "score_1_5": 3,
+   "score_total": 68,
+   "source_url": "https://koodivaramu.eesti.ee/okee/opendata.riik.ee/-/raw/ebd9c1ae389a881956c526063a59fe8c15a92661/downloads/etisavaandmetekasutamineapiliidesevahendusel.pdf?inline=true",
+   "sources": [
+    "https://koodivaramu.eesti.ee/okee/opendata.riik.ee/-/raw/ebd9c1ae389a881956c526063a59fe8c15a92661/downloads/etisavaandmetekasutamineapiliidesevahendusel.pdf?inline=true",
+    "https://www.e-resident.gov.ee/blog/posts/research-and-development-in-estonia/",
+    "https://www.startupday.ee/news/how-to-start-collaboration-with-scientists"
+   ],
+   "status": "inbox",
+   "url": "https://koodivaramu.eesti.ee/okee/opendata.riik.ee/-/raw/ebd9c1ae389a881956c526063a59fe8c15a92661/downloads/etisavaandmetekasutamineapiliidesevahendusel.pdf?inline=true",
+   "why_cool": "National research register with a public API (JSON/XML/CSV, GET/POST, GUID per record, DateModified delta queries): institutions, CVs, publications, projects, products/services, equipment - and koostööpakkumised (collaboration offers) as a first-class service. Public records only: public+active+approved."
+  },
+  {
+   "category": "EU cross-border funding / partner search EE-FI-LV-SE",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle8 rotation3",
+     "note": "Keep: partner-search-before-application + 50% fifth-call success (primary) vs EIC ~5%. Advance now: verified 70 (use24+cool12+novel9+reuse12+alive8+evidence10-risk5), counter admin-burden/experienced-org bias documented. Advance next: no card (70<75, C21 exists) - fold partner-need card + own-share warning into C21. Risk+guard: call closed/period ending - status-checked date mandatory."
+    }
+   ],
+   "id": "RES-153",
+   "idee_use": "Advances C21/C03/C04, never the door: C21 graduation lane for ideas that need a foreign partner + public-service/coastal/CO2/employment angle - passport shows partner-search-first checklist (2+ countries, 20% own share, call window status-checked date) and steal idea-outline-before-application as iDee partner-need card shape for C04/C28. Anonymous posting unaffected; iDee holds no money.",
+   "kind": "site",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "Free to apply via Jems when a call is open; ERDF up to 80%, partners fund at least 20% own share; small project max EUR213,550 total (EC transport page); fifth call closed, future call only 'some funding may remain' (primary Jan 2026) - status must be re-checked before listing as open",
+   "name": "Interreg Central Baltic Programme (partner search + small projects)",
+   "relations": [
+    {
+     "id": "RES-023",
+     "rel": "EU Funding portal is the catalogue; Central Baltic is one concrete partner-first lane inside it for C21"
+    },
+    {
+     "id": "RES-107",
+     "rel": "NULA social ideekorje (no entity to join) vs Central Baltic (organisation + 20% own share): opposite ends of C21 ladder"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-31: organisation gate - lead partner must be in programme area, SMEs eligible only under coastal/CO2 objectives, private/hobby/pre-company ideas cannot lead; 20% co-financing + reimbursement reporting is real money/work before any grant; counter-angle evidence: Interreg admin burden + rule changes + >1yr approval in Slovak audit, small projects still mostly used by already-experienced organisations (IBSR mid-term evaluation Oct 2026) - partner search does not fix capacity. Programme period ends 2027, next call unconfirmed. Guard: honest-odds + who-can-apply + own-share fields in C21, never present as open money, never blocks C02.",
+   "score_1_5": 4,
+   "score_total": 70,
+   "source_url": "https://centralbaltic.eu/news/60-new-projects-approved-in-the-fifth-call/",
+   "sources": [
+    "https://centralbaltic.eu/news/60-new-projects-approved-in-the-fifth-call/",
+    "https://transport.ec.europa.eu/transport-modes/maritime/ship-financing-portal/interreg-central-baltic-sea-region-programme-2021-2027-call-5-small-projects_en",
+    "https://interreg-baltic.eu/mid-term-evaluation-executive-summary-2/",
+    "https://www.nku.gov.sk/web/nku-en/-/cross-border-cooperation-develops-regions-slovakia-again-facing-significant-delays"
+   ],
+   "status": "verified",
+   "url": "https://centralbaltic.eu/news/60-new-projects-approved-in-the-fifth-call/",
+   "why_cool": "Cross-border programme where the partner search is part of the product: outline a project idea, find partners in EE/LV/FI/Åland/SE before applying. Fifth call (decisions 27-28 Jan 2026, primary): 119 applications, 60 approved (50%), 41 regular + 19 small, ~EUR50.8M, 216 partners, Estonia led 20. Small projects capped ~EUR213,550 total, ERDF up to 80%."
+  },
+  {
+   "category": "EU prize / place-culture-local democracy lane",
+   "confidence": "med",
+   "effort": "S",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle8 rotation3",
+     "note": "Keep: concept strand + local-democracy category + small-municipality Boost. Advance now: verified 63 (use18+cool16+novel9+reuse9+alive8+evidence8-risk5) via EC primary + independent; prizes platform down until 3 Jan noted. Advance next: no card (63<75, C21 exists) - annual deadline watch + draft-from-passport. Risk+guard: prize odds/age gate/English form labelled, never a gate."
+    }
+   ],
+   "id": "RES-154",
+   "idee_use": "Advances C21/C03, never the door: dated prize lane on the passport for place/culture/local-democracy ideas (category fit, strand A/B age check, English application, deadline status-checked) and Boost lane when a small Estonian municipality is the partner; steal concept-strand + public-vote + accelerator-coaching shape for iDee rounds. iDee ideas stay posted regardless of prize outcome.",
+   "kind": "site",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "Free to apply via official platform (2026 deadline was 17 Mar 2026, primary EC; next edition unconfirmed at check); prizes EUR20,000/EUR5,000, Boost EUR30,000; application in English, own time is the cost",
+   "name": "New European Bauhaus Prizes + Boost for Small Municipalities",
+   "relations": [
+    {
+     "id": "RES-107",
+     "rel": "NULA incubator (feedback for all) vs NEB prize (few winners, visibility): C21 must label which lane gives feedback vs money vs fame"
+    },
+    {
+     "id": "RES-062",
+     "rel": "Rahvaalgatus local/national initiative lane beside NEB local-democracy category + Boost small municipalities"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-31: prize != funding for building - 13 winners from a Europe-wide pool, most applicants get nothing and no feedback guarantee stated; concept strand age-gated <=30 excludes older idea owners (Champions needs completed project with results); English-only detailed form is a writing burden (dysgraphia-relevant: iDee draft-from-passport help is the guard, never submit for poster without consent); deadline passed for 2026 and prizes platform was temporarily unavailable until 3 Jan at check, so next-edition dates are unproven. Guard: honest odds + strand/age/deadline fields, annual watch, never blocks C02.",
+   "score_1_5": 3,
+   "score_total": 63,
+   "source_url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/20-02-2026-applications-for-new-european-bauhaus-prizes-and-boost-2026-are-open_en",
+   "sources": [
+    "https://ec.europa.eu/regional_policy/whats-new/newsroom/20-02-2026-applications-for-new-european-bauhaus-prizes-and-boost-2026-are-open_en",
+    "https://prizes.new-european-bauhaus.europa.eu/about-prizes",
+    "https://www.wbdm.be/en/news/neb-prizes/"
+   ],
+   "status": "verified",
+   "url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/20-02-2026-applications-for-new-european-bauhaus-prizes-and-boost-2026-are-open_en",
+   "why_cool": "Annual EU prize that accepts concepts, not only companies: 2026 sixth edition, 13 winners up to EUR20,000 + 14 runners-up EUR5,000, four categories incl. Strengthening Local Democracy and Inclusion and Arts/Culture/Heritage; Strand A completed projects, Strand B Rising Stars concepts by age <=30. Boost: 20 small municipalities (<20,000 residents) x EUR30,000 for built-environment projects. 5,700+ applications / 94 winners since 2021 (primary EC)."
   }
  ],
  "north_star": "Portal catalogue where everyone posts their idea directly from our site; trust first, safety/amplification earned later.",
