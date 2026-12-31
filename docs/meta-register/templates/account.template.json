@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "teenus:kasutajanimi",
+  "service": "github|vercel|facebook|...",
+  "handle": "kasutajanimi",
+  "kind": "personal|org|team|group",
+  "display_name": "Konto nimi",
+  "url": "https://...",
+  "visibility": "public|private",
+  "owner": "person:owner",
+  "notes": "Mis see konto on, milleks kasutatakse.",
+  "identities": [
+    {
+      "email": "nimi [at] naide.ee",
+      "role": "primary|login|recovery|member",
+      "status": "kinnitatud|teadmata",
+      "visibility": "private",
+      "notes": "Sama email võib esineda mitmes konto-failis — koondaja teeb emaili vaate automaatselt."
+    }
+  ],
+  "members": [
+    {
+      "who": "person:owner|agent:...|teenus:kasutaja",
+      "role": "owner|admin|member",
+      "via_account": "teenus:kasutaja",
+      "notes": "Grupi/orgi liikmed ja adminid, igaüks oma emailiga identities all."
+    }
+  ],
+  "agents": [
+    {
+      "agent": "agent:nimi",
+      "role": "maintainer|reader",
+      "access": [
+        {
+          "type": "oauth|token|app|password-in-vault",
+          "scope": "millele ligipääs",
+          "granted": "2026-01-01",
+          "expires": "2026-04-01",
+          "renew_by": "2026-03-25",
+          "status": "aktiivne",
+          "notes": "AINULT metaandmed. Võtme/parooli väärtust siia kunagi ei kirjutata."
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "teenus:kasutaja/asja-nimi",
+      "name": "Leht või projekt",
+      "kind": "repo|vercel-project|page|group",
+      "url": "https://...",
+      "visibility": "public|private",
+      "updated": "2026-01-01",
+      "notes": ""
+    }
+  ],
+  "relations": [
+    {
+      "to": "teenus:teine-konto",
+      "type": "same-person|member-of|linked-login|hosts|mirrors",
+      "note": ""
+    }
+  ],
+  "updated": {
+    "at": "2026-01-01T00:00:00+02:00",
+    "by_agent": "agent:nimi",
+    "by_account": "teenus:kasutajanimi",
+    "note": "Kes, millise konto alt ja miks uuendas."
+  }
+}

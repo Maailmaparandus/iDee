@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "github:maailmaparandus",
+  "service": "github",
+  "handle": "Maailmaparandus",
+  "kind": "org",
+  "display_name": "GitHub organisatsioon — Maailmaparandus",
+  "url": "https://github.com/Maailmaparandus",
+  "visibility": "public",
+  "owner": "person:owner",
+  "notes": "Organisatsioon: liikmeid saab olla mitu, eri emailidega. Iga liige lisatakse members alla oma rolliga (owner/admin/member).",
+  "identities": [],
+  "members": [
+    {
+      "who": "person:owner",
+      "role": "owner",
+      "via_account": "github:jumalale",
+      "notes": "Teised liikmed lisada siia, igaüks oma emaili ja rolliga."
+    }
+  ],
+  "agents": [
+    {
+      "agent": "agent:startupideas-eesti",
+      "role": "maintainer",
+      "access": [
+        {
+          "type": "oauth-app",
+          "scope": "Muse GitHub App kaudu, Maailmaparandus/iDee nähtav",
+          "granted": "2026-12-28",
+          "expires": null,
+          "renew_by": null,
+          "status": "aktiivne",
+          "notes": "Poster-token portaali jaoks on eraldi kirje, kui see Verceli env-i pannakse."
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "github:maailmaparandus/idee",
+      "name": "Maailmaparandus/iDee",
+      "kind": "repo",
+      "url": "https://github.com/Maailmaparandus/iDee",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": "Startupideas / iDee avalik repo, infolehtede duplikaadid docs/ all."
+    },
+    {
+      "id": "github:maailmaparandus/demo-repository",
+      "name": "Maailmaparandus/demo-repository",
+      "kind": "repo",
+      "url": "https://github.com/Maailmaparandus/demo-repository",
+      "visibility": "private",
+      "updated": "2026-12-27",
+      "notes": "Privaatne demo-repo, nähtav ühenduse kaudu."
+    }
+  ],
+  "relations": [
+    {
+      "to": "github:jumalale",
+      "type": "owned-by-account",
+      "note": "Organisatsiooni omanik tegutseb Jumalale konto alt."
+    }
+  ],
+  "updated": {
+    "at": "2026-12-31T06:28:52+02:00",
+    "by_agent": "agent:startupideas-eesti",
+    "by_account": "github:jumalale",
+    "note": "Esimene täitmine omaniku kinnitusel 2026-12-31. Teadmata väljad on märgitud teadmata, mitte ära arvatud."
+  }
+}

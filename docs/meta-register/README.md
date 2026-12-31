@@ -1,0 +1,43 @@
+# Meta-register — kontode kataloog
+
+Üks privaatne git-repo, kus iga konto, email, grupp, liige ja agent on seotud
+üheks graafiks. Iga Muse/AI hooldab ainult oma konto faili ja märgib iga
+uuenduse juurde, kes ta on ja millise konto/emaili alt ta tegutses.
+
+## Struktuur
+
+- `accounts/teenus-kasutaja.json` — üks fail iga konto kohta (isiklik, org, team, grupp)
+- `agents/nimi.json` — üks fail iga Muse/AI kohta
+- `people/nimi.json` — isikud, kelle külge kontod seotakse
+- `templates/account.template.json` — konto-faili mall
+- `tools/build.py` — valideerija + koondaja
+- `public/` — avalik kataloogileht ja `catalogue.json` (emailid maskitud, privaatsed asjad ainult arvuna)
+- `private/` — täisvaade ja `graph.json` (ainult privaatsesse reposse, ei deployta)
+
+## Reeglid
+
+1. Uus konto või agent = üks uus fail. Midagi muud muuta ei ole vaja.
+2. Iga uuendus ütleb `updated` all: `by_agent`, `by_account`, aeg. Alati on selge,
+   kes lisas ja millise konto alt — ka siis, kui lisaja on teine AI.
+3. Sama email võib olla paljude kontode küljes: email kirjutatakse iga seotud
+   konto faili, koondaja ehitab emaili vaate (email → kõik kontod) automaatselt.
+4. Grupi/orgi/team'i liikmed ja adminid on konto failis `members` all rollidega;
+   koondaja teeb vastupidise vaate (isik/agent → kõik kohad ja rollid).
+5. Ligipääsudest ainult metaandmed: liik, ulatus, antud, aegub, uuenda enne,
+   staatus. Võtme/parooli väärtust ei kirjutata kunagi — valideerija lükkab
+   saladuse moodi välja tagasi.
+6. Teadmata väljad märgitakse teadmata, mitte ei arvata ära.
+7. Push käivitab valideerija ja koondaja (`.github/workflows/build.yml`).
+   API-kontroll leiab registreerimata GitHubi repod ja Verceli projektid.
+
+## Ehitamine
+
+```
+python3 tools/build.py
+```
+
+## Versioonid
+
+- v1 (2026-12-31) — start: GitHub Jumalale, GitHub Maailmaparandus, Vercel team
+  Eesti (31 projekti API-st), agent Startupideas Eesti, omanik. Avalik leht
+  https://idee-meta-register-eesti1.vercel.app/

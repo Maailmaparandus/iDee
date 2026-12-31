@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "agent:startupideas-eesti",
+  "kind": "agent",
+  "display_name": "Startupideas Eesti (Muse)",
+  "visibility": "public",
+  "owner": "person:owner",
+  "notes": "See Muse. Iga teine Muse/AI lisab oma faili agents/ alla ja märgib iga uuenduse juurde, millise konto ja emaili alt ta tegutses.",
+  "acts_via": [
+    "github:jumalale",
+    "github:maailmaparandus",
+    "vercel:eesti"
+  ],
+  "identities": [],
+  "relations": [
+    {
+      "to": "person:owner",
+      "type": "works-for",
+      "note": ""
+    }
+  ],
+  "updated": {
+    "at": "2026-12-31T06:28:52+02:00",
+    "by_agent": "agent:startupideas-eesti",
+    "by_account": "github:jumalale",
+    "note": "Esimene täitmine omaniku kinnitusel 2026-12-31. Teadmata väljad on märgitud teadmata, mitte ära arvatud."
+  }
+}

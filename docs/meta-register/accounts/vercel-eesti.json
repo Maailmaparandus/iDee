@@ -1,0 +1,354 @@
+{
+  "schema": 1,
+  "id": "vercel:eesti",
+  "service": "vercel",
+  "handle": "eesti1",
+  "kind": "team",
+  "display_name": "Vercel team — Eesti (eesti1)",
+  "url": "https://vercel.com/eesti1",
+  "visibility": "public",
+  "owner": "person:owner",
+  "notes": "Pro plan. Projektid loetud Verceli API-st 2026-12-31, URL-id kontrollitud (HTTP 200; ideas on SSO taga). Teised Verceli kontod lisanduvad igaüks oma failiga.",
+  "identities": [
+    {
+      "email": null,
+      "role": "team-owner-login",
+      "status": "teadmata — täita privaatses kihis",
+      "visibility": "private",
+      "notes": "Millise emailiga team loodud on, tuleb siia täpselt kirja panna."
+    }
+  ],
+  "members": [
+    {
+      "who": "person:owner",
+      "role": "owner",
+      "notes": "Verceli kasutajanimi jumalale (deploy creator, kontrollitud 2026-12-31). Teised team liikmed lisada siia rollidega.",
+      "via_account": "vercel:jumalale"
+    }
+  ],
+  "agents": [
+    {
+      "agent": "agent:startupideas-eesti",
+      "role": "maintainer",
+      "access": [
+        {
+          "type": "connector-oauth",
+          "scope": "Vercel connector, team Eesti projektid ja deployd",
+          "granted": "2026-12-27",
+          "expires": null,
+          "renew_by": null,
+          "status": "aktiivne",
+          "notes": ""
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "vercel:eesti/idee-leiud",
+      "name": "idee-leiud",
+      "kind": "vercel-project",
+      "url": "https://idee-leiud-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-loimed",
+      "name": "idee-loimed",
+      "kind": "vercel-project",
+      "url": "https://idee-loimed-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-fbi",
+      "name": "idee-fbi",
+      "kind": "vercel-project",
+      "url": "https://idee-fbi-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/soullove",
+      "name": "soullove",
+      "kind": "vercel-project",
+      "url": "https://soullove-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-teostamata",
+      "name": "idee-teostamata",
+      "kind": "vercel-project",
+      "url": "https://idee-teostamata-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-masinalaulud",
+      "name": "idee-masinalaulud",
+      "kind": "vercel-project",
+      "url": "https://idee-masinalaulud-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-uuringud",
+      "name": "idee-uuringud",
+      "kind": "vercel-project",
+      "url": "https://idee-uuringud-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-bush-ismid",
+      "name": "idee-bush-ismid",
+      "kind": "vercel-project",
+      "url": "https://idee-bush-ismid-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-kindad",
+      "name": "idee-kindad",
+      "kind": "vercel-project",
+      "url": "https://idee-kindad.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-portaal",
+      "name": "idee-portaal",
+      "kind": "vercel-project",
+      "url": "https://idee-portaal-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-sword",
+      "name": "idee-sword",
+      "kind": "vercel-project",
+      "url": "https://idee-sword-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-info",
+      "name": "idee-info",
+      "kind": "vercel-project",
+      "url": "https://idee-info-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-tagasiside",
+      "name": "idee-tagasiside",
+      "kind": "vercel-project",
+      "url": "https://idee-tagasiside-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-t450",
+      "name": "idee-t450",
+      "kind": "vercel-project",
+      "url": "https://idee-t450-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-bookmarkletid",
+      "name": "idee-bookmarkletid",
+      "kind": "vercel-project",
+      "url": "https://idee-bookmarkletid-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-koik",
+      "name": "idee-koik",
+      "kind": "vercel-project",
+      "url": "https://idee-koik-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-varavad-kasutus",
+      "name": "idee-varavad-kasutus",
+      "kind": "vercel-project",
+      "url": "https://idee-varavad-kasutus-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-varavad",
+      "name": "idee-varavad",
+      "kind": "vercel-project",
+      "url": "https://idee-varavad-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-tester",
+      "name": "idee-tester",
+      "kind": "vercel-project",
+      "url": "https://idee-tester-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-tere",
+      "name": "idee-tere",
+      "kind": "vercel-project",
+      "url": "https://idee-tere-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-registrid",
+      "name": "idee-registrid",
+      "kind": "vercel-project",
+      "url": "https://idee-registrid-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-pohikiri",
+      "name": "idee-pohikiri",
+      "kind": "vercel-project",
+      "url": "https://idee-pohikiri-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-ligipaas",
+      "name": "idee-ligipaas",
+      "kind": "vercel-project",
+      "url": "https://idee-ligipaas-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-juhtpaneel",
+      "name": "idee-juhtpaneel",
+      "kind": "vercel-project",
+      "url": "https://idee-juhtpaneel-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-endpointid",
+      "name": "idee-endpointid",
+      "kind": "vercel-project",
+      "url": "https://idee-endpointid-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-baasid",
+      "name": "idee-baasid",
+      "kind": "vercel-project",
+      "url": "https://idee-baasid-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-aadressid",
+      "name": "idee-aadressid",
+      "kind": "vercel-project",
+      "url": "https://idee-aadressid-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-zip-tests",
+      "name": "idee-zip-tests",
+      "kind": "vercel-project",
+      "url": "https://idee-zip-tests-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-28",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/ideas",
+      "name": "ideas",
+      "kind": "vercel-project",
+      "url": "https://ideas-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-27",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/king-ai2ai-koostoo",
+      "name": "king-ai2ai-koostoo",
+      "kind": "vercel-project",
+      "url": "https://king-ai2ai-koostoo.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-27",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/eestis-agent",
+      "name": "eestis-agent",
+      "kind": "vercel-project",
+      "url": "https://eestis-agent.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-27",
+      "notes": ""
+    },
+    {
+      "id": "vercel:eesti/idee-meta-register",
+      "name": "idee-meta-register",
+      "kind": "vercel-project",
+      "url": "https://idee-meta-register-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-31",
+      "notes": "See kataloogileht ise."
+    }
+  ],
+  "relations": [
+    {
+      "to": "github:jumalale",
+      "type": "linked-login",
+      "note": "GitHub ühendus Jumalale alt."
+    },
+    {
+      "to": "github:jumalale",
+      "type": "same-person",
+      "note": "Verceli kasutaja jumalale ja GitHub Jumalale on sama isiku kontod eri teenustes."
+    }
+  ],
+  "updated": {
+    "at": "2026-12-31T06:28:52+02:00",
+    "by_agent": "agent:startupideas-eesti",
+    "by_account": "github:jumalale",
+    "note": "Esimene täitmine omaniku kinnitusel 2026-12-31. Teadmata väljad on märgitud teadmata, mitte ära arvatud."
+  }
+}

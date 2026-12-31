@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "github:jumalale",
+  "service": "github",
+  "handle": "Jumalale",
+  "kind": "personal",
+  "display_name": "GitHub — Jumalale",
+  "url": "https://github.com/Jumalale",
+  "visibility": "public",
+  "owner": "person:owner",
+  "notes": "Omaniku isiklik GitHub konto. Muse ühendus on selle konto alt (OAuth, Jumalale).",
+  "identities": [
+    {
+      "email": "t***@gmail.com (täis aadress ainult privaatses repos)",
+      "role": "primary/commit-author",
+      "status": "kinnitatud GitHubi commitide autoriväljast 2026-12-31",
+      "visibility": "private",
+      "notes": "Sama email võib olla seotud teiste kontodega; iga seos kirjutatakse vastava konto faili."
+    }
+  ],
+  "members": [
+    {
+      "who": "person:owner",
+      "role": "owner",
+      "notes": "Isiklik konto, liikmeid ei ole."
+    }
+  ],
+  "agents": [
+    {
+      "agent": "agent:startupideas-eesti",
+      "role": "maintainer",
+      "access": [
+        {
+          "type": "oauth-app",
+          "scope": "Muse GitHub App, valitud repod",
+          "granted": "2026-12-27",
+          "expires": null,
+          "renew_by": null,
+          "status": "aktiivne, repo-valik osaline",
+          "notes": "Võtme väärtust registris ei hoita, ainult metaandmed."
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "github:jumalale/sword",
+      "name": "Jumalale/SWORD",
+      "kind": "repo",
+      "url": "https://github.com/Jumalale/SWORD",
+      "visibility": "public",
+      "updated": "2026-12-22",
+      "notes": "SWORD/BibleTime moodulid."
+    },
+    {
+      "id": "github:jumalale/bible",
+      "name": "Jumalale/Bible",
+      "kind": "repo",
+      "url": "https://github.com/Jumalale/Bible",
+      "visibility": "public",
+      "updated": "2026-12-14",
+      "notes": "Bible Projects."
+    },
+    {
+      "id": "github:jumalale/torah",
+      "name": "Jumalale/Torah",
+      "kind": "repo",
+      "url": "https://github.com/Jumalale/Torah",
+      "visibility": "public",
+      "updated": "2026-12-14",
+      "notes": "Toora."
+    },
+    {
+      "id": "github:jumalale/ideas",
+      "name": "Jumalale/iDeas",
+      "kind": "repo",
+      "url": "https://github.com/Jumalale/iDeas",
+      "visibility": "private",
+      "updated": null,
+      "notes": "Privaatne arendus-repo. Avalikul lehel ainult arv, mitte detailid."
+    },
+    {
+      "id": "github:jumalale/meta-register",
+      "name": "meta-register (see register)",
+      "kind": "repo",
+      "url": null,
+      "visibility": "private",
+      "updated": "2026-12-31",
+      "notes": "Privaatne meta-register repo luuakse stardi osana; URL täidetakse pärast loomist."
+    }
+  ],
+  "relations": [
+    {
+      "to": "github:maailmaparandus",
+      "type": "owner-of-org",
+      "note": "Omanik on organisatsiooni Maailmaparandus omanik."
+    },
+    {
+      "to": "vercel:eesti",
+      "type": "linked-login",
+      "note": "Verceli team Eesti on GitHubiga seotud Jumalale alt (kontrollitud 2026-12-27)."
+    }
+  ],
+  "updated": {
+    "at": "2026-12-31T06:28:52+02:00",
+    "by_agent": "agent:startupideas-eesti",
+    "by_account": "github:jumalale",
+    "note": "Esimene täitmine omaniku kinnitusel 2026-12-31. Teadmata väljad on märgitud teadmata, mitte ära arvatud."
+  }
+}
