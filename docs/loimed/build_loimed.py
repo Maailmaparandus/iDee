@@ -9,7 +9,7 @@ import html, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STATE = json.loads((ROOT/"data/thread-watch-state.json").read_text())
 DOC33 = (ROOT.parent/"goals/startupideas-idee-catalogue-build/files/33-loimevalve-15min-markmed.md").read_text()
-VERSION, UPDATES = 9, 13
+VERSION, UPDATES = 9, 14
 
 # name -> purpose, pages[(label,url)], docs, raw, withheld, click
 M = {
@@ -84,6 +84,12 @@ M = {
 "Tasuta ekraanisalvesti Windowsile ilma prooviversioonita": ("Windowsi ekraanisalvesti nagu Simple Screen Recorder: tasuta, lihtne, kerge, heliga, ilma trialita, vesimärgita ja kontota; OBS ei ole lihtne ega kerge tööriist (omaniku parandus 2026-12-30). Lihtsaim tee on Windowsi enda oma: Win + Shift + R, tõmba kast ala ümber, mikrofon ja arvuti heli sisse, Start ja Stop; video läheb kausta C:\\Users\\margu\\Videos\\Screen Recordings\\ (eesti Windowsis Ekraanisalvestised). Omaniku arvutis Downloads kaustas on ShareX portable v22.5.0 (ShareX-22.5.0-portable-x64.zip, 221,8 MB, lahti pakitud, ShareX.exe olemas; allalaadimine väljakirjutatult: https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-portable-x64.zip ) — aga salvestamisel andis ShareX vea HRESULT 0x80004005 E_FAIL, seega sellel arvutil mitte usaldusväärselt töötav. Varuks on vokoscreenNG 4.11.0 installer samas Downloads kaustas (vokoscreenNG-4.11.0-win64 (1).exe, 126 MB; ametlik leht väljakirjutatult: https://linuxecke.volkoh.de/vokoscreen/vokoscreen-download.html ), programm töötab ja aken on olemas, võib olla teiste akende taga — Alt + Tab toob ette. URL-id kirjutatakse alati täielikult välja, mitte ainult linkkaardina, ja kausta täistee öeldakse välja. Aus piir: Muse ei näe Windowsi Event Viewer logisid ega saa akent ette tuua; Computer use valikut rakenduses pole. Omaniku testsalvestuse kinnitus on veel puudu — kas Win + Shift + R või vokoscreenNG salvestus heliga lõpuni õnnestus, pole kinnitatud.",
  [("ShareX portable v22.5.0 zip","https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-portable-x64.zip"),("vokoscreenNG ametlik allalaadimisleht","https://linuxecke.volkoh.de/vokoscreen/vokoscreen-download.html"),("Lõimede indeks","https://idee-loimed-eesti1.vercel.app/")],
  "lõim ise; failid omaniku Windowsis C:\\Users\\margu\\Downloads\\ (ShareX portable v22.5.0 + vokoscreenNG 4.11.0)","kokkuvõte sellel kaardil, URL-id täielikult väljakirjutatult","—","Testsalvestus heliga + kinnitus lõimes (Win + Shift + R või vokoscreenNG Alt + Tab aken)"),
+"Meta-register kontode kataloog": ("Meta-register: uks privaatne git-kataloog koigist kontodest, e-postidest, gruppidest, liikmetest ja agentidest graafina; iga konto/agent oma JSON-fail, iga uuendus by_agent + by_account, sama e-post voib siduda mitu kontot, ligipaas ainult metaandmetena ilma vaartusteta. v2: 7 olemit ja 55 asja, kogumid varavad+MCP+Euroopa registrid ja registrid+loimed, intuitiivne lisamine lehel taida-kopeeri vormiga voi uks kask tools/add.py; JSON eelvaade parandatud ja brauseris toendatud 2026-12-31 07:14.",
+ [("Meta-register v2","https://idee-meta-register-eesti1.vercel.app/"),("Meta-register v1","https://idee-meta-register-eesti1.vercel.app/vana-v1.html"),("GitHub koopia","https://github.com/Maailmaparandus/iDee/tree/main/docs/meta-register")],
+ "workspace/meta-register (tools/build.py validaator+agregaator, tools/add.py, public/ + private/ kihid), Drive Startupideas-mirror meta-register-v2.zip, GitHub docs/meta-register/",
+ "avalik kiht lehel, e-postid maskeeritud, privaatsed asjad ainult arvuna",
+ "privaatne kiht ja terved e-postid ei lahe avalikule lehele; saladuste vaartusi ei avaldata kunagi, ainult ligipaasu metaandmed",
+ "Privaatne repo Maailmaparandus/meta-register loomine (loimes, URL valjakirjutatult)"),
 }
 
 threads = STATE["threads"]
