@@ -276,7 +276,7 @@ const now=new Date().toISOString();
 if(k==='account'){o={schema:1,id:a+':'+slug(b),service:a,handle:b,kind:'personal',display_name:c||b,url:null,visibility:'public',owner:'person:owner',notes:'',identities:[],members:[],agents:[],items:[],relations:[],updated:{at:now,by_agent:'agent:MINU-NIMI',by_account:a+':'+slug(b),note:''}};f='accounts/'+a+'-'+slug(b)+'.json'}
 else if(k==='item'){o={id:a+'/'+slug(b),name:b,kind:'page',url:c||null,visibility:'public',updated:now.slice(0,10),notes:''};f='lisa see rida konto '+a+' faili items alla'}
 else{o={schema:1,id:'agent:'+slug(a),kind:'agent',display_name:b||a,visibility:'public',owner:'person:owner',notes:'',acts_via:[],identities:[],relations:[],updated:{at:now,by_agent:'agent:'+slug(a),by_account:'teenus:kasutaja',note:''}};f='agents/'+slug(a)+'.json'}
-document.getElementById('addout').textContent=f+'\n'+JSON.stringify(o,null,2)}
+document.getElementById('addout').textContent=f+String.fromCharCode(10)+JSON.stringify(o,null,2)}
 function copyAdd(){navigator.clipboard.writeText(document.getElementById('addout').textContent)}
 genAdd();
 </script>
