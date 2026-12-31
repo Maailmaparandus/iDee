@@ -44,3 +44,14 @@ python3 tools/build.py
 - v2 (2026-12-31) — kogumid: väravad/MCP/Euroopa registrid ja registrid+lõimed
   (collections/), intuitiivne lisamine tools/add.py ühe käsuga ja lehel
   täida-kopeeri vormiga. v1 jääb vana-v1.html alla.
+8. Igal asjal võib olla `mirrors` väli: millistel kontodel (mõlemad GitHubid,
+   Drive, Vercel, ...) selle koopiad on, igaühe URL ja liik. Avalikul lehel
+   privaatse konto (nt Drive) peegli linki ei näidata, ainult konto ja liik.
+   Lisamine: `python3 tools/add.py mirror vercel:eesti idee-meta-register github:maailmaparandus https://... duplikaat`
+9. Repo on teisaldatav: privaatse repo saab hiljem ümber tõsta teise omaniku/orgi
+   alla (GitHub transfer või clone + push uude kohta), ajalugu ja failid jäävad
+   samaks; registris uuendatakse ainult konto URL ja tokenite ulatus.
+
+- v3 (2026-12-31) — Mirrors väli asjade juures, Google Drive konto olemina
+  (privaatne, avalikul lehel ainult nimi ja arv), peeglid meta-registril ja
+  lõimede indeksil. v2 jääb vana-v2.html alla.

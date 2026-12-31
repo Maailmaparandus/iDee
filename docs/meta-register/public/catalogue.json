@@ -1,6 +1,6 @@
 {
-  "version": "v2",
-  "generated": "2026-12-31T04:52:11.199536+00:00",
+  "version": "v3",
+  "generated": "2026-12-31T05:52:28.178391+00:00",
   "accounts": [
     {
       "id": "github:jumalale",
@@ -59,6 +59,15 @@
       "items_private_count": 1
     },
     {
+      "id": "google-drive:startupideas-mirror",
+      "service": "google-drive",
+      "kind": "folder",
+      "display_name": "Google Drive — Startupideas-mirror",
+      "url": "https://drive.google.com/drive/folders/1ouHT3bwsOMViRKqkuFQTbDHv1zYiqlsg",
+      "items_public": [],
+      "items_private_count": 2
+    },
+    {
       "id": "vercel:eesti",
       "service": "vercel",
       "kind": "team",
@@ -81,7 +90,19 @@
           "url": "https://idee-loimed-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-31",
-          "notes": ""
+          "notes": "",
+          "mirrors": [
+            {
+              "account": "github:maailmaparandus",
+              "url": "https://github.com/Maailmaparandus/iDee/tree/main/docs/loimed",
+              "kind": "duplikaat"
+            },
+            {
+              "account": "google-drive:startupideas-mirror",
+              "url": "https://drive.google.com/file/d/1li1ZG3Y2jFE9108tCG8euS4TkVhEpF5t/view?usp=drivesdk",
+              "kind": "koopia"
+            }
+          ]
         },
         {
           "id": "vercel:eesti/idee-fbi",
@@ -351,7 +372,19 @@
           "url": "https://idee-meta-register-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-31",
-          "notes": "See kataloogileht ise."
+          "notes": "See kataloogileht ise.",
+          "mirrors": [
+            {
+              "account": "github:maailmaparandus",
+              "url": "https://github.com/Maailmaparandus/iDee/tree/main/docs/meta-register",
+              "kind": "avalik duplikaat, emailid maskitud"
+            },
+            {
+              "account": "google-drive:startupideas-mirror",
+              "url": "https://drive.google.com/file/d/1UvBGiUCCezS7Y8YhlbwtYjSMAJSc5Ae_/view?usp=drivesdk",
+              "kind": "täiskomplekt privaatse kihiga (zip)"
+            }
+          ]
         }
       ],
       "items_private_count": 0
@@ -363,6 +396,7 @@
       "person:owner"
     ],
     "(teadmata)": [
+      "google-drive:startupideas-mirror",
       "vercel:eesti"
     ],
     "e***@startupideas.ee": [

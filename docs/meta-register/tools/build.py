@@ -14,8 +14,8 @@ import json, os, re, sys, html, datetime
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSION = "v2"
-UPDATES = 2
+VERSION = "v3"
+UPDATES = 3
 SECRET_KEYS = {"token", "password", "secret", "api_key", "apikey", "private_key", "value"}
 
 def load_all():
@@ -118,6 +118,24 @@ document.querySelectorAll('[data-search]').forEach(el=>{const ok=(!q||el.dataset
 
 def esc(x): return html.escape(str(x or ""))
 
+
+def mirrors_html(item, by_id, public):
+    ms = item.get("mirrors", [])
+    if not ms:
+        return ""
+    parts = []
+    for m in ms:
+        acc = by_id.get(m.get("account"), {})
+        name = acc.get("display_name", m.get("account", ""))
+        kind = m.get("kind", "")
+        if public and acc.get("visibility") == "private":
+            parts.append(f"{esc(name)} ({esc(kind)}, link privaatses kihis)")
+        elif m.get("url"):
+            parts.append(f"<a href='{esc(m['url'])}'>{esc(name)}</a> ({esc(kind)})")
+        else:
+            parts.append(f"{esc(name)} ({esc(kind)})")
+    return "<br><span class='muted'>Peeglid / Mirrors: " + " · ".join(parts) + "</span>"
+
 def render(entities, graph, public):
     by_id, email_index, member_index, agent_index, items = graph
     accounts = [e for e in entities if e["_file"].startswith("accounts/")]
@@ -145,10 +163,16 @@ def render(entities, graph, public):
         svc = a.get("service", "")
         search = (a["display_name"] + " " + a["id"] + " " + " ".join(i["name"] for i in a.get("items", []))).lower()
         out.append(f"<section class='card' data-svc='{esc(svc)}' data-search='{esc(search)}'>")
-        url = f" — <a href='{esc(a['url'])}'>{esc(a['url'])}</a>" if a.get("url") else ""
+        priv_acc = public and a.get("visibility") == "private"
+        url = f" — <a href='{esc(a['url'])}'>{esc(a['url'])}</a>" if a.get("url") and not priv_acc else ""
         out.append(f"<h2>{esc(a['display_name'])}</h2><span class='tag'>{esc(svc)}</span><span class='tag'>{esc(a.get('kind'))}</span>"
-                   f"<code>{esc(a['id'])}</code>{url}")
+                   + ("<span class='tag priv'>privaatne konto</span>" if priv_acc else "")
+                   + f"<code>{esc(a['id'])}</code>{url}")
         if a.get("notes"): out.append(f"<p>{esc(a['notes'])}</p>")
+        if priv_acc:
+            out.append(f"<p class='muted'>Asju sellel kontol: {len(a.get('items', []))} (detailid ja lingid ainult privaatses kihis). "
+                       f"Peeglina nähtav teiste asjade juures.</p></section>")
+            continue
         # identiteedid
         if a.get("identities"):
             out.append("<h3>Emailid / sisselogimised</h3><ul>")
@@ -189,7 +213,8 @@ def render(entities, graph, public):
             out.append(f"<li>{link} <span class='tag'>{esc(i.get('kind'))}</span>"
                        + ("<span class='tag priv'>privaatne</span>" if i.get("visibility") == "private" else "")
                        + (f" <span class='muted'>uuendatud {esc(i['updated'])}</span>" if i.get("updated") else "")
-                       + (f"<br><span class='muted'>{esc(i['notes'])}</span>" if i.get("notes") else "") + "</li>")
+                       + (f"<br><span class='muted'>{esc(i['notes'])}</span>" if i.get("notes") else "")
+                       + mirrors_html(i, by_id, public) + "</li>")
         out.append("</ul></details>")
         if a.get("relations"):
             out.append("<h3>Seosed</h3><ul>")
@@ -212,7 +237,8 @@ def render(entities, graph, public):
         for i in c.get("items", []):
             link = f"<a href='{esc(i['url'])}'>{esc(i['name'])}</a>" if i.get("url") else esc(i["name"])
             out.append(f"<li>{link} <span class='tag'>{esc(i.get('kind'))}</span>"
-                       + (f"<br><span class='muted'>{esc(i['notes'])}</span>" if i.get("notes") else "") + "</li>")
+                       + (f"<br><span class='muted'>{esc(i['notes'])}</span>" if i.get("notes") else "")
+                       + mirrors_html(i, by_id, public) + "</li>")
         out.append("</ul>")
         u = c.get("updated", {})
         out.append(f"<p class='muted'>Viimati uuendas {esc(by_id.get(u.get('by_agent'),{}).get('display_name', u.get('by_agent')))} "
@@ -304,7 +330,7 @@ genAdd();
 }</pre></details></section>""")
     out.append("</div></div>")
     out.append(f"</main><footer>Meta-register {VERSION} · versioonid: {VERSION} (see leht) · "
-               f"versioonid: <a href='vana-v1.html'>v1</a> ja v2 (see leht) · allikas: privaatne git-repo, iga konto oma failiga · avalik kiht ilma emailide ja saladusteta · "
+               f"versioonid: <a href='vana-v1.html'>v1</a> · <a href='vana-v2.html'>v2</a> · v3 (see leht) · allikas: privaatne git-repo, iga konto oma failiga · avalik kiht ilma emailide ja saladusteta · "
                f"ehitatud {datetime.datetime.now().strftime('%Y-%m-%d %H:%M')} koondajaga tools/build.py</footer>"
                f"<script>{JS}</script></body></html>")
     return "\n".join(out)

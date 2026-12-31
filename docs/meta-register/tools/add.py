@@ -3,10 +3,11 @@
 
   python3 tools/add.py account vercel teine "Vercel — teine konto" https://vercel.com/teine team
   python3 tools/add.py item vercel:eesti "Uus leht" https://uus.vercel.app/ page
-  python3 tools/add.py email github:jumalale nimi@naide.ee login
+  python3 tools/add.py email github:jumalale nimi [at] naide.ee login
   python3 tools/add.py member github:maailmaparandus person:owner admin
   python3 tools/add.py agent uus-Muse "Uus Muse"
   python3 tools/add.py collection "Uus kogum" "Kirjeldus"
+  python3 tools/add.py mirror vercel:eesti idee-meta-register github:maailmaparandus https://github.com/... duplikaat
 
 Kes lisab: keskkonnamuutujad META_AGENT ja META_ACCOUNT, vaikimisi
 agent:startupideas-eesti / github:jumalale. Iga lisamine paneb updated
@@ -85,7 +86,7 @@ def main(argv):
                     "identities": [], "members": [], "agents": [], "items": [], "relations": [],
                     "updated": stamp("Uus kogum lisatud add.py-ga.")})
         print(f"Lisatud kogum {eid}")
-    elif cmd in ("item", "email", "member"):
+    elif cmd in ("item", "email", "member", "mirror"):
         target = args[0]
         path = find_file(target)
         if not path:
@@ -107,6 +108,15 @@ def main(argv):
             e.setdefault("identities", []).append(
                 {"email": email, "role": role, "status": "kinnitatud", "visibility": "private", "notes": ""})
             print(f"Lisatud email {target} külge ({role}). Täis aadress jääb privaatsesse kihti.")
+        elif cmd == "mirror":
+            item_ref, account, url, kind = (args[1:] + ["", "", "", "duplikaat"])[:4]
+            it = next((i for i in e.get("items", []) if i.get("id") == item_ref or i.get("name") == item_ref), None)
+            if not it:
+                print(f"Ei leia asja {item_ref} olemi {target} all"); return 1
+            if any(m.get("account") == account and m.get("url") == url for m in it.get("mirrors", [])):
+                print("Peegel juba olemas"); return 0
+            it.setdefault("mirrors", []).append({"account": account, "url": url, "kind": kind})
+            print(f"Lisatud peegel: {it['name']} -> {account}")
         else:
             who, role = (args[1:] + ["", "member"])[:2]
             if any(m.get("who") == who for m in e.get("members", [])):

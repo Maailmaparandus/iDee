@@ -60,7 +60,19 @@
       "url": "https://idee-loimed-eesti1.vercel.app/",
       "visibility": "public",
       "updated": "2026-12-31",
-      "notes": ""
+      "notes": "",
+      "mirrors": [
+        {
+          "account": "github:maailmaparandus",
+          "url": "https://github.com/Maailmaparandus/iDee/tree/main/docs/loimed",
+          "kind": "duplikaat"
+        },
+        {
+          "account": "google-drive:startupideas-mirror",
+          "url": null,
+          "kind": "koopia"
+        }
+      ]
     },
     {
       "id": "vercel:eesti/idee-fbi",
@@ -330,7 +342,19 @@
       "url": "https://idee-meta-register-eesti1.vercel.app/",
       "visibility": "public",
       "updated": "2026-12-31",
-      "notes": "See kataloogileht ise."
+      "notes": "See kataloogileht ise.",
+      "mirrors": [
+        {
+          "account": "github:maailmaparandus",
+          "url": "https://github.com/Maailmaparandus/iDee/tree/main/docs/meta-register",
+          "kind": "avalik duplikaat, emailid maskitud"
+        },
+        {
+          "account": "google-drive:startupideas-mirror",
+          "url": null,
+          "kind": "täiskomplekt privaatse kihiga (zip)"
+        }
+      ]
     }
   ],
   "relations": [
@@ -346,9 +370,9 @@
     }
   ],
   "updated": {
-    "at": "2026-12-31T06:28:52+02:00",
+    "at": "2026-12-31T07:51:47+02:00",
     "by_agent": "agent:startupideas-eesti",
     "by_account": "github:jumalale",
-    "note": "Esimene täitmine omaniku kinnitusel 2026-12-31. Teadmata väljad on märgitud teadmata, mitte ära arvatud."
+    "note": "Omanik: iga lehe/asja juurde Mirrors väli, millistel kontodel koopiad on (mõlemad GitHubid, Drive, Vercel)."
   }
 }

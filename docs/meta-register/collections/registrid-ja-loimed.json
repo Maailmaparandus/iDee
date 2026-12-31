@@ -17,7 +17,19 @@
       "url": "https://idee-loimed-eesti1.vercel.app/",
       "visibility": "public",
       "updated": "2026-12-31",
-      "notes": "Kõik lõimed kaartidena, kust midagi üles leida."
+      "notes": "Kõik lõimed kaartidena, kust midagi üles leida.",
+      "mirrors": [
+        {
+          "account": "github:maailmaparandus",
+          "url": "https://github.com/Maailmaparandus/iDee/tree/main/docs/loimed",
+          "kind": "duplikaat"
+        },
+        {
+          "account": "google-drive:startupideas-mirror",
+          "url": null,
+          "kind": "koopia"
+        }
+      ]
     },
     {
       "id": "collection:registrid/leiud",
@@ -91,9 +103,9 @@
     }
   ],
   "updated": {
-    "at": "2026-12-31T06:51:39+02:00",
+    "at": "2026-12-31T07:51:47+02:00",
     "by_agent": "agent:startupideas-eesti",
-    "by_account": "vercel:eesti",
-    "note": "Omanik: väravate ja registrite lehed ning muud leitavad ka meta-registrisse, lõimedega koos edasi."
+    "by_account": "github:jumalale",
+    "note": "Omanik: iga lehe/asja juurde Mirrors väli, millistel kontodel koopiad on (mõlemad GitHubid, Drive, Vercel)."
   }
 }
