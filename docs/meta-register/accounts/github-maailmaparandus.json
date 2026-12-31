@@ -53,6 +53,27 @@
       "visibility": "private",
       "updated": "2026-12-27",
       "notes": "Privaatne demo-repo, nähtav ühenduse kaudu."
+    },
+    {
+      "id": "github:maailmaparandus/eraregister",
+      "name": "Maailmaparandus/eraregister",
+      "kind": "repo",
+      "url": "https://github.com/Maailmaparandus/eraregister",
+      "visibility": "private",
+      "updated": "2026-12-31",
+      "notes": "Meta-registri privaatne kodu. Iga konto Muse uuendab siin oma faili.",
+      "mirrors": [
+        {
+          "account": "vercel:eesti",
+          "url": "https://idee-meta-register-eesti1.vercel.app/",
+          "kind": "avalik kataloogileht"
+        },
+        {
+          "account": "google-drive:startupideas-mirror",
+          "url": null,
+          "kind": "zip varukoopia"
+        }
+      ]
     }
   ],
   "relations": [
@@ -63,9 +84,9 @@
     }
   ],
   "updated": {
-    "at": "2026-12-31T06:28:52+02:00",
+    "at": "2026-12-31T07:55:32+02:00",
     "by_agent": "agent:startupideas-eesti",
-    "by_account": "github:jumalale",
-    "note": "Esimene täitmine omaniku kinnitusel 2026-12-31. Teadmata väljad on märgitud teadmata, mitte ära arvatud."
+    "by_account": "github:maailmaparandus",
+    "note": "Omanik lõi privaatse repo Maailmaparandus/eraregister; täiskomplekt lükatakse sinna."
   }
 }

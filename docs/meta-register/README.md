@@ -55,3 +55,8 @@ python3 tools/build.py
 - v3 (2026-12-31) — Mirrors väli asjade juures, Google Drive konto olemina
   (privaatne, avalikul lehel ainult nimi ja arv), peeglid meta-registril ja
   lõimede indeksil. v2 jääb vana-v2.html alla.
+
+Kodu: privaatne repo https://github.com/Maailmaparandus/eraregister
+(omanik lõi 2026-12-31). Avalik duplikaat Maailmaparandus/iDee
+docs/meta-register/ emailidega maskitult, leht
+https://idee-meta-register-eesti1.vercel.app/

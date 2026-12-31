@@ -81,12 +81,24 @@
     },
     {
       "id": "github:jumalale/meta-register",
-      "name": "meta-register (see register)",
+      "name": "Maailmaparandus/eraregister (meta-register kodu)",
       "kind": "repo",
-      "url": null,
+      "url": "https://github.com/Maailmaparandus/eraregister",
       "visibility": "private",
       "updated": "2026-12-31",
-      "notes": "Privaatne meta-register repo luuakse stardi osana; URL täidetakse pärast loomist."
+      "notes": "Privaatne repo, omanik lõi 2026-12-31. Täiskomplekt koos privaatse kihiga elab siin; hiljem teisaldatav.",
+      "mirrors": [
+        {
+          "account": "github:maailmaparandus",
+          "url": "https://github.com/Maailmaparandus/iDee/tree/main/docs/meta-register",
+          "kind": "avalik duplikaat, emailid maskitud"
+        },
+        {
+          "account": "vercel:eesti",
+          "url": "https://idee-meta-register-eesti1.vercel.app/",
+          "kind": "avalik kataloogileht"
+        }
+      ]
     }
   ],
   "relations": [
@@ -102,9 +114,9 @@
     }
   ],
   "updated": {
-    "at": "2026-12-31T06:28:52+02:00",
+    "at": "2026-12-31T07:55:32+02:00",
     "by_agent": "agent:startupideas-eesti",
-    "by_account": "github:jumalale",
-    "note": "Esimene täitmine omaniku kinnitusel 2026-12-31. Teadmata väljad on märgitud teadmata, mitte ära arvatud."
+    "by_account": "github:maailmaparandus",
+    "note": "Omanik lõi privaatse repo Maailmaparandus/eraregister; täiskomplekt lükatakse sinna."
   }
 }
