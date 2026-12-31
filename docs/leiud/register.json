@@ -4773,6 +4773,11 @@
      "at": "2026-12-29",
      "by": "hourly scout angle7 rotation2",
      "note": "Keep: no-account cross-platform proof fits trust-first. Advance now: verified primary docs licence AGPL + independent, score_total 66 (use18+cool16+novel12+reuse9+alive8+evidence8-risk5), effort M no card. Advance next: paste-fingerprint verify spike inside C08 if nerd demand. Risk+guard: PGP friction + proxy trust; optional labelled rung."
+    },
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle7 rotation3",
+     "note": "Keep: bidirectional no-account proof. Advance now: relations to RES-150 IndieAuth (domain version, lower friction - order C08 rungs domain before PGP) and RES-151 stamp aggregation (proof = one signal, not a score); score_total 66 unchanged, last_verified stays 2026-12-29 (not re-fetched this run). Advance next: C08 ladder table lists claim rungs receipt<domain<PGP<passkey<person with exactly-what-was-proven labels. Risk+guard: PGP friction + proof!=person; nerd rung, never gate/rank."
     }
    ],
    "id": "RES-106",
@@ -4789,6 +4794,14 @@
     {
      "id": "RES-105",
      "rel": "Keyoxide proof could be evidence inside an Open Badge achievement"
+    },
+    {
+     "id": "RES-150",
+     "rel": "IndieAuth rel=me is the no-PGP sibling of Keyoxide bidirectional proofs - offer domain claim before PGP claim in C08 ladder"
+    },
+    {
+     "id": "RES-151",
+     "rel": "a Keyoxide proof is one stamp-shaped signal; never a humanity score alone"
     }
    ],
    "risk_counter": "COUNTER 2026-12-29: OpenPGP key handling excludes ordinary users (lose private key = lose identity, docs say so), proof proves account-holding not person/quality, some services need proxy verification (trust shift), small single-maintainer/foundation project, impostor value only if viewers actually check. Guard: nerd rung only, label exactly what was proven + checked date, re-verify periodically, never gate or rank by it alone.",
@@ -6628,6 +6641,144 @@
    "status": "verified",
    "url": "https://indexnow.org",
    "why_cool": "Free open ping protocol (primary: CC BY-SA terms, support from Microsoft Bing, Naver, Seznam.cz, Yandex, Yep): host one key .txt file, POST changed URLs (up to 10,000 per request independent), one submission is shared to all participants - a new idea page announces itself in seconds instead of waiting days-weeks for crawl."
+  },
+  {
+   "category": "identity/trust media provenance",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle7 rotation3",
+     "note": "Keep: signed in-file provenance is the media twin of badge-as-upgrade. Advance now: verified primary+licence+aliveness+independent, score_total 73 (use21+cool16+novel11+reuse12+alive9+evidence9-risk5), effort M. Advance next: no card (73<75), read-only provenance display folds into C03/C13 media slice when a credentialed upload exists. Risk+guard: trust-list cert cost + platform stripping + provenance!=truth; display only, absence neutral, never blocks C02."
+    }
+   ],
+   "id": "RES-149",
+   "idee_use": "Advances C03/C13 media Art-iFacts: when a poster uploads an image/video that already carries Content Credentials, iDee reads and displays the provenance statement beside the passport (signer, tool, AI/edit assertions, checked date) as an earned trust layer; absence proves nothing and never blocks C02 posting.",
+   "kind": "code",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "c2pa crate dual MIT OR Apache-2.0 (primary README licence section, LICENSE-MIT/LICENSE-APACHE in repo); reading/validating is free. Signing so validators trust it needs a certificate chaining to the C2PA Trust List - independent Apr 2026 analysis puts certs around $289/yr with no free tier, so iDee reads first and does not promise trusted signing.",
+   "name": "C2PA Content Credentials (signed media provenance, c2pa-rs)",
+   "relations": [
+    {
+     "id": "RES-105",
+     "rel": "Open Badge signs a claim about a person/achievement; C2PA signs a claim inside a media file - both portable, both prove issuer not truth"
+    },
+    {
+     "id": "RES-067",
+     "rel": "SWHID proves code bytes survived; C2PA proves media history chain - Art-iFact provenance pair"
+    },
+    {
+     "id": "RES-072",
+     "rel": "IIIF manifest describes a media Art-iFact for viewers; C2PA manifest travels inside the file itself"
+    }
+   ],
+   "risk_counter": "COUNTER: provenance is not truth - a valid manifest proves the file history is untampered and signed by a trust-list signer, not that content is factual, and unsigned AI content is invisible to it; platforms routinely strip manifests on re-encode/upload (independent Apr 2026 testing: most social platforms stripped, 2025 8-platform video test preserved none), so absence must never read as suspicious; embedded identity/geolocation metadata is publicly readable and cannot be recalled from copies; beta 0.x with breaking release trains roughly every two months and Rust 1.96+ MSRV. Guard: read-only display lane, label exactly what was signed and by whom, strip/never republish sensitive assertions beyond poster consent, pin crate version, passport JSON stays canonical, never a gate.",
+   "score_1_5": 4,
+   "score_total": 73,
+   "source_url": "https://github.com/contentauth/c2pa-rs",
+   "sources": [
+    "https://github.com/contentauth/c2pa-rs",
+    "https://aiinforemover.com/blog/c2pa-rs",
+    "https://afip.org/research/content-credentials-analysis/"
+   ],
+   "status": "verified",
+   "url": "https://github.com/contentauth/c2pa-rs",
+   "why_cool": "A media file carries its own signed provenance manifest (who/what made it, AI involvement, edits) that any conforming tool can validate offline: primary repo contentauth/c2pa-rs, 2,071 commits, 589 releases, not archived, create/sign/embed/parse/validate manifests plus CAWG identity assertions; independent Nov 2026 write-up confirms c2pa crate 0.92.2, dual MIT/Apache-2.0, still beta."
+  },
+  {
+   "category": "identity/trust account linking",
+   "confidence": "med",
+   "effort": "M",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle7 rotation3",
+     "note": "Keep: domain-as-login fits entity/passport model, no central account. Advance now: inbox score_total 70 (use23+cool15+novel10+reuse13+alive7+evidence7-risk5), primary+independent fetched, spec licence owed so not verified. Advance next: read spec licence + test indielogin.com flow on a test domain inside C08. Risk+guard: domain gate excludes ordinary posters + deprecated provider confusion; optional rung only, never blocks C02."
+    }
+   ],
+   "id": "RES-150",
+   "idee_use": "Advances C08/C02 claim rung for site owners: a poster who has a homepage can claim their iDee passport by signing in as their domain (or rel=me bidirectional proof), shown as domain-claimed statement with checked date; anonymous and normal-account posting stay untouched, domain is an upgrade never a gate.",
+   "kind": "tool",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "Protocol/spec free to implement (primary IndieWeb page; spec licence text not yet read primary - owed before verified); implementations vary (WordPress plugin, indielogin.com hosted, selfauth single PHP file). No fees found; hosted endpoints are third-party trust.",
+   "name": "IndieAuth (sign in with your own domain, rel=me)",
+   "relations": [
+    {
+     "id": "RES-106",
+     "rel": "Keyoxide proves accounts point at a PGP key; IndieAuth/rel=me proves accounts point at a domain - same bidirectional shape, domain version needs no PGP"
+    },
+    {
+     "id": "RES-081",
+     "rel": "Webmention and IndieAuth are the IndieWeb pair: responses and sign-in both anchored on own domain"
+    },
+    {
+     "id": "RES-058",
+     "rel": "passkey = device claim, IndieAuth = domain claim, Smart-ID = person claim: label rungs honestly"
+    }
+   ],
+   "risk_counter": "COUNTER: own-domain requirement excludes exactly the ordinary/phone-only posters iDee serves first - this is a nerd/site-owner rung only; the eponymous IndieAuth.com provider is deprecated (wiki moved to indielogin.com), so discovery docs mix live and dead routes and a hosted endpoint reintroduces a central party; proving domain control proves neither person nor quality, and domain expiry/transfer silently changes who the identity is. Guard: label domain-claimed + checked date, re-verify periodically, keep receipt/normal account as the base claim, never rank or gate by it.",
+   "score_1_5": 4,
+   "score_total": 70,
+   "source_url": "https://indieweb.org/IndieAuth",
+   "sources": [
+    "https://indieweb.org/IndieAuth",
+    "https://indieweb.org/How_to_set_up_web_sign-in_on_your_own_domain",
+    "https://smallwebguides.com/indieauth-comments-static-site/"
+   ],
+   "status": "inbox",
+   "url": "https://indieweb.org/IndieAuth",
+   "why_cool": "Your homepage URL is your login: the app discovers your authorization endpoint from your own page (indieauth-metadata / authorization_endpoint rel links, DNS instead of client registration), you authenticate at your chosen endpoint, code exchange completes sign-in - no central account, no silo identity; RelMeAuth variant proves domain ownership by bidirectional rel=me links to GitHub/Mastodon/etc. Primary page lists live providers (WordPress plugin, Micro.blog, Known, indielogin.com used by the IndieWeb wiki) and client libraries."
+  },
+  {
+   "category": "identity/trust sybil resistance",
+   "confidence": "med",
+   "effort": "M",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle7 rotation3",
+     "note": "Keep: stamp aggregation is the best worked example of many-weak-signals trust. Advance now: inbox score_total 68 (use20+cool15+novel12+reuse10+alive8+evidence8-risk5), primary+2 independent fetched, API terms/code licence owed. Advance next: fold signal-table shape into C62 ladder prototype; no integration. Risk+guard: wallet/central-scorer/low-footprint exclusion; pattern only, never a gate."
+    }
+   ],
+   "id": "RES-151",
+   "idee_use": "Advances C04/C10/C62 trust ladder design: steal the stamp-aggregation shape for iDee earned amplification - many weak independent signals (returning receipt, domain claim, badge, clean participation, vouches) each labelled and weighted openly, threshold only for amplified lanes (voting weight, pledge matching, featured), posting itself never scored or gated (C02).",
+   "kind": "site",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "Free API claimed on primary site (2M+ users data); API terms/pricing tiers and code licence not yet read primary - owed before verified or any integration. Wallet-based: score attaches to an EVM address.",
+   "name": "Human Passport (stamp-aggregated proof of personhood, ex-Gitcoin Passport)",
+   "relations": [
+    {
+     "id": "RES-122",
+     "rel": "Discourse TL earns amplification by participation over time; Passport stamps earn it by aggregated external credentials - iDee ladder can combine both signal families"
+    },
+    {
+     "id": "RES-105",
+     "rel": "stamps are VCs like Open Badges, but weighted into a score - iDee must show the parts, not only a number"
+    },
+    {
+     "id": "RES-042",
+     "rel": "ALTCHA makes posting cost CPU; personhood stamps make faking many identities cost credentials - cost at different layers, neither is identity"
+    }
+   ],
+   "risk_counter": "COUNTER: probabilistic, not proof - funded attackers buy/farm stamps past threshold while legitimate low-footprint/privacy-conscious users score low (independent reviews agree); central scorer + deduplication run on Human Passport servers, score is wallet-linked and on-chain passports are public, models can classify addresses without consent, stamp providers each see their verification. Guard: copy the aggregation pattern with iDee-own signals and published weights, never import a wallet score as a person verdict, appeal path visible, amplified lanes only, never blocks C02.",
+   "score_1_5": 3,
+   "score_total": 68,
+   "source_url": "https://passport.human.tech/",
+   "sources": [
+    "https://passport.human.tech/",
+    "https://www.onchainatlas.org/gitcoin-passport/history/",
+    "https://www.privacy3.io/tool/human-passport/"
+   ],
+   "status": "inbox",
+   "url": "https://passport.human.tech/",
+   "why_cool": "Instead of one identity oracle, many differently-costly credentials (web2 accounts, KYC, biometrics, on-chain history, web of trust) each become a weighted Stamp (W3C VC, hashed signals not PII per independent reviews) summing to a Unique Humanity Score apps threshold themselves; primary site: proof-of-personhood + data services, free API over 2M+ users claimed, quadratic-funding/airdrop/governance lanes. Independent history: launched as Gitcoin Passport 2022, defended 9+ grants rounds, acquired by Holonym Foundation Feb 2025 for a reported $10M and rebranded."
   }
  ],
  "north_star": "Portal catalogue where everyone posts their idea directly from our site; trust first, safety/amplification earned later.",
