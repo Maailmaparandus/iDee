@@ -1,5 +1,32 @@
-iDee LEIUD - research register raw text, generated 2026-12-31 01:28 EET
-145 entries: dead 1, inbox 17, parked 1, verified 126
+iDee LEIUD - research register raw text, generated 2026-12-31 02:30 EET
+148 entries: dead 1, inbox 17, parked 1, verified 129
+
+[RES-148] IndexNow (instant search-engine ping protocol) | verified | score 71 | tool | distribution / findability gateway
+  url: https://indexnow.org
+  why: Free open ping protocol (primary: CC BY-SA terms, support from Microsoft Bing, Naver, Seznam.cz, Yandex, Yep): host one key .txt file, POST changed URLs (up to 10,000 per request independent), one submission is shared to all participants - a new idea page announces itself in seconds instead of waiting days-weeks for crawl.
+  idee_use: Advances C21/C11 findability: every published/updated/withdrawn idea URL pings IndexNow from the same export job that builds sitemap/feeds, so posters are findable through Bing/Yandex-family gateways without accounts or SEO work.
+  risk: COUNTER: Google does not participate (tested 2021, never adopted) so the biggest engine is untouched - sitemap + internal links still owed; HTTP 200 means received, not crawled or indexed, no ranking signal; key file is public by design so anyone can ping our URLs (spam/abuse throttling possible), withdrawn/private URLs must never be pinged. Guard: ping only public canonical URLs from export job, log response codes, keep sitemap/Atom as base, never blocks C02.
+  licence/cost: Free, no account/OAuth; key 8-128 chars in root .txt file proves host control (independent Dec 2026). Primary licence line: Attribution-ShareAlike Creative Commons License. | effort S | found 2026-12-31 by hourly scout
+  relations: RES-066 llms.txt is a passive agent map, IndexNow is an active engine ping - both generated from C11 export, neither is a gate, RES-047 launch-platform dataset is submit-everywhere by hand; IndexNow is the one automated honest ping, RES-069 Wayback Save Page Now archives the page, IndexNow announces it - pair on publish
+  sources: https://indexnow.org https://seosharks.net/what-is-indexnow/ https://patrickstox.com/technical-seo/how-search-works/discovery/indexnow/
+
+[RES-147] htmx (HTML-over-the-wire form fragments, bigskysoftware/htmx) | verified | score 76 | code | no-build frontend / progressive enhancement
+  url: https://github.com/bigskysoftware/htmx
+  why: 0BSD, ~14k min.gz, dependency-free single script tag (primary README): any HTML element can POST and swap the returned HTML fragment, so the idea form, neighbour panel and receipt update without a SPA, bundler or client state - matches iDee plain-HTML pages and readable-default rule.
+  idee_use: Advances C02/C03: progressively enhance the plain posting form (works with JS off) so submit returns receipt + similar-idea neighbours as a fragment; same fragment pattern for need/intent buttons on the passport.
+  risk: COUNTER: complexity moves to the server (fragment rendering, chatty requests, SEO/caching of fragments), version trap - v4.0.2 on GitHub Nov 2026 but npm latest still 2.0.11, v4 under next until sometime 2027, and 4.x changes inheritance/error swapping; no offline/routing/state for app-like lanes, single-lead sustainability. Guard: pin 2.0.11 self-hosted with SRI, form must work JS-off, fragments are enhancement never the only copy, never blocks C02.
+  licence/cost: 0BSD (Zero-Clause BSD) per independent LICENSE read Dec 2026, GitHub shows NOASSERTION; free, no paid tier, sponsors/consulting only. Primary: not archived, 38 releases, 3,608 commits; README quick-start pins htmx.org@2.0.11. | effort S | found 2026-12-31 by hourly scout
+  relations: RES-146 Hono handler returns the fragment htmx swaps in; one C69 spike, RES-055 Astro zero-JS pages vs htmx fragment enhancement on plain HTML - htmx needs no migration, RES-056 Workbox offline outbox stays the offline lane; htmx alone has no offline state
+  sources: https://github.com/bigskysoftware/htmx https://grasppy.com/radar/repo/bigskysoftware/htmx/ https://www.jpkc.com/db/en/blog/htmx-einordnung/
+
+[RES-146] Hono (portable Web-Standards intake API, honojs/hono) | verified | score 80 | code | static/serverless intake API portability
+  url: https://github.com/honojs/hono
+  why: MIT, zero-dependency, hono/tiny under 12kB primary README; same Request/Response app code runs on Cloudflare Workers, Fastly, Deno, Bun, Vercel, AWS Lambda and Node.js - the posting intake stops being a Vercel-shaped thing and becomes a file we can carry to a VPS or another host.
+  idee_use: Advances C02/C53 directly: one small portable POST /ideas intake (validate, receipt, store via adapter) testable on Vercel today and Cloudflare/Node tomorrow, so host metering or a free-tier pause can never refuse a poster for long.
+  risk: COUNTER: portability covers code, not data - D1/R2/KV bindings, Vercel Blob or Supabase calls inside handlers still lock the data layer; no DB/auth/queue built in, Node-only libraries (fs/Buffer/native) break the promise, v5 breaking changes + Dec 2026 security advisory (fixed 5.0.5/4.13.28) mean pin exact version and patch. Guard: storage behind one adapter interface, export proof, plain form POST fallback, never blocks C02.
+  licence/cost: MIT verified primary 2026-12-31 (not archived, 494 releases, 3,110 commits); free, no paid tier. Independent Dec 2026: v5 ESM-only, Node 22.12+, adapters split into @hono/* packages, v4 security fixes to end Apr 2027. | effort S | found 2026-12-31 by hourly scout
+  relations: RES-101 Hono is the portable code layer over Cloudflare Workers+D1+R2; bindings are the remaining lock-in, RES-147 htmx form fragment + Hono handler = no-build posting round-trip, one spike tests both, RES-007 Supabase stays data/auth candidate; Hono is only the thin intake in front, RLS still non-negotiable
+  sources: https://github.com/honojs/hono https://wowhow.cloud/blogs/hono-web-framework-guide https://scihub101.com/web-development/what-is-hono-framework-explained
 
 [RES-145] Appwrite (self-hosted backend bundle, anonymous sessions) | verified | score 70 | code | self-hosted backend / auth+database+storage
   url: https://github.com/appwrite/appwrite
@@ -403,7 +430,7 @@ iDee LEIUD - research register raw text, generated 2026-12-31 01:28 EET
   idee_use: Advances C02/C15/C18 as the named exit-ramp arm: mirror static catalogue + anonymous-post Worker writing to D1 with JSON export (C11) as truth, so Vercel metering/plan rules can never tax or gate posting; proposed card IDEE-C53.
   risk: COUNTER 2026-12-29: free D1 hard-fails past daily caps since 2026-09-01 until UTC midnight (primary changelog) - a viral day could refuse posts, the exact north-star failure; 10ms free CPU caps crypto/validation; R2 overage bills instead of blocking (surprise-bill lane, card required); D1 is SQLite-shaped but hosted-only, export/restore must be proven not assumed; another US platform dependency. Guard: C53 tests cap behaviour + export round-trip + spend alerts, static catalogue stays readable when writes cap, queue/retry receipt never silent refusal, Vercel lane stays until evidence picks.
   licence/cost: Proprietary hosted service, no licence to adopt; Workers Free 100k dynamic req/day + 10ms CPU, D1 free as above, R2 free 10GB/1M Class A/10M Class B then billed (no hard stop, price rises $0.015->$0.0185/GB-mo 2027); Workers Paid $5/mo/account. Verified primary D1 pricing page 2026-12-29 + 2 independent Dec 2026 cost checks. | effort M | found 2026-12-29 by hourly scout
-  relations: RES-057 Staticman contributors themselves direct users to Cloudflare Workers alternatives - successor lane for form-to-static, RES-044 exit ramp if Vercel metering/Hobby rules bite share-card renders, RES-055 Astro team joined Cloudflare Jan 2026; Astro static output deploys here natively
+  relations: RES-057 Staticman contributors themselves direct users to Cloudflare Workers alternatives - successor lane for form-to-static, RES-044 exit ramp if Vercel metering/Hobby rules bite share-card renders, RES-055 Astro team joined Cloudflare Jan 2026; Astro static output deploys here natively, RES-146 Hono portable intake code runs here and on Vercel/Node; D1/R2 bindings remain the lock-in to guard with adapter+export (scout angle6 rotation3)
   sources: https://developers.cloudflare.com/d1/platform/pricing https://www.malilion.com/en/articles/2026-12-01/cloudflare-free-plan-data https://kristianole.com/vercel-alternatives/ https://blog.chaosyn.com/en/posts/indie-developer-zero-and-low-cost-stack-2027/
 
 [RES-100] CollectionBuilder (Lib-Static static collection catalogue) | verified | score 71 | code | static collection catalogue / Lib-Static
