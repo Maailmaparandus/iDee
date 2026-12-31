@@ -1,6 +1,6 @@
 {
   "version": "v3",
-  "generated": "2026-12-31T05:52:28.178391+00:00",
+  "generated": "2026-12-31T05:52:47.938314+00:00",
   "accounts": [
     {
       "id": "github:jumalale",
@@ -16,7 +16,8 @@
           "url": "https://github.com/Jumalale/SWORD",
           "visibility": "public",
           "updated": "2026-12-22",
-          "notes": "SWORD/BibleTime moodulid."
+          "notes": "SWORD/BibleTime moodulid.",
+          "mirrors": []
         },
         {
           "id": "github:jumalale/bible",
@@ -25,7 +26,8 @@
           "url": "https://github.com/Jumalale/Bible",
           "visibility": "public",
           "updated": "2026-12-14",
-          "notes": "Bible Projects."
+          "notes": "Bible Projects.",
+          "mirrors": []
         },
         {
           "id": "github:jumalale/torah",
@@ -34,7 +36,8 @@
           "url": "https://github.com/Jumalale/Torah",
           "visibility": "public",
           "updated": "2026-12-14",
-          "notes": "Toora."
+          "notes": "Toora.",
+          "mirrors": []
         }
       ],
       "items_private_count": 2
@@ -53,7 +56,8 @@
           "url": "https://github.com/Maailmaparandus/iDee",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": "Startupideas / iDee avalik repo, infolehtede duplikaadid docs/ all."
+          "notes": "Startupideas / iDee avalik repo, infolehtede duplikaadid docs/ all.",
+          "mirrors": []
         }
       ],
       "items_private_count": 1
@@ -63,7 +67,7 @@
       "service": "google-drive",
       "kind": "folder",
       "display_name": "Google Drive — Startupideas-mirror",
-      "url": "https://drive.google.com/drive/folders/1ouHT3bwsOMViRKqkuFQTbDHv1zYiqlsg",
+      "url": null,
       "items_public": [],
       "items_private_count": 2
     },
@@ -81,7 +85,8 @@
           "url": "https://idee-leiud-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-31",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-loimed",
@@ -99,7 +104,7 @@
             },
             {
               "account": "google-drive:startupideas-mirror",
-              "url": "https://drive.google.com/file/d/1li1ZG3Y2jFE9108tCG8euS4TkVhEpF5t/view?usp=drivesdk",
+              "url": null,
               "kind": "koopia"
             }
           ]
@@ -111,7 +116,8 @@
           "url": "https://idee-fbi-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-31",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/soullove",
@@ -120,7 +126,8 @@
           "url": "https://soullove-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-31",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-teostamata",
@@ -129,7 +136,8 @@
           "url": "https://idee-teostamata-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-31",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-masinalaulud",
@@ -138,7 +146,8 @@
           "url": "https://idee-masinalaulud-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-31",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-uuringud",
@@ -147,7 +156,8 @@
           "url": "https://idee-uuringud-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-30",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-bush-ismid",
@@ -156,7 +166,8 @@
           "url": "https://idee-bush-ismid-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-30",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-kindad",
@@ -165,7 +176,8 @@
           "url": "https://idee-kindad.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-portaal",
@@ -174,7 +186,8 @@
           "url": "https://idee-portaal-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-sword",
@@ -183,7 +196,8 @@
           "url": "https://idee-sword-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-info",
@@ -192,7 +206,8 @@
           "url": "https://idee-info-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-tagasiside",
@@ -201,7 +216,8 @@
           "url": "https://idee-tagasiside-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-t450",
@@ -210,7 +226,8 @@
           "url": "https://idee-t450-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-bookmarkletid",
@@ -219,7 +236,8 @@
           "url": "https://idee-bookmarkletid-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-koik",
@@ -228,7 +246,8 @@
           "url": "https://idee-koik-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-varavad-kasutus",
@@ -237,7 +256,8 @@
           "url": "https://idee-varavad-kasutus-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-varavad",
@@ -246,7 +266,8 @@
           "url": "https://idee-varavad-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-tester",
@@ -255,7 +276,8 @@
           "url": "https://idee-tester-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-tere",
@@ -264,7 +286,8 @@
           "url": "https://idee-tere-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-registrid",
@@ -273,7 +296,8 @@
           "url": "https://idee-registrid-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-pohikiri",
@@ -282,7 +306,8 @@
           "url": "https://idee-pohikiri-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-ligipaas",
@@ -291,7 +316,8 @@
           "url": "https://idee-ligipaas-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-juhtpaneel",
@@ -300,7 +326,8 @@
           "url": "https://idee-juhtpaneel-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-endpointid",
@@ -309,7 +336,8 @@
           "url": "https://idee-endpointid-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-baasid",
@@ -318,7 +346,8 @@
           "url": "https://idee-baasid-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-aadressid",
@@ -327,7 +356,8 @@
           "url": "https://idee-aadressid-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-29",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-zip-tests",
@@ -336,7 +366,8 @@
           "url": "https://idee-zip-tests-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-28",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/ideas",
@@ -345,7 +376,8 @@
           "url": "https://ideas-eesti1.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-27",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/king-ai2ai-koostoo",
@@ -354,7 +386,8 @@
           "url": "https://king-ai2ai-koostoo.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-27",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/eestis-agent",
@@ -363,7 +396,8 @@
           "url": "https://eestis-agent.vercel.app/",
           "visibility": "public",
           "updated": "2026-12-27",
-          "notes": ""
+          "notes": "",
+          "mirrors": []
         },
         {
           "id": "vercel:eesti/idee-meta-register",
@@ -381,7 +415,7 @@
             },
             {
               "account": "google-drive:startupideas-mirror",
-              "url": "https://drive.google.com/file/d/1UvBGiUCCezS7Y8YhlbwtYjSMAJSc5Ae_/view?usp=drivesdk",
+              "url": null,
               "kind": "täiskomplekt privaatse kihiga (zip)"
             }
           ]

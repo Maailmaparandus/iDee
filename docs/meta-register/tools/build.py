@@ -351,8 +351,11 @@ def main():
     catalogue = {
         "version": VERSION, "generated": datetime.datetime.now(datetime.timezone.utc).isoformat(),
         "accounts": [{"id": e["id"], "service": e.get("service"), "kind": e.get("kind"),
-                      "display_name": e["display_name"], "url": e.get("url"),
-                      "items_public": [i for i in e.get("items", []) if i.get("visibility") == "public"],
+                      "display_name": e["display_name"],
+                      "url": e.get("url") if e.get("visibility") != "private" else None,
+                      "items_public": [{**i, "mirrors": [{**m, "url": None} if by_id.get(m.get("account"), {}).get("visibility") == "private" else m
+                                                          for m in i.get("mirrors", [])]}
+                                       for i in e.get("items", []) if i.get("visibility") == "public"],
                       "items_private_count": sum(1 for i in e.get("items", []) if i.get("visibility") != "public")}
                      for e in entities if e["_file"].startswith("accounts/")],
         "emails_masked": {mask_email(k): [r["entity"] for r in v] for k, v in email_index.items()},
