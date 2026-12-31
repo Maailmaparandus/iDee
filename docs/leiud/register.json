@@ -1436,14 +1436,36 @@
    "effort": "S",
    "found_at": "2026-12-27",
    "found_by": "worker B",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle10 rotation3 counter-angle",
+     "note": "Keep: auth/https/cors shelf schema. Advance now: counter added - free API increasingly means key-gated/rate-limited/non-commercial (Socrata portals compulsory keys vs AI crawlers, Open-Meteo non-commercial, MusicBrainz 1/s commercial plan; independent Dec 2026 reads), so shelf needs licence+commercial+key+checked-date fields, not just auth yes/no. Advance next: re-verify list primary + sample 10 APIs for key/commercial terms before any per-idea suggestion. Risk+guard: suggesting a non-commercial API to a business idea is a trap; label lane, never auto-wire."
+    }
+   ],
    "id": "RES-035",
    "idee_use": "Steal API shelf schema auth/https/cors/free_tier; suggest per idea tag",
    "kind": "dataset",
    "last_verified": null,
    "license_or_cost": "Free list; APIs vary",
    "name": "Public APIs list",
-   "risk_counter": "APIs die/change; health-check in scout",
+   "relations": [
+    {
+     "id": "RES-158",
+     "rel": "TED = no-key demand API, the good end of the free-API spectrum"
+    },
+    {
+     "id": "RES-159",
+     "rel": "OSM = no-key but policy-rationed; free data, scarce service"
+    },
+    {
+     "id": "RES-160",
+     "rel": "Crossref polite pool = contact instead of registration, model etiquette"
+    }
+   ],
+   "risk_counter": "APIs die/change; health-check in scout. COUNTER 2026-12-31: 'free API' splits into non-commercial-only, key-required, rate-capped and genuinely open - compulsory keys spreading as AI crawlers flood open-data endpoints (Socrata), so auth field alone misleads; record licence/commercial/key/limit/checked-date per API.",
    "score_1_5": 3,
+   "score_total": 58,
    "source_url": "https://repodepot.quetzals.ai/repo/public-apis/public-apis",
    "status": "inbox",
    "url": "https://repodepot.quetzals.ai/repo/public-apis/public-apis",
@@ -7074,6 +7096,136 @@
    "status": "inbox",
    "url": "https://agenticweb.wiki/protocols/webmcp/",
    "why_cool": "The open page itself registers named JS tools with JSON schemas (registerTool + execute callback) that an in-browser agent discovers and calls directly in the user's tab - MCP shape without a backend server or screenshot/DOM-click guessing; annotations distinguish read-only vs consequential vs untrusted-content tools, Shopify-scale storefronts already expose tool sets per Dec 2026 reports."
+  },
+  {
+   "category": "data sources / public demand",
+   "confidence": "med",
+   "effort": "M",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle10 rotation3",
+     "note": "Keep: no-key JSON search over all EU above-threshold demand, 24-language titles, awards. Advance now: added inbox score_total 74 (use27+cool16+novel12+reuse12+alive6+evidence6-risk5); primary licence text owed. Advance next: fetch primary TED reuse terms, then EST+CPV watch prototype inside C28. Risk+guard: personal contact data + version/lot shapes; org+link only."
+    }
+   ],
+   "id": "RES-158",
+   "idee_use": "Advances C28/C21/C03: public tenders are dated, funded need-cards nobody has to invent - a CPV+country watch lane can attach 'someone already pays for this' evidence + deadline to matching idea passports and show award winners as neighbours; link out only, never blocks C02 posting.",
+   "kind": "dataset",
+   "last_verified": null,
+   "license_or_cost": "Search free, no key (independent guides Dec 2026; primary swagger page returned 200 but no readable text this run, so licence primary still owed - stays inbox). Reuse reportedly under Commission Decision 2011/833/EU; notices contain contact-person personal data (GDPR) - store buyer org + notice link, never republish emails/phones.",
+   "name": "TED Search API v3 (EU public procurement notices, no key)",
+   "relations": [
+    {
+     "id": "RES-023",
+     "rel": "EU Funding portal = grants to apply for; TED = contracts already being bought - demand evidence beside funding lane"
+    },
+    {
+     "id": "RES-025",
+     "rel": "EIS grant buys a service for the idea; TED shows buyers already purchasing similar services"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-31: above-threshold only, so most small EE/local needs never appear; eForms field shapes bite (multilingual {lang:[values]}, per-lot string values/deadlines, limit x fields <=10000, page mode caps at 15000, timedOut can ride a 200); a notice is not a procurement and versions multiply - keep publication-number + version + checked-date, dedupe by procedure. Guard: evidence lane only, honest 'no TED match != no demand'.",
+   "score_1_5": 4,
+   "score_total": 74,
+   "source_url": "https://tenderapi.eu/en/blog/ted-search-api-guide.md",
+   "sources": [
+    "https://tenderapi.eu/en/blog/ted-search-api-guide.md",
+    "https://admindrawer.com/guides/eu-ted-tenders-search-api-buyer-winner-contacts",
+    "https://www.webtruffle.com/learn/ted-search-api"
+   ],
+   "status": "inbox",
+   "url": "https://tenderapi.eu/en/blog/ted-search-api-guide.md",
+   "why_cool": "Every above-threshold EU public contract notice (~750k/yr per independent Dec 2026 guide) is searchable as JSON via POST expert query (CPV, buyer-country incl. EST, notice-type, deadline) with no key/login for published-notice search; titles translated into 24 EU languages, award notices say who won and for how much, daily/monthly XML bulk packages exist."
+  },
+  {
+   "category": "data sources / geo places",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle10 rotation3",
+     "note": "Keep: no-key place entities + nearby-object queries, ODbL. Advance now: added verified score_total 72 (use24+cool16+novel9+reuse12+alive10+evidence6-risk5). Advance next: town-picker prototype with cached proxy inside C03, attribution line. Risk+guard: 1 req/s + no-autocomplete + share-alike; switchable endpoint."
+    }
+   ],
+   "id": "RES-159",
+   "idee_use": "Advances C02/C03/C28: a poster can attach a place entity (town/venue osm id + coordinates) instead of typing an address, so local ideas cluster on a map and need-cards find nearby venues/services; place is an optional badge on the passport, posting never waits for geocoding.",
+   "kind": "dataset",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "Free, no key; data ODbL 1.0 share-alike for derived databases (primary policy fetched 2026-12-31), attribution required. Public Nominatim: max 1 req/s per whole app, identifying User-Agent/Referer, cache, no autocomplete, no systematic/bulk queries, must be switchable at OSMF request; Overpass public guidance ~10k queries/1GB per day, far less for regular jobs (independent).",
+   "name": "OpenStreetMap Overpass + Nominatim (place entities, ODbL)",
+   "relations": [
+    {
+     "id": "RES-032",
+     "rel": "EE open data portal = official datasets; OSM = community place layer beside it, different licence (ODbL vs per-dataset)"
+    },
+    {
+     "id": "RES-072",
+     "rel": "IIIF manifests describe media Art-iFacts; OSM ids describe place entities - both generated lanes over passport JSON"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-31: public services are donated capacity, not an SLA - policy can change/withdraw without notice, and the Nominatim policy explicitly bans vibe-coding platforms building it in as generic geocoding; developer must deliberately own compliance. ODbL share-alike can contaminate a merged register if OSM extracts are republished as a database; completeness varies (rural EE venues thin). Guard: cache + proxy + switchable endpoint, store osm id/coords/attribution only, extract files or self-host when regular, never autocomplete on public server.",
+   "score_1_5": 4,
+   "score_total": 72,
+   "source_url": "https://operations.osmfoundation.org/policies/nominatim/",
+   "sources": [
+    "https://operations.osmfoundation.org/policies/nominatim/",
+    "https://mapricot.com/guides/openstreetmap-api/",
+    "https://hyperresearch.ai/guides/openstreetmap-api"
+   ],
+   "status": "verified",
+   "url": "https://operations.osmfoundation.org/policies/nominatim/",
+   "why_cool": "Community map of the whole world as queryable data: Overpass finds mapped objects by tag/area (every repair shop, hall, library near a point), Nominatim turns a place name into coordinates and back - no key, no account to read, data ODbL with attribution."
+  },
+  {
+   "category": "data sources / scholarly evidence",
+   "confidence": "high",
+   "effort": "S",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle10 rotation3",
+     "note": "Keep: no-key DOI evidence draft + retraction flags, polite-pool etiquette instead of registration. Advance now: added verified score_total 68 (use21+cool12+novel9+reuse12+alive10+evidence9-risk5). Advance next: DOI paste-draft inside C05 with agency routing. Risk+guard: publisher-stated metadata; checked-date + human confirm."
+    }
+   ],
+   "id": "RES-160",
+   "idee_use": "Advances C03/C13/C05: when a poster pastes a DOI or paper link, iDee can draft an evidence Art-iFact (title/authors/funder/licence/retraction flag + checked date) for human confirm, so research-backed ideas carry citable receipts; draft-only, never blocks C02.",
+   "kind": "dataset",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "Free public + polite pools, no key (primary: Crossref asserts no ownership over individual bibliographic metadata/DOIs from free services, may cache/incorporate; docs CC BY 4.0). Rate limits advertised in headers (independent Dec 2026: public 5/s single, polite 10/s, Plus paid SLA 150/s); abstracts may still be publisher-owned.",
+   "name": "Crossref REST API (DOI metadata, polite pool)",
+   "relations": [
+    {
+     "id": "RES-113",
+     "rel": "Zenodo/DataCite DOIs archive artifacts; Crossref DOIs describe publications - agency check routes the lookup"
+    },
+    {
+     "id": "RES-068",
+     "rel": "ROR ids inside Crossref funder metadata link paper -> org entity beside registrikood"
+    },
+    {
+     "id": "RES-039",
+     "rel": "OpenAlex enriches scholarly graph; Crossref is the deposit source - prefer Crossref for licence/retraction flags"
+    }
+   ],
+   "risk_counter": "COUNTER 2026-12-31: metadata is publisher-deposited signpost data, not truth or full text - errors, missing abstracts and sparse funder/licence fields are normal, retraction flags depend on publisher/Retraction Watch submission, non-Crossref DOIs 404 (DataCite lane separate), primary GitHub doc itself deprecated in favour of api.crossref.org. Guard: label 'publisher-stated, checked <date>', show retraction flag prominently, never rank ideas by citation count.",
+   "score_1_5": 3,
+   "score_total": 68,
+   "source_url": "https://github.com/CrossRef/rest-api-doc",
+   "sources": [
+    "https://github.com/CrossRef/rest-api-doc",
+    "https://enter.scholay.com/en/news/8dc573781e68ec5b4ab312b6f947296d/",
+    "https://apisforpeople.com/entries/crossref-rest-api/"
+   ],
+   "status": "verified",
+   "url": "https://github.com/CrossRef/rest-api-doc",
+   "why_cool": "Free no-key JSON over publisher-deposited DOI metadata (titles, authors, funders, licences, references, correction/retraction flags via update-to), records typically indexed within ~20 minutes of deposit (primary doc); polite pool = just add mailto contact, no registration wall."
   }
  ],
  "north_star": "Portal catalogue where everyone posts their idea directly from our site; trust first, safety/amplification earned later.",

@@ -1,5 +1,32 @@
-iDee LEIUD - research register raw text, generated 2026-12-31 05:31 EET
-157 entries: dead 1, inbox 22, parked 1, verified 133
+iDee LEIUD - research register raw text, generated 2026-12-31 06:29 EET
+160 entries: dead 1, inbox 23, parked 1, verified 135
+
+[RES-160] Crossref REST API (DOI metadata, polite pool) | verified | score 68 | dataset | data sources / scholarly evidence
+  url: https://github.com/CrossRef/rest-api-doc
+  why: Free no-key JSON over publisher-deposited DOI metadata (titles, authors, funders, licences, references, correction/retraction flags via update-to), records typically indexed within ~20 minutes of deposit (primary doc); polite pool = just add mailto contact, no registration wall.
+  idee_use: Advances C03/C13/C05: when a poster pastes a DOI or paper link, iDee can draft an evidence Art-iFact (title/authors/funder/licence/retraction flag + checked date) for human confirm, so research-backed ideas carry citable receipts; draft-only, never blocks C02.
+  risk: COUNTER 2026-12-31: metadata is publisher-deposited signpost data, not truth or full text - errors, missing abstracts and sparse funder/licence fields are normal, retraction flags depend on publisher/Retraction Watch submission, non-Crossref DOIs 404 (DataCite lane separate), primary GitHub doc itself deprecated in favour of api.crossref.org. Guard: label 'publisher-stated, checked <date>', show retraction flag prominently, never rank ideas by citation count.
+  licence/cost: Free public + polite pools, no key (primary: Crossref asserts no ownership over individual bibliographic metadata/DOIs from free services, may cache/incorporate; docs CC BY 4.0). Rate limits advertised in headers (independent Dec 2026: public 5/s single, polite 10/s, Plus paid SLA 150/s); abstracts may still be publisher-owned. | effort S | found 2026-12-31 by hourly scout
+  relations: RES-113 Zenodo/DataCite DOIs archive artifacts; Crossref DOIs describe publications - agency check routes the lookup, RES-068 ROR ids inside Crossref funder metadata link paper -> org entity beside registrikood, RES-039 OpenAlex enriches scholarly graph; Crossref is the deposit source - prefer Crossref for licence/retraction flags
+  sources: https://github.com/CrossRef/rest-api-doc https://enter.scholay.com/en/news/8dc573781e68ec5b4ab312b6f947296d/ https://apisforpeople.com/entries/crossref-rest-api/
+
+[RES-159] OpenStreetMap Overpass + Nominatim (place entities, ODbL) | verified | score 72 | dataset | data sources / geo places
+  url: https://operations.osmfoundation.org/policies/nominatim/
+  why: Community map of the whole world as queryable data: Overpass finds mapped objects by tag/area (every repair shop, hall, library near a point), Nominatim turns a place name into coordinates and back - no key, no account to read, data ODbL with attribution.
+  idee_use: Advances C02/C03/C28: a poster can attach a place entity (town/venue osm id + coordinates) instead of typing an address, so local ideas cluster on a map and need-cards find nearby venues/services; place is an optional badge on the passport, posting never waits for geocoding.
+  risk: COUNTER 2026-12-31: public services are donated capacity, not an SLA - policy can change/withdraw without notice, and the Nominatim policy explicitly bans vibe-coding platforms building it in as generic geocoding; developer must deliberately own compliance. ODbL share-alike can contaminate a merged register if OSM extracts are republished as a database; completeness varies (rural EE venues thin). Guard: cache + proxy + switchable endpoint, store osm id/coords/attribution only, extract files or self-host when regular, never autocomplete on public server.
+  licence/cost: Free, no key; data ODbL 1.0 share-alike for derived databases (primary policy fetched 2026-12-31), attribution required. Public Nominatim: max 1 req/s per whole app, identifying User-Agent/Referer, cache, no autocomplete, no systematic/bulk queries, must be switchable at OSMF request; Overpass public guidance ~10k queries/1GB per day, far less for regular jobs (independent). | effort S | found 2026-12-31 by hourly scout
+  relations: RES-032 EE open data portal = official datasets; OSM = community place layer beside it, different licence (ODbL vs per-dataset), RES-072 IIIF manifests describe media Art-iFacts; OSM ids describe place entities - both generated lanes over passport JSON
+  sources: https://operations.osmfoundation.org/policies/nominatim/ https://mapricot.com/guides/openstreetmap-api/ https://hyperresearch.ai/guides/openstreetmap-api
+
+[RES-158] TED Search API v3 (EU public procurement notices, no key) | inbox | score 74 | dataset | data sources / public demand
+  url: https://tenderapi.eu/en/blog/ted-search-api-guide.md
+  why: Every above-threshold EU public contract notice (~750k/yr per independent Dec 2026 guide) is searchable as JSON via POST expert query (CPV, buyer-country incl. EST, notice-type, deadline) with no key/login for published-notice search; titles translated into 24 EU languages, award notices say who won and for how much, daily/monthly XML bulk packages exist.
+  idee_use: Advances C28/C21/C03: public tenders are dated, funded need-cards nobody has to invent - a CPV+country watch lane can attach 'someone already pays for this' evidence + deadline to matching idea passports and show award winners as neighbours; link out only, never blocks C02 posting.
+  risk: COUNTER 2026-12-31: above-threshold only, so most small EE/local needs never appear; eForms field shapes bite (multilingual {lang:[values]}, per-lot string values/deadlines, limit x fields <=10000, page mode caps at 15000, timedOut can ride a 200); a notice is not a procurement and versions multiply - keep publication-number + version + checked-date, dedupe by procedure. Guard: evidence lane only, honest 'no TED match != no demand'.
+  licence/cost: Search free, no key (independent guides Dec 2026; primary swagger page returned 200 but no readable text this run, so licence primary still owed - stays inbox). Reuse reportedly under Commission Decision 2011/833/EU; notices contain contact-person personal data (GDPR) - store buyer org + notice link, never republish emails/phones. | effort M | found 2026-12-31 by hourly scout
+  relations: RES-023 EU Funding portal = grants to apply for; TED = contracts already being bought - demand evidence beside funding lane, RES-025 EIS grant buys a service for the idea; TED shows buyers already purchasing similar services
+  sources: https://tenderapi.eu/en/blog/ted-search-api-guide.md https://admindrawer.com/guides/eu-ted-tenders-search-api-buyer-winner-contacts https://www.webtruffle.com/learn/ted-search-api
 
 [RES-157] WebMCP (in-page browser agent tools, W3C WebML CG draft) | inbox | score 71 | tool | AI-agent tooling / in-page browser tools
   url: https://agenticweb.wiki/protocols/webmcp/
@@ -1099,13 +1126,13 @@ iDee LEIUD - research register raw text, generated 2026-12-31 05:31 EET
   relations: 
   sources: 
 
-[RES-035] Public APIs list | inbox | score - | dataset | free APIs directory
+[RES-035] Public APIs list | inbox | score 58 | dataset | free APIs directory
   url: https://repodepot.quetzals.ai/repo/public-apis/public-apis
   why: Curated free APIs with auth/HTTPS/CORS fields, 426k stars reported
   idee_use: Steal API shelf schema auth/https/cors/free_tier; suggest per idea tag
-  risk: APIs die/change; health-check in scout
+  risk: APIs die/change; health-check in scout. COUNTER 2026-12-31: 'free API' splits into non-commercial-only, key-required, rate-capped and genuinely open - compulsory keys spreading as AI crawlers flood open-data endpoints (Socrata), so auth field alone misleads; record licence/commercial/key/limit/checked-date per API.
   licence/cost: Free list; APIs vary | effort S | found 2026-12-27 by worker B
-  relations: 
+  relations: RES-158 TED = no-key demand API, the good end of the free-API spectrum, RES-159 OSM = no-key but policy-rationed; free data, scarce service, RES-160 Crossref polite pool = contact instead of registration, model etiquette
   sources: 
 
 [RES-034] Awesome Public Datasets | verified | score 59 | dataset | awesome-list
