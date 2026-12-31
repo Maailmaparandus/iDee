@@ -2216,12 +2216,17 @@
      "at": "2026-12-29",
      "by": "hourly scout angle5 rotation2 counter-angle",
      "note": "Keep: Baserow paper third arm in C18, score_total 69 unchanged. Advance now: catalogue ladder named from this run's counter-angle - static generated mirror (CollectionBuilder RES-100) -> read-only query mirror (Datasette RES-099, card C52) -> writable table/form (Baserow) -> heavy portal (CKAN seen, not added: AGPL, Postgres+Solr/Java, organisation/private-until-published gate, score below bar at effort L). Advance next: C18 evidence table gets ladder column: which rung does each arm actually need? Risk+guard: climbing rungs for prestige; guard = smallest rung that passes anonymous-post + export test, C02 door first."
+    },
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle5 rotation3 counter-angle",
+     "note": "Keep: catalogue ladder + smallest-rung rule, score_total 69 unchanged. Advance now: licence ladder completed - clean self-host register options Baserow MIT / Grist Apache-2.0 RES-143 / Mathesar GPL-3.0 RES-144 / Appwrite BSD-3 RES-145 vs restricted NocoDB SUL-1.0 RES-136 and Directus MSCL-1.0-GPL (seen, not added: 3 seats/25 collections Core, licence-key lock after grace, telemetry not switchable on Core/grant, independent Dec 2026). Advance next: C18 evidence table adds licence-enforcement column (key/telemetry/pause) beside anonymous-post test. Risk+guard: licence drift after adoption; guard = export proof + licence-clean core, C02 door never inside a licence-keyed tool."
     }
    ],
    "id": "RES-053",
    "idee_use": "Advances C18/C02 bake-off as third arm only: public form -> row -> gallery/API could be the shared register if GitHub-Issues/Supabase fail, and its MCP-over-tables is a model for agent access to the catalogue; iDee public pages stay our own",
    "kind": "code",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-31",
    "license_or_cost": "MIT core verified primary 2026-12-28 (v3.0.2, not archived, premium/enterprise dirs separate paid licences); self-host free unlimited rows/users (grid/gallery/form/API/CSV), kanban/calendar/comments/JSON-export/roles/SSO are per-seat Premium/Advanced even self-hosted; cloud free 3,000 rows",
    "name": "Baserow",
    "relations": [
@@ -2240,6 +2245,18 @@
     {
      "id": "RES-100",
      "rel": "CollectionBuilder static generated catalogue is the lowest rung/survival mirror in the catalogue ladder"
+    },
+    {
+     "id": "RES-143",
+     "rel": "2026-12-31: Grist portable-SQLite + access rules joins Baserow as licence-clean curator lane; anonymous form unproven both"
+    },
+    {
+     "id": "RES-144",
+     "rel": "2026-12-31: Mathesar GPL nonprofit UI on real Postgres vs Baserow own tables"
+    },
+    {
+     "id": "RES-145",
+     "rel": "2026-12-31: Appwrite BSD heavyweight end of ladder; Directus seen not added (MSCL source-available, licence-key enforcement, telemetry) - licence ladder now Baserow/Grist/Mathesar/Appwrite clean vs NocoDB/Directus restricted"
     }
    ],
    "risk_counter": "COUNTER 2026-12-28: open-core rent moves the useful views (kanban, comments, JSON export, field permissions) behind per-seat licences on our own server - licence-churn family with NocoDB SUL Jan 2026 / Directus / LogChimp; heavy Django+Vue+Postgres+Redis stack to patch/backup vs static+serverless iDee; public form is data-entry, not a passport page (no UID/receipt/neighbours/share card). Guard: C18 paper arm only, nightly CSV/JSON export proof before any adoption, never blocks C02.",
@@ -6326,6 +6343,144 @@
    "status": "verified",
    "url": "https://wip.co/join",
    "why_cool": "Makers log only finished work each day, public project pages + shared timeline + shipping streaks, no algorithm; 3,887 makers on join page per independent check 2026-12-26."
+  },
+  {
+   "category": "self-hosted register database / forms+access rules",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle5 rotation3",
+     "note": "Keep: portable SQLite document + forms + access rules + static display. Advance now: verified primary+licence+aliveness+independent, score_total 72 (use24+cool12+novel9+reuse12+alive10+evidence10-risk5). Advance next: no card (72<75, C18 exists); anonymous form + grist-oss login test inside C18. Risk+guard: open-core image trap + login-gated rules; oss image, curator lane, never gate."
+    }
+   ],
+   "id": "RES-143",
+   "idee_use": "Advances C18/C02 as curator-lane candidate: a Grist document could hold the idea register with a native form feeding rows and access rules hiding private columns, exportable as one SQLite file; compare in C18 against Baserow RES-053, never the public door until anonymous form submit is proven.",
+   "kind": "code",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "Apache-2.0 verified primary 2026-12-31 (grist-core/desktop/static, not archived, 72 releases); full edition paid (SSO/audit/automations/MCP/Assistant), free for individuals/small orgs under US$1M funding; use grist-oss image for open-source-only code.",
+   "name": "Grist (relational spreadsheet, portable SQLite document)",
+   "relations": [
+    {
+     "id": "RES-053",
+     "rel": "Baserow MIT form/gallery vs Grist portable-SQLite document + row/column rules; C18 curator-lane comparison"
+    },
+    {
+     "id": "RES-136",
+     "rel": "Grist Apache-2.0 core vs NocoDB SUL-1.0: licence-clean spreadsheet register option"
+    },
+    {
+     "id": "RES-099",
+     "rel": "Datasette read-only mirror of SQLite vs Grist writable SQLite document; ladder rungs"
+    }
+   ],
+   "risk_counter": "COUNTER: open-core split - default gristlabs/grist image and yarn install pull non-open-source full-edition code (inactive), SSO/OIDC is paid so self-hosted login needs proxy/getgrist.com account; access rules need logins, anonymous public form submit unproven for C02; Python formulas are code execution needing gVisor/Pyodide sandbox; spreadsheet model confuses Excel users, document-per-file is not a multi-tenant portal. Guard: grist-oss only, curator lane first, anonymous-submit + export-restore test before any door claim, never blocks C02.",
+   "score_1_5": 4,
+   "score_total": 72,
+   "source_url": "https://github.com/gristlabs/grist-core",
+   "sources": [
+    "https://github.com/gristlabs/grist-core",
+    "https://opensourcepicks.com/apps/grist/",
+    "https://grasppy.com/radar/repo/gristlabs/grist-core/"
+   ],
+   "status": "verified",
+   "url": "https://github.com/gristlabs/grist-core",
+   "why_cool": "Apache-2.0 relational spreadsheet: typed columns, Python formulas, references/two-way references, native forms with attachments/hidden fields/URL prefill, row/column/table access rules, REST API/webhooks, each document a portable SQLite file, grist-static displays it with no backend, desktop app too; French government contributions, WCAG AA high-contrast theme."
+  },
+  {
+   "category": "self-hosted register database / Postgres forms",
+   "confidence": "high",
+   "effort": "M",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle5 rotation3",
+     "note": "Keep: native Postgres roles + public-link forms + nonprofit GPL. Advance now: verified primary+licence+aliveness+independent, score_total 71 (use24+cool16+novel9+reuse9+alive8+evidence10-risk5). Advance next: no card (71<75, C18 exists); curator-UI arm only if Postgres wins C18. Risk+guard: beta/CREATE-privilege/form-spam; role-limited schema, own intake first."
+    }
+   ],
+   "id": "RES-144",
+   "idee_use": "Advances C18/C02: if the shared register lands in Postgres (Supabase RES-007), Mathesar is the maintainer/curator UI over the same tables and its public form shape is a reference for anonymous idea intake into Postgres; steal form+role pattern, door stays own form.",
+   "kind": "code",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "GPL-3.0 verified primary 2026-12-31 (not archived, 27 releases, public beta); free self-host, Mathesar Cloud early beta free plan; own Postgres/Docker/ops cost.",
+   "name": "Mathesar (spreadsheet UI directly on Postgres)",
+   "relations": [
+    {
+     "id": "RES-007",
+     "rel": "Supabase hosted Postgres+RLS vs Mathesar UI on own Postgres roles; same tables, different door"
+    },
+    {
+     "id": "RES-136",
+     "rel": "Mathesar GPL-3.0 nonprofit vs NocoDB SUL-1.0 over own Postgres; licence decides"
+    },
+    {
+     "id": "RES-053",
+     "rel": "Baserow own tables vs Mathesar no-abstraction Postgres tables"
+    }
+   ],
+   "risk_counter": "COUNTER: public beta, Postgres-only, needs CREATE privileges to install functions in the database (blocks restricted hosts), breaking changes between versions, small community/no SLA, form spam/anonymous-write safety unproven, GPL copyleft if modified+distributed. Guard: curator UI over a copy/role-limited schema first, public form only behind own intake+rate limits, pin version, never blocks C02.",
+   "score_1_5": 4,
+   "score_total": 71,
+   "source_url": "https://github.com/mathesar-foundation/mathesar",
+   "sources": [
+    "https://github.com/mathesar-foundation/mathesar",
+    "https://hostedsoftware.org/tools/mathesar/",
+    "https://7wdata.be/tool/mathesar/"
+   ],
+   "status": "verified",
+   "url": "https://github.com/mathesar-foundation/mathesar",
+   "why_cool": "GPL-3.0 nonprofit-maintained spreadsheet interface directly on real Postgres tables/schemas/foreign keys, native Postgres roles as access control (no parallel permission system), shareable forms collecting records from anyone via link, query builder, import/export, Docker install."
+  },
+  {
+   "category": "self-hosted backend / auth+database+storage",
+   "confidence": "high",
+   "effort": "L",
+   "found_at": "2026-12-31",
+   "found_by": "hourly scout",
+   "history": [
+    {
+     "at": "2026-12-31",
+     "by": "hourly scout angle5 rotation3",
+     "note": "Keep: anonymous sessions + per-record permissions + BSD self-host parity. Advance now: verified primary+licence+aliveness+independent, score_total 70 (use21+cool16+novel6+reuse12+alive10+evidence10-risk5, effort L). Advance next: no card (70<75, effort L, C18 exists). Risk+guard: container-stack ops + cloud pause; paper arm only."
+    }
+   ],
+   "id": "RES-145",
+   "idee_use": "Advances C18/C02 as heavyweight bake-off arm only: anonymous session -> idea record with per-record permissions could be the shared register if Supabase/GitHub-Issues fail; steal anonymous-session + permission model for C26, adopt only on evidence.",
+   "kind": "code",
+   "last_verified": "2026-12-31",
+   "license_or_cost": "BSD-3-Clause verified primary 2026-12-31 (not archived, 158 releases); self-host free no feature gates, min 2 CPU/4GB RAM/2GB swap, ~20 containers; Cloud free plan pauses after 1 week inactivity and freezes at limits (independent).",
+   "name": "Appwrite (self-hosted backend bundle, anonymous sessions)",
+   "relations": [
+    {
+     "id": "RES-007",
+     "rel": "Supabase relational Postgres+RLS vs Appwrite document DB + per-record permissions; C18 decides"
+    },
+    {
+     "id": "RES-001",
+     "rel": "PocketBase one file vs Appwrite ~20 containers: smallest-rung ladder ends"
+    },
+    {
+     "id": "RES-008",
+     "rel": "Better Auth anonymous plugin in own DB vs Appwrite anonymous sessions in its stack"
+    }
+   ],
+   "risk_counter": "COUNTER: heaviest stack in the register - ~20 containers to patch (auth facing internet), document DB means no ad-hoc SQL/joins like Supabase, database choice (Postgres/MariaDB/Mongo) fixed at install, cloud free pause/freeze repeats Supabase trap, 2026 RCE/SSRF advisories in older versions. Guard: paper arm in C18, smallest rung first (PocketBase/Supabase), export proof before any adoption, never blocks C02.",
+   "score_1_5": 3,
+   "score_total": 70,
+   "source_url": "https://github.com/appwrite/appwrite",
+   "sources": [
+    "https://github.com/appwrite/appwrite",
+    "https://opensourcepicks.com/apps/appwrite/",
+    "https://www.opensourcedrop.com/tools/appwrite/appwrite"
+   ],
+   "status": "verified",
+   "url": "https://github.com/appwrite/appwrite",
+   "why_cool": "BSD-3-Clause whole backend in one Docker stack: auth incl. anonymous sessions/magic URLs/passkeys, databases with per-record permissions, storage, functions, messaging, realtime, sites hosting, WAF, MCP for agents; self-hosted matches cloud features, v2.8.2 Dec 2026."
   }
  ],
  "north_star": "Portal catalogue where everyone posts their idea directly from our site; trust first, safety/amplification earned later.",
