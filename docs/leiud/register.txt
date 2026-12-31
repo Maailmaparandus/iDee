@@ -1,5 +1,32 @@
-iDee LEIUD - research register raw text, generated 2026-12-31 11:26 EET
-169 entries: dead 1, inbox 26, parked 1, verified 141
+iDee LEIUD - research register raw text, generated 2026-12-31 11:30 EET
+172 entries: dead 1, inbox 27, parked 1, verified 143
+
+[RES-172] Decimen Optical Transfer (animated fountain-QR file transfer) | inbox | score 74 | code | wildcard / offline intake + poster
+  url: https://github.com/tongatron/decimen-optical-transfer
+  why: File travels as light: animated fountain-coded QR stream screen->camera, no network/account/pairing/server, missed frames tolerated, PWA offline shell, integrity check, CLI + file-manager actions; maintained MIT fork, primary repo fetched 2026-12-31 (19 stars evidence only, 2MB limit).
+  idee_use: Advances C01/C02 offline lane: at a fair/classroom/poster wall an idea passport file (JSON/HTML up to 2MB) can move phone-to-laptop with radios off and then post through the normal door later; also a no-cable rescue path for owner machines.
+  risk: COUNTER 2026-12-31: maintained prototype/fork (48 commits, created 2026-08-01), 2MB cap, camera/brightness/steadiness decide throughput, screen is readable by any camera (no confidentiality), iOS camera needs HTTPS origin. Guard: public idea files only, checksum shown, test on owner phone+laptop before any poster claim; sibling projects (AirQR/RaptorQR) show pattern is bigger than this fork.
+  licence/cost: MIT (primary repo 2026-12-31); free, self-hostable static PWA, hosted receiver optional. | effort S | found 2026-12-31 by hourly scout
+  relations: RES-093 Offidia single-file passport is the payload; Decimen is a no-network transport for that file, RES-079 TiddlyWiki single-file save friction vs optical transfer when even file copy is awkward
+  sources: https://github.com/tongatron/decimen-optical-transfer https://github.com/Thunzyy/AirQR https://github.com/Hitesh-Sisara/qr-code-file-transfer
+
+[RES-171] iroh (dial-by-public-key P2P QUIC, n0-computer/iroh) | verified | score 80 | code | wildcard / nest + radar transport
+  url: https://github.com/n0-computer/iroh
+  why: Dial a public key, not an IP: QUIC + NAT hole-punching with stateless relay fallback, authenticated encryption, composable iroh-blobs (BLAKE3 content-addressed transfer) / iroh-gossip (pub-sub) / iroh-docs (eventual KV); primary repo fetched 2026-12-31, dual licence files present, 78 releases.
+  idee_use: Advances C02-adjacent nest/radar layer (not the door): portals/agents/owner machines can find and sync catalogue copies, blobs and gossip signals by key across NATs without a central host, so a nest node survives losing its domain/IP; web posting stays plain HTTPS.
+  risk: COUNTER 2026-12-31: not anonymity (direct connection exposes IP to peer, relays see endpoint ids/IPs, independent analysis), Rust-first (FFI for other languages), relay/DNS lookup still infrastructure to run or trust, browser story weaker than native. Guard: nest/radar transport only, never required to post/read; publish endpoint id like a public key badge, self-host relay before relying, keep HTTPS export canonical.
+  licence/cost: MIT OR Apache-2.0 dual (primary README + LICENSE-MIT/LICENSE-APACHE 2026-12-31); free, public relays exist, relay server self-hostable (iroh-relay in repo). | effort M | found 2026-12-31 by hourly scout
+  relations: RES-126 Radicle P2P git forge (same n0 lineage roots) vs iroh transport primitive under blobs/gossip/docs, RES-125 Nostr signed events + dumb relays vs iroh dial-by-key QUIC + stateless relays; both key-addressed, different layers, RES-127 Willow deletable sync vs iroh-docs eventual KV over blobs; transport vs data model
+  sources: https://github.com/n0-computer/iroh https://ungovernable.tech/kb/iroh/ https://www.techtimes.com/articles/318490/20260616/peer-peer-library-iroh-10-ships-dial-devices-key-not-ip-address.htm
+
+[RES-170] Yjs (CRDT shared types, yjs/yjs) | verified | score 79 | code | wildcard / co-editing idea page
+  url: https://github.com/yjs/yjs
+  why: Network-agnostic CRDT shared types (Map/Array/Text/XML) that merge concurrent and offline edits without a server deciding; providers for websocket/webrtc/indexeddb, editor bindings, snapshots/undo/shared cursors; primary repo fetched 2026-12-31 (not archived, 212 releases, stars evidence only).
+  idee_use: Advances C02/C03: an idea page can be co-drafted by creator + collaborators/AI in the browser offline and merged on reconnect, with the plain direct-post form staying the door; Yjs is an editing layer over the entity JSON, never the register of record.
+  risk: COUNTER 2026-12-31: Yjs merges, it does not authorize, validate schema, query or persist - providers do, unevenly (independent: y-webrtc/y-indexeddb releases stale since 2023, only y-websocket actively released; tombstone growth, GC can strand long-offline clients, no access control). Guard: server-authoritative entity JSON + signed/versioned snapshots stay truth; Yjs room per idea, roles checked at relay, periodic compaction to passport export.
+  licence/cost: MIT (README primary 2026-12-31; GitHub licence detector shows NOASSERTION, LICENSE file present); free, social expectation to sponsor if commercial. | effort M | found 2026-12-31 by hourly scout
+  relations: RES-086 Automerge JSON-history CRDT vs Yjs shared-types/editor bindings; Yjs wins co-editing, Automerge wins history/branching, RES-137 spaces-kit server-ordered op log with roles vs Yjs authority-free merge; iDee needs roles, so relay-checked Yjs or spaces-kit pattern
+  sources: https://github.com/yjs/yjs https://dev.to/estebanrfp/yjs-vs-genosdb-a-crdt-library-or-a-database-that-already-syncs-3c82 https://rxdb.info/articles/alternatives/yjs-alternative.html
 
 [RES-169] Friendly Captcha (EU proof-of-work, hosted) | verified | score 66 | site | anti-spam light / hosted comparator
   url: https://friendlycaptcha.com/
@@ -349,7 +376,7 @@ iDee LEIUD - research register raw text, generated 2026-12-31 11:26 EET
   idee_use: Advances C02/C11/C18/C52: the whole public catalogue export can be loaded into PGlite in the visitor's browser (or a single-file passport page) and queried with real SQL/FTS/pgvector offline with no server, and the same schema/SQL runs in tests and later on hosted Postgres (pgDump restores anywhere) - a query mirror that survives iDee server death; never the posting door itself.
   risk: COUNTER 2026-12-30: single user/connection by design (WASM cannot fork; primary README limitation) - concurrent transaction+second-connection deadlocks reported, pglite-socket multiplexing not guaranteed and no SSL; alpha, ~170 open issues, OPFS/memory-crash themes; 3MB gz is heavy for a phone-first posting page, so lazy-load only on catalogue/query views, never block C02 form; IndexedDB persistence is per-browser and evictable, canonical copy stays export/Git. Guard: read-only mirror over public-fields whitelist, pin version, plain JSON export remains truth.
   licence/cost: Dual Apache-2.0 / PostgreSQL License verified primary repo 2026-12-30; free, no hosted cost; alpha status badge in README. | effort M | found 2026-12-30 by hourly scout
-  relations: RES-007 same Postgres schema/SQL as Supabase lane; PGlite = browser/test copy, Supabase = shared hosted copy (C18), RES-010 pgvector extension runs inside PGlite, so semantic neighbours can be tested offline before any server embedding pipeline, RES-099 Datasette server query mirror vs PGlite in-browser query mirror over same C11 export; PGlite needs no host, RES-132 PGlite OLTP Postgres vs DuckDB-Wasm OLAP analytics in browser; pick by query shape, both ~3MB
+  relations: RES-007 same Postgres schema/SQL as Supabase lane; PGlite = browser/test copy, Supabase = shared hosted copy (C18), RES-010 pgvector extension runs inside PGlite, so semantic neighbours can be tested offline before any server embedding pipeline, RES-099 Datasette server query mirror vs PGlite in-browser query mirror over same C11 export; PGlite needs no host, RES-132 PGlite OLTP Postgres vs DuckDB-Wasm OLAP analytics in browser; pick by query shape, both ~3MB, RES-171 counter-check 2026-12-31: Electric (PGlite maker) Cloud shut down Sep 2026 after Databricks move, sync is read-path only, releases paused - PGlite local mirror stands, hosted Electric sync lane does not; iroh/nest or plain export for copy movement
   sources: https://github.com/electric-sql/pglite https://www.reviewramble.com/github-repos/pglite
 
 [RES-130] danluu/post-mortems (failure catalogue by cause) | inbox | score 66 | code | counter-angle failure / postmortem catalogue / cause taxonomy
