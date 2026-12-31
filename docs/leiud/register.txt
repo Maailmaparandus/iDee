@@ -1,5 +1,32 @@
-iDee LEIUD - research register raw text, generated 2026-12-31 06:29 EET
-160 entries: dead 1, inbox 23, parked 1, verified 135
+iDee LEIUD - research register raw text, generated 2026-12-31 07:28 EET
+163 entries: dead 1, inbox 26, parked 1, verified 135
+
+[RES-163] ScrapeServ (self-hosted URL screenshot API) | inbox | score 68 | code | design/UX / thumbnails
+  url: https://github.com/goodreasonai/ScrapeServ
+  why: MIT self-hosted API: POST a URL, get page file + scrolling browser screenshots (Playwright Firefox, Docker, port 5006, jpeg/png/webp) - real thumbnails for posted project links instead of grey placeholders.
+  idee_use: Advances C03/C05: optional thumbnail lane for ideas with a live URL (creator-confirmed), cached image + checked date on card; never required to post (C02), text card is the default.
+  risk: COUNTER 2026-12-31: navigating untrusted URLs server-side is SSRF/browser-exploit surface (repo itself warns); screenshots can capture login walls, cookie banners, changed/embarrassing states, and third-party copyrighted design; public exposure needs API key. Guard: isolated worker, private-IP block, creator opt-in + retake/delete, thumbnail labelled with capture date, never screenshot private/claim links.
+  licence/cost: MIT (repo search result); self-host Docker only, no hosted option; resource-heavy full browser per job. | effort M | found 2026-12-31 by hourly scout
+  relations: RES-041 Firecrawl/Crawl4AI extract text; ScrapeServ only renders pixels - keep lanes separate, RES-044 Screenshot thumbnail vs generated OG card: real site vs designed card, creator chooses
+  sources: https://github.com/goodreasonai/ScrapeServ https://zendot.org/en/posts/goodreasonai-scrapeserv
+
+[RES-162] CSS container queries + view transitions (Baseline 2026) | inbox | score 72 | spec | design/UX / platform
+  url: https://rgdev.studio/resources/blog/modern-css-2026/
+  why: Dec 2026 Baseline: container size queries Widely available (card responds to its own space, sidebar vs main vs embed, cqi units), :has()/nesting Widely, same-document view transitions Newly Oct 2025 and cross-document Newly 8 Dec 2026 - catalogue polish with zero JS framework.
+  idee_use: Advances C03/C13: one idea-card component adapts via container queries across catalogue grid, profile skin, embed iframe and phone; view transitions animate card->idea page as progressive enhancement only, reduced-motion respected, posting form untouched.
+  risk: COUNTER 2026-12-31: view transitions Newly not Widely - older browsers/webviews just navigate, must never carry meaning; cross-document needs opt-in on both pages, same-origin; container style queries newer than size queries, do not conflate. Guard: @supports + prefers-reduced-motion, fallback grid first, test in Edge (owner browser).
+  licence/cost: Web platform standards, free; no dependency. | effort S | found 2026-12-31 by hourly scout
+  relations: RES-161 Container queries make the oEmbed card fit any embed width without JS resize code, RES-040 Skin/viewer-choice layer: container queries keep creator skin readable at any slot size
+  sources: https://rgdev.studio/resources/blog/modern-css-2026/ https://goranstimac.com/blog/modern-css-production-safe-2026/ https://www.codebyrai.com/blog/modern-css-2026
+
+[RES-161] oEmbed provider (embeddable idea card) | inbox | score 75 | protocol | design/UX / distribution
+  url: https://www.sanity.io/glossary/oembed
+  why: Open format since 2008: consumer sends a plain URL to provider endpoint, gets JSON type/title/author/thumbnail/cache_age + rich html iframe; discovery via link rel alternate application/json+oembed in page head. WordPress/Drupal/Mastodon/LinkedIn are consumers, so an iDee idea URL pasted elsewhere can become a live card, not a bare link.
+  idee_use: Advances C03/C21 (never gates C02): every posted idea gets an oEmbed discovery link + endpoint returning a sandboxed rich card (title, one-liner, needs, link back), so creators can embed their idea on their own site/blog and directories can unfurl it without scraping.
+  risk: COUNTER 2026-12-31: html field is third-party code on consumer page - allowlist/sandbox/CSP is why WordPress filters discovered embeds; discovery fetch = SSRF surface for consumers; providers can restrict domains/sizes; cache_age means withdrawn ideas may linger in consumer caches. Guard: iDee returns only its own sandboxed iframe on separate embed path, no scripts, short cache_age, withdrawn idea returns link type + tombstone text.
+  licence/cost: Open specification, no licence fee known; primary oembed.com spec text not yet fetched this run - verify before claiming conformance. | effort S | found 2026-12-31 by hourly scout
+  relations: RES-044 OG card is static image; oEmbed is live embeddable card - ship both from same entity JSON, RES-081 Webmention tells iDee who linked; oEmbed lets them show the card - pair for creator distribution
+  sources: https://www.sanity.io/glossary/oembed https://exabase.io/glossary/oembed https://androidexperto.com/embed-apis-for-any-url-how-oembed-providers-and-url-embedding-really-work/
 
 [RES-160] Crossref REST API (DOI metadata, polite pool) | verified | score 68 | dataset | data sources / scholarly evidence
   url: https://github.com/CrossRef/rest-api-doc
@@ -1087,7 +1114,7 @@ iDee LEIUD - research register raw text, generated 2026-12-31 06:29 EET
   idee_use: Advances C02/C03/C20 reading layer: self-hosted pinned script on portal/catalogue/research-shelf for font-size/line-height/letter-spacing/contrast/reading-guide/TTS preference controls, complementing native semantic HTML + existing readable-spacing toggle; extract native controls later; never a compliance claim, never blocks posting
   risk: VERIFIED counter-angle 2026-12-27: overlays cannot fix structural HTML/ARIA/keyboard faults and independent evidence/FTC $1M accessiBe order (Jan 2025) reject compliance claims - this widget honestly disclaims, but iDee must never market it as WCAG/EAA compliance; specialty dyslexia fonts show no reliable speed/accuracy benefit in controlled studies/meta-analysis, spacing/size/contrast/reader choice are what help, so default portal typography matters more than the font tile; small project (28 stars, created 2025-07-07, 217 commits/27 releases, not archived) = bus-factor, pin+self-host script+fonts, TTS browser voices may send text to speech service unless ttsLocalVoicesOnly; Estonian among 54 languages UNCONFIRMED (Latvian confirmed in changelog, ET not found) - test data-acc-lang=et before claiming ET; floating button can cover mobile posting CTA - test position/hide on phone. Guard: native-first a11y, widget as preference complement only, kill-switch/remove = one script tag. SKIN COUNTER 2026-12-28 (angle11): customisation levels matter - fill-in-blank and visual (colour/background) customisation aid ownership, interface customisation (MySpace CSS/layout) breaks contrast, legibility and cross-page consistency (UX Magazine, fetched); iDee skin rule therefore tokens/presets + viewer choice + contrast floor, free HTML only inside sandboxed user-app lane.
   licence/cost: MIT verified 2026-12-27 on primary repo (fonts SIL OFL, loaded from accessibleweb.pages.dev by default, self-hostable); free, no paid tier claimed; pin version (README example 1.8.2), never @latest in production | effort S | found 2026-12-27 by worker R2
-  relations: RES-042 accessibility pair: ALTCHA no-puzzle posting + reading preferences, test together on phone, RES-044 share-card typography must stay readable; widget does not fix card text, RES-070 viewer-choice guard for Neocities-style free-form user skins: native contrast/spacing controls + creator-skin/own-skin choice, contrast floor
+  relations: RES-042 accessibility pair: ALTCHA no-puzzle posting + reading preferences, test together on phone, RES-044 share-card typography must stay readable; widget does not fix card text, RES-070 viewer-choice guard for Neocities-style free-form user skins: native contrast/spacing controls + creator-skin/own-skin choice, contrast floor, RES-162 Container queries (Baseline Widely) let viewer-chosen skin stay readable in any slot; view transitions enhancement only
   sources: https://github.com/ifrederico/accessible-web-widget/ https://socket.dev/npm/package/accessible-web-widget/overview/1.8.0 https://wordpress.org/plugins/handrail-widget/ https://dev.to/asafamos/why-accessibility-overlay-widgets-dont-actually-work-and-the-ftc-just-fined-one-1m-51l0 https://accessibilitypartners.ca/the-best-10-dyslexia-friendly-fonts-your-website-needs/
 
 [RES-039] OpenAlex entity model | verified | score - | dataset | entity register precedent
