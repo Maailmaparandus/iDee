@@ -41,3 +41,6 @@ python3 tools/build.py
 - v1 (2026-12-31) — start: GitHub Jumalale, GitHub Maailmaparandus, Vercel team
   Eesti (31 projekti API-st), agent Startupideas Eesti, omanik. Avalik leht
   https://idee-meta-register-eesti1.vercel.app/
+- v2 (2026-12-31) — kogumid: väravad/MCP/Euroopa registrid ja registrid+lõimed
+  (collections/), intuitiivne lisamine tools/add.py ühe käsuga ja lehel
+  täida-kopeeri vormiga. v1 jääb vana-v1.html alla.

@@ -14,13 +14,13 @@ import json, os, re, sys, html, datetime
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSION = "v1"
-UPDATES = 1
+VERSION = "v2"
+UPDATES = 2
 SECRET_KEYS = {"token", "password", "secret", "api_key", "apikey", "private_key", "value"}
 
 def load_all():
     entities = []
-    for sub in ("accounts", "agents", "people"):
+    for sub in ("accounts", "agents", "people", "collections"):
         d = os.path.join(ROOT, sub)
         for fn in sorted(os.listdir(d)):
             if fn.endswith(".json"):
@@ -202,6 +202,21 @@ def render(entities, graph, public):
         out.append(f"<p class='muted'>Viimati uuendas {esc(by_id.get(u.get('by_agent'),{}).get('display_name', u.get('by_agent')))} "
                    f"konto <code>{esc(u.get('by_account'))}</code> alt, {esc(u.get('at'))}. Fail: <code>{esc(a['_file'])}</code></p>")
         out.append("</section>")
+    # Kogumid (väravad, registrid, lõimed)
+    for c in [e for e in entities if e.get("kind") == "collection"]:
+        search = (c["display_name"] + " " + c["id"] + " " + " ".join(i["name"] for i in c.get("items", []))).lower()
+        out.append(f"<section class='card' data-svc='' data-search='{esc(search)}'>")
+        out.append(f"<h2>{esc(c['display_name'])}</h2><span class='tag'>kogum</span><code>{esc(c['id'])}</code>")
+        if c.get("notes"): out.append(f"<p>{esc(c['notes'])}</p>")
+        out.append("<ul>")
+        for i in c.get("items", []):
+            link = f"<a href='{esc(i['url'])}'>{esc(i['name'])}</a>" if i.get("url") else esc(i["name"])
+            out.append(f"<li>{link} <span class='tag'>{esc(i.get('kind'))}</span>"
+                       + (f"<br><span class='muted'>{esc(i['notes'])}</span>" if i.get("notes") else "") + "</li>")
+        out.append("</ul>")
+        u = c.get("updated", {})
+        out.append(f"<p class='muted'>Viimati uuendas {esc(by_id.get(u.get('by_agent'),{}).get('display_name', u.get('by_agent')))} "
+                   f"konto <code>{esc(u.get('by_account'))}</code> alt, {esc(u.get('at'))}. Fail: <code>{esc(c['_file'])}</code></p></section>")
     out.append("</div><div>")
 
     # Emaili vaade
@@ -244,6 +259,27 @@ def render(entities, graph, public):
 <li>Push käivitab valideerija ja koondaja. Valideerija lükkab tagasi saladuse moodi välja ja puuduva tuvastuse.</li>
 <li>API-kontroll (GitHub/Vercel) leiab registreerimata projektid ja märgib need, kuni vastav Muse need oma faili võtab.</li>
 </ol>
+<h3>Lisa intuitiivselt — täida, kopeeri, valmis</h3>
+<p class='muted'>Vali liik, täida väljad, leht teeb õige JSON-i ja failinime. Sama ühe käsuga: <code>python3 tools/add.py item vercel:eesti "Uus leht" https://... page</code></p>
+<div class='bar' style='margin:6px 0'>
+<select id='addkind' onchange='genAdd()'><option value='account'>uus konto</option><option value='item'>asi kontole</option><option value='agent'>uus agent</option></select>
+<input id='add1' placeholder='teenus / konto id / agent' oninput='genAdd()' size='22'>
+<input id='add2' placeholder='kasutajanimi / asja nimi' oninput='genAdd()' size='24'>
+<input id='add3' placeholder='kuvanimi / URL' oninput='genAdd()' size='30'>
+<button onclick='copyAdd()'>kopeeri JSON</button></div>
+<pre id='addout'></pre>
+<script>
+function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+function genAdd(){const k=document.getElementById('addkind').value,a=document.getElementById('add1').value.trim(),
+b=document.getElementById('add2').value.trim(),c=document.getElementById('add3').value.trim();let o,f;
+const now=new Date().toISOString();
+if(k==='account'){o={schema:1,id:a+':'+slug(b),service:a,handle:b,kind:'personal',display_name:c||b,url:null,visibility:'public',owner:'person:owner',notes:'',identities:[],members:[],agents:[],items:[],relations:[],updated:{at:now,by_agent:'agent:MINU-NIMI',by_account:a+':'+slug(b),note:''}};f='accounts/'+a+'-'+slug(b)+'.json'}
+else if(k==='item'){o={id:a+'/'+slug(b),name:b,kind:'page',url:c||null,visibility:'public',updated:now.slice(0,10),notes:''};f='lisa see rida konto '+a+' faili items alla'}
+else{o={schema:1,id:'agent:'+slug(a),kind:'agent',display_name:b||a,visibility:'public',owner:'person:owner',notes:'',acts_via:[],identities:[],relations:[],updated:{at:now,by_agent:'agent:'+slug(a),by_account:'teenus:kasutaja',note:''}};f='agents/'+slug(a)+'.json'}
+document.getElementById('addout').textContent=f+'\n'+JSON.stringify(o,null,2)}
+function copyAdd(){navigator.clipboard.writeText(document.getElementById('addout').textContent)}
+genAdd();
+</script>
 <details><summary>Konto-faili mall</summary><pre>{
   "schema": 1,
   "id": "teenus:kasutajanimi",
@@ -268,7 +304,7 @@ def render(entities, graph, public):
 }</pre></details></section>""")
     out.append("</div></div>")
     out.append(f"</main><footer>Meta-register {VERSION} · versioonid: {VERSION} (see leht) · "
-               f"allikas: privaatne git-repo, iga konto oma failiga · avalik kiht ilma emailide ja saladusteta · "
+               f"versioonid: <a href='vana-v1.html'>v1</a> ja v2 (see leht) · allikas: privaatne git-repo, iga konto oma failiga · avalik kiht ilma emailide ja saladusteta · "
                f"ehitatud {datetime.datetime.now().strftime('%Y-%m-%d %H:%M')} koondajaga tools/build.py</footer>"
                f"<script>{JS}</script></body></html>")
     return "\n".join(out)

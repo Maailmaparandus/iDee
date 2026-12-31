@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "collection:varavad-ja-registrid",
+  "kind": "collection",
+  "display_name": "Väravad, MCP ja Euroopa registrid",
+  "visibility": "public",
+  "owner": "person:owner",
+  "notes": "Teema elab lõimes 'Deep recurring research on ideas'. MCP endpoint on elus, aga registritesse ei ole veel avaldatud — omaniku korraldus: enne kümned endpointid maksimum-ideaalsed, siis avaldamine. Nimeruum kandidaadid ee.startupideas/varavad ja io.github.maailmaparandus/varavad.",
+  "identities": [],
+  "members": [],
+  "agents": [],
+  "items": [
+    {
+      "id": "collection:varavad/kataloog",
+      "name": "Väravate kataloog",
+      "kind": "register",
+      "url": "https://idee-varavad-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": "Maailma väravate kataloog, 43 000+ väravat sihiks."
+    },
+    {
+      "id": "collection:varavad/kasutus",
+      "name": "Väravate kasutus",
+      "kind": "page",
+      "url": "https://idee-varavad-kasutus-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": "Kuidas väravaid kasutada, meie enda värav registritesse."
+    },
+    {
+      "id": "collection:varavad/aadressid",
+      "name": "Aadressid ja nimeruumid",
+      "kind": "page",
+      "url": "https://idee-aadressid-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": "ee.<domeen>/<app> skeem, nimeruumid, nimekontroll."
+    },
+    {
+      "id": "collection:varavad/endpointid",
+      "name": "Endpointid, 57 tükki",
+      "kind": "register",
+      "url": "https://idee-endpointid-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": "57 endpointi: live 18, draft 14, planned 25."
+    },
+    {
+      "id": "collection:varavad/tester",
+      "name": "Endpointide tester",
+      "kind": "tool",
+      "url": "https://idee-tester-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": "KÄIVITA-presetid MCP ja registrite testimiseks."
+    },
+    {
+      "id": "collection:varavad/juhtpaneel",
+      "name": "Juhtpaneel",
+      "kind": "page",
+      "url": "https://idee-juhtpaneel-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    },
+    {
+      "id": "collection:varavad/baasid",
+      "name": "Baasid allalaetud",
+      "kind": "register",
+      "url": "https://idee-baasid-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": "Andmebaasid ja organisatsioonivorm Euroopa kataloogi jaoks."
+    },
+    {
+      "id": "collection:varavad/mcp",
+      "name": "Meie MCP endpoint",
+      "kind": "endpoint",
+      "url": "https://idee-varavad-eesti1.vercel.app/api/mcp",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": "Anonüümne read-only, tools search_gates/get_gate/list_access_cards. Registritesse avaldamata omaniku korraldusel."
+    }
+  ],
+  "relations": [
+    {
+      "to": "vercel:eesti",
+      "type": "hosts",
+      "note": "Kõik need lehed elavad Vercel team Eesti projektidena."
+    },
+    {
+      "to": "github:maailmaparandus",
+      "type": "mirrors",
+      "note": "Duplikaadid Maailmaparandus/iDee docs/ all."
+    }
+  ],
+  "updated": {
+    "at": "2026-12-31T06:51:39+02:00",
+    "by_agent": "agent:startupideas-eesti",
+    "by_account": "vercel:eesti",
+    "note": "Omanik: väravate ja registrite lehed ning muud leitavad ka meta-registrisse, lõimedega koos edasi."
+  }
+}

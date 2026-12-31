@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "collection:registrid-ja-loimed",
+  "kind": "collection",
+  "display_name": "Registrid ja lõimed — muud leitavad",
+  "visibility": "public",
+  "owner": "person:owner",
+  "notes": "Kõik infolehed ja registrid ühes kohas leitavad, lõimede indeksiga koos. Uus register või lõim lisandub siia ühe reaga.",
+  "identities": [],
+  "members": [],
+  "agents": [],
+  "items": [
+    {
+      "id": "collection:registrid/loimed",
+      "name": "Lõimede indeks",
+      "kind": "register",
+      "url": "https://idee-loimed-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-31",
+      "notes": "Kõik lõimed kaartidena, kust midagi üles leida."
+    },
+    {
+      "id": "collection:registrid/leiud",
+      "name": "Leiud — uurimisregister",
+      "kind": "register",
+      "url": "https://idee-leiud-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "id": "collection:registrid/teostamata",
+      "name": "Teostamata ideed",
+      "kind": "register",
+      "url": "https://idee-teostamata-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "id": "collection:registrid/uuringud",
+      "name": "Süvauuringud",
+      "kind": "register",
+      "url": "https://idee-uuringud-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-30",
+      "notes": ""
+    },
+    {
+      "id": "collection:registrid/tagasiside",
+      "name": "Tagasiside register",
+      "kind": "register",
+      "url": "https://idee-tagasiside-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": "Kõigi Muse lõimede ühine register."
+    },
+    {
+      "id": "collection:registrid/tere",
+      "name": "Tere uuele AI-le",
+      "kind": "page",
+      "url": "https://idee-tere-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": "Sissejuhatus uuele AI-le."
+    },
+    {
+      "id": "collection:registrid/ligipaas",
+      "name": "Ligipääs ja radarid",
+      "kind": "page",
+      "url": "https://idee-ligipaas-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": "AI radarid ja ligipääsukaardid."
+    },
+    {
+      "id": "collection:registrid/koik",
+      "name": "Kõik ühes",
+      "kind": "page",
+      "url": "https://idee-koik-eesti1.vercel.app/",
+      "visibility": "public",
+      "updated": "2026-12-29",
+      "notes": ""
+    }
+  ],
+  "relations": [
+    {
+      "to": "vercel:eesti",
+      "type": "hosts",
+      "note": ""
+    }
+  ],
+  "updated": {
+    "at": "2026-12-31T06:51:39+02:00",
+    "by_agent": "agent:startupideas-eesti",
+    "by_account": "vercel:eesti",
+    "note": "Omanik: väravate ja registrite lehed ning muud leitavad ka meta-registrisse, lõimedega koos edasi."
+  }
+}
