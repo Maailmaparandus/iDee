@@ -9,7 +9,7 @@ import html, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STATE = json.loads((ROOT/"data/thread-watch-state.json").read_text())
 DOC33 = (ROOT.parent/"goals/startupideas-idee-catalogue-build/files/33-loimevalve-15min-markmed.md").read_text()
-VERSION, UPDATES = 9, 23
+VERSION, UPDATES = 9, 24
 
 # name -> purpose, pages[(label,url)], docs, raw, withheld, click
 M = {
@@ -28,10 +28,10 @@ M = {
 "Update document registry overview": ("Registry audit + SWORD kaart: dokumendid, kaardid, timerid, register 2367 moodulit.",
  [("SWORD","https://idee-sword-eesti1.vercel.app/"),("Tagasiside","https://idee-tagasiside-eesti1.vercel.app/")],
  "dok 12 registry, dok 23 SWORD, data/sword-registry.json","SWORD register lehel filtritega","võtmeid/enciphered sisu ei avaldata, ainult arv+nimed","Zulip blocked-login, ext4 klõps"),
-"Deep recurring research on ideas": ("Deep research: 12 klastrit, sarnased ideed ja kood, rotatsioon 4, lineage 41 runi (CL11).",
+"Deep recurring research on ideas": ("Deep research: 12 klastrit, sarnased ideed ja kood, rotatsioon 4 labi koigil 12 klastril, lineage 42 runi (CL12), liitsona-otsing compound_part/compound_join tarnitud, testid ideas 91/91.",
  [("Uuringud","https://idee-uuringud-eesti1.vercel.app/"),("Leiud","https://idee-leiud-eesti1.vercel.app/"),("Tere uuele AI-le","https://idee-tere-eesti1.vercel.app/")],
  "dok 14 lineage, dok 28-30 uue AI dossier","lineage uuringute lehel","—","Deep tempo 3h/6h valik (lõimes)"),
-"Map computer and virtual machine devices": ("Builder/Map: portaal ehitus, C-kaardid, testid 153/153 (C13 duplikaadijarjekord), seadmete kaart.",
+"Map computer and virtual machine devices": ("Builder/Map: portaal ehitus, C-kaardid, testid 155/155, C11 slice5 JSON-eksport kategooria kaupa K1-K8, seadmete kaart.",
  [("Portaal","https://idee-portaal-eesti1.vercel.app/")],
  "dok 03 where-is-what, dok 34-40 portaal, app/ + api/","testitulemused ja kaardid dok 12-s","—","—"),
 "Files-Worki ülevaatus ja tagasiside": ("Files-Work 1.0 ülevaatus ja v1.2 parandatud koopia omaniku arvutis.",
@@ -90,6 +90,9 @@ M = {
  "avalik kiht lehel, e-postid maskeeritud, privaatsed asjad ainult arvuna",
  "privaatne kiht ja terved e-postid ei lahe avalikule lehele; saladuste vaartusi ei avaldata kunagi, ainult ligipaasu metaandmed",
  "Omaniku klopsud: GitHub App repo-valikus eraregister valida (privaatne repo loodud, push ootab), 3 Zulipi logini Secure Vaulti (kaitseliit, eesti, luureamet), otsus kas maskitud avalik duplikaat jaab voi maha"),
+"How to pluralize lilies in Estonian": ("Liilia mitmus: liiliad. Samas loimes seotud kontode ja organisatsioonide ligipaasu ulevaade 2027-01-01: meta-registris 12 kontot/organisatsiooni, 9-le ligi, 3-le mitte (GitHub Jumalale + Maailmaparandus org, Zulip 8-st 5, Vercel team Eesti, Google Drive+Docs; salvestatud loginid ainult tuubina, vaartusi mitte).",
+ [("Meta-register","https://idee-meta-register-eesti1.vercel.app/")],
+ "meta-register workspace/meta-register/","ligipaasu ulevaade loimes, kaart siin","saladuste vaartusi kaardil pole","—"),
 }
 
 threads = STATE["threads"]
