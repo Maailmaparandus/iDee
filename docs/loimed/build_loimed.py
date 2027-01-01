@@ -9,7 +9,7 @@ import html, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STATE = json.loads((ROOT/"data/thread-watch-state.json").read_text())
 DOC33 = (ROOT.parent/"goals/startupideas-idee-catalogue-build/files/33-loimevalve-15min-markmed.md").read_text()
-VERSION, UPDATES = 9, 22
+VERSION, UPDATES = 9, 23
 
 # name -> purpose, pages[(label,url)], docs, raw, withheld, click
 M = {
@@ -19,9 +19,9 @@ M = {
 "Research coolest useful code resources": ("Research scout: kasulikud koodiressursid ja saidid portaali jaoks, tunnikaupa nurgad. Leiud: register 184 kirjet (RES-184 live, 151 verified), entity-kaardid, klõpsatavad seosed, typo-otsing, tihe vaade; scout avaldab iga tund uuesti.",
  [("Leiud v2","https://idee-leiud-eesti1.vercel.app/"),("Uuringud","https://idee-uuringud-eesti1.vercel.app/"),("Leiud toorregister txt","https://idee-leiud-eesti1.vercel.app/register.txt"),("Leiud JSON","https://idee-leiud-eesti1.vercel.app/register.json"),("Leiud RSS","https://idee-leiud-eesti1.vercel.app/feed.xml"),("Leiud dok 10","https://idee-leiud-eesti1.vercel.app/doc10.md")],
  "dok 10 register, data/research-register.json (register 184 kirjet), GitHub docs/leiud/, Drive mirror","raw register.txt/json/RSS/doc10.md leiud lehel + entity-kaardid täies mahus","—","—"),
-"Lae see video alla": ("Prohvetlikud masinalaulud: robot/kratt laulud, videod, subtiitrid, krattoloogia. Leht Versioon 4 uuendusi 27, 78 kaarti, ring 21 kaardid live 2027-01-01 (Eva Hurychova, Gilberto Gil, Camerini; append-only, omaniku jarjestus puutumata), jargmine ring oma timeriga.",
+"Lae see video alla": ("Prohvetlikud masinalaulud: robot/kratt laulud, videod, subtiitrid, krattoloogia. Leht Versioon 4 uuendusi 28, 84 kaarti, ring 22 kaardid live 2027-01-01 (Kraftwerk The Robots, Hard Drive Speakers, Sagan/Hawking; append-only, omaniku jarjestus puutumata), jargmine ring oma timeriga.",
  [("Masinalaulud","https://idee-masinalaulud-eesti1.vercel.app/")],
- "Drive Prohvetlikud masinalaulud + MANIFEST.txt, workspace/prohvetlikud-masinalaulud/","ring 21 kaardid live, 78 kaarti kokku, manifest Drive'is","videofailid Drive'is, mitte avalikul lehel (suurus/õigused)","—"),
+ "Drive Prohvetlikud masinalaulud + MANIFEST.txt, workspace/prohvetlikud-masinalaulud/","ring 22 kaardid live, 84 kaarti kokku, manifest Drive'is","videofailid Drive'is, mitte avalikul lehel (suurus/õigused)","—"),
 "Linuxi küsimus ja Windowsi võimalused": ("Void Linux + Windows sama arvuti, AHK läbipaistev aken, kettad ja vahetusala.",
  [("Ligipääs","https://idee-ligipaas-eesti1.vercel.app/")],
  "dok 31 Void kaart, dok 38 ext4 register, AHK v6 + manuaal","dok 31/38 kokkuvõte ligipääsu lehel","—","ext4 installeriklõps / autostart linnuke (lõimes)"),
