@@ -9,35 +9,35 @@ import html, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 STATE = json.loads((ROOT/"data/thread-watch-state.json").read_text())
 DOC33 = (ROOT.parent/"goals/startupideas-idee-catalogue-build/files/33-loimevalve-15min-markmed.md").read_text()
-VERSION, UPDATES = 9, 15
+VERSION, UPDATES = 9, 22
 
 # name -> purpose, pages[(label,url)], docs, raw, withheld, click
 M = {
 "Conversation (main)": ("Pealõim: suund, otsused, koondklõpsud, hommikune ülevaade.",
  [("Info hub","https://idee-info-eesti1.vercel.app/"),("Kõik lehed","https://idee-koik-eesti1.vercel.app/"),("Tagasiside register","https://idee-tagasiside-eesti1.vercel.app/")],
  "dok 06 north star, dok 33 lõimevalve, daily digestid","dok 33 täistekst allpool (puhastatud)","—","Go-live samm 2/3 (poster token + Vercel env) — sammhaaval pealõimes"),
-"Research coolest useful code resources": ("Research scout: kasulikud koodiressursid ja saidid portaali jaoks, tunnikaupa nurgad. Leiud v2: 103 entity-kaarti, klõpsatavad seosed, typo-otsing, tihe vaade; scout avaldab iga tund uuesti.",
+"Research coolest useful code resources": ("Research scout: kasulikud koodiressursid ja saidid portaali jaoks, tunnikaupa nurgad. Leiud: register 184 kirjet (RES-184 live, 151 verified), entity-kaardid, klõpsatavad seosed, typo-otsing, tihe vaade; scout avaldab iga tund uuesti.",
  [("Leiud v2","https://idee-leiud-eesti1.vercel.app/"),("Uuringud","https://idee-uuringud-eesti1.vercel.app/"),("Leiud toorregister txt","https://idee-leiud-eesti1.vercel.app/register.txt"),("Leiud JSON","https://idee-leiud-eesti1.vercel.app/register.json"),("Leiud RSS","https://idee-leiud-eesti1.vercel.app/feed.xml"),("Leiud dok 10","https://idee-leiud-eesti1.vercel.app/doc10.md")],
- "dok 10 register, data/research-register.json (103 kirjet), GitHub docs/leiud/, Drive mirror","raw register.txt/json/RSS/doc10.md leiud lehel + entity-kaardid täies mahus","—","—"),
-"Lae see video alla": ("Prohvetlikud masinalaulud: robot/kratt laulud, videod, subtiitrid, krattoloogia.",
+ "dok 10 register, data/research-register.json (register 184 kirjet), GitHub docs/leiud/, Drive mirror","raw register.txt/json/RSS/doc10.md leiud lehel + entity-kaardid täies mahus","—","—"),
+"Lae see video alla": ("Prohvetlikud masinalaulud: robot/kratt laulud, videod, subtiitrid, krattoloogia. Leht Versioon 4 uuendusi 27, 78 kaarti, ring 21 kaardid live 2027-01-01 (Eva Hurychova, Gilberto Gil, Camerini; append-only, omaniku jarjestus puutumata), jargmine ring oma timeriga.",
  [("Masinalaulud","https://idee-masinalaulud-eesti1.vercel.app/")],
- "Drive Prohvetlikud masinalaulud + MANIFEST.txt, workspace/prohvetlikud-masinalaulud/","ring 7 kaardid lehel (IBM 1130 tango 1967, Computer Grandma 1981), manifest Drive'is","videofailid Drive'is, mitte avalikul lehel (suurus/õigused)","—"),
+ "Drive Prohvetlikud masinalaulud + MANIFEST.txt, workspace/prohvetlikud-masinalaulud/","ring 21 kaardid live, 78 kaarti kokku, manifest Drive'is","videofailid Drive'is, mitte avalikul lehel (suurus/õigused)","—"),
 "Linuxi küsimus ja Windowsi võimalused": ("Void Linux + Windows sama arvuti, AHK läbipaistev aken, kettad ja vahetusala.",
  [("Ligipääs","https://idee-ligipaas-eesti1.vercel.app/")],
- "dok 31 Void kaart, dok 38 ext4 register, AHK skriptid v1-v3","dok 31/38 kokkuvõte ligipääsu lehel","—","ext4 installeriklõps / autostart linnuke (lõimes)"),
-"Update document registry overview": ("Registry audit + SWORD kaart: dokumendid, kaardid, timerid, 2363 moodulit.",
+ "dok 31 Void kaart, dok 38 ext4 register, AHK v6 + manuaal","dok 31/38 kokkuvõte ligipääsu lehel","—","ext4 installeriklõps / autostart linnuke (lõimes)"),
+"Update document registry overview": ("Registry audit + SWORD kaart: dokumendid, kaardid, timerid, register 2367 moodulit.",
  [("SWORD","https://idee-sword-eesti1.vercel.app/"),("Tagasiside","https://idee-tagasiside-eesti1.vercel.app/")],
  "dok 12 registry, dok 23 SWORD, data/sword-registry.json","SWORD register lehel filtritega","võtmeid/enciphered sisu ei avaldata, ainult arv+nimed","Zulip blocked-login, ext4 klõps"),
-"Deep recurring research on ideas": ("Deep research: 12 klastrit, sarnased ideed ja kood, ring 2 käib.",
+"Deep recurring research on ideas": ("Deep research: 12 klastrit, sarnased ideed ja kood, rotatsioon 4, lineage 41 runi (CL11).",
  [("Uuringud","https://idee-uuringud-eesti1.vercel.app/"),("Leiud","https://idee-leiud-eesti1.vercel.app/"),("Tere uuele AI-le","https://idee-tere-eesti1.vercel.app/")],
  "dok 14 lineage, dok 28-30 uue AI dossier","lineage uuringute lehel","—","Deep tempo 3h/6h valik (lõimes)"),
-"Map computer and virtual machine devices": ("Builder/Map: portaal ehitus, C-kaardid, testid 90/90, seadmete kaart.",
+"Map computer and virtual machine devices": ("Builder/Map: portaal ehitus, C-kaardid, testid 153/153 (C13 duplikaadijarjekord), seadmete kaart.",
  [("Portaal","https://idee-portaal-eesti1.vercel.app/")],
  "dok 03 where-is-what, dok 34-40 portaal, app/ + api/","testitulemused ja kaardid dok 12-s","—","—"),
-"Files-Worki ülevaatus ja tagasiside": ("Files-Work 1.0 ülevaatus ja v1.1 parandatud koopia omaniku arvutis.",
+"Files-Worki ülevaatus ja tagasiside": ("Files-Work 1.0 ülevaatus ja v1.2 parandatud koopia omaniku arvutis.",
  [],
  "workspace/files-work-review/ + PC k\\MUSE\\ pakett (00-10, zipid)","ülevaatuse kokkuvõte sellel lehel","kettainventuurid ja isiklikud failinimed ei lähe avalikule lehele — ainult kokkuvõte; täispakett omaniku PC-s","Windows päriskatse"),
-"Ideas for unrealized technological projects": ("Teostamata, aga tehtavad ideed: register 39, piloodid.",
+"Ideas for unrealized technological projects": ("Teostamata, aga tehtavad ideed: register 59 (51 verified, 4 pilot, 4 seed, UND-058/UND-059), avalik ulevaade v20 live, piloodid.",
  [("Teostamata","https://idee-teostamata-eesti1.vercel.app/")],
  "dok 11 register, dok 26/27/32 piloodid","register lehel täies mahus","—","Piloodi valik (lõimes)"),
 "FBI tagaotsitavate nimekiri ja võrdlus": ("FBI Most Wanted + teised baasid, entity portaal, aususe reeglid.",
